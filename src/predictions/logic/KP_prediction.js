@@ -4762,7 +4762,7 @@ const houseThemes = (crossValidated.length ? crossValidated : overlap).map(h => 
         });
         resultEl.innerHTML = this.renderFindEventWindow(report);
     },
-    renderHTML: function (data, transitPlanetsMap, mdNode, chartConfigs) {
+    renderHTML: function (data, transitPlanetsMap, mdNode, chartConfigs, referenceHtml) {
         if (!data) return '<div class="pred-item">No KP data available.</div>';
         let html = `<div class="pred-item" style="border-left:3px solid #9b6fff;">
                        <div class="pred-title" style="color:#9b6fff;">🪔 KP (Krishnamurti Paddhati) Prediction Engine</div>
@@ -4804,6 +4804,7 @@ const houseThemes = (crossValidated.length ? crossValidated : overlap).map(h => 
             html += this.renderMonthlyPanel(data.monthlyPanel);
             html += this.renderDailyPanel(data.dailyPanel);
         }
+        html += referenceHtml || '';
         html += `<div class="pred-item" style="border-left:3px solid #9b6fff;">`;
         html += this.renderDashaBalanceTable(data.dashaBalanceTable);
         html += this.renderMDSearchPanel(mdNode, data.ascSid, data.ascSignNum, data._natalPlanetsMap, data._lords);

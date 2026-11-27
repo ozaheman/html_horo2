@@ -1182,7 +1182,7 @@ function runMarriageAnalysis() {
       const marriageEventTypes = ['marriage_h7', 'marriage_second_h7', 'marriage_third_h7', 'marriage_fourth_h7', 'marital_paertnership_divorce_h7'];
       const eventRows = marriageEventTypes
         .map(evt => { try { return { evt: evt, check: window.KP_PREDICTION.checkEventPromise(evt, ascSid, BIRTH_PLANETS, L) }; } catch (evtErr) { return null; } })
-        .filter(r => r && r.check)
+        .filter(r => r && r.check && (r.evt !== 'marriage_second_h7' || r.check.promised))
         .map(r => {
           const c = window.KP_PREDICTION._color ? window.KP_PREDICTION._color(r.check.strength) : 'var(--muted)';
           return `<div style="border-left:3px solid ${c};margin-top:8px;padding:8px;background:rgba(255,255,255,0.02);border-radius:4px;">
@@ -1213,8 +1213,18 @@ function runMarriageAnalysis() {
                 ${cs.result || cs.conclusion ? `<div style="font-size:9px;color:#00DD77;margin-top:2px;"><b>Result:</b> ${cs.result || cs.conclusion}</div>` : ''}
                 ${cs.remedy ? `<div style="font-size:9px;color:#9b6fff;margin-top:2px;"><b>Remedy:</b> ${cs.remedy}</div>` : ''}
               </div>`).join('');
+          let reference = '<div class="pred-item">KP marriage reference predictions unavailable.</div>';
+          try {
+            if (window.KP_HARISH_REFERENCE && window.KP_PREDICTION_13 && BIRTH_ASC) {
+              const now = new Date();
+              const tree = typeof VIMSH !== 'undefined' ? VIMSH : window.VIMSH;
+              const md = Array.isArray(tree) ? tree.find(x => new Date(x.start) <= now && now < new Date(x.end)) : null;
+              reference = window.KP_HARISH_REFERENCE.render(window.KP_PREDICTION_13.analyzeLive(), BIRTH_ASC.sn, md, now, { marriageOnly: true, tree: tree });
+            }
+          } catch (e) { console.error('KP marriage reference analysis failed:', e); }
           el.innerHTML += `<details style="margin-top:10px;">
                      <summary style="cursor:pointer;color:#9b6fff;font-size:10.5px;font-weight:bold;">📚 Related KP Case Studies</summary>
+                     ${reference}
                      ${csRows}
                    </details>`;
         }
@@ -1223,6 +1233,7 @@ function runMarriageAnalysis() {
     }
   } 
   catch (e) { console.error('KP CSL-BASED 7TH HOUSE ANALYSIS FAIL', e); }
+  if (window.KP_FAMILY_EVENTS) el.innerHTML += window.KP_FAMILY_EVENTS.render() + window.KP_FAMILY_EVENTS.renderSelector();
   // 2.965 Spouse Feature & Personality Quality (Darakaraka + 7th Lord +
   // Venus/Jupiter, cross-referenced with sign element and Nakshatra traits)
   try {
@@ -1233,6 +1244,7 @@ function runMarriageAnalysis() {
       console.log('SPOUSE FEATURE & QUALITY PROFILE RENDERED');
     }
   } catch (e) { console.error('SPOUSE FEATURE & QUALITY PROFILE FAIL', e); }
+  if (window.SARAL_FAMILY_EVENTS) el.innerHTML += window.SARAL_FAMILY_EVENTS.renderLive('marriage');
   // 2.966 "Good Nature, Difficult Marriage?" — 6 classical affliction checks
   // (Venus / 7th House / Navamsa methodology)
   try {
@@ -2738,7 +2750,7 @@ function renderStepByStepMarriagePanel(planets, asc, opts) {
   // Step 2 — Spouse feature & personality quality.
   try {
     const spouseProfile = getSpouseFeatureQualityProfile(planets, asc, d9Planets, gender);
-    steps.push({ n: 2, title: 'Spouse Feature & Personality Quality', html: renderSpouseFeatureQualityProfile(spouseProfile) });
+    steps.push({ n: 2, title: 'Spouse Feature & Personality Quality', html: renderSpouseFeatureQualityProfile(spouseProfile) + (window.SARAL_FAMILY_EVENTS ? window.SARAL_FAMILY_EVENTS.renderLive('marriage') : '') });
   } catch (e) { console.error('STEP2 FAIL', e); }
 
   // Step 3 — Good-nature-but-difficult-marriage 6-rule check.
@@ -2764,7 +2776,7 @@ function renderStepByStepMarriagePanel(planets, asc, opts) {
   try {
     if (typeof getMarriageTimingAnalysis === 'function') {
       const timing = getMarriageTimingAnalysis(planets, asc.sn, d9Planets, L);
-      steps.push({ n: 6, title: 'Timing of Marriage — Early vs. Delayed', html: renderMarriageTimingAnalysis(timing) });
+      steps.push({ n: 6, title: 'Timing of Marriage — Early vs. Delayed', html: renderMarriageTimingAnalysis(timing) + (window.KP_FAMILY_EVENTS ? window.KP_FAMILY_EVENTS.render() + window.KP_FAMILY_EVENTS.renderSelector() : '') });
     }
   } catch (e) { console.error('STEP6 FAIL', e); }
 

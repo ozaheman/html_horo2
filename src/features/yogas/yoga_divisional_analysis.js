@@ -9,7 +9,7 @@
  * @returns {Object} Yoga formations in each divisional chart
  */
 function analyzeYogasAcrossDivisionalCharts(birthChart) {
-  if (!birthChart || !birthChart.planets) return null;
+  if (!birthChart || !birthChart.planets || !birthChart.asc) return null;
   
   // Key divisional charts for yogas (matches the full Varga set defined in index.html)
   const divisionalCharts = [
@@ -33,12 +33,13 @@ function analyzeYogasAcrossDivisionalCharts(birthChart) {
   
   divisionalCharts.forEach(chart => {
     // Calculate D-chart planets at divisional positions
-    const dChartPlanets = calculateDivisionalChartPlanets(birthChart.planets, chart.divisor);
+    const dChartAsc = calculateDivisionalLagna(birthChart.asc, chart.divisor);
+    const dChartPlanets = calculateDivisionalChartPlanets(birthChart.planets, chart.divisor, birthChart.asc);
     
     // Create temporary chart object for D-chart evaluation
     const dChart = {
       planets: dChartPlanets,
-      asc: birthChart.asc ? calculateDivisionalLagna(birthChart.asc, chart.divisor) : null
+      asc: dChartAsc
     };
     
     // Detect yogas in this D-chart
@@ -47,6 +48,11 @@ function analyzeYogasAcrossDivisionalCharts(birthChart) {
     if (window.YOGAS_DATA && Array.isArray(window.YOGAS_DATA)) {
       window.YOGAS_DATA.forEach(yogaTemplate => {
         try {
+          if (!yogaTemplate) return;
+          const applicableVargas = Array.isArray(yogaTemplate.applicableVargas)
+            ? yogaTemplate.applicableVargas
+            : [Number.isInteger(yogaTemplate.varga) ? yogaTemplate.varga : 1];
+          if (!applicableVargas.includes(chart.divisor)) return;
           if (yogaTemplate && typeof yogaTemplate.evaluate === 'function') {
            const evalResult = yogaTemplate.evaluate(dChart);
             const passed = evalResult === true || (evalResult && typeof evalResult === 'object' && evalResult.result === true);
@@ -81,43 +87,38 @@ function analyzeYogasAcrossDivisionalCharts(birthChart) {
  * Calculate planetary positions in a divisional chart
  * @param {Object} d1Planets - D1 planets with sign (sn) and degree (deg)
  * @param {Number} divisor - D-chart divisor (2, 3, 4, 9, 10, 12, etc.)
+ * @param {Object} d1Lagna - D1 ascendant used to recalculate divisional houses
  * @returns {Object} Planets in divisional chart positions
  */
-function calculateDivisionalChartPlanets(d1Planets, divisor) {
+function calculateDivisionalChartPlanets(d1Planets, divisor, d1Lagna) {
   const dChartPlanets = {};
+  if (!d1Planets || !d1Lagna) return dChartPlanets;
+  const d1AscLon = Number.isFinite(d1Lagna.sid)
+    ? d1Lagna.sid
+    : (((Number(d1Lagna.sn) || 0) * 30) + (Number(d1Lagna.deg) || 0));
+  const dAscSign = getVargaData(d1AscLon, divisor).sign;
+  const signNames = ['Aries','Taurus','Gemini','Cancer','Leo','Virgo','Libra','Scorpio','Sagittarius','Capricorn','Aquarius','Pisces'];
 
   Object.keys(d1Planets).forEach(planetName => {
     const planet = d1Planets[planetName];
     if (!planet) return;
 
-    // Calculate absolute degree position in zodiac (0-360)
-    const absoluteDeg = (planet.sn || 0) * 30 + (planet.deg || 0);
+    const absoluteDeg = Number.isFinite(planet.sid)
+      ? planet.sid
+      : (((Number(planet.sn) || 0) * 30) + (Number(planet.deg) || 0));
+    const vData = getVargaData(absoluteDeg, divisor);
 
-    // Special handling for Navamsa (D9) chart
-    if (divisor === 9) {
-      dChartPlanets[planetName] = calculateNavamsaPosition(planet, absoluteDeg);
-    } else {
-      // Generic Parashari mapping for D-charts:
-      // sign index = floor((absoluteDeg * divisor) / 30) % 12
-      // degree in mapped sign = fractional part within 30°
-      const multiplied = absoluteDeg * divisor;
-      const dSign = Math.floor(multiplied / 30) % 12;
-      const dDegree = multiplied % 30;
-
-      // Get sign name
-      const signNames = ['Aries','Taurus','Gemini','Cancer','Leo','Virgo','Libra','Scorpio','Sagittarius','Capricorn','Aquarius','Pisces'];
-      const dSignName = signNames[dSign % 12];
-
-      dChartPlanets[planetName] = {
-        ...planet,  // Keep original D1 data
-        sn: dSign,  // D-chart sign number (0-11)
-        sign: dSignName,  // D-chart sign name (for reference)
-        deg: Math.round(dDegree * 100) / 100,  // D-chart degree
-        d1Sign: planet.sign,  // Store original D1 sign
-        d1Degree: planet.deg,  // Store original D1 degree
-        house: planet.house  // Houses typically same across D-charts (simplified)
-      };
-    }
+    dChartPlanets[planetName] = {
+      ...planet,
+      sn: vData.sign,
+      sign: signNames[vData.sign],
+      deg: Math.round(vData.degInSign * 100) / 100,
+      sid: vData.longitude,
+      longitude: vData.longitude,
+      d1Sign: planet.sign,
+      d1Degree: planet.deg,
+      house: ((vData.sign - dAscSign + 12) % 12) + 1
+    };
   });
 
   return dChartPlanets;

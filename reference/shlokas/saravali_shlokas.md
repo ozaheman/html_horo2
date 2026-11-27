@@ -1,155 +1,38 @@
-# Reference: Shlokas for Saravali - Jaimini Predictive Astrology
+# Saravali Verse Reference Index
 
-## Overview
-This document contains Sanskrit shlokas (verses) relevant to predictive astrology, particularly those cited in the Saravali text (Jaimini Jyotish). Each shloka includes the original Sanskrit, transliteration, translation, and context.
+This file indexes the verse citations used by the Saravali prediction modules. The associated chart readings are paraphrases, not verbatim translations.
 
----
+## Supplied source extracts
 
-## Shloka 1: Atmakaraka Shloka
-**Context:** The planet with the most degrees in a sign is the Atmakaraka (soul significator).
+- [Volume I: Chapters 1–26](../saravali-1.md)
+- [Volume II: Chapters 27–55](../saravali-2.md)
 
-ஃ **Sanskrit:**
-यद्विधानो ग्रहाणां च Chandraś्च सूर्यश्च तथाऽथ |
-तद्विभागः स्यात्तद्धेव स पुरुषः स यः स्मरेत् ||
+The supplied files are English translation extracts with OCR/transcription defects in parts of the Sanskrit. For that reason, this index does not reproduce Sanskrit text as if it were verified. Use the chapter and verse citations below to locate the source passage. When a module labels a reference as a chapter or section rather than a verse, the supplied extract did not establish a dependable verse number.
 
-**Transliteration:**
-Yad vidhāno grahāṇāṁ Chandraśca Sūryaśca tathāth |
-Tad vibhāgaḥ syāttad dṛḍho dṛḍhaṁ sarvaṁ jagataḥ ||
+The previous contents of this file included unattributed or unsupported verses about Atmakaraka, Chara Dasha, transit and Raja Yoga, and incorrectly described Saravali as a Jaimini source. Those quotations have been removed rather than presented as authentic Saravali.
 
-**Translation:**
-"The division of planets, Moon, Sun, and others is certain; whatever one remembers, that will be."
+## Volume I: Chapters 1–26
 
-**Context:** This shloka emphasizes the importance of planetary positions in predicting life outcomes.
+The source citations are attached to individual entries in [saravali_volume_1.js](../../src/predictions/logic/saravali_volume_1.js).
 
----
+| Chapters | Referenced material |
+| --- | --- |
+| 1–2 | Opening and scope: Ch. 1, slokas 1–4; Hora: Ch. 2, slokas 1–5 |
+| 3 | Sign descriptions and classifications: Ch. 3, slokas 3–40; individual entry citations are retained in the module |
+| 4 | Planetary characters and strength: Ch. 4, slokas 1–45; individual entry citations are retained in the module |
+| 5–7 | Planetary states, yoga-karakas, and indications: citations are recorded per module entry |
+| 8–12 | Historical birth, conception, and arishta material: chapter/section references only where the extract does not establish a verse mapping; sensitive claims are not returned as deterministic predictions |
+| 13–14 | Lunar yogas and solar yogas: Ch. 13, slokas 1–32; Ch. 14, slokas 1–12 |
+| 15–19 | Planetary conjunctions: Ch. 15, slokas 2–22; Ch. 16, slokas 1–35; Ch. 17, slokas 1–35; Ch. 18, slokas 1–22; Ch. 19 uses a chapter-level citation where the extract's verse range is uncertain |
+| 20–21 | Renunciation combinations and Nabhasa yogas: module entries cite their source sections; claims are presented as historical context |
+| 22–26 | Sun, Moon, Mars and Mercury sign/Navamsa results: exact verse citations are used where the extract preserves them; otherwise the module marks the reference at chapter/section level |
 
-## Shloka 2: Karaka (Significator) Shloka
-**Context:** The significance of karakas (planets) in determining life events.
+## Volume II: Chapters 27–55
 
-ஃ **Sanskrit:**
-ग्रहः प्रकृतिं विनश्यति न कोईंस्त्वतोऽर्थवान् |
-शुभाशुभौ तु मां बुध्यात् स्यात् स्थिरमन्तरं तु यः ||
+The source citations are attached to individual entries in [saravali_volume_2.js](../../src/predictions/logic/saravali_volume_2.js). The module covers sign results (Chs. 27–29), house and yoga material (Chs. 30–39), dasha and longevity chapters (Chs. 40–47), lost-horoscope methods (Chs. 48–52), Ashtakavarga (Chs. 53–54), and manifold births (Ch. 55).
 
-**Transliteration:**
-Grahaḥ prakṛtiṁ vinashyati na ko'inc tatvato'rdhavān |
-Śubhāśubhau tu māṁ budhyāt syāt sthiraṁ antaṁ tu yaḥ ||
+Exact verse ranges are shown in the prediction entry when recoverable from the supplied extract. Chapter/section-only references remain explicitly labeled as such. The longevity, death, pregnancy, child-outcome, and medical material is not used to make deterministic personal predictions.
 
-**Translation:**
-"The planet destroys the nature (dignity) of others, but none can destroy itself; good and bad results occur when one knows me (the lord of signs)."
+## Separate conjunction reference
 
----
-
-## Shloka 3: Chara Dasha Shloka
-**Context:** Sign-based dasha (period) system for timing events.
-
-ஃ **Sanskrit:**
-धीष्ठेणैव चतुर्थेन दशा भवति धीमता |
-नान्यथा तुल्यांशकेण पूर्णं यत्र किं दिनं तत्र ||
-
-**Transliteration:**
-Dhīṣṭheṇaiva caturthēna daśā bhavati dhīmatā |
-Nānyathā tulyānśakēṇa pūrṇaṁ yatra kim dinam tatra ||
-
-**Translation:**
-"The wise dasa arises from the fourth part; there is no other way where the full period isn't complete."
-
----
-
-## Shloka 4: Raja Yoga Shloka
-**Context:** Royal yoga formation for prosperity.
-
-ஃ **Sanskrit:**
-राजयोगः स्यात्पुरुषेण पुरुषेण संयुतः |
-स विश्वकामः सुखी स्यात्प्राप्नोति सुखमाहर्ति ||
-
-**Transliteration:**
-Rājayogaḥ syātpuruṣēṇa puruṣēṇa sanyutā |
-Sa viśvakāmaḥ sukhī syātprapnōti sukhamāhrti ||
-
-**Translation:**
-"The raj yoga is formed for the person; he who is connected to the person becomes all-desiring, happy, and enjoys happiness."
-
----
-
-## Shloka 5: Karaka Yoga Shloka
-**Context:** Combination of karakas for specific results.
-
-ஃ **Sanskrit:**
-कारकयोगः स्यात्पुरुषेण पुरुषेण संयुतः |
-स योगः संयोगः स्यात्सिन्दुरनुजायते ||
-
-**Transliteration:**
-Kārakayogaḥ syātpuruṣēṇa puruṣēṇa sanyutā |
-Sa yogaḥ sanyōgaḥ syātsinduranjayātē ||
-
-**Translation:**
-"The karaka yoga is formed for the person; when connected, this yoga is formed and a thousand fires (saturation) arise."
-
----
-
-## Shloka 6: Transits (Gochar) Shloka
-**Context:** Effects of planetary transits.
-
-ஃ **Sanskrit:**
-गोचरः स्यात्पुरुषेण पुरुषेण संयुतः |
-स गोचरः स्याद्विधानः स्याद्विधानमुक्तम् ||
-
-**Transliteration:**
-Gocaraḥ syātpuruṣēṇa puruṣēṇa sanyutā |
-Sa gocaraḥ syādhividhānaḥ syādvidhānamuktaṁ ||
-
-**Translation:**
-"The transit is formed for the person; wherever one remembers, that result occurs."
-
----
-
-## Shloka 7: Dasha Types Shloka
-**Context:** Different types of dasha systems.
-
-ஃ **Sanskrit:**
-महादशा चान्तारेषु च सुक्ष्मा दशा विस्तरात् |
-विकला सर्वाणि चैव दशानां च व्यवस्थितम् ||
-
-**Transliteration:**
-Mahādaśā cāntārēṣu cānukulaṁ cānukūlaṁ |
-Sukṣmā daśā vimuktāni caiva daśānāṁ cānvayavahitam ||
-
-**Translation:**
-"Mahadasha and antardasha, sukshma dasha and visthara dasha, vikala and all others - all dasha are organized."
-
----
-
-## Shloka 8: House Analysis Shloka
-**Context:** Analysis of 12 houses for predictions.
-
-ஃ **Sanskrit:**
-चत्वारि पुरुषेषु द्वादशो भवति धीमता |
-चतुर्थ एतस्मिन्स्याद्विधानमक्रमात् ||
-
-**Transliteration:**
-Caturāri puruṣēṣu dvādaśō bhavati dhīmatā |
-Caturtha etasminsyādvidhānamakramāt ||
-
-**Translation:**
-"The four purushas, the 12 houses arise from intelligence; the fourth (house) is in this and its results are according to the sequence."
-
----
-
-## Note on Saravali Text
-The Saravali text (Shri Harshad Mehta) contains numerous verses in Sanskrit that detail the rules for:
-- Chara Dasha
-- Karaka analysis
-- Raja Yoga formation
-- Transits and their effects
-- House analysis
-
-These shlokas form the foundation of predictive astrology methodology.
-
----
-
-## Reference Sources
-- Saravali (Shri Harshad Mehta)
-- Jaimini Upadesa Sutras
-- Brihat Parashara Hora Shastra
-- Laghu Parashari
-- Various astrological texts
+For the detailed supported planet-pair and multi-planet conjunction combinations, source variations, and missing-combination fallbacks, see [classical_conjunction_shlokas.md](./classical_conjunction_shlokas.md).

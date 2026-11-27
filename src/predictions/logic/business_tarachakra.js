@@ -269,6 +269,58 @@ function buildTaraChakra(moonNakIdx) {
   return grid;
 }
 
+function taraProfileRelation(from, to) {
+  if (!Number.isInteger(from) || from < 0 || from > 26 || !Number.isInteger(to) || to < 0 || to > 26) return null;
+  const entry = buildTaraChakra(from)[to];
+  return { number: entry.tara, name: TARA_NAMES[entry.tara - 1], nature: TARA_NATURE[entry.tara - 1] };
+}
+
+function taraEscape(value) {
+  return String(value == null ? '' : value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+function renderTaraProfileResults(moonNakIdx, profiles, resolveMoon) {
+  if (!Number.isInteger(moonNakIdx) || moonNakIdx < 0 || moonNakIdx > 26) return 'Active chart Moon nakshatra unavailable.';
+  if (!Array.isArray(profiles) || !profiles.length) return 'No saved birth profiles found. Save profiles in Birth Details first.';
+  const rows = profiles.map((profile, i) => {
+    const name = taraEscape(profile && profile.name || 'Profile ' + (i + 1));
+    try {
+      const idx = resolveMoon(profile);
+      const forward = taraProfileRelation(moonNakIdx, idx);
+      if (!forward) throw new Error('Moon nakshatra unavailable');
+      const reverse = taraProfileRelation(idx, moonNakIdx);
+      const label = relation => relation.nature === 'neutral' ? 'Neutral / not classified' : relation.nature === 'bad' ? 'Challenging (not favorable)' : 'Favorable / friendly';
+      const highlight = [2, 4, 9].includes(forward.number) ? ' ★ requested Tara' : '';
+      return `<div style="padding:6px 0;border-bottom:1px solid var(--border);"><b>${name}</b> · ${taraEscape(TARA_NAKSHATRA_DATA[idx].name)}<br>Active chart → profile: <b>${forward.name} (${forward.number}) — ${label(forward)}${highlight}</b><br>Profile → active chart: ${reverse.name} (${reverse.number}) — ${label(reverse)}</div>`;
+    } catch (e) {
+      return `<div style="padding:6px 0;"><b>${name}</b> — unavailable: ${taraEscape(e.message || 'invalid birth details')}</div>`;
+    }
+  });
+  return `<div style="margin-top:8px;color:var(--muted);">Active Moon: ${TARA_NAKSHATRA_DATA[moonNakIdx].name}. Counts begin at the first person's birth star. Sampat, Kshem and Ati-Mitra are highlighted; Sadhak and Mitra are also traditionally favorable. Janma is neutral. These are unverified symbolic associations, not judgments of people or a basis for business decisions.</div>${rows.join('')}`;
+}
+
+function taraSavedProfileMoon(profile) {
+  if (!profile || !/^\d{4}-\d{2}-\d{2}$/.test(String(profile.date || '').split('T')[0]) || !/^\d{1,2}:\d{2}$/.test(profile.time || '') || profile.utcOff === '' || profile.utcOff == null || !Number.isFinite(Number(profile.utcOff))) throw new Error('birth date, time or UTC offset missing');
+  const [year, month, day] = profile.date.split('T')[0].split('-').map(Number);
+  const [hour, minute] = profile.time.split(':').map(Number);
+  const check = new Date(Date.UTC(year, month - 1, day));
+  if (check.getUTCFullYear() !== year || check.getUTCMonth() !== month - 1 || check.getUTCDate() !== day || hour > 23 || minute > 59) throw new Error('invalid birth date or time');
+  if (typeof jd !== 'function' || typeof computeAll !== 'function') throw new Error('chart calculation unavailable');
+  const positions = computeAll(jd(year, month, day, hour + minute / 60 - Number(profile.utcOff)), profile.ayan || 'lahiri', 1, profile.ephem || 'swiss');
+  const sid = positions && positions.Moon && positions.Moon.sid;
+  if (!Number.isFinite(sid)) throw new Error('Moon longitude unavailable');
+  return Math.floor(((sid % 360 + 360) % 360) / (360 / 27));
+}
+
+if (typeof window !== 'undefined') window.checkBusinessTaraProfiles = function (button, moonNakIdx) {
+  const target = button.nextElementSibling;
+  if (!target) return;
+  try {
+    const profiles = typeof getSavedProfiles === 'function' ? getSavedProfiles() : [];
+    target.innerHTML = renderTaraProfileResults(moonNakIdx, profiles, taraSavedProfileMoon);
+  } catch (e) { target.textContent = 'Saved profiles could not be checked.'; }
+};
+
 /**
  * Get Ati-Mitra planet (the planet just before Moon's ruler in the sequence)
  */
@@ -350,6 +402,7 @@ function renderTaraChakra(moonNakIdx) {
   );
 
   // ── Planetary Birth Stars Box ─────────────────────────────────
+  html += `<div style="margin:8px 12px;"><button type="button" class="btn" onclick="window.checkBusinessTaraProfiles(this,${moonNakIdx})">Check saved profiles — Tara Chakra</button><div aria-live="polite"></div></div>`;
   html += buildPlanetaryBirthStarsHTML(moonNakIdx);
 
   return html;

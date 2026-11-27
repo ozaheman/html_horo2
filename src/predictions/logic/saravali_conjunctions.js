@@ -153,6 +153,12 @@
 
   const api = {
     planets: PLANET_ORDER.slice(),
+    entries: ENTRIES.map((entry) => ({
+      planets: entry.planets.split(' '),
+      text: entry.text,
+      verse: entry.verse,
+      warning: entry.warning || ''
+    })),
     getExact: function (planetNames) {
       if (!Array.isArray(planetNames)) return null;
       const key = keyFor(planetNames);

@@ -16,6 +16,8 @@
   --text:#1F2937;--muted:#6B7280;--dim:#E5E7EB;
 }
 *{margin:0;padding:0;box-sizing:border-box;}
+.kp-event-positive{color:var(--green);font-weight:700;}
+.kp-event-negative{color:var(--rose);font-weight:700;}
 html{font-size:13px;}
 body{background:var(--bg);color:var(--text);font-family:'Trebuchet MS',Tahoma,Geneva,sans-serif;min-height:100vh;overflow-x:hidden;}
 ::-webkit-scrollbar{width:5px;height:5px;}
@@ -42,6 +44,7 @@ body{background:var(--bg);color:var(--text);font-family:'Trebuchet MS',Tahoma,Ge
   flex: 0 0 45vw;
 }
 .tb1::-webkit-scrollbar, .tb2::-webkit-scrollbar, .tb3::-webkit-scrollbar { height: 4px; }
+.tool-group-label{flex:none;white-space:nowrap;margin-left:8px;padding:3px 6px;border-left:2px solid var(--gold);color:var(--text);font-size:10px;font-weight:700;letter-spacing:.3px;}
 
 .app-title{font-family:Palatino,'Book Antiqua',serif;font-size:18px;font-weight:900;letter-spacing:2px;
   background:linear-gradient(120deg,var(--gold),var(--gold2),var(--amber));
@@ -230,6 +233,7 @@ div[id$="Panel"] > * {
 .conj-hdr{padding:12px 14px 8px;border-bottom:1px solid var(--border2);
   display:flex;align-items:center;justify-content:space-between;
   position:sticky;top:0;background:rgba(4,4,18,.99);z-index:5;}
+.panel-refresh{flex-shrink:0;margin:0 6px;padding:4px 7px;font-size:10px;white-space:nowrap;}
 .conj-hdr h2{font-family:Palatino,serif;font-size:11px;font-weight:700;color:var(--rose);letter-spacing:1.5px;}
 .close-btn{background:none;border:1px solid var(--dim);color:var(--muted);width:22px;height:22px;
   border-radius:2px;cursor:pointer;font-size:13px;display:flex;align-items:center;justify-content:center;transition:all .15s;}
@@ -524,3 +528,78 @@ div[id$="Panel"] > * {
 .kp-workflow-block[open]>summary {border-bottom:1px solid var(--border);color:var(--cyan);background:rgba(58,240,255,.035);}
 .kp-workflow-block-body {padding:8px 3px 16px;overflow-wrap:anywhere;}
 @media(max-width:480px){#predictionsPanel{width:100vw;}#predictionsContent{padding:8px!important}.kp-workflow-tab{padding:7px 6px;font-size:9px;}}
+
+#partnerPanel {
+  position: fixed;
+  inset: 0 0 0 auto;
+  z-index: 201;
+  width: min(100%, 560px);
+  overflow: auto;
+  background: var(--bg2);
+  color: var(--text);
+  border-left: 1px solid var(--border2);
+  box-shadow: -12px 0 34px #0005;
+  font-size: 12px;
+}
+.partner-panel-header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border2);
+  background: var(--bg2);
+}
+.partner-panel-header h2 { margin: 0; color: var(--gold); font-size: 16px; }
+.partner-panel-body { padding: 12px; }
+#partnerProfile {
+  display: block;
+  width: 100%;
+  margin: 6px 0;
+  padding: 7px;
+  border: 1px solid var(--border2);
+  background: var(--panel);
+  color: var(--text);
+}
+#partnerProfileHint, #partnerComparisonDate { margin: 8px 0; line-height: 1.4; color: var(--muted); }
+#partnerChartGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.partner-chart-cell {
+  min-width: 0;
+  padding: 7px;
+  border: 1px solid var(--border2);
+  border-radius: 4px;
+  background: var(--panel);
+  overflow-wrap: anywhere;
+}
+.partner-chart-cell h3 { margin: 0 0 5px; font-size: 11px; }
+.partner-chart-cell canvas { display: block; margin: auto; }
+.partner-chart-cell p { margin: 4px 0; line-height: 1.4; }
+.partner-chart-cell details { padding: 3px 0; }
+.partner-chart-cell summary { cursor: pointer; }
+.partner-chart-cell ul { margin: 4px 0; padding-inline-start: 18px; }
+.partner-current { color: var(--cyan); }
+.partner-selected { color: var(--violet); }
+.partner-legend { margin: 4px 0 8px; font-size: 10px; line-height: 1.4; text-align: center; }
+
+.partner-data {
+  margin: 8px 0;
+  padding: 8px;
+  border: 1px solid var(--border2);
+  border-radius: 4px;
+  background: var(--panel);
+  line-height: 1.4;
+}
+.partner-data > summary { color: var(--gold); cursor: pointer; font-weight: 600; }
+.partner-data h3 { margin: 12px 0 4px; font-size: 12px; }
+.partner-data p { margin: 5px 0; }
+.partner-data-scroll { overflow-x: auto; }
+.partner-data table { width: 100%; border-collapse: collapse; font-size: 11px; }
+.partner-data caption { text-align: left; font-weight: 600; padding: 7px 0 3px; }
+.partner-data th, .partner-data td {
+  padding: 4px 6px;
+  text-align: left;
+  border-bottom: 1px solid var(--border2);
+}
+.partner-data thead th { color: var(--gold); }

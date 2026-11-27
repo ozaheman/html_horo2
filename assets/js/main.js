@@ -1477,9 +1477,9 @@ function divLon(siderealLon, div) {
 // ═══════════════════════════════════════════════════════════
 const SWE_PDB = { Sun: 0, Moon: 1, Mercury: 2, Venus: 3, Mars: 4, Jupiter: 5, Saturn: 6, Rahu: 11, Ketu: 11 };
 
-function isRetrograde(planet, jday) {
+function isRetrograde(planet, jday, ephem = BIRTH.ephem) {
   if (planet === 'Sun' || planet === 'Moon' || planet === 'Rahu' || planet === 'Ketu') return false;
-  if (BIRTH.ephem === 'swiss' && window.sweLoaded && SWE_PDB[planet] !== undefined) {
+  if (ephem === 'swiss' && window.sweLoaded && SWE_PDB[planet] !== undefined) {
     const pos = window.swe.calc_ut(jday, SWE_PDB[planet], window.swe.SEFLG_SWIEPH | 256); // SEFLG_SPEED
     return pos[3] < 0;
   }
@@ -1563,11 +1563,11 @@ function computeAllVargas(jday, ayan, lat, lon, utcOff) {
 }
 
 
-function computeAll(jday, ayan, div) {
+function computeAll(jday, ayan, div, ephem = BIRTH.ephem) {
   const r = {};
   for (const [p, fn] of Object.entries(PFNS)) {
     let trop;
-    if (BIRTH.ephem === 'swiss' && window.sweLoaded && SWE_PDB[p] !== undefined) {
+    if (ephem === 'swiss' && window.sweLoaded && SWE_PDB[p] !== undefined) {
       const pos = window.swe.calc_ut(jday, SWE_PDB[p], window.swe.SEFLG_SWIEPH);
       trop = p === 'Ketu' ? norm360(pos[0] + 180) : pos[0];
     } else {
@@ -1578,7 +1578,7 @@ function computeAll(jday, ayan, div) {
     const sn = Math.floor(dlon / 30);
     r[p] = {
       trop, sid, dlon, sn, sign: SIGNS[sn], deg: (dlon % 30).toFixed(2),
-      retro: isRetrograde(p, jday)
+      retro: isRetrograde(p, jday, ephem)
     };
   }
   return r;
@@ -2414,16 +2414,15 @@ const YPLANET = { Mangala: 'Moon', Pingala: 'Sun', Dhanya: 'Jupiter', Bhramari: 
 const YCOL = { Mangala: '#9370DB', Pingala: '#FFA500', Dhanya: '#DAA520', Bhramari: '#DC143C', Bhadrika: '#32CD32', Ulka: '#4682B4', Siddha: '#FF69B4', Sankata: '#888888' };
 
 let YOGINI = [];
-function buildYoginiDasha() {
+function buildYoginiDasha(birthDate = BIRTH.date, moonSid = BIRTH_PLANETS?.Moon?.sid ?? 0) {
   // Yogini lord from Moon nakshatra (same nakshatra, but 8-cycle map)
-  const moonSid = BIRTH_PLANETS?.Moon?.sid || 0;
   const nakIdx = Math.floor(moonSid / (360 / 27));
   const yIdx = nakIdx % 8;
   const lord = YORD[yIdx];
   const posInNak = (moonSid % (360 / 27)) / (360 / 27);
   const elap = YYRS[lord] * posInNak;
   const yoginis = [];
-  let idx = yIdx, cur = new Date(BIRTH.date);
+  let idx = yIdx, cur = new Date(birthDate);
   const rem = YYRS[lord] - elap;
   let end = new Date(cur.getTime() + rem * 365.25 * 86400000);
   yoginis.push({ lord, planet: YPLANET[lord], start: new Date(cur), end, years: rem, partial: true });
@@ -2630,7 +2629,7 @@ function setupAutoCanvas(cv, h) {
 function drawDChart(cvId, customData) {
   const cv = document.getElementById(cvId || 'dchartCanvas');
   if (!cv) return; // Prevent TypeError if canvas is not found
-  const attrW = parseFloat(cv.getAttribute('width'));
+  const attrW = customData?.width ?? parseFloat(cv.getAttribute('width'));
   const parentW = attrW || (cv.parentElement ? cv.parentElement.clientWidth : 320);
   const S = Math.min(parentW - 8, 318);
   const ctx = setupCanvas(cv, S, S);
@@ -2661,6 +2660,10 @@ function drawDChart(cvId, customData) {
   const ascData = customData ? customData.asc : BIRTH_ASC;
 
   const ascSn = ascData?.sn ?? 0;
+  if (customData?.overlay) {
+    drawComparisonOverlay(ctx, CE, customData);
+    return;
+  }
   for (let h = 1; h <= 12; h++) {
     const sn = ((ascSn + h - 1) % 12) + 1, c = CE[h];
     ctx.fillStyle = getHexVar('--gold') || '#FFD700'; ctx.font = 'bold 10px Courier New'; ctx.textAlign = 'center';
@@ -2674,7 +2677,7 @@ function drawDChart(cvId, customData) {
   // for the sign-number labels — so we look up bindus for that same rotated sign.
   const NO_BINDU_CHART_IDS = ['pD9', 'previewD1Canvas', 'previewD9Canvas']; // divisional (Navamsha) charts, and live-preview charts (which may show a different candidate than natal BIRTH), don't get the natal bindu overlay
   const showBindus = document.getElementById('chkShowBindus')?.checked;
-  if (showBindus && window.ASHTAKVARGA && BIRTH_PLANETS && BIRTH_ASC && !NO_BINDU_CHART_IDS.includes(cvId)) {
+  if (!customData?.comparison && showBindus && window.ASHTAKVARGA && BIRTH_PLANETS && BIRTH_ASC && !NO_BINDU_CHART_IDS.includes(cvId)) {
     try {
       const binduSystem = document.getElementById('selBinduSystem')?.value || 'Sarva';
       const natalAscSn = BIRTH_ASC.sn ?? 0;
@@ -2732,7 +2735,7 @@ function drawDChart(cvId, customData) {
 
   // Vedic Aspect Calculation
   const aspectMap = {}; for (let i = 1; i <= 12; i++) aspectMap[i] = [];
-  const showVedicAspects = document.getElementById('chkAspects')?.checked;
+  const showVedicAspects = !customData?.comparison && document.getElementById('chkAspects')?.checked;
 
   if (showVedicAspects && planetsData) {
     Object.entries(planetsData).forEach(([p, pd]) => {
@@ -3085,6 +3088,68 @@ function drawMainChart() {
           }
         });
       } catch (e) { }
+    }
+  }
+    if (comparisonPartner && partnerOverlay.checked) {
+    const partner = profileToBirth(comparisonPartner);
+
+    if (Number.isFinite(partner.date.getTime())) {
+      const { d1 } = getComparisonNatal(partner);
+      const reference = chartFocus === 'moon' ? d1.planets.Moon : d1.asc;
+      const planets = Object.keys(PCFG);
+      const sameEphemeris = partner.ayan === BIRTH.ayan &&
+        partner.ephem === BIRTH.ephem;
+
+      ctx.save();
+      ctx.beginPath();
+      ctx.rect(PAD.left, PAD.top - 2, CW, CH + 4);
+      ctx.clip();
+      //ctx.strokeStyle = getHexVar('--violet') || '#9B6FFF';
+      //ctx.lineWidth = 1.5;
+     // ctx.setLineDash([5, 4]);
+     // Outline each dash so the partner remains visible where both paths overlap.
+ctx.strokeStyle = getHexVar('--bg') || '#080B18';
+ctx.lineWidth = 4;
+ctx.setLineDash([5, 4]);
+ctx.stroke();
+
+
+
+      const points = Object.fromEntries(planets.map(planet => [planet, []]));
+      data.dates.forEach((date, i) => {
+        const julian = jd(date.getFullYear(), date.getMonth() + 1,
+          date.getDate(), 12);
+        const positions = sameEphemeris
+          ? null
+          : computeAll(julian, partner.ayan, 1, partner.ephem);
+
+        for (const planet of planets) {
+          const sid = positions?.[planet]?.sid ?? data.sids[planet][i];
+          const value = useNakAxis
+            ? norm360(sid - reference.sid) / (360 / 27)
+            : ((Math.floor(norm360(sid) / 30) - reference.sn + 12) % 12) + 1;
+          points[planet].push(value);
+        }
+      });
+
+      for (const planet of planets) {
+        ctx.beginPath();
+        points[planet].forEach((value, i, values) => {
+          const y = useNakAxis
+            ? PAD.top + CH - (value / 27) * CH
+            : toY(value);
+          const wraps = i > 0 &&
+            Math.abs(value - values[i - 1]) > (useNakAxis ? 13.5 : 6);
+          if (i === 0 || wraps) ctx.moveTo(iX(i), y);
+          else ctx.lineTo(iX(i), y);
+        });
+        //ctx.stroke();
+        ctx.strokeStyle = PCFG[planet].color;
+ctx.lineWidth = 1.75;
+ctx.stroke();
+      }
+
+      ctx.restore();
     }
   }
 
@@ -4719,7 +4784,9 @@ function updateYoginiList() {
 //═══════════════════════════════════════════════════════════
 //  CONJUNCTION PANEL
 // ═══════════════════════════════════════════════════════════
+let conjunctionByNakshatra = false;
 function openConjPanel(byNak = false) {
+  conjunctionByNakshatra = byNak;
   const sd = new Date(centerDate.getTime() - winDays / 2 * 864e5);
   const ed = new Date(centerDate.getTime() + winDays / 2 * 864e5);
   const conjs = findConjs(sd, ed, byNak); conjs.sort((a, b) => b.sc.score - a.sc.score);
@@ -4917,7 +4984,7 @@ document.getElementById('btnGeocodeCity')?.addEventListener('click', async () =>
 //  used while scrolling through the celebrity list and when
 //  hovering/loading a saved profile, without touching the live BIRTH chart)
 // ═══════════════════════════════════════════════════════════
-function computePreviewChart(dateStr, timeStr, lat, lon, utcOff, ayan) {
+function computePreviewChart(dateStr, timeStr, lat, lon, utcOff, ayan, ephem) {
   const [y, mo, d] = dateStr.split('-').map(Number);
   const [hh, mm] = (timeStr || '12:00').split(':').map(Number);
   const utH = hh - utcOff + (mm || 0) / 60;
@@ -4925,9 +4992,9 @@ function computePreviewChart(dateStr, timeStr, lat, lon, utcOff, ayan) {
   return {
     jd: pjd,
     d1Asc: computeAsc(pjd, lat, lon, utcOff, ayan, 1),
-    d1Planets: computeAll(pjd, ayan, 1),
+    d1Planets: computeAll(pjd, ayan, 1, ephem),
     d9Asc: computeAsc(pjd, lat, lon, utcOff, ayan, 9),
-    d9Planets: computeAll(pjd, ayan, 9)
+    d9Planets: computeAll(pjd, ayan, 9, ephem)
   };
 }
 
@@ -4959,7 +5026,10 @@ function updateBirthPreview() {
     const utcOff = parseFloat(document.getElementById('fUtc')?.value);
     const ayan = document.getElementById('fAyan')?.value || 'lahiri';
     if (!dateStr || isNaN(lat) || isNaN(lon) || isNaN(utcOff)) return;
-    const chart = computePreviewChart(dateStr, timeStr, lat, lon, utcOff, ayan);
+    const ephem = document.getElementById('fEphem')?.value || 'swiss';
+    const status = document.getElementById('previewEphemStatus');
+    if (status) status.textContent = ephem !== 'swiss' ? 'Preview: approximate ephemeris' : window.sweLoaded ? 'Preview: Swiss Ephemeris loaded' : 'Preview: approximate fallback — Swiss Ephemeris not loaded';
+    const chart = computePreviewChart(dateStr, timeStr, lat, lon, utcOff, ayan, ephem);
     renderPreviewChart(chart);
   } catch (e) { console.error('Live preview update failed:', e); }
 }
@@ -4970,14 +5040,17 @@ function previewSavedProfile(idx) {
   const profiles = getSavedProfiles();
   const p = profiles[idx]; if (!p) return;
   try {
-    const chart = computePreviewChart(p.date.split('T')[0], p.time || '12:00', parseFloat(p.lat) || 0, parseFloat(p.lon) || 0, parseFloat(p.utcOff) || 0, p.ayan || 'lahiri');
+    const ephem = p.ephem || 'swiss';
+    const status = document.getElementById('previewEphemStatus');
+    if (status) status.textContent = ephem !== 'swiss' ? 'Profile preview: approximate ephemeris' : window.sweLoaded ? 'Profile preview: Swiss Ephemeris loaded' : 'Profile preview: approximate fallback — Swiss Ephemeris not loaded';
+    const chart = computePreviewChart(p.date.split('T')[0], p.time || '12:00', parseFloat(p.lat) || 0, parseFloat(p.lon) || 0, parseFloat(p.utcOff) || 0, p.ayan || 'lahiri', ephem);
     renderPreviewChart(chart);
   } catch (e) { console.error('Saved-profile preview failed:', e); }
 }
 window.previewSavedProfile = previewSavedProfile;
 
 // Live-refresh the preview as the user edits birth fields by hand
-['fDate', 'fTime', 'fLat', 'fLon', 'fUtc', 'fAyan'].forEach(id => {
+['fDate', 'fTime', 'fLat', 'fLon', 'fUtc', 'fAyan', 'fEphem'].forEach(id => {
   document.getElementById(id)?.addEventListener('input', () => updateBirthPreview());
   document.getElementById(id)?.addEventListener('change', () => updateBirthPreview());
 });
@@ -5082,7 +5155,7 @@ const btnC = document.getElementById('btnConj'), btnO = document.getElementById(
 btnV.addEventListener('click', () => { showVimsh = !showVimsh; btnV.classList.toggle('active', showVimsh); document.getElementById('vimshRow').style.display = showVimsh ? 'flex' : 'none'; if (showVimsh) drawDashaBar('vimshBar', VIMSH, VCOL); });
 btnY.addEventListener('click', () => { showYogini = !showYogini; btnY.classList.toggle('active', showYogini); document.getElementById('yoginiRow').style.display = showYogini ? 'flex' : 'none'; if (showYogini) drawDashaBar('yoginiBar', YOGINI, YCOL); });
 btnC.addEventListener('click', () => { showConj = !showConj; btnC.classList.toggle('active', showConj); if (showConj) openConjPanel(); else { document.getElementById('conjPanel').classList.remove('open'); conjOpen = false; } renderAll(); });
-btnO.addEventListener('click', () => {/* could expand overlay panel here */renderAll(); });
+btnO.addEventListener('click', togglePartnerComparison);
 document.getElementById('btnDashaExplorer')?.addEventListener('click', () => {
   const panel = document.getElementById('dashaPanel');
   const isOpen = panel.classList.contains('open');
@@ -5540,6 +5613,10 @@ function loadProfile(idx) {
 function updateSavedProfilesList() {
   const el = document.getElementById('savedProfilesList');
   const profiles = getSavedProfiles();
+  if (comparisonPartner || !partnerPanel.hidden) {
+    refreshPartnerProfiles();
+    renderPartnerComparison();
+  }
   if (!profiles.length) {
     el.innerHTML = '<div style="padding:10px;text-align:center;color:var(--muted);font-size:10px;">No saved profiles yet.</div>';
     return;
@@ -6661,15 +6738,7 @@ function renderAll() {
     }
   }
 
-  // Right Column Mini Charts
-  try {
-    const tPos = getPos(centerDate);
-    const j2 = jd(centerDate.getFullYear(), centerDate.getMonth() + 1, centerDate.getDate(), 12.0);
-    const tAsc = computeAsc(j2, BIRTH.lat, BIRTH.lon, BIRTH.utcOff, BIRTH.ayan, 1);
-    drawDChart('rTransitCanvas', { planets: tPos, asc: tAsc });
-    drawDChart('rLagnaTransitCanvas', { planets: tPos, asc: BIRTH_ASC });
-    drawDChart('rMoonTransitCanvas', { planets: tPos, asc: { sn: BIRTH_PLANETS?.Moon?.sn ?? 0 } });
-  } catch (e) { }
+  renderPartnerComparison();
 
   if (showVimsh) {
     drawDashaBar('vimshBar', VIMSH, VCOL);
@@ -6693,6 +6762,436 @@ function renderAll() {
 // ═══════════════════════════════════════════════════════════
 //  INIT
 // ═══════════════════════════════════════════════════════════
+// Partner comparison shares the transit timeline without changing the active birth profile.
+let comparisonPartner = null;
+const comparisonNatalCache = new Map();
+const partnerPanel = document.getElementById('partnerPanel');
+const partnerProfile = document.getElementById('partnerProfile');
+const partnerOverlay = document.getElementById('partnerOverlay');
+const comparisonChartLabels = ['D1 · Rashi', 'D9 · Navamsa', 'Current Transit', 'Lagna Tulya', 'Moon Tulya'];
+const comparisonMiniIds = ['rTransitCanvas', 'rLagnaTransitCanvas', 'rMoonTransitCanvas'];
+
+function partnerProfileKey(profile) {
+  const { isDefault, ...birthDetails } = profile;
+  return JSON.stringify(birthDetails);
+}
+
+function refreshPartnerProfiles() {
+  const profiles = getSavedProfiles().filter(profile => profile && typeof profile.date === 'string');
+  partnerProfile.replaceChildren(new Option('Select a saved profile', ''));
+  for (const profile of profiles) {
+    const label = [profile.name || 'Native', profile.date.split('T')[0], profile.time, profile.city].filter(Boolean).join(' · ');
+    partnerProfile.add(new Option(label, partnerProfileKey(profile)));
+  }
+  partnerProfile.disabled = profiles.length === 0;
+  partnerProfile.value = comparisonPartner ? partnerProfileKey(comparisonPartner) : '';
+  if (!partnerProfile.value) comparisonPartner = null;
+  document.getElementById('partnerProfileHint').textContent = profiles.length
+    ? 'Both charts follow the date at the center of the transit timeline.'
+    : 'Save the partner’s profile in Birth Details, then select it here.';
+}
+
+function togglePartnerComparison() {
+  partnerPanel.hidden = !partnerPanel.hidden;
+  btnO.setAttribute('aria-expanded', String(!partnerPanel.hidden));
+  if (!partnerPanel.hidden) {
+    refreshPartnerProfiles();
+    (partnerProfile.disabled ? document.getElementById('closePartnerPanel') : partnerProfile).focus();
+  } else {
+    btnO.focus();
+  }
+  renderPartnerComparison();
+}
+
+document.getElementById('closePartnerPanel').addEventListener('click', togglePartnerComparison);
+partnerPanel.addEventListener('keydown', event => {
+  if (event.key === 'Escape') {
+    event.stopPropagation();
+    togglePartnerComparison();
+  } else if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+    event.stopPropagation();
+  }
+});
+partnerProfile.addEventListener('change', () => {
+  comparisonPartner = partnerProfile.value ? JSON.parse(partnerProfile.value) : null;
+  renderPartnerComparison();
+});
+function redrawPartnerOverlay() {
+  drawMainChart();
+  renderPartnerComparison();
+}
+
+partnerProfile.addEventListener('change', () => {
+  comparisonPartner = partnerProfile.value
+    ? JSON.parse(partnerProfile.value)
+    : null;
+  redrawPartnerOverlay();
+});
+partnerOverlay.addEventListener('change', redrawPartnerOverlay);
+//partnerOverlay.addEventListener('change', renderPartnerComparison);
+document.getElementById('actPlanetChecks').addEventListener('change', renderPartnerComparison);
+
+function getComparisonNatal(birth) {
+  const key = JSON.stringify([birth, window.sweLoaded]);
+  if (comparisonNatalCache.has(key)) return comparisonNatalCache.get(key);
+  const date = birth.date;
+  const julian = jd(date.getFullYear(), date.getMonth() + 1, date.getDate(),
+    date.getHours() + date.getMinutes() / 60 - birth.utcOff);
+  const chart = division => ({
+    asc: computeAsc(julian, birth.lat, birth.lon, birth.utcOff, birth.ayan, division),
+    planets: computeAll(julian, birth.ayan, division, birth.ephem)
+  });
+  const d1 = birth.useComputed ? chart(1) : { asc: buildPdfAsc(), planets: buildPdfPlanets() };
+  const d9 = chart(9);
+  const birthInstant = new Date(Math.round((julian - 2440587.5) * 864e5));
+  const moon = getMoonNakLord(d1.planets.Moon.sid);
+  const dashas = buildVimsh(birthInstant, moon.lord, moon.elapsed, VYRS[moon.lord]);
+  const natal = { d1, d9, dashas, yogini: buildYoginiDasha(birthInstant, d1.planets.Moon.sid) };
+  if (comparisonNatalCache.size >= 3) {
+    comparisonNatalCache.delete(comparisonNatalCache.keys().next().value);
+  }
+  comparisonNatalCache.set(key, natal);
+  return natal;
+}
+
+function getComparisonCharts(birth, natal, transit, julian) {
+  const transitAsc = computeAsc(julian, birth.lat, birth.lon, birth.utcOff, birth.ayan, 1);
+  const moonAsc = natal.d1.planets.Moon;
+  const reference = asc => ({ planets: transit, asc });
+  return [natal.d1, natal.d9, reference(transitAsc), reference(natal.d1.asc), reference(moonAsc)];
+}
+
+function drawComparisonOverlay(ctx, centers, current) {
+  const layers = [current, current.overlay].map((chart, index) => {
+    const houses = Array.from({ length: 12 }, () => []);
+    for (const [name, planet] of Object.entries(chart.planets)) {
+      if (['Uranus', 'Neptune', 'Pluto'].includes(name)) continue;
+      houses[(planet.sn - chart.asc.sn + 12) % 12].push(name.slice(0, 2));
+    }
+    return { houses, sign: chart.asc.sn, color: getHexVar(index === 0 ? '--cyan' : '--violet') };
+  });
+  ctx.textAlign = 'center';
+  ctx.font = 'bold 9px Courier New';
+  for (let house = 0; house < 12; house++) {
+    const center = centers[house + 1];
+    const rows = layers.flatMap(layer => {
+      const sign = (layer.sign + house) % 12 + 1;
+      const labels = [String(sign), ...layer.houses[house]];
+      const lines = [];
+      for (let index = 0; index < labels.length; index += 4) {
+        lines.push({ text: labels.slice(index, index + 4).join(' '), color: layer.color });
+      }
+      return lines;
+    });
+    rows.forEach((row, index) => {
+      ctx.fillStyle = row.color;
+      ctx.fillText(row.text, center.x, center.y + 3 + (index - (rows.length - 1) / 2) * 10);
+    });
+  }
+}
+
+function renderPartnerComparison() {
+  const currentTransit = getPos(centerDate);
+  const julian = jd(centerDate.getFullYear(), centerDate.getMonth() + 1, centerDate.getDate(), 12);
+  if (!comparisonPartner && partnerPanel.hidden) {
+    const transitAsc = computeAsc(julian, BIRTH.lat, BIRTH.lon, BIRTH.utcOff, BIRTH.ayan, 1);
+    [transitAsc, BIRTH_ASC, { sn: BIRTH_PLANETS?.Moon?.sn ?? 0 }].forEach((asc, index) => {
+      drawDChart(comparisonMiniIds[index], { planets: currentTransit, asc, width: 180 });
+    });
+    document.getElementById('partnerMiniLegend').hidden = true;
+    return;
+  }
+  const currentNatal = getComparisonNatal(BIRTH);
+  const current = getComparisonCharts(BIRTH, currentNatal, currentTransit, julian);
+  let selected = null;
+  if (comparisonPartner) {
+    const birth = profileToBirth(comparisonPartner);
+    if (Number.isFinite(birth.date.getTime())) {
+      const natal = getComparisonNatal(birth);
+      const raw = birth.ayan === BIRTH.ayan && birth.ephem === BIRTH.ephem
+        ? currentTransit : computeAll(julian, birth.ayan, 1, birth.ephem);
+      const transit = Object.fromEntries(Object.entries(raw).map(([planet, position]) =>
+        [planet, { ...position, nak: determineNakshatra(position.sid).name }]));
+      selected = { birth, natal, transit, charts: getComparisonCharts(birth, natal, transit, julian) };
+    }
+  }
+
+  const overlay = Boolean(selected && partnerOverlay.checked);
+  comparisonMiniIds.forEach((id, index) => {
+    const chart = current[index + 2];
+    drawDChart(id, overlay
+      ? { ...chart, width: 260, overlay: selected.charts[index + 2] }
+      : { ...chart, width: 180 });
+  });
+  const legend = document.getElementById('partnerMiniLegend');
+  legend.hidden = !overlay;
+  if (overlay) {
+    const currentName = document.createElement('span');
+    const partnerName = document.createElement('span');
+    currentName.className = 'partner-current';
+    partnerName.className = 'partner-selected';
+    currentName.textContent = BIRTH.name;
+    partnerName.textContent = selected.birth.name;
+    legend.replaceChildren(currentName, ' / ', partnerName, ' · Aligned by house. Each color shows its own sign and planets.');
+  }
+
+  if (partnerPanel.hidden) return;
+  document.getElementById('partnerOverlayControl').hidden = !selected;
+  document.getElementById('partnerComparisonDate').textContent =
+    centerDate.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) + ' · Transit at 12:00 UTC';
+  if (comparisonPartner && !selected) {
+    document.getElementById('partnerProfileHint').textContent = 'This profile has an invalid birth date.';
+  }
+  const people = [{ birth: BIRTH, natal: currentNatal, transit: currentTransit, charts: current }, selected];
+  const transitInstant = new Date(Math.round((julian - 2440587.5) * 864e5));
+  renderPartnerChartGrid(people, transitInstant);
+  renderPartnerDetailTables(people, transitInstant);
+}
+
+function renderPartnerChartGrid(people, transitInstant) {
+  const grid = document.getElementById('partnerChartGrid');
+  const expanded = new Set(Array.from(grid.querySelectorAll('details[open]'), item => item.dataset.house));
+  grid.replaceChildren();
+  const width = Math.min(226, Math.max(125, Math.floor(grid.clientWidth / 2) - 20));
+  const makeCell = title => {
+    const cell = document.createElement('section');
+    const heading = document.createElement('h3');
+    heading.textContent = title;
+    cell.className = 'partner-chart-cell';
+    cell.append(heading);
+    grid.append(cell);
+    return cell;
+  };
+
+  people.forEach((person, index) => {
+    const cell = makeCell(person?.birth.name || 'Partner');
+    cell.classList.add(index === 0 ? 'partner-current' : 'partner-selected');
+    if (person) {
+      const settings = document.createElement('p');
+      const ephem = person.birth.ephem === 'swiss' && window.sweLoaded ? 'Swiss Ephemeris' : 'Approximate ephemeris';
+      settings.textContent = person.birth.ayan + ' · ' + ephem;
+      cell.append(settings);
+    }
+  });
+  comparisonChartLabels.forEach((label, chartIndex) => {
+    people.forEach((person, personIndex) => {
+      const cell = makeCell(label);
+      if (!person) return;
+      const chart = person.charts[chartIndex];
+      const canvas = document.createElement('canvas');
+      canvas.id = `comparisonChart-${personIndex}-${chartIndex}`;
+      canvas.setAttribute('role', 'img');
+      canvas.setAttribute('aria-label', `${person.birth.name} · ${label} · First house ${SIGNS[chart.asc.sn]}`);
+      cell.append(canvas);
+      drawDChart(canvas.id, { ...chart, width, comparison: true });
+    });
+  });
+
+  people.forEach(person => {
+    const cell = makeCell('Vimshottari Dasha');
+    if (!person) return;
+    const periods = getComparisonActivePeriods(person.natal.dashas, transitInstant);
+    if (!periods.length) cell.append('No dasha for this date.');
+    for (const [label, period] of periods) {
+      const line = document.createElement('p');
+      line.textContent = `${label} · ${period.lord} · until ${_fmtShort(period.end)}`;
+      cell.append(line);
+    }
+  });
+
+  people.forEach(person => {
+    const cell = makeCell('Yogini Dasha');
+    if (!person) return;
+    const period = person.natal.yogini.find(item => transitInstant >= item.start && transitInstant < item.end);
+    if (!period) {
+      cell.append('No dasha for this date.');
+      return;
+    }
+    const sub = buildYoginiSubs(period.start, period.end, period.lord)
+      .find(item => transitInstant >= item.start && transitInstant < item.end);
+    for (const [label, active] of [['Main', period], ['Sub-period', sub]]) {
+      if (!active) continue;
+      const line = document.createElement('p');
+      line.textContent = `${label} · ${active.lord} (${active.planet}) · until ${_fmtShort(active.end)}`;
+      cell.append(line);
+    }
+  });
+
+  const planets = Object.keys(PCFG).filter(planet => document.getElementById('chkActP' + planet)?.checked);
+  people.forEach((person, personIndex) => {
+    const cell = makeCell('Activated Houses · D1');
+    if (!person) return;
+    const rule = document.createElement('p');
+    rule.textContent = planets.length ? planets.join(', ') : 'Select planets in Activated Houses.';
+    cell.append(rule);
+    if (!planets.length) return;
+    const { d1 } = person.natal;
+    let count = 0;
+    for (let house = 1; house <= 12; house++) {
+      const activations = isHouseActivated(house, person.transit, d1.planets, d1.asc, planets);
+      if (!activations) continue;
+      count++;
+      const details = document.createElement('details');
+      details.dataset.house = personIndex + '-' + house;
+      details.open = expanded.has(details.dataset.house);
+      const summary = document.createElement('summary');
+      summary.textContent = `H${house} · ${SIGNS[(d1.asc.sn + house - 1) % 12]} · ${activations.length}`;
+      const list = document.createElement('ul');
+      for (const activation of activations) {
+        const item = document.createElement('li');
+        item.textContent = activation;
+        list.append(item);
+      }
+      details.append(summary, list);
+      cell.append(details);
+    }
+    if (!count) cell.append('No houses activated on this date.');
+  });
+}
+
+function getComparisonActivePeriods(timeline, instant) {
+  const active = [];
+  for (const label of ['Mahadasha', 'Antardasha', 'Pratyantar', 'Sukshma', 'Prana']) {
+    const period = timeline?.find(item => instant >= item.start && instant < item.end);
+    if (!period) break;
+    active.push([label, period]);
+    timeline = period.subs;
+  }
+  return active;
+}
+
+function getComparisonKP(person) {
+  const { natal, birth } = person;
+  if ('kp' in natal) return natal.kp;
+  const geometry = window.KP_PREDICTION_12?.getCusps(birth);
+  if (!geometry || !window.KP_PREDICTION_13) {
+    natal.kp = null;
+    return null;
+  }
+  try {
+    natal.kp = window.KP_PREDICTION_13.analyzeData(natal.d1.planets, geometry.cusps);
+  } catch (error) {
+    console.warn('Could not calculate comparison KP chart:', error);
+    natal.kp = null;
+  }
+  return natal.kp;
+}
+
+function formatComparisonDegree(sid) {
+  const seconds = Math.min(107999, Math.round((norm360(sid) % 30) * 3600));
+  const deg = Math.floor(seconds / 3600);
+  const min = String(Math.floor(seconds / 60) % 60).padStart(2, '0');
+  const sec = String(seconds % 60).padStart(2, '0');
+  return `${deg}° ${min}′ ${sec}″`;
+}
+
+function appendComparisonTable(container, caption, columns, rows) {
+  const scroll = document.createElement('div');
+  scroll.className = 'partner-data-scroll';
+  const table = document.createElement('table');
+  const title = document.createElement('caption');
+  title.textContent = caption;
+  const head = document.createElement('thead');
+  const body = document.createElement('tbody');
+  const header = document.createElement('tr');
+  for (const label of columns) {
+    const th = document.createElement('th');
+    th.scope = 'col';
+    th.textContent = label;
+    header.append(th);
+  }
+  head.append(header);
+  for (const row of rows) {
+    const tr = document.createElement('tr');
+    row.forEach((value, index) => {
+      const cell = document.createElement(index === 0 ? 'th' : 'td');
+      if (index === 0) cell.scope = 'row';
+      cell.textContent = value;
+      tr.append(cell);
+    });
+    body.append(tr);
+  }
+  table.append(title, head, body);
+  scroll.append(table);
+  container.append(scroll);
+}
+
+function renderPartnerDetailTables(people, instant) {
+  const natalDetails = document.getElementById('partnerNatalDetails');
+  const periodDetails = document.getElementById('partnerKPPeriods');
+  const kpDetails = document.getElementById('partnerKPDetails');
+  [natalDetails, periodDetails, kpDetails].forEach(container => container.replaceChildren());
+
+  const planetNames = Object.keys(PCFG);
+  const houseList = houses => houses?.length ? houses.map(house => `H${house}`).join(', ') : '—';
+  const line = (container, message) => {
+    const paragraph = document.createElement('p');
+    paragraph.textContent = message;
+    container.append(paragraph);
+  };
+  line(natalDetails, 'D1 houses are counted from each profile’s natal Lagna by whole sign.');
+  line(periodDetails, 'KP uses Placidus houses and each profile’s saved ayanamsa. Houses shared by the period lord and its natal sub-lord are shown as reinforced themes.');
+  line(kpDetails, 'House significators combine the planet’s and its Nakshatra lord’s occupancy and cusp ownership.');
+
+  people.forEach((person, index) => {
+    if (!person) return;
+    const name = `${index === 0 ? 'Current' : 'Partner'} · ${person.birth.name}`;
+    const { d1, dashas } = person.natal;
+    const natalRows = [['Lagna', d1.asc], ...planetNames.map(planet => [planet, d1.planets[planet]])]
+      .filter(([, position]) => Number.isFinite(position?.sid))
+      .map(([planet, position]) => {
+        const { sid, sn } = position;
+        const lords = window.KP_PREDICTION_13?.kplords(sid) ?? getKPLords(sid);
+        return [planet, SIGNS[sn], `H${(sn - d1.asc.sn + 12) % 12 + 1}`, formatComparisonDegree(sid),
+          determineNakshatra(sid).name, lords.nakLord, lords.subLord];
+      });
+    appendComparisonTable(natalDetails, name,
+      ['Planet', 'Rashi', 'D1 house', 'Degree', 'Nakshatra', 'Nakshatra lord', 'Sub-lord'], natalRows);
+
+    const kp = getComparisonKP(person);
+    if (!kp) {
+      for (const container of [periodDetails, kpDetails]) {
+        line(container, `${name} · Placidus KP details unavailable for these birth details.`);
+      }
+      return;
+    }
+
+    const active = getComparisonActivePeriods(dashas, instant).slice(0, 3);
+    if (active.length) {
+      const rows = active.map(([level, period]) => {
+        const lord = period.lord;
+        const position = kp.positions[lord];
+        const houses = kp.byPlanet[lord].houses;
+        const subHouses = kp.byPlanet[position.sub].houses;
+        const shared = houses.filter(house => subHouses.includes(house));
+        const themes = shared.map(house => `H${house} ${HMEAN[house].toLowerCase()}`);
+        return [level, lord, _fmtShort(period.end), position.star, houseList(houses),
+          position.sub, houseList(subHouses), themes.join(', ') || 'No shared houses'];
+      });
+      appendComparisonTable(periodDetails, name,
+        ['Period', 'Lord', 'Until', 'Star lord', 'Lord houses', 'Sub-lord', 'Sub-lord houses', 'Reinforced themes'], rows);
+    } else {
+      line(periodDetails, `${name} · No active Vimshottari period for this date.`);
+    }
+
+    appendComparisonTable(kpDetails, `${name} · Planet significators`,
+      ['Planet', 'KP house', 'Star lord', 'Star occupancy / ownership', 'Combined houses', 'Sub-lord', 'Sub-lord houses'],
+      planetNames.map(planet => {
+        const position = kp.positions[planet];
+        const starHouses = new Set([kp.positions[position.star].house]);
+        kp.owners.forEach((owner, index) => {
+          if (owner === position.star) starHouses.add(index + 1);
+        });
+        return [planet, `H${position.house}`, position.star, houseList([...starHouses].sort((a, b) => a - b)),
+          houseList(kp.byPlanet[planet].houses), position.sub, houseList(kp.byPlanet[position.sub].houses)];
+      }));
+    appendComparisonTable(kpDetails, `${name} · Placidus cusps`,
+      ['Cusp', 'Rashi', 'Degree', 'Sign lord', 'Star lord', 'Cusp sub-lord', 'Sub-lord houses'],
+      kp.cuspLords.map(cusp => [`H${cusp.house}`, SIGNS[Math.floor(cusp.sid / 30)], formatComparisonDegree(cusp.sid),
+        cusp.rasLord, cusp.nakLord, cusp.subLord, houseList(kp.byPlanet[cusp.subLord].houses)]));
+  });
+}
+
 const loadedDefaultProfile = loadDefaultProfile();
 recalcBirth();
 rebuildDashas();
@@ -8227,6 +8726,47 @@ document.getElementById('btnMarriageAnalysis')?.addEventListener('click', () => 
 });
 document.getElementById('closeMarriage').addEventListener('click', function () { document.getElementById('marriagePanel').classList.remove('open'); });
 document.getElementById('closeMatching')?.addEventListener('click', function () { document.getElementById('matchingPanel').classList.remove('open'); });
+
+// Re-run the panel's own analysis against the currently loaded birth chart.
+// Panels with independent inputs retain those inputs when refreshed.
+const panelRefreshActions = {
+  conjPanel: () => openConjPanel(conjunctionByNakshatra),
+  dashaPanel: () => renderDashaPanel(),
+  activatedPanel: () => searchActivatedCombined(),
+  bizPanel: () => runBusinessAnalysis(),
+  marriagePanel: () => runMarriageAnalysis(),
+  btrPanel: () => window.openBTRPanel(),
+  yogasPanel: () => showYogasPanel(),
+  ashtakvargaPanel: () => renderAshtakvargaPanel(),
+  hitPanel: () => document.getElementById('btnGenerateHitReport').click(),
+  numerologyPanel: () => document.getElementById('btnGenerateNumerology').click(),
+  diseasePanel: () => document.getElementById('btnGenerateDiseaseReport').click(),
+  lalKitabPanel: () => document.getElementById('btnGenerateLalKitab').click(),
+  jaiminiPanel: () => document.getElementById('btnGenerateJaimini').click(),
+  predictionsPanel: () => document.getElementById('btnUpdatePredictions').click(),
+  prashnaPanel: () => initPrashna(),
+  mundanePanel: () => document.getElementById('btnGenerateMundane').click(),
+  matchingPanel: () => document.getElementById('btnCalculateMatch').click()
+};
+Object.entries(panelRefreshActions).forEach(([id, refresh]) => {
+  const panel = document.getElementById(id);
+  const close = panel?.querySelector('[id^="close"]');
+  if (!close) return;
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'btn panel-refresh';
+  button.textContent = '⟳ Refresh';
+  button.title = id === 'prashnaPanel' ? 'Reset the question selection' : 'Refresh this analysis';
+  button.setAttribute('aria-label', 'Refresh ' + (panel.querySelector('h2')?.textContent.trim() || id));
+  button.addEventListener('click', () => {
+    try {
+      Promise.resolve(refresh()).catch(error => console.error('Panel refresh failed:', id, error));
+    } catch (error) {
+      console.error('Panel refresh failed:', id, error);
+    }
+  });
+  close.parentNode.insertBefore(button, close);
+});
 // ═══════════════════════════════════════════════════════════
 //  BIRTH TIME RECTIFICATION (BTR) — D24 Jaimini + KP methods
 // ═══════════════════════════════════════════════════════════
@@ -8958,11 +9498,11 @@ function renderAshtakvargaPanel() {
     const refDate = (typeof centerDate !== 'undefined' && centerDate) ? centerDate : TODAY;
     const v = getVimsh(refDate);
     const ad = v?.subs?.find(s => refDate >= s.start && refDate < s.end) || null;
-    const transitPlanets = getPos(new Date());
+    const transitPlanets = getPos(refDate);
     el.innerHTML = window.ASHTAKVARGA_DISPLAY.renderFullPanel({
       natalPlanets: BIRTH_PLANETS, ascSignNum: BIRTH_ASC.sn, ascDeg: parseFloat(BIRTH_ASC.deg) || 0,
       lords: LORDS, transitPlanets: transitPlanets,
-      mdLord: v?.lord, adLord: ad?.lord
+      mdLord: v?.lord, adLord: ad?.lord, referenceDate: refDate, getDailyTransit: getPos
     });
   } catch (e) {
     console.error('Ashtakvarga render failed:', e);

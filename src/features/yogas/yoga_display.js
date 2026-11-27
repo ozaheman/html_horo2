@@ -704,6 +704,20 @@ function renderYogaDetailContent(yoga) {
             <div style="color: #555; line-height: 1.6;">${yoga.methodOfCalculation}</div>
         </div>
         ` : ''}
+
+        ${yoga.vargaApplicability ? `
+        <div class="remedy-section">
+            <div class="remedy-section-title">Applicable Varga</div>
+            <div style="color: #555; line-height: 1.6;">${yoga.vargaApplicability}</div>
+        </div>
+        ` : ''}
+
+        ${yoga.referenceOnlyReason ? `
+        <div class="remedy-section" style="background: rgba(96,125,139,0.06); border-left-color: #607d8b;">
+            <div class="remedy-section-title">Detection Limitation</div>
+            <div style="color: #555; line-height: 1.6;">Reference only: ${yoga.referenceOnlyReason}</div>
+        </div>
+        ` : ''}
         
         ${yoga.cause ? `
         <div class="remedy-section">
@@ -760,6 +774,15 @@ function renderYogaDetailContent(yoga) {
                 <ul class="remedy-list">
                     ${yoga.remedies.map(r => `<li class="remedy-item">${r}</li>`).join('')}
                 </ul>
+            </div>
+        `;
+    }
+
+    if (yoga.remedyNote) {
+        html += `
+            <div class="remedy-section">
+                <div class="remedy-section-title">Remedies</div>
+                <div style="color: #555; line-height: 1.6;">${yoga.remedyNote}</div>
             </div>
         `;
     }

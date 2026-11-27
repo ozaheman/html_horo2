@@ -69,3 +69,39 @@ Verse references are kept separate from the generated prediction text. Sanskrit 
 **Meaning:** The text associates the fifth lord placed in the tenth with status and recognition. Its accompanying commentary says strength and affliction can change the result.
 
 **Used for:** The conditional “Fifth lord in the tenth house” indication in the BPHS prediction report. Do not treat the verse as a guaranteed outcome.
+
+## BPHS, Laghu Parashari, and Phaladeepika source modules
+
+The source-specific prediction modules use chapter, section, and page citations
+from the supplied extracts. The UI displays individual verse citations in the
+separate Shloka references section only when the extract identifies a verse or
+verse range.
+
+### Brihat Parashara Hora Shastra
+
+The BPHS module covers the 45 chapters listed in [bookbph.md](../bookbph.md).
+Its chart-matched rules cite Chapter 8, verses 1–5; Chapter 13, verse 4;
+Chapter 22, verse 2; Chapter 35, verse 7; Chapter 38, verse 1; and Chapter 41,
+verse 6 where those conditions match. The module also retains chapter-level
+context for the other chapters. The supplied body scan omits the headings for
+Chapters 12 and 24, so their references remain chapter/section-level and are
+not treated as verified verse citations.
+
+### Laghu Parashari
+
+The Laghu Parashari module uses the six numbered sections and calculation
+appendix in [booklbph.md](../booklbph.md). It returns Dasa/Bhukti-specific
+indications only when both period lords are available. Verse-level references
+are shown where the extract supports them; disputed or incomplete passages are
+marked as section-level. Longevity and Maraka content is limited to
+non-personal source notes and is not applied to an individual's chart.
+
+### Phaladeepika
+
+The Phaladeepika module covers the 28 chapters and page ranges in
+[bookphd.md](../bookphd.md). Most module entries have chapter/page references,
+not individual verse numbers. The Chapter VIII planet-level verse ranges listed
+above were cross-checked against the linked 1950 edition; they do not establish
+an exact verse for every individual planet-in-house result. The Phaladeepika
+transit chapter is a source topic, not a substitute for the separate Gochar
+Phaladeepika text or a live transit calculation.

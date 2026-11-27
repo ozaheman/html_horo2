@@ -369,6 +369,81 @@ window.ASHTAKVARGA_DISPLAY = {
 
     // ===================== FULL PANEL =====================
 
+    referenceBinduRating: function (bindus) {
+        if (!Number.isInteger(bindus) || bindus < 0 || bindus > 8) return null;
+        if (bindus <= 2) return { symbol: '--', label: 'Very negative', color: '#FF4477' };
+        if (bindus === 3) return { symbol: '-', label: 'Negative', color: '#FF9955' };
+        if (bindus === 4) return { symbol: '·', label: 'Normal', color: '#FFD700' };
+        if (bindus <= 6) return { symbol: '+', label: 'Positive', color: '#00DD77' };
+        return { symbol: '++', label: 'Very positive', color: '#00FFAA' };
+    },
+
+    renderSunMoonReference: function (allBAV, opts) {
+        const A = window.ASHTAKVARGA;
+        const date = opts.referenceDate;
+        const dateLabel = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+        const ratingText = n => {
+            const r = this.referenceBinduRating(n);
+            return r ? `<b style="color:${r.color}">${r.symbol} ${r.label} (${n}/8)</b>` : 'Unavailable';
+        };
+        const sections = ['Sun', 'Moon'].map(planet => {
+            const bav = allBAV[planet];
+            const natal = opts.natalPlanets[planet];
+            if (!bav || !natal || !Number.isFinite(natal.sid)) return '';
+            const natalSign = A._signOf(natal.sid);
+            const transit = opts.transitPlanets && opts.transitPlanets[planet];
+            const transitSign = transit && Number.isFinite(transit.sid) ? A._signOf(transit.sid) : null;
+            const house = ((natalSign - opts.ascSignNum + 12) % 12) + 1;
+            const ruledHouse = (((planet === 'Sun' ? 4 : 3) - opts.ascSignNum + 12) % 12) + 1;
+            const levels = [['Mahadasha', opts.mdLord], ['Antardasha', opts.adLord]]
+                .filter(([, lord]) => lord === planet).map(([level]) => level).join(' and ');
+            const contributor = opts.mdLord === planet && opts.adLord && A.PLANETS7.includes(opts.adLord)
+                ? `<div>Current ${planet} / ${opts.adLord}: ${bav.contributorsBySign[natalSign].includes(opts.adLord) ? 'Antardasha lord contributes a bindu' : 'Antardasha lord does not contribute a bindu'} in natal ${A.SIGNS[natalSign]}.</div>` : '';
+            const signs = bav.bindus.map((n, i) => `${A.SIGNS[i]} ${n}`).join(' · ');
+            const relative = offsets => offsets.map(h => {
+                const i = (natalSign + h - 1) % 12;
+                return `${h === 1 ? '1st' : h + 'th'}: ${A.SIGNS[i]} ${bav.bindus[i]}/8`;
+            }).join(' · ');
+            const strongSigns = bav.bindus.map((n, i) => n > 4 ? A.SIGNS[i] + ' (' + n + ')' : null).filter(Boolean).join(', ') || 'none';
+            const lowSigns = bav.bindus.map((n, i) => n < 4 ? A.SIGNS[i] + ' (' + n + ')' : null).filter(Boolean).join(', ') || 'none';
+            const special = planet === 'Sun'
+                ? `<div><b>6th/8th/12th from natal Sun:</b> ${relative([6, 8, 12])}. The source associates low scores here with less struggle in Sun dasha; this is a separate rule from the transit rule, not a guarantee.</div>
+                   <div><b>Sun trines (1st/5th/9th):</b> ${relative([1, 5, 9])}. The source associates scores of at least 5 with financial gains during Sun dasha; individual scores are shown rather than assuming all qualify.</div>
+                   <div><b>6th/8th/12th from ascendant:</b> ${[6, 8, 12].map(h => { const i = (opts.ascSignNum + h - 1) % 12; return `H${h} ${A.SIGNS[i]} ${bav.bindus[i]}/8`; }).join(' · ')}. The text treats scores above 4 as moderating difficult natal or transit placements.</div>`
+                : `<div><b>6th/8th/12th from natal Moon:</b> ${relative([6, 8, 12])}. The source associates low scores with more difficult Moon transits there, and higher scores with moderation.</div>
+                   <div><b>Business naming condition:</b> Moon ${house === 7 || house === 10 || ruledHouse === 7 || ruledHouse === 10 ? 'occupies or rules the 7th or 10th house' : 'does not occupy or rule the 7th or 10th house'}; the source suggests considering high-scoring signs when the condition holds.</div>`;
+            return `<div style="margin:8px 0;padding:9px;border:1px solid rgba(255,255,255,.15);border-radius:4px;line-height:1.6;">
+              <b>${planet} — ${planet === 'Sun' ? 'monthly' : 'daily'} transit & dasha</b>
+              <div>Natal ${A.SIGNS[natalSign]} (house ${house}; rules house ${ruledHouse}): ${ratingText(bav.bindus[natalSign])}. This is the reference's baseline for ${planet} dasha${levels ? `; current ${levels}` : ''}.</div>
+              ${contributor}
+              <div>Noon UTC transit${date ? ` on ${dateLabel(date)}` : ''}: ${transitSign === null ? 'Unavailable' : `${A.SIGNS[transitSign]} — ${ratingText(bav.bindus[transitSign])}`}. ${planet === 'Sun' ? 'The text associates stronger Sun transit signs with more favorable periods for Sun and its natal house themes.' : 'The text associates stronger Moon transit signs with more favorable days.'}</div>
+              ${special}
+              <div><b>Above 4:</b> ${strongSigns}. <b>Below 4:</b> ${lowSigns}. Four is average. During the planet's dasha, the source applies the same transit scores to shorter periods.</div>
+              <div><b>Names and other people:</b> ${planet === 'Sun' ? 'The source relates high-scoring Sun signs to names and another person’s natal Sun for branding or partnership.' : 'The source compares another person’s natal Moon and name sign with these scores, including a claim about the first face seen in the morning.'} Other-person and name-sign data are not supplied, so no individual comparison is made. Sign friendship with the ascendant and name syllables are not calculated.</div>
+              <div style="color:var(--muted);font-size:9px;">${signs}</div>
+            </div>`;
+        }).join('');
+        let days = '';
+        if (date instanceof Date && typeof opts.getDailyTransit === 'function' && allBAV.Moon) {
+            const rows = [];
+            for (let i = 0; i < 30; i++) {
+                const day = new Date(date.getFullYear(), date.getMonth(), date.getDate() + i, 12);
+                const moon = opts.getDailyTransit(day)?.Moon;
+                if (!moon || !Number.isFinite(moon.sid)) continue;
+                const sign = A._signOf(moon.sid);
+                const n = allBAV.Moon.bindus[sign];
+                rows.push(`<div style="display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid rgba(255,255,255,.06);"><span>${dateLabel(day)} · ${A.SIGNS[sign]}</span><span>${ratingText(n)}</span></div>`);
+            }
+            days = `<details><summary style="cursor:pointer;color:var(--gold);">Moon transit: next 30 daily readings</summary><div style="margin-top:5px;">${rows.join('') || 'Transit positions unavailable.'}</div></details>`;
+        }
+        return `<details class="pred-item" style="border-left:3px solid var(--gold,#FFD700);font-size:10px;">
+          <summary class="pred-title" style="cursor:pointer;">☉ ☽ Sun &amp; Moon — reference-text predictions</summary>
+          <div style="color:var(--muted);">Raw personal Bhinnashtakavarga: 0–2 -- very negative; 3 - negative; 4 · normal; 5–6 + positive; 7–8 ++ very positive. Sun and Moon texts: below 4 weak, 4 average, above 4 favorable.</div>
+          ${sections}${days}
+          <div style="color:var(--muted);margin-top:6px;">Daily readings sample noon UTC, not exact sign-change times. These are traditional claims, not validated forecasts or financial advice. A person's sign or face cannot establish trustworthiness or cause a good or bad day; do not use it to exclude people.</div>
+        </details>`;
+    },
+
     renderFullPanel: function (opts) {
         const A = window.ASHTAKVARGA;
         const { natalPlanets, ascSignNum, ascDeg, lords, transitPlanets, mdLord, adLord } = opts;
@@ -395,6 +470,7 @@ window.ASHTAKVARGA_DISPLAY = {
             html += this.renderOverallPeriod(overall);
         }
 
+        html += this.renderSunMoonReference(allBAV, opts);
         if (transitPlanets) {
             html += this.renderTransitAnalysis({ allBAV, ascSignNum, lords, transitPlanets, savArray: sav });
             if (natalPlanets.Sun && transitPlanets.Sun) {

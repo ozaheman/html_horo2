@@ -1355,6 +1355,7 @@ if (pMeta.patelStatus) {
 
     stepHtml += `</div></div>`;
     html += stepHtml;
+    if (window.SARAL_FAMILY_EVENTS) html += window.SARAL_FAMILY_EVENTS.renderLive('death');
 
     // ============================================================
     // 8. ROTATED KUNDALIS (12 HOROSCOPES)
@@ -1857,6 +1858,8 @@ if (pMeta.patelStatus) {
     } catch (e) {
       console.warn('Wealth/Career & Marriage Yoga analysis failed:', e);
     }
+    if (window.SARAL_FAMILY_EVENTS) html += window.SARAL_FAMILY_EVENTS.renderLive('marriage');
+    if (window.KP_FAMILY_EVENTS) html += window.KP_FAMILY_EVENTS.render() + window.KP_FAMILY_EVENTS.renderSelector();
     // ============================================================
     // 16. VARSHAPHALA (TAJIK SOLAR RETURN)
     // ============================================================

@@ -304,7 +304,7 @@ function renderKpWorkflow(rawHtml) {
       onclick="window.kpSelectWorkflowTab('${stage.key}',this)">${stage.number} ${stage.title}</button>`).join('');
   const panes = stages.map((stage, i) => {
     const blocks = stage.ids.filter(has).map((id) => {
-      const expanded = (stage.key === 'overview' && id === 'p7') ||
+      const expanded = (stage.key === 'overview' && (id === 'p7' || id === 'harish')) ||
                        (stage.key === 'wealth' && id === 'p13') ||
                        (stage.key === 'events' && id === 'p9');
       return `<details class="kp-workflow-block" data-kp-block="${id}"${expanded ? ' open' : ''}>
@@ -487,7 +487,13 @@ async function updatePredictionsDisplay() {
           if (window.GOCHAR && chartConfigs.length) {
             html += window.GOCHAR._renderChartPanels ? window.GOCHAR._renderChartPanels(chartConfigs) : '';
           }
-          html += window.KP_PREDICTION.renderHTML(kpAnalysis, transitPlanets, mdNode, kpChartConfigs);
+          let referenceHtml = '';
+          if (window.KP_HARISH_REFERENCE && window.KP_PREDICTION_13) {
+            try { referenceHtml = window.KP_HARISH_REFERENCE.render(window.KP_PREDICTION_13.analyzeLive(), window.BIRTH_ASC.sn, mdNode, targetDate); }
+            catch (e) { console.error('KP reference predictions failed:', e); referenceHtml = '<div class="pred-item">Reference predictions could not be calculated.</div>'; }
+            referenceHtml = '<details class="kp-workflow-block" open><summary>Marriage, second marriage, wealth and profession · method &amp; mistakes</summary><div class="kp-workflow-block-body">' + referenceHtml + '</div></details>';
+          }
+          html += window.KP_PREDICTION.renderHTML(kpAnalysis, transitPlanets, mdNode, kpChartConfigs, referenceHtml);
 
           // KP Part 2 — advanced/supplementary rules not covered by
           // KP_prediction.js (Dasha Pravesh, BTR 1-9 connectivity, Sun
@@ -674,6 +680,7 @@ async function updatePredictionsDisplay() {
               sectionClass:'pred-section-title', now:targetDate
             }); } catch (e) { console.error('KP Part 13 failed', e); }
           }
+          if (window.KP_FAMILY_EVENTS) html += window.KP_FAMILY_EVENTS.render() + window.KP_FAMILY_EVENTS.renderSelector();
           // KP Part 11 — Krishnamurti Ansh Phale (249-division table):
           // nature (Lagna row), disease (6th cusp row), profession (10th cusp row).
           html += '<!--kp:block:p11-->';
@@ -1522,6 +1529,14 @@ function renderAstrologyKnowledgeSection() {
 
   const planets = (window.ASTRO_CONSTANTS && window.ASTRO_CONSTANTS.PLANETS) || [];
   const houseValues = Object.values(houses);
+  const sourceConjunctionInsights = window.CLASSICAL_SOURCES &&
+    typeof window.CLASSICAL_SOURCES.getHouseConjunctionInsights === 'function' &&
+    window.BIRTH_PLANETS && window.BIRTH_ASC
+    ? window.CLASSICAL_SOURCES.getHouseConjunctionInsights({
+      planets: window.BIRTH_PLANETS,
+      ascendant: window.BIRTH_ASC
+    })
+    : [];
   let foundInsights = false;
 
   planets.forEach(p => {
@@ -1552,6 +1567,10 @@ function renderAstrologyKnowledgeSection() {
     const countLabel = occupants.length === 1 ? '1 planet' : occupants.length + ' planets';
     const houseLabel = Number.isInteger(Number(h.house)) ? 'House ' + Number(h.house) : 'this house';
     const extraPlanets = occupants.filter(name => !saravaliPlanets.has(name));
+    const sourceMatches = sourceConjunctionInsights.filter(insight =>
+      Number(insight.house) === Number(h.house) &&
+      insight.planets.every(name => occupants.includes(name))
+    );
     const title = `${countLabel} in ${houseLabel}: ${occupants.join(', ')}`;
     let details = '';
 
@@ -1580,8 +1599,25 @@ function renderAstrologyKnowledgeSection() {
         details += `<div style="margin-top:4px; font-size:9px; color:var(--muted);">${extraPlanets.join(', ')} are not covered by this Saravali conjunction entry.</div>`;
       }
     } else {
-      details = '<div style="font-size:9.5px; color:var(--muted); line-height:1.4;">No exact Saravali conjunction entry was found for this set. A planet count alone is not a classical prediction; assess the identities, house, dignity, aspects, lord, and timing instead.</div>' +
-        '<div style="margin-top:4px; font-size:9px; color:var(--amber);">REFERENCE NEEDED — VERIFY an exact source rule for this combination.</div>';
+      details = '<div style="font-size:9.5px; color:var(--muted); line-height:1.4;">No exact Saravali conjunction entry was found for this set. ' +
+        (sourceMatches.length
+          ? 'Other applicable source-specific rules are listed below; a planet count alone is not a prediction.'
+          : 'A planet count alone is not a classical prediction; assess the identities, house, dignity, aspects, lord, and timing instead.') +
+        '</div><div style="margin-top:4px; font-size:9px; color:var(--amber);">Saravali reference needed — verify an exact rule for this combination.</div>';
+    }
+
+    if (sourceMatches.length) {
+      details += sourceMatches.map(insight => {
+        const warning = insight.warning
+          ? `<div style="margin-top:4px; color:var(--amber);">${insight.warning}</div>`
+          : '';
+        return `<div style="margin-top:6px; padding:5px; border-left:2px solid var(--cyan);">
+          <div style="font-size:9px; font-weight:700; color:var(--cyan);">${insight.source}</div>
+          <div style="font-size:9.5px; color:var(--muted); line-height:1.4;">${insight.description}</div>
+          <div style="margin-top:3px; font-size:9px; color:var(--cyan);">Shloka reference: <a href="${insight.file}" target="_blank" rel="noopener">${insight.reference}</a></div>
+          ${warning}
+        </div>`;
+      }).join('');
     }
 
     foundInsights = true;

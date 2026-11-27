@@ -68,7 +68,7 @@
     <div class="sep"></div>
     <button class="btn rose" id="btnConj">⊕ CONJUNCTIONS</button>
     <button class="btn rose" id="btnNakConj" style="display:none;border-color:rgba(255,100,100,.5);color:#FFAAEE;">🌟 NAK CONJUNCTIONS</button>
-    <button class="btn sky" id="btnOverlay">♃ OVERLAY</button>
+    <button class="btn sky" id="btnOverlay" aria-controls="partnerPanel" aria-expanded="false">Partner Comparison</button>
     <button class="btn green" id="btnAnimate">▶ PLAY</button>
     <div class="sep"></div>
     <button class="btn" id="btnTheme" title="Toggle Dark/Light Mode">◑ THEME</button>
@@ -78,22 +78,26 @@
     <button class="btn" id="btnFontReset" title="Reset Font Size" style="padding:4px 6px;">A↺</button>
     <div class="sep"></div>
     <button class="btn" id="btnPrint" title="Print Report">⎙ PRINT</button>
+    <span class="tool-group-label">Timing &amp; forecasts</span>
     <button class="btn sky" id="btnActivated" title="Show Activated House">⊕ ACTIVATED</button>
-    <button class="btn" id="btnBizAnalysis" title="Business & Career Analysis (D1/D2/D9/D10)" style="border-color:rgba(200,168,75,.4);color:rgba(200,168,75,.6);">💼 BUSINESS</button>
-    <button class="btn" id="btnHitAstrology" title="HIT Astrology & Vastu Mapping" style="border-color:rgba(255,155,58,.4);color:rgba(255,155,58,.6);">🎯 HIT ASTROLOGY</button>
-    <button class="btn" id="btnMarriageAnalysis" title="Marriage & Relationship Analysis (D1/D9)" style="border-color:rgba(255,68,119,.4);color:rgba(255,68,119,.6);">♥ MARRIAGE</button>
-    <button class="btn" id="btnBTR" title="Birth Time Rectification (D24 Jaimini + KP methods)" style="border-color:rgba(155,111,255,.4);color:rgba(155,111,255,.8);">⏱ BTR</button>
-    <button class="btn" id="btnPrashna" title="Prashna Kundali (Horary Astrology)" style="border-color:rgba(155,111,255,.4);color:rgba(155,111,255,.6);">🔮 PRASHNA</button>
-    <button class="btn" id="btnYogas" title="Show Important Yogas" style="border-color:rgba(255,215,0,.4);color:rgba(255,215,0,.6);">✨ YOGAS</button>
     <button class="btn violet" id="btnPredictions" title="Show Predictions & Forecasts">🔮 PREDICTIONS</button>
+    <span class="tool-group-label">Life &amp; relationships</span>
+    <button class="btn" id="btnBizAnalysis" title="Business & Career Analysis (D1/D2/D9/D10)" style="border-color:rgba(200,168,75,.4);color:rgba(200,168,75,.6);">💼 BUSINESS</button>
+    <button class="btn" id="btnMarriageAnalysis" title="Marriage & Relationship Analysis (D1/D9)" style="border-color:rgba(255,68,119,.4);color:rgba(255,68,119,.6);">♥ MARRIAGE</button>
+    <button class="btn" id="btnMatching" title="Chart Matching / Synastry (Ashtakoota)" style="border-color:rgba(255,20,147,.4);color:#ff1493;">💞 MATCHING</button>
+    <button class="btn" id="btnDiseasePredictor" title="Disease Predictor — Indian Astrology and Diseases (Parimal Purkāyastha, 1956)" style="border-color:rgba(255,68,68,.4);color:rgba(255,68,68,.7);">🩺 DISEASES</button>
+    <span class="tool-group-label">Chart analysis</span>
+    <button class="btn" id="btnBTR" title="Birth Time Rectification (D24 Jaimini + KP methods)" style="border-color:rgba(155,111,255,.4);color:rgba(155,111,255,.8);">⏱ BTR</button>
+    <button class="btn" id="btnYogas" title="Show Important Yogas" style="border-color:rgba(255,215,0,.4);color:rgba(255,215,0,.6);">✨ YOGAS</button>
     <button class="btn violet" id="btnJemini" title="Jemini (Jaimini) Analysis">✶ JAIMINI</button>
-    <button class="btn" id="btnNumerology" title="Numerology (Lo Shu Grid) Analysis" style="border-color:rgba(0,191,255,.4);color:rgba(0,191,255,.6);">🔢 NUMEROLOGY</button>
-    <button class="btn" id="btnLalKitab" title="Lal Kitab Remedies & Predictions" style="border-color:rgba(255,68,68,.4);color:rgba(255,68,68,.6);">🔴 LAL KITAB</button>
-     <button class="btn" id="btnDiseasePredictor" title="Disease Predictor — Indian Astrology and Diseases (Parimal Purkāyastha, 1956)" style="border-color:rgba(255,68,68,.4);color:rgba(255,68,68,.7);">🩺 DISEASES</button>
-    <button class="btn" id="btnMundane" title="Mundane Astrology — National Charts &amp; Event Prediction" style="border-color:rgba(120,180,255,.4);color:rgba(120,180,255,.8);">🌍 MUNDANE</button>
     <button class="btn" id="btnAshtakvarga" title="Ashtakavarga (Bhinnashtaka + Sarvashtaka) Analysis" style="border-color:rgba(0,221,119,.4);color:rgba(0,221,119,.7);">🎯 ASHTAKVARGA</button>
     <button class="btn" id="btnCuspChart" title="Bhava Chalit / Cusp Chart" style="border-color:rgba(255,255,255,.4);color:white;">◬ CUSP CHART</button>
-    <button class="btn" id="btnMatching" title="Chart Matching / Synastry (Ashtakoota)" style="border-color:rgba(255,20,147,.4);color:#ff1493;">💞 MATCHING</button>
+    <span class="tool-group-label">Other methods</span>
+    <button class="btn" id="btnPrashna" title="Prashna Kundali (Horary Astrology)" style="border-color:rgba(155,111,255,.4);color:rgba(155,111,255,.6);">🔮 PRASHNA</button>
+    <button class="btn" id="btnHitAstrology" title="HIT Astrology & Vastu Mapping" style="border-color:rgba(255,155,58,.4);color:rgba(255,155,58,.6);">🎯 HIT ASTROLOGY</button>
+    <button class="btn" id="btnNumerology" title="Numerology (Lo Shu Grid) Analysis" style="border-color:rgba(0,191,255,.4);color:rgba(0,191,255,.6);">🔢 NUMEROLOGY</button>
+    <button class="btn" id="btnLalKitab" title="Lal Kitab Remedies & Predictions" style="border-color:rgba(255,68,68,.4);color:rgba(255,68,68,.6);">🔴 LAL KITAB</button>
+    <button class="btn" id="btnMundane" title="Mundane Astrology — National Charts &amp; Event Prediction" style="border-color:rgba(120,180,255,.4);color:rgba(120,180,255,.8);">🌍 MUNDANE</button>
     <button class="btn" id="btnFullScreen" title="View Transit Chart Full Screen" style="border-color:rgba(58,240,255,.4);color:#3AF0FF;">⛶ FULL SCREEN</button>
     <div class="sep"></div>
     <select id="muhurtaType" style="background:var(--panel2);border:1px solid var(--gold);color:var(--gold2);padding:3px 7px;border-radius:2px;font-size:11px;font-family:'Trebuchet MS',sans-serif;outline:none;cursor:pointer;">
@@ -319,6 +323,7 @@
         </div>
         <span id="todayLbl" style="font-size:8px;color:var(--muted);"></span>
       </div>
+      <p id="partnerMiniLegend" class="partner-legend" hidden></p>
       <div id="rightChartsContainer" style="display: flex; flex-direction: column; gap: 8px; align-items: center; margin-bottom: 8px;">
         <div style="text-align:center; width:100%;">
           <div style="font-size:10px;color:var(--cyan);margin-bottom:2px;">Transit</div>
@@ -382,6 +387,33 @@
   </div>
   <div id="dashaPanelContent" style="padding-bottom:30px;"></div>
 </div>
+<aside id="partnerPanel" aria-labelledby="partnerPanelTitle" hidden>
+  <header class="partner-panel-header">
+    <h2 id="partnerPanelTitle">Partner Comparison</h2>
+    <button type="button" class="close-btn" id="closePartnerPanel" aria-label="Close partner comparison">✕</button>
+  </header>
+  <div class="partner-panel-body">
+    <label for="partnerProfile">Partner from saved Birth Details</label>
+    <select id="partnerProfile"></select>
+    <p id="partnerProfileHint" role="status"></p>
+    <label id="partnerOverlayControl" hidden><input type="checkbox" id="partnerOverlay" checked> Overlay partner on Mini Charts</label>
+    <p id="partnerComparisonDate"></p>
+    <details class="partner-data">
+      <summary>Natal Planet Details · D1</summary>
+      <div id="partnerNatalDetails"></div>
+    </details>
+    <details class="partner-data">
+      <summary>Current KP Dasha Results · MD / AD / Pratyantar</summary>
+      <div id="partnerKPPeriods"></div>
+    </details>
+    <details class="partner-data">
+      <summary>KP Significators &amp; House Cusps</summary>
+      <div id="partnerKPDetails"></div>
+    </details>
+    <div id="partnerChartGrid"></div>
+  </div>
+</aside>
+
 <!-- ACTIVATED HOUSE PANEL -->
 <div id="activatedPanel">
   <div class="conj-hdr">
@@ -1050,6 +1082,7 @@
                             <canvas id="previewD9Canvas" width="50" height="50" style="width:150px;height:150px;background:var(--bg2);border-radius:4px;"></canvas>
                         </div>
                     </div>
+                    <div id="previewEphemStatus" role="status" style="margin-top:8px;color:var(--gold);font-size:10px;"></div>
                     <div id="previewDetails" style="margin-top:10px;font-family:'Courier New',monospace;font-size:10px;color:var(--text);display:flex;flex-direction:column;gap:5px;clear:both;">
                         <div style="color:var(--muted);">Pick a celebrity, saved profile, or edit fields to preview the chart here.</div>
                     </div>
@@ -1076,13 +1109,19 @@
   window.swe.initSwissEph().then(() => {
     window.sweLoaded = true;
     console.log("Swiss Ephemeris WASM module loaded!");
+    if (typeof updateBirthPreview === 'function') updateBirthPreview();
     if (typeof BIRTH !== 'undefined' && BIRTH.ephem === 'swiss') {
        if (typeof clearCache === 'function') clearCache();
        if (typeof recalcBirth === 'function') recalcBirth();
        if (typeof rebuildDashas === 'function') rebuildDashas();
        if (typeof buildYoginiDasha === 'function') YOGINI=buildYoginiDasha();
        if (typeof renderAll === 'function') renderAll();
+    } else if (typeof renderPartnerComparison === 'function') {
+       renderPartnerComparison();
     }
+  }).catch(error => {
+    console.error('Swiss Ephemeris initialization failed:', error);
+    if (typeof updateBirthPreview === 'function') updateBirthPreview();
   });
 </script>
 
@@ -1127,6 +1166,11 @@
 <script src="./src/predictions/logic/generic_analyzer.js"></script>
 <script src="./src/predictions/logic/astrology_knowledge.js"></script>
 <script src="./src/predictions/logic/saravali_conjunctions.js"></script>
+<script src="./src/predictions/logic/saravali_volume_1.js"></script>
+<script src="./src/predictions/logic/saravali_volume_2.js"></script>
+<script src="./src/predictions/logic/bphs_predictions.js"></script>
+<script src="./src/predictions/logic/laghu_parashari_predictions.js"></script>
+<script src="./src/predictions/logic/phaladeepika_predictions.js"></script>
 <script src="./src/features/marriage/matching.js"></script>
 <script src="./src/predictions/logic/sankhya_prasna.js"></script>
 <script src="./src/predictions/logic/kashyapa_nadi.js"></script>
@@ -1167,6 +1211,7 @@
 <script src="./src/predictions/logic/sawhney_event_timing.js"></script>
 <script src="./src/predictions/logic/KP_placidus.js"></script>
 <script src="./src/predictions/logic/KP_prediction.js"></script>
+<script src="./src/predictions/logic/KP_harish_reference.js"></script>
 <script src="./src/predictions/logic/KP_prediction_2.js"></script>
 <script src="./src/predictions/logic/KP_prediction_3.js"></script>
 <script src="./src/predictions/logic/KP_prediction_4.js"></script>
@@ -1184,6 +1229,8 @@
 <!-- Part 12: wealth planet positive/negative KP significators and Dasha finder -->
 <script src="./src/predictions/logic/KP_prediction_12.js"></script>
 <script src="./src/predictions/logic/KP_prediction_13.js"></script>
+<script src="./src/predictions/logic/KP_family_events.js"></script>
+<script src="./src/predictions/logic/saral_family_events.js"></script>
 <!-- Part 14: book 249-division Ansh Phale, with Diseases/Business panel results -->
 <script src="./src/predictions/logic/KP_prediction_14_ansh.js"></script>
 <script src="./src/predictions/logic/RKP.js"></script>

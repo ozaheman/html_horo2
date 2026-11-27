@@ -24,19 +24,46 @@ Ardhachandra is handled from Saravali for its formation rule; BPHS Chapter 35, s
 | Yoga entries | Shlokas |
 | --- | --- |
 | Subha, Asubha | 1-2 |
+| Gajakesari | 3-4 |
+| Amala | 5-6 |
 | Parvata | 7-8 |
+| Kahala | 9-10 |
 | Chamara | 11-12 |
 | Shankha | 13-14 |
 | Bheri | 15-16 |
 | Mridanga | 17 |
+| Srinatha | 18 |
 | Sarada | 19-20 |
 | Matsya | 21-22 |
 | Koorma | 23-24 |
 | Khadga | 25-26 |
+| Lakshmi | 27-28 |
 | Kusuma | 29-30 |
 | Kalanidhi | 31-32 |
 | Kalpadruma/Parijata | 33-34 |
 | Hari, Hara, Brahma (Trimurthi) | 35-36 |
+| Lagnadhi | 37 |
+
+BPHS variants are labeled separately where another catalog entry uses the same yoga name with a different formation rule (for example, Kahala, Srinatha, and Lakshmi).
+
+## BPHS, Chapter 37: Lunar Yogas
+
+| Yoga entries | Shlokas |
+| --- | --- |
+| Moon's position from the Sun | 1 |
+| Moon aspected by Jupiter (day) or Venus (night) | 2-4 |
+| Adhi from the Moon | 5 |
+| Dhana Yoga from the Moon | 6 |
+| Sunapha, Anapha, Durdhara | 7-10 |
+| Kemadruma | 11-13 |
+
+## BPHS, Chapter 39: Raja Yogas
+
+The chart-detectable entries cite Chapter 39 slokas 17-21, 33-41, and 44-48. The catalog also records the source's Karakamsa/Atmakaraka, special-Lagna, Shadvarga, Vargottama, Arudha, and birth-time groups (slokas 3-16, 22-31, 40, and 42-43) as reference-only where required inputs or cross-varga aspects are not computed. A reference-only entry is not reported as formed by the detector.
+
+## Applicability and remedies
+
+BPHS yogas are evaluated in D1 (Rashi) unless the entry explicitly identifies a different or cross-varga rule. The Shadvarga Raja Yoga references D1, D2, D3, D30, D9, and D12, but remains reference-only until cross-chart aspects are implemented. The cited BPHS extracts do not prescribe specific remedies for these yoga entries; the application therefore displays that no remedy is cited rather than generating one.
 
 ## BPHS, Chapter 38: Solar Yogas
 

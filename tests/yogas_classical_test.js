@@ -111,4 +111,64 @@ const vosiChart = chartFromHouses(0, [1, 2, 3, 12, 4, 5, 6]);
 assert.strictEqual(yoga('Vosi/Vasi Yoga').evaluate(vosiChart).result, true);
 assert(yoga('Chamara Yoga').referenceShloka.includes('Ch. 36, shlokas 11-12'));
 
+const gajakesari = yoga('Gajakesari Yoga');
+const supportedJupiter = chartFromHouses(0, [2, 2, 3, 4, 1, 1, 6]);
+assert.strictEqual(gajakesari.evaluate(supportedJupiter).result, true);
+supportedJupiter.planets.Jupiter.status = 'Debil.';
+assert.strictEqual(gajakesari.evaluate(supportedJupiter).result, false);
+assert(gajakesari.referenceShloka.includes('Ch. 36, shlokas 3-4'));
+
+const sunapha = yoga('Sunapha Yoga');
+const nodeSunapha = chartFromHouses(0, [1, 2, 3, 4, 5, 6, 7]);
+nodeSunapha.planets.Rahu = { house: 3, sn: 2, sign: signs[2], deg: 1 };
+assert.strictEqual(sunapha.evaluate(nodeSunapha).result, true);
+
+const kemadruma = yoga('Kemadruma Yoga');
+const isolatedMoon = chartFromHouses(0, [2, 6, 3, 8, 9, 11, 3]);
+assert.strictEqual(kemadruma.evaluate(isolatedMoon).result, true);
+isolatedMoon.planets.Venus.house = 1;
+assert.strictEqual(kemadruma.evaluate(isolatedMoon).result, false);
+
+const sourceRemedyYoga = yoga('Chamara Yoga');
+assert.strictEqual(sourceRemedyYoga.remediesSpecified, false);
+assert.deepStrictEqual(Array.from(sourceRemedyYoga.remedies), []);
+assert(sourceRemedyYoga.remedyNote.includes('none is inferred'));
+const shadvarga = yoga('Shadvarga Raja Yoga (BPHS Ch. 39)');
+assert(shadvarga.referenceOnlyReason);
+assert(shadvarga.vargaApplicability.includes('D1, D2, D3'));
+catalog.filter(entry => entry.source === 'BPHS').forEach(entry => {
+  assert(entry.referenceShloka, `${entry.name} needs a source citation`);
+  assert(entry.vargaApplicability, `${entry.name} needs varga applicability`);
+  assert.strictEqual(entry.remediesSpecified, false);
+  assert.deepStrictEqual(Array.from(entry.remedies || []), []);
+});
+
+vm.runInNewContext(
+  fs.readFileSync(path.join(__dirname, '..', 'src', 'features', 'yogas', 'yoga_engine.js'), 'utf8'),
+  context,
+  { filename: 'yoga_engine.js' }
+);
+const analyzedChamara = context.detectAllYogasInChart(chartFromHouses(0, [1, 2, 3, 4, 5, 6, 7]), 'D1')
+  .find(entry => entry.name === 'Chamara Yoga');
+assert(analyzedChamara);
+assert.deepStrictEqual(Array.from(analyzedChamara.remedyPlan.donations), []);
+assert.strictEqual(analyzedChamara.remedyPlan.duration, null);
+assert(analyzedChamara.remedyPlan.sourceNote.includes('none is inferred'));
+assert.strictEqual(
+  context.detectAllYogasInChart(chartFromHouses(0, [1, 2, 3, 4, 5, 6, 7]), 'D9')
+    .some(entry => entry.name === 'Chamara Yoga'),
+  false
+);
+
+vm.runInNewContext(
+  fs.readFileSync(path.join(__dirname, '..', 'src', 'features', 'yogas', 'yoga_display.js'), 'utf8'),
+  context,
+  { filename: 'yoga_display.js' }
+);
+const detailHtml = context.renderYogaDetailContent(analyzedChamara);
+assert(detailHtml.includes('Applicable Varga'));
+assert(detailHtml.includes('Reference Shloka'));
+assert(detailHtml.includes('Remedies'));
+assert(detailHtml.includes('none is inferred'));
+
 console.log('Classical yoga tests passed.');

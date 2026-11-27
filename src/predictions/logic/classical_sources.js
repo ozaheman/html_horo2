@@ -38,6 +38,48 @@
     Rahu: 'ambition, novelty and unconventional paths',
     Ketu: 'separation, focus and inward study'
   };
+  const KENDRA_HOUSES = [1, 4, 7, 10];
+  const TRIKONA_HOUSES = [1, 5, 9];
+  const INAUSPICIOUS_LORDSHIP_HOUSES = [3, 6, 8, 11];
+  const NODES = ['Rahu', 'Ketu'];
+  const BPHS_CONJUNCTION_RULES = [
+    {
+      ascendant: 'Aries',
+      planets: ['Jupiter', 'Saturn'],
+      reference: 'BPHS, Chapter 34, ślokas 19–22',
+      description: 'For Aries rising, BPHS cautions that the Jupiter–Saturn conjunction by itself does not produce auspicious results. Do not treat this pair alone as a Raja Yoga.'
+    },
+    {
+      ascendant: 'Gemini',
+      planets: ['Jupiter', 'Saturn'],
+      reference: 'BPHS, Chapter 34, ślokas 25–26',
+      description: 'For Gemini rising, BPHS says the Jupiter–Saturn conjunction has the same caution given for Aries rising; this pair alone is not an auspicious-yoga rule.'
+    },
+    {
+      ascendant: 'Leo',
+      planets: ['Jupiter', 'Venus'],
+      reference: 'BPHS, Chapter 34, ślokas 29–30',
+      description: 'For Leo rising, BPHS says the Jupiter–Venus conjunction does not produce auspicious results by conjunction alone.'
+    },
+    {
+      ascendant: 'Virgo',
+      planets: ['Mercury', 'Venus'],
+      reference: 'BPHS, Chapter 34, ślokas 31–32',
+      description: 'For Virgo rising, BPHS identifies the Mercury–Venus conjunction as a yoga indication. Venus also has a maraka role in the same passage, so this is not an unconditional result.'
+    },
+    {
+      ascendant: 'Libra',
+      planets: ['Moon', 'Mercury'],
+      reference: 'BPHS, Chapter 34, ślokas 33–34',
+      description: 'For Libra rising, BPHS names the Moon and Mercury as a Raja Yoga-producing pair. The verse does not specify one house, and strength, other associations and timing still qualify the indication.'
+    },
+    {
+      ascendant: 'Pisces',
+      planets: ['Jupiter', 'Mars'],
+      reference: 'BPHS, Chapter 34, ślokas 43–44',
+      description: 'For Pisces rising, BPHS names Mars and Jupiter as a yoga-producing pair. Mars has a separate maraka qualification in the passage; do not read this as a guaranteed outcome.'
+    }
+  ];
   const PROFESSION_TOPICS = {
     Sun: 'government, authority and power',
     Moon: 'travel, arts and liquids',
@@ -66,7 +108,7 @@
       name: 'Brihat Parashara Hora Shastra',
       context: 'Parashara’s house judgement and bhava-lord sections',
       references: [
-        { file: './reference/bookbph.md', label: 'reference/bookbph.md', citation: 'Ch. 11, pp. 120–125; Chs. 12–23, pp. 126–186; Ch. 24, from p. 189' }
+        { file: './reference/bookbph.md', label: 'reference/bookbph.md', citation: 'Ch. 11, pp. 120–125; Chs. 12–23, pp. 126–186; Ch. 24, from p. 189; Ch. 34, pp. 340–356' }
       ]
     },
     classical_laghu: {
@@ -106,19 +148,10 @@
     },
     classical_saravali: {
       name: 'Saravali',
-      context: 'Planetary results in houses and bhava analysis',
+      context: 'Chart-matched indications from Saravali Volumes I and II',
       references: [
-        { file: './reference/saravali-1.md', label: 'reference/saravali-1.md', citation: 'Ch. 8, pp. 163–187; Ch. 15, pp. 261–281' },
-        { file: './reference/saravali-2.md', label: 'reference/saravali-2.md', citation: 'Ch. 30, from p. 473' }
-      ],
-      shlokaReferences: [
-        {
-          title: 'Saravali, Vol. II, Ch. 30, verse 1',
-          status: 'reference-found',
-          text: '',
-          meaning: 'Opening verse introducing the analysis of horoscope houses; cited as the source for the house-results section.',
-          file: './reference/saravali-2.md'
-        }
+        { file: './reference/saravali-1.md', label: 'Saravali Volume I', citation: 'Chapters 1–26' },
+        { file: './reference/saravali-2.md', label: 'Saravali Volume II', citation: 'Chapters 27–55' }
       ]
     },
     classical_raman: {
@@ -347,6 +380,141 @@
     return [];
   }
 
+  function makeHouseConjunctionInsights(input) {
+    const chart = getChart(input && input.planets, input && input.ascendant);
+    if (!chart) return [];
+
+    const placementsByHouse = {};
+    chart.placements.forEach((placement) => {
+      placementsByHouse[placement.house] = placementsByHouse[placement.house] || [];
+      placementsByHouse[placement.house].push(placement.name);
+    });
+
+    const predictions = [];
+    const bphsReference = SOURCES.classical_bphs.references[0];
+    const laghuReference = SOURCES.classical_laghu.references[0];
+    const addPrediction = (house, planets, sourceName, reference, description, file, warning) => {
+      predictions.push({
+        house: house,
+        planets: planets.slice(),
+        source: sourceName,
+        reference: reference,
+        description: description,
+        file: file,
+        warning: warning || ''
+      });
+    };
+    const hasHouseLordship = (planet, houses) =>
+      (chart.lordHouses[planet] || []).some((house) => houses.includes(house));
+    const hasInauspiciousLordship = (planet) =>
+      hasHouseLordship(planet, INAUSPICIOUS_LORDSHIP_HOUSES);
+    const pairWarning = (occupants, pair) => occupants.length > pair.length
+      ? 'This source rule addresses the named pair, not the full set of occupants in the house.'
+      : '';
+
+    Object.keys(placementsByHouse).forEach((houseValue) => {
+      const house = Number(houseValue);
+      const occupants = placementsByHouse[house];
+      if (occupants.length < 2) return;
+
+      BPHS_CONJUNCTION_RULES.filter((rule) =>
+        SIGNS[chart.ascSign] === rule.ascendant &&
+        rule.planets.every((planet) => occupants.includes(planet))
+      ).forEach((rule) => {
+        addPrediction(
+          house,
+          rule.planets,
+          SOURCES.classical_bphs.name,
+          rule.reference,
+          rule.description,
+          bphsReference.file,
+          pairWarning(occupants, rule.planets)
+        );
+      });
+
+      const ordinaryPlanets = occupants.filter((planet) => !NODES.includes(planet));
+      const pairs = [];
+      for (let first = 0; first < ordinaryPlanets.length; first++) {
+        for (let second = first + 1; second < ordinaryPlanets.length; second++) {
+          pairs.push([ordinaryPlanets[first], ordinaryPlanets[second]]);
+        }
+      }
+
+      pairs.forEach((pair) => {
+        const [first, second] = pair;
+        const isNinthTenthPair =
+          new Set([chart.houseLords[9], chart.houseLords[10]]).size === 2 &&
+          pair.includes(chart.houseLords[9]) &&
+          pair.includes(chart.houseLords[10]);
+        if (isNinthTenthPair && (house === 9 || house === 10)) {
+          addPrediction(
+            house,
+            pair,
+            SOURCES.classical_laghu.name,
+            'Laghu Parashari, Yogadhyaya, śloka 16',
+            'Laghu Parashari describes the ninth and tenth lords joined in either the ninth or tenth house as a Raja Yoga indication. The text also requires judging strength and blemishes; this is not a guaranteed result.',
+            laghuReference.file,
+            pairWarning(occupants, pair)
+          );
+          return;
+        }
+
+        const kendraTrikonaPair =
+          (hasHouseLordship(first, KENDRA_HOUSES) && hasHouseLordship(second, TRIKONA_HOUSES)) ||
+          (hasHouseLordship(second, KENDRA_HOUSES) && hasHouseLordship(first, TRIKONA_HOUSES));
+        const cleanPair = !hasInauspiciousLordship(first) &&
+          !hasInauspiciousLordship(second) &&
+          !occupants.some((planet) => NODES.includes(planet)) &&
+          occupants.every((planet) => pair.includes(planet) || !hasInauspiciousLordship(planet));
+        if (kendraTrikonaPair && cleanPair) {
+          addPrediction(
+            house,
+            pair,
+            SOURCES.classical_laghu.name,
+            'Laghu Parashari, Yogadhyaya, śloka 14',
+            'Laghu Parashari treats an eligible Kendra–Trikona lord relationship as a potential auspicious yoga. Sharing a house is one recognized relationship, but the commentary ranks it as the weakest. This panel checks co-location and lordship only, not aspects or exchanges; review those factors and planetary strength before judging results.',
+            laghuReference.file,
+            pairWarning(occupants, pair)
+          );
+        }
+      });
+
+      occupants.filter((planet) => NODES.includes(planet)).forEach((node) => {
+        ordinaryPlanets.forEach((planet) => {
+          const nodeInKendraWithTrikonaLord = KENDRA_HOUSES.includes(house) &&
+            hasHouseLordship(planet, TRIKONA_HOUSES);
+          const nodeInTrikonaWithKendraLord = TRIKONA_HOUSES.includes(house) &&
+            hasHouseLordship(planet, KENDRA_HOUSES);
+          if (!nodeInKendraWithTrikonaLord && !nodeInTrikonaWithKendraLord) return;
+
+          const pair = [node, planet];
+          const warning = pairWarning(occupants, pair);
+          const description = 'The text allows a node in a Kendra with a Trikona lord, or in a Trikona with a Kendra lord, to act as a conditional Yogakaraka. This same-house association matches that condition; assess strength and the wider chart.';
+          addPrediction(
+            house,
+            pair,
+            SOURCES.classical_bphs.name,
+            'BPHS, Chapter 34, śloka 17',
+            description,
+            bphsReference.file,
+            warning
+          );
+          addPrediction(
+            house,
+            pair,
+            SOURCES.classical_laghu.name,
+            'Laghu Parashari, Yogadhyaya, śloka 17',
+            description,
+            laghuReference.file,
+            warning
+          );
+        });
+      });
+    });
+
+    return predictions;
+  }
+
   function makeGocharPredictions(source, input) {
     const natalMoonSign = signIndex(input.planets && input.planets.Moon);
     if (natalMoonSign === null) {
@@ -458,6 +626,166 @@
     };
   }
 
+  function makeSaravaliChart(chart, input) {
+    const planets = {};
+    chart.placements.forEach((placement) => {
+      const signIndex = SIGNS.indexOf(placement.sign);
+      planets[placement.name] = {
+        sign: placement.sign,
+        signIndex: signIndex,
+        house: placement.house
+      };
+    });
+    return {
+      planets: planets,
+      ascendant: { sign: SIGNS[chart.ascSign], signIndex: chart.ascSign },
+      navamsa: input.navamsa,
+      navamsaPlanets: input.navamsaPlanets
+    };
+  }
+
+  function saravaliChartFacts(entry) {
+    const applicability = entry.applicability;
+    if (typeof applicability === 'string') return applicability;
+    if (!applicability || applicability.always) {
+      return 'General source method or context; not a chart-specific match.';
+    }
+    if (applicability.planet && applicability.sign) {
+      return applicability.planet + ' in ' + applicability.sign;
+    }
+    if (applicability.planet && applicability.navamsa) {
+      return applicability.planet + ' in ' + applicability.navamsa + ' Navamsa';
+    }
+    if (applicability.conjunction) {
+      return applicability.conjunction.join(' + ') + ' sharing a sign or house';
+    }
+    if (applicability.conjunctionCountMin) {
+      return 'At least ' + applicability.conjunctionCountMin + ' planets sharing a sign or house';
+    }
+    if (applicability.conjunctionCount) {
+      return applicability.conjunctionCount + ' planets sharing a sign or house';
+    }
+    if (applicability.house) {
+      return 'Planets in House ' + applicability.house;
+    }
+    return 'Matched source condition: ' + JSON.stringify(applicability);
+  }
+
+  function isVerseLevelCitation(citation) {
+    return /\b(?:ślokas?|slokas?|verses?)\s+\d+(?:[-–]\d+)?\b/i.test(citation || '') &&
+      !/\b(?:section[- ]level|reference needed|verify)\b/i.test(citation || '');
+  }
+
+  function makeSaravaliVolumePredictions(module, chart, volume, file) {
+    return module.getPredictions(chart).map((entry) => {
+      const citation = entry.verse || entry.reference || 'Chapter-level reference; verse not established';
+      const title = 'Vol. ' + volume + ' · Ch. ' + entry.chapter + ' · ' +
+        (entry.topic || entry.chapterTitle || entry.title || 'Source indication');
+      const prediction = {
+        category: 'Saravali Volume ' + volume,
+        title: title,
+        description: entry.paraphrase,
+        chartFacts: saravaliChartFacts(entry),
+        classification: entry.type || 'traditional indication',
+        limitation: entry.limitation,
+        references: [{
+          file: file,
+          label: 'Saravali Volume ' + volume,
+          citation: citation
+        }]
+      };
+      if (isVerseLevelCitation(citation)) {
+        prediction.shloka = {
+          title: 'Saravali Volume ' + volume + ', ' + citation,
+          status: 'reference-found',
+          meaning: 'Verse citation follows the supplied source translation; the prediction is a paraphrase.',
+          file: file
+        };
+      }
+      return prediction;
+    });
+  }
+
+  const BOOK_PREDICTION_MODULES = {
+    classical_bphs: {
+      globalName: 'BPHS_PREDICTIONS',
+      file: './reference/bookbph.md'
+    },
+    classical_laghu: {
+      globalName: 'LAGHU_PARASHARI_PREDICTIONS',
+      file: './reference/booklbph.md'
+    },
+    classical_phaladeepika: {
+      globalName: 'PHALADEEPIKA_PREDICTIONS',
+      file: './reference/bookphd.md'
+    }
+  };
+
+  function moduleChartFacts(entry) {
+    const applicability = entry.applicability;
+    if (typeof applicability === 'string') return applicability;
+    if (!applicability || applicability.always) {
+      return 'General source method or context; not a chart-specific match.';
+    }
+    if (applicability.condition) return applicability.condition;
+    if (applicability.ascendant) return 'Ascendant: ' + applicability.ascendant;
+    if (applicability.planet && applicability.house) {
+      return applicability.planet + ' in House ' + applicability.house;
+    }
+    if (applicability.houseOccupied) {
+      return 'At least one planet occupies House ' + applicability.houseOccupied;
+    }
+    if (applicability.planetsInSameSign) {
+      return applicability.planetsInSameSign.join(' + ') + ' in the same sign';
+    }
+    if (applicability.dashaInfo) return 'Current Dasha/Bhukti information is supplied';
+    if (applicability.scope) return applicability.scope;
+    if (applicability.requires) return 'Requires ' + applicability.requires.join(', ');
+    return saravaliChartFacts(entry);
+  }
+
+  function makeBookPredictions(module, chart, input, source, file) {
+    const moduleChart = makeSaravaliChart(chart, input);
+    moduleChart.dashaInfo = input.dashaInfo;
+    const entries = module.getPredictions(moduleChart);
+    let hasSectionOnlyCitation = false;
+    const predictions = entries.map((entry) => {
+      const citation = entry.reference || entry.verse || entry.citation ||
+        (entry.chapter ? 'Chapter ' + entry.chapter + ' section; verse not identified' : 'Source section not identified');
+      const exactVerse = isVerseLevelCitation(citation);
+      if (!exactVerse) hasSectionOnlyCitation = true;
+      const chapter = entry.chapterTitle || (entry.chapter ? 'Chapter ' + entry.chapter : 'Source section');
+      const prediction = {
+        category: source.name,
+        title: chapter + ' · ' + (entry.topic || entry.title || 'Source indication'),
+        description: entry.paraphrase || entry.description || 'The source section is included for context.',
+        chartFacts: moduleChartFacts(entry),
+        classification: entry.type || 'traditional indication',
+        limitation: entry.limitation,
+        references: [{
+          file: file,
+          label: source.name,
+          citation: citation
+        }]
+      };
+      if (exactVerse) {
+        prediction.shloka = {
+          title: source.name + ', ' + citation,
+          status: 'reference-found',
+          meaning: 'Verse citation for this source-based paraphrase; the full passage is not reproduced.',
+          file: file
+        };
+      }
+      return prediction;
+    });
+    const shlokas = hasSectionOnlyCitation ? [{
+      title: source.name + ' chapter and section references',
+      verificationNote: 'REFERENCE NEEDED — VERIFY: some chart-matched source references identify a chapter or section but do not establish an individual verse number.',
+      file: file
+    }] : [];
+    return { predictions: predictions, shlokas: shlokas };
+  }
+
   function generate(mode, input) {
     const source = SOURCES[mode];
     if (!source) {
@@ -479,6 +807,7 @@
     }
 
     let predictions = [];
+    let moduleShlokas = [];
     if (mode === 'classical_laghu') {
       const dasha = makeDashaPrediction(chart, source, input.dashaInfo);
       if (!dasha) {
@@ -504,7 +833,42 @@
         .concat(makeHouseLordPredictions(chart, source));
       if (mode === 'classical_bphs') {
         predictions.unshift.apply(predictions, makeBphsYogaPredictions(chart, source));
+      } else if (mode === 'classical_saravali') {
+        if (!global.SARAVALI_VOLUME_1 || !global.SARAVALI_VOLUME_2 ||
+            typeof global.SARAVALI_VOLUME_1.getPredictions !== 'function' ||
+            typeof global.SARAVALI_VOLUME_2.getPredictions !== 'function') {
+          return {
+            source: source,
+            error: 'Saravali Volume I and II prediction modules are unavailable.',
+            predictions: []
+          };
+        }
+        const saravaliChart = makeSaravaliChart(chart, input);
+        predictions = predictions
+          .concat(makeSaravaliVolumePredictions(
+            global.SARAVALI_VOLUME_1, saravaliChart, 'I', './reference/saravali-1.md'
+          ))
+          .concat(makeSaravaliVolumePredictions(
+            global.SARAVALI_VOLUME_2, saravaliChart, 'II', './reference/saravali-2.md'
+          ));
       }
+    }
+
+    const bookModuleConfig = BOOK_PREDICTION_MODULES[mode];
+    if (bookModuleConfig) {
+      const bookModule = global[bookModuleConfig.globalName];
+      if (!bookModule || typeof bookModule.getPredictions !== 'function') {
+        return {
+          source: source,
+          error: source.name + ' prediction module is unavailable.',
+          predictions: []
+        };
+      }
+      const bookResults = makeBookPredictions(
+        bookModule, chart, input, source, bookModuleConfig.file
+      );
+      predictions = predictions.concat(bookResults.predictions);
+      moduleShlokas = bookResults.shlokas;
     }
 
     return {
@@ -513,7 +877,7 @@
       predictions: predictions,
       shlokas: (source.shlokaReferences || []).concat(
         predictions.filter((prediction) => prediction.shloka).map((prediction) => prediction.shloka)
-      )
+      ).concat(moduleShlokas)
     };
   }
 
@@ -551,6 +915,8 @@
           escapeHtml(prediction.classification) + '</div>' : '') +
         '<div class="pred-detail">' + escapeHtml(prediction.description) + '</div>' +
         '<div class="pred-detail"><strong>Chart basis:</strong> ' + escapeHtml(prediction.chartFacts) + '</div>' +
+        (prediction.limitation ? '<div class="pred-detail"><strong>Source limitation:</strong> ' +
+          escapeHtml(prediction.limitation) + '</div>' : '') +
         '<div class="pred-detail"><strong>Source:</strong> ';
       html += prediction.references.map((reference) =>
         '<a href="' + escapeHtml(reference.file) + '" target="_blank" rel="noopener noreferrer">' +
@@ -582,6 +948,7 @@
   const api = {
     sources: SOURCES,
     generate: generate,
+    getHouseConjunctionInsights: makeHouseConjunctionInsights,
     renderHTML: renderHTML
   };
   global.CLASSICAL_SOURCES = api;

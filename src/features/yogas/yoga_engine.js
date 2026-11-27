@@ -15,13 +15,21 @@ function detectAllYogasInChart(birthChart, vargaName = 'D1') {
     
     const allYogas = [];
     const detectedYogaNames = new Set();
-    
+    const requestedVarga = Number(String(vargaName).replace(/\D/g, '')) || 1;
+    const supportsVarga = yoga => {
+        const applicable = Array.isArray(yoga.applicableVargas)
+            ? yoga.applicableVargas
+            : [Number.isInteger(yoga.varga) ? yoga.varga : 1];
+        return applicable.includes(requestedVarga);
+    };
+
     const rationales = new Map();
     
     // First pass: detect yogas that evaluate to true
     window.YOGAS_DATA.forEach(yogaTemplate => {
         try {
             if (yogaTemplate && typeof yogaTemplate.evaluate === 'function') {
+                if (!supportsVarga(yogaTemplate)) return;
                 const evalResult = yogaTemplate.evaluate(birthChart);
                 if (typeof evalResult === 'object') {
                    if (evalResult.result) {
@@ -58,6 +66,7 @@ function detectAllYogasInChart(birthChart, vargaName = 'D1') {
     window.YOGAS_DATA.forEach(yogaTemplate => {
         try {
             if (!yogaTemplate) return;
+            if (!supportsVarga(yogaTemplate)) return;
             
             const isDetected = detectedYogaNames.has(yogaTemplate.name);
             const rationaleText = isDetected ? (rationales.get(yogaTemplate.name) || '') : '';
@@ -187,6 +196,18 @@ function findSupportingFactors(yoga, chart) {
  * @returns {Object} Remedy plan with mantras, donations, rituals
  */
 function generateRemedyPlan(yoga) {
+    if (yoga.remediesSpecified === false) {
+        return {
+            mantras: [],
+            donations: [],
+            rituals: [],
+            deities: [],
+            daysAndTimings: {},
+            duration: null,
+            sourceNote: yoga.remedyNote || 'No remedy is cited by the source.'
+        };
+    }
+
     return {
         mantras: yoga.mantras || [],
         donations: generateDonationSuggestions(yoga),

@@ -681,6 +681,417 @@
         }
         ];
 
+    // ========== SARAVALI REFERENCE CLASSIFICATIONS ==========
+
+    const SARAVALI_REFERENCES = {
+        rasi: { file: "./reference/saravali-1.md", chapter: 3, verses: "20-40" },
+        vargas: { file: "./reference/saravali-1.md", chapter: 3, verses: "11-19" },
+        planetaryCharacters: { file: "./reference/saravali-1.md", chapter: 4, verses: "1-20" },
+        planetaryStrength: { file: "./reference/saravali-1.md", chapter: 4, verses: "34-43" }
+    };
+
+    const SARAVALI_DIGNITIES = {
+        mulatrikonaSigns: {
+            Sun: 4, Moon: 1, Mars: 0, Mercury: 5, Jupiter: 8, Venus: 6, Saturn: 10
+        },
+        exaltationSigns: {
+            Sun: 0, Moon: 1, Mars: 9, Mercury: 5, Jupiter: 3, Venus: 11, Saturn: 6
+        },
+        exaltationDegrees: {
+            Sun: 10, Moon: 3, Mars: 28, Mercury: 15, Jupiter: 5, Venus: 27, Saturn: 20
+        },
+        debilitationSigns: {
+            Sun: 6, Moon: 7, Mars: 3, Mercury: 11, Jupiter: 9, Venus: 5, Saturn: 0
+        },
+        debilitationDegrees: {
+            Sun: 10, Moon: 3, Mars: 28, Mercury: 15, Jupiter: 5, Venus: 27, Saturn: 20
+        },
+        reference: SARAVALI_REFERENCES.rasi,
+        note: "Kept separate from generic dignity data because Saravali assigns the Moon's Mulatrikona to Taurus."
+    };
+
+    const RASHI_GROUPS = {
+        modality: {
+            movable: [0, 3, 6, 9],
+            fixed: [1, 4, 7, 10],
+            dual: [2, 5, 8, 11]
+        },
+        gender: {
+            masculine: [0, 2, 4, 6, 8, 10],
+            feminine: [1, 3, 5, 7, 9, 11]
+        },
+        traditionalNature: {
+            malefic: [0, 2, 4, 6, 8, 10],
+            benefic: [1, 3, 5, 7, 9, 11]
+        },
+        direction: {
+            east: [0, 4, 8],
+            south: [1, 5, 9],
+            west: [2, 6, 10],
+            north: [3, 7, 11]
+        },
+        dayNight: {
+            night: [0, 1, 2, 3, 8, 9],
+            day: [4, 5, 6, 7, 10, 11]
+        },
+        risingType: {
+            prishtodaya: [0, 1, 3, 8, 9],
+            sirshodaya: [2, 4, 5, 6, 7, 10],
+            ubhayodaya: [11]
+        },
+        ascension: {
+            short: [0, 1, 10, 11],
+            medium: [2, 3, 8, 9],
+            long: [4, 5, 6, 7]
+        },
+        bodyType: {
+            human: [2, 5, 6, 10],
+            quadruped: [0, 1, 4],
+            watery: [3, 7, 11],
+            insect: [7],
+            gandantaEnd: [3, 7, 11]
+        },
+        gandantaNote: "The cited passage identifies sign endings; it does not specify their degree boundaries.",
+        strongAtDaybreakOrNightfallSecondHalf: [3, 7, 9, 11],
+        splitBodyType: {
+            Sagittarius: { firstHalf: "quadruped", secondHalf: "human" },
+            Capricorn: { firstHalf: "quadruped", secondHalf: "watery" }
+        }
+    };
+
+    const RASHI_COLORS = [
+        "red", "white", "green", "pink", "brown", "grey",
+        "variegated", "black", "golden", "yellow", "deep brown", "white"
+    ];
+
+    const SARAVALI_RASI_STRENGTH = {
+        directionalHouseByType: {
+            human: 1,
+            quadruped: 10,
+            insect: 7,
+            wateryExceptInsect: 4
+        },
+        temporal: {
+            night: "quadruped signs",
+            day: "human signs",
+            daybreakOrNightfallSecondHalfSigns: [3, 7, 9, 11]
+        },
+        aspectSupport: ["sign lord", "planet friendly to sign lord", "Mercury", "Jupiter"],
+        reference: SARAVALI_REFERENCES.rasi
+    };
+
+    const RASHI_CLASSIFICATIONS = SIGNS.map((sign, index) => {
+        const getClass = (group) => Object.keys(group).find((key) => group[key].includes(index));
+        return {
+            index: index,
+            sign: sign,
+            lord: SIGN_LORDS[index],
+            modality: getClass(RASHI_GROUPS.modality),
+            gender: getClass(RASHI_GROUPS.gender),
+            traditionalNature: getClass(RASHI_GROUPS.traditionalNature),
+            direction: getClass(RASHI_GROUPS.direction),
+            dayNight: getClass(RASHI_GROUPS.dayNight),
+            risingType: getClass(RASHI_GROUPS.risingType),
+            ascension: getClass(RASHI_GROUPS.ascension),
+            bodyTypes: Object.keys(RASHI_GROUPS.bodyType).filter((key) =>
+                key !== "gandantaEnd" && RASHI_GROUPS.bodyType[key].includes(index)),
+            color: RASHI_COLORS[index],
+            splitBodyType: RASHI_GROUPS.splitBodyType[sign] || null,
+            gandantaEnd: RASHI_GROUPS.bodyType.gandantaEnd.includes(index)
+        };
+    });
+
+    const SARAVALI_PLANETARY_CLASSIFICATIONS = {
+        Sun: {
+            kalapurusha: "soul",
+            portfolio: "king",
+            naturalNature: "malefic",
+            gender: "masculine",
+            direction: "east",
+            color: "copper-red",
+            deity: "Fire",
+            element: null,
+            traditionalSocialCategory: "royal",
+            taste: "acrid",
+            abode: "temples",
+            apparel: "coarse",
+            substance: "copper",
+            guna: "sattva",
+            synonyms: ["Heli", "Bhanu"]
+        },
+        Moon: {
+            kalapurusha: "mind",
+            portfolio: "king",
+            naturalNature: "conditional by lunar phase",
+            gender: "feminine",
+            direction: "northwest",
+            color: "white",
+            deity: "Water",
+            element: null,
+            traditionalSocialCategory: "Vaisya",
+            taste: "saline",
+            abode: "water resorts",
+            apparel: "new",
+            substance: "gem",
+            guna: "sattva",
+            synonyms: ["Sasi"]
+        },
+        Mars: {
+            kalapurusha: "strength",
+            portfolio: "army chief",
+            naturalNature: "malefic",
+            gender: "masculine",
+            direction: "south",
+            color: "blood-red",
+            deity: "Kartikeya",
+            element: "fire",
+            traditionalSocialCategory: "royal",
+            taste: "bitter",
+            abode: "fire houses",
+            apparel: "burnt",
+            substance: "gold",
+            guna: "tamas",
+            synonyms: ["Krooradrik", "Bhomisuta", "Aara", "Rakta", "Vakra"]
+        },
+        Mercury: {
+            kalapurusha: "speech",
+            portfolio: "prince",
+            naturalNature: "benefic unless associated with natural malefics",
+            gender: "neutral",
+            direction: "north",
+            color: "green",
+            deity: "Vishnu",
+            element: "earth",
+            traditionalSocialCategory: "Sudra",
+            taste: "mixed",
+            abode: "sports grounds",
+            apparel: "water-soaked",
+            substance: "metal alloy",
+            guna: "rajas",
+            synonyms: ["Hemna", "Vid", "Gna", "Bodhana"]
+        },
+        Jupiter: {
+            kalapurusha: "intelligence",
+            portfolio: "minister",
+            naturalNature: "benefic",
+            gender: "masculine",
+            direction: "northeast",
+            color: "yellow",
+            deity: "Indra",
+            element: "ether",
+            traditionalSocialCategory: "Brahmin",
+            taste: "sweet",
+            abode: "treasuries",
+            apparel: "neither new nor old (recent)",
+            substance: "silver",
+            guna: "sattva",
+            synonyms: ["Ijya", "Angira", "Jiva"]
+        },
+        Venus: {
+            kalapurusha: "comforts",
+            portfolio: "minister",
+            naturalNature: "benefic",
+            gender: "feminine",
+            direction: "southeast",
+            color: "variegated",
+            deity: "Sachi Devi",
+            element: "water",
+            traditionalSocialCategory: "Brahmin",
+            taste: "sour",
+            abode: "bedrooms",
+            apparel: "durable",
+            substance: "pearl",
+            guna: "rajas",
+            synonyms: ["Aasphujit", "Sita", "Bhrigu"]
+        },
+        Saturn: {
+            kalapurusha: "grief",
+            portfolio: "servant",
+            naturalNature: "malefic",
+            gender: "neutral",
+            direction: "west",
+            color: "black",
+            deity: "Brahma",
+            element: "air",
+            traditionalSocialCategory: "mixed",
+            taste: "astringent",
+            abode: "dirty places",
+            apparel: "ragged",
+            substance: "iron",
+            guna: "tamas",
+            synonyms: ["Manda", "Kona", "Yama", "Krishna"]
+        },
+        Rahu: {
+            kalapurusha: "ego",
+            portfolio: null,
+            naturalNature: "not classified in Chapter 4, verse 9",
+            gender: null,
+            direction: "southwest",
+            color: null,
+            deity: null,
+            element: null,
+            traditionalSocialCategory: null,
+            taste: null,
+            abode: null,
+            apparel: "multicolored (commentary reference)",
+            substance: "lead (commentary reference)",
+            guna: "tamas"
+        },
+        Ketu: {
+            kalapurusha: null,
+            portfolio: null,
+            naturalNature: "not classified in Chapter 4, verse 9",
+            gender: null,
+            direction: null,
+            color: null,
+            deity: null,
+            element: null,
+            traditionalSocialCategory: null,
+            taste: null,
+            abode: null,
+            apparel: "torn cloth (commentary reference)",
+            substance: "sapphire (commentary reference)",
+            guna: null
+        }
+    };
+
+    const SARAVALI_PLANETARY_NATURE = {
+        reference: SARAVALI_REFERENCES.planetaryCharacters,
+        naturalBenefics: ["Jupiter", "Mercury", "Venus"],
+        naturalMalefics: ["Sun", "Mars", "Saturn"],
+        conditions: {
+            Moon: {
+                brightHalf: "benefic",
+                darkHalf: "malefic"
+            },
+            Mercury: {
+                associatedWithNaturalMalefics: "malefic"
+            }
+        },
+        note: "The source also records a variant lunar-phase boundary in its commentary; do not treat these classes as fixed chart outcomes."
+    };
+
+    const SARAVALI_PLANETARY_DIRECTIONS = {
+        east: "Sun",
+        west: "Saturn",
+        southeast: "Venus",
+        northwest: "Moon",
+        south: "Mars",
+        north: "Mercury",
+        southwest: "Rahu",
+        northeast: "Jupiter"
+    };
+
+    const SARAVALI_TIME_RULERS = {
+        ayana: "Sun",
+        muhurta: "Moon",
+        dayNight: "Mars",
+        season: "Mercury",
+        month: "Jupiter",
+        fortnight: "Venus",
+        year: "Saturn",
+        note: "Saravali assigns planetary rulers to these periods but the cited passage does not define a Muhurta duration or electional rules."
+    };
+
+    const SARAVALI_RITUS = {
+        Sisira: "Saturn",
+        Vasanta: "Venus",
+        Grishma: ["Mars", "Sun"],
+        Varsha: "Moon",
+        Sharad: "Mercury",
+        Hemanta: "Jupiter"
+    };
+
+    const SARAVALI_HORA_RULES = {
+        partsPerSign: 2,
+        degreesPerHora: 15,
+        oddSign: { first: "Sun", second: "Moon" },
+        evenSign: { first: "Moon", second: "Sun" },
+        reference: SARAVALI_REFERENCES.vargas
+    };
+
+    const SARAVALI_STRENGTH_RULES = {
+        directionalHouse: {
+            Jupiter: 1, Mercury: 1, Sun: 10, Mars: 10, Saturn: 7, Moon: 4, Venus: 4
+        },
+        temporal: {
+            day: ["Sun", "Jupiter", "Venus"],
+            night: ["Saturn", "Moon", "Mars"],
+            both: ["Mercury"],
+            periodLordGetsStrength: {
+                hora: "lord of birth Hora",
+                month: "lord of birth month",
+                weekday: "lord of birth weekday",
+                year: "lord of birth year"
+            }
+        },
+        ayana: {
+            uttarayana: ["Venus", "Mars", "Sun", "Jupiter"],
+            dakshinayana: ["Moon", "Saturn"],
+            both: ["Mercury"],
+            luminariesNorthernCourse: ["Sun", "Moon"]
+        },
+        drekkanaByGender: { masculine: 1, neutral: 2, feminine: 3 },
+        tribhaga: {
+            night: ["Moon", "Venus", "Mars"],
+            day: ["Mercury", "Sun", "Saturn"],
+            always: ["Jupiter"]
+        },
+        naturalStrengthOrder: ["Saturn", "Mars", "Mercury", "Jupiter", "Venus", "Moon", "Sun"],
+        reference: SARAVALI_REFERENCES.planetaryStrength
+    };
+
+    const HOUSE_GROUPS = {
+        kendra: [1, 4, 7, 10],
+        panaphara: [2, 5, 8, 11],
+        apoklima: [3, 6, 9, 12],
+        upachaya: [3, 6, 10, 11],
+        anupachaya: [1, 2, 4, 5, 7, 8, 9, 12],
+        resultTiming: {
+            kendra: "early life",
+            panaphara: "middle life",
+            apoklima: "later life"
+        }
+    };
+
+    const VARGA_METADATA = [
+        { name: "Rasi", divisions: 1, degreesPerPart: 30, use: "appearance and shape" },
+        { name: "Hora", divisions: 2, degreesPerPart: 15, use: "financial status" },
+        { name: "Drekkana", divisions: 3, degreesPerPart: 10, use: "siblings and their wellbeing" },
+        { name: "Turyamsa", divisions: 4, degreesPerPart: 7.5, use: "fortune and prosperity" },
+        { name: "Saptamsa", divisions: 7, degreesPerPart: 30 / 7, use: "children and grandchildren" },
+        { name: "Navamsa", divisions: 9, degreesPerPart: 30 / 9, use: "spouse" },
+        { name: "Dasamsa", divisions: 10, degreesPerPart: 3, use: "profession" },
+        { name: "Dwadasamsa", divisions: 12, degreesPerPart: 2.5, use: "parents" },
+        { name: "Khalamsa", alias: "Shodasaamsa", divisions: 16, degreesPerPart: 30 / 16, use: "conveyances" },
+        { name: "Vimsamsa", divisions: 20, degreesPerPart: 1.5, use: "success" },
+        { name: "Chaturvimsamsa", divisions: 24, degreesPerPart: 1.25, use: "education" },
+        { name: "Nakshatramsa", divisions: 27, degreesPerPart: 30 / 27, use: "strength" },
+        { name: "Trimsamsa", divisions: 30, degreesPerPart: null, equalParts: false, use: "adverse results" },
+        { name: "Swavedamsa", divisions: 40, degreesPerPart: 0.75, use: "good and adverse results" },
+        { name: "Akshavedamsa", divisions: 45, degreesPerPart: 2 / 3, use: "good and adverse results" },
+        { name: "Shashtiamsa", divisions: 60, degreesPerPart: 0.5, use: "good and adverse results" }
+    ];
+
+    const SARAVALI = {
+        references: SARAVALI_REFERENCES,
+        dignities: SARAVALI_DIGNITIES,
+        rasiGroups: RASHI_GROUPS,
+        rasiColors: RASHI_COLORS,
+        rasiClassifications: RASHI_CLASSIFICATIONS,
+        rasiStrength: SARAVALI_RASI_STRENGTH,
+        planetaryClassifications: SARAVALI_PLANETARY_CLASSIFICATIONS,
+        classificationScope: "Sex, social category and guna are textual planet correspondences, not judgments about people.",
+        planetaryNature: SARAVALI_PLANETARY_NATURE,
+        planetaryDirections: SARAVALI_PLANETARY_DIRECTIONS,
+        timeRulers: SARAVALI_TIME_RULERS,
+        ritus: SARAVALI_RITUS,
+        horaRules: SARAVALI_HORA_RULES,
+        strengthRules: SARAVALI_STRENGTH_RULES,
+        houseGroups: HOUSE_GROUPS,
+        vargas: VARGA_METADATA
+    };
+
     // ========== 5. SIGN ATTRIBUTES (LAGNA AKSHARA, COLORS & KAAL PURUSH) ==========
     const SIGN_ATTRIBUTES = {
         0: { sign: "Aries", akshara: ["A", "L", "E", "I", "O"], luckyColor: "Red, Coral", kaalPurushHouse: 1, element: "Fire" },
@@ -715,7 +1126,8 @@
         HOUSE_NATURE,
         HOUSE_SIGNIFICATIONS,
         NAKSHATRAS,
-        SIGN_ATTRIBUTES
+        SIGN_ATTRIBUTES,
+        SARAVALI
     };
 
 })();

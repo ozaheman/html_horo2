@@ -4227,12 +4227,8 @@ const NEW_YOGAS = [];
             shloka: 'Ch. 36, shlokas 7-8',
             method: 'Benefics occupy angular houses, and the 7th and 8th houses are vacant or occupied only by benefics.',
             result: 'The classical text associates Parvata Yoga with prosperity, learning, generosity, and public regard.',
-            check: c => hasPlanetAtHouse(c, NABHASA_BENEFICS, 1) ||
-                hasPlanetAtHouse(c, NABHASA_BENEFICS, 4) ||
-                hasPlanetAtHouse(c, NABHASA_BENEFICS, 7) ||
-                hasPlanetAtHouse(c, NABHASA_BENEFICS, 10)
-                    ? [7, 8].every(house => planetsAtHouse(c, house).every(name => NABHASA_BENEFICS.includes(name)))
-                    : false
+            check: c => [1, 4, 7, 10].every(house => hasPlanetAtHouse(c, NABHASA_BENEFICS, house)) &&
+                [7, 8].every(house => planetsAtHouse(c, house).every(name => NABHASA_BENEFICS.includes(name)))
         },
         {
             name: 'Chamara Yoga',
@@ -4254,7 +4250,7 @@ const NEW_YOGAS = [];
         {
             name: 'Shankha Yoga',
             shloka: 'Ch. 36, shlokas 13-14',
-            method: 'Either the 5th and 6th lords occupy mutual angles while the Ascendant lord is strong, or the Ascendant and 10th lords occupy movable signs while the 9th lord is strong.',
+            method: 'Either the 5th and 6th lords occupy mutual angles while the Ascendant lord is strong, or the Ascendant and 10th lords join in a movable sign while the 9th lord is strong.',
             result: 'The classical text associates Shankha Yoga with prosperity, intelligence, virtue, and longevity.',
             check: c => {
                 if (!c.asc) return false;
@@ -4269,7 +4265,8 @@ const NEW_YOGAS = [];
                     isKendra(houseCount(Number(lord5.house), Number(lord6.house)));
                 const movable = [0, 3, 6, 9];
                 const secondForm = ascLord && lord10 && lord9 && isStrong(lord9) &&
-                    movable.includes(getSignIndex(ascLord)) && movable.includes(getSignIndex(lord10));
+                    getSignIndex(ascLord) === getSignIndex(lord10) &&
+                    movable.includes(getSignIndex(ascLord));
                 return !!firstForm || !!secondForm;
             }
         },
@@ -4303,7 +4300,9 @@ const NEW_YOGAS = [];
                 const ascLord = c.planets && c.planets[ascLordName];
                 return !!(positions && ascLord && isStrong(ascLord) &&
                     positions.filter(pos => pos.name !== ascLordName).every(pos =>
-                        isKendraTrikona(pos.house) || isOwnExaltedOrFriendly(pos.name, c.planets[pos.name])));
+                        isKendraTrikona(pos.house) || isExalted(pos.name, c.planets[pos.name]) ||
+                            (getSignIndex(c.planets[pos.name]) >= 0 &&
+                                signLord(YOGA_SIGNS()[getSignIndex(c.planets[pos.name])]) === pos.name)));
             }
         },
         {
@@ -4478,8 +4477,571 @@ const NEW_YOGAS = [];
                 const ascLordName = lordOfHouse(Number(c.asc.sn) || 0, 1);
                 return hasBeneficsAtRelativeHouses(c, ascLordName, [4, 10, 11]);
             }
+        },
+        {
+            name: 'Gajakesari Yoga',
+            shloka: 'Ch. 36, shlokas 3-4',
+            method: 'Jupiter is in a kendra from the Ascendant or Moon, joined or aspected by another natural benefic, and is not debilitated, combust, or in an enemy sign.',
+            result: 'The text associates this form with wealth, intelligence, virtues, splendor, and royal favor.',
+            check: c => {
+                if (!c.planets || !c.planets.Jupiter || !c.asc) return false;
+                const jupiter = c.planets.Jupiter;
+                const moon = c.planets.Moon;
+                const jupiterSign = getSignIndex(jupiter);
+                const moonSign = getSignIndex(moon);
+                const fromMoon = moonSign >= 0 && jupiterSign >= 0 &&
+                    isKendra(houseCount(moonSign + 1, jupiterSign + 1));
+                const inKendra = isKendra(Number(jupiter.house)) || fromMoon;
+                const supported = NABHASA_BENEFICS.some(name => {
+                    if (name === 'Jupiter' || !c.planets[name]) return false;
+                    const planet = c.planets[name];
+                    return Number(planet.house) === Number(jupiter.house) ||
+                        (planet.house && jupiter.house &&
+                            hasAspect(name, Number(planet.house), Number(jupiter.house)));
+                });
+                const relationships = window.ASTRO_CONSTANTS && window.ASTRO_CONSTANTS.NATURAL_RELATIONSHIPS;
+                const dispositor = jupiterSign >= 0 ? signLord(YOGA_SIGNS()[jupiterSign]) : null;
+                const relation = dispositor && relationships && relationships.Jupiter &&
+                    relationships.Jupiter[dispositor];
+                const enemySign = jupiter.status === 'Enemy' || jupiter.status === 'Enemy Sign' ||
+                    relation === 'Enemy';
+                const debilitated = jupiter.status === 'Debil.' || jupiter.status === 'Debilitated';
+                const combust = !!(jupiter.isCombust || jupiter.combust || jupiter.status === 'Combust');
+                return inKendra && supported && !debilitated && !combust && !enemySign;
+            }
+        },
+        {
+            name: 'Amala Yoga',
+            shloka: 'Ch. 36, shlokas 5-6',
+            method: 'A natural benefic occupies the 10th from the Ascendant or Moon, without a malefic joining it.',
+            result: 'The text associates Amala Yoga with lasting fame, generosity, helpfulness, and religious conduct.',
+            check: c => {
+                if (!c.planets) return false;
+                const tenthFrom = reference => {
+                    if (!reference || !Number(reference.house)) return false;
+                    const target = ((Number(reference.house) + 8) % 12) + 1;
+                    const occupants = planetsAtHouse(c, target);
+                    return occupants.some(name => NABHASA_BENEFICS.includes(name)) &&
+                        occupants.every(name => NABHASA_BENEFICS.includes(name));
+                };
+                return tenthFrom(c.asc && { house: 1 }) || tenthFrom(c.planets.Moon);
+            }
+        },
+        {
+            name: 'Kahala Yoga (BPHS Ch. 36)',
+            shloka: 'Ch. 36, shlokas 9-10',
+            method: 'Either the 4th lord and Jupiter are in mutual kendras with a strong Ascendant lord, or the 4th lord is in its own/exaltation sign and conjunct the 10th lord.',
+            result: 'The text associates Kahala Yoga with energy, daring, strategic ability, and command.',
+            check: c => {
+                if (!c.asc || !c.planets) return false;
+                const ascSn = Number(c.asc.sn) || 0;
+                const lord4Name = lordOfHouse(ascSn, 4);
+                const lord10Name = lordOfHouse(ascSn, 10);
+                const ascLord = c.planets[lordOfHouse(ascSn, 1)];
+                const lord4 = c.planets[lord4Name];
+                const lord10 = c.planets[lord10Name];
+                const jupiter = c.planets.Jupiter;
+                const firstForm = lord4 && jupiter && ascLord && isStrong(ascLord) &&
+                    isKendra(houseCount(Number(lord4.house), Number(jupiter.house)));
+                const lord4Sign = getSignIndex(lord4);
+                const ownOrExalted = lord4 && (isExalted(lord4Name, lord4) ||
+                    (lord4Sign >= 0 && signLord(YOGA_SIGNS()[lord4Sign]) === lord4Name));
+                const secondForm = lord4 && lord10 && ownOrExalted &&
+                    Number(lord4.house) === Number(lord10.house);
+                return !!(firstForm || secondForm);
+            }
+        },
+        {
+            name: 'Lakshmi Yoga (BPHS Ch. 36)',
+            shloka: 'Ch. 36, shlokas 27-28',
+            method: 'The 9th lord is in a kendra in its own, exaltation, or Moolatrikona sign, and the Ascendant lord is strong.',
+            result: 'The text associates Lakshmi Yoga with virtue, fame, prosperity, and high status.',
+            check: c => {
+                if (!c.asc || !c.planets) return false;
+                const ascSn = Number(c.asc.sn) || 0;
+                const ascLordName = lordOfHouse(ascSn, 1);
+                const lord9Name = lordOfHouse(ascSn, 9);
+                const ascLord = c.planets[ascLordName];
+                const lord9 = c.planets[lord9Name];
+                if (!ascLord || !lord9 || !isStrong(ascLord) || !isKendra(Number(lord9.house))) return false;
+                const sign = getSignIndex(lord9);
+                const own = sign >= 0 && signLord(YOGA_SIGNS()[sign]) === lord9Name;
+                return own || isExalted(lord9Name, lord9) ||
+                    lord9.status === 'Mool' || lord9.status === 'Moolatrikona';
+            }
+        },
+        {
+            name: 'Srinatha Yoga (BPHS Ch. 36)',
+            shloka: 'Ch. 36, shloka 18',
+            method: 'The 7th lord occupies the 10th, while the exalted 10th lord is joined by the 9th lord.',
+            result: 'The text describes exceptional status and honor.',
+            check: c => {
+                if (!c.asc || !c.planets) return false;
+                const ascSn = Number(c.asc.sn) || 0;
+                const lord7 = c.planets[lordOfHouse(ascSn, 7)];
+                const lord9 = c.planets[lordOfHouse(ascSn, 9)];
+                const lord10Name = lordOfHouse(ascSn, 10);
+                const lord10 = c.planets[lord10Name];
+                return !!(lord7 && lord9 && lord10 &&
+                    Number(lord7.house) === 10 &&
+                    isExalted(lord10Name, lord10) &&
+                    Number(lord9.house) === Number(lord10.house));
+            }
+        },
+        {
+            name: 'Lagnadhi Yoga',
+            shloka: 'Ch. 36, shloka 37',
+            method: 'Natural benefics occupy the 7th and 8th from the Ascendant and are free from malefic conjunction or aspect.',
+            result: 'The text associates Lagnadhi Yoga with learning, happiness, and distinction.',
+            check: c => {
+                if (!c.planets) return false;
+                return [7, 8].every(house => {
+                    const occupants = planetsAtHouse(c, house);
+                    return occupants.some(name => NABHASA_BENEFICS.includes(name)) &&
+                        occupants.every(name => NABHASA_BENEFICS.includes(name)) &&
+                        !CLASSICAL_MALEFICS.some(malefic => {
+                            const pos = c.planets[malefic];
+                            return pos && (Number(pos.house) === house ||
+                                (pos.house && hasAspect(malefic, Number(pos.house), house)));
+                        });
+                });
+            }
         }
     ];
+
+    BPHS_NAMED_YOGAS.push(
+        {
+            name: 'Moon from Sun Relationship (BPHS Ch. 37)',
+            shloka: 'Ch. 37, shloka 1',
+            method: 'Classify the Moon by its house from the Sun: kendra (1, 4, 7, 10), panaphara (2, 5, 8, 11), or apoklima (3, 6, 9, 12); the text assigns graded results.',
+            result: 'The extract gives a graded indication for wealth, intelligence, and skill, but flags ambiguity in its English translation.',
+            referenceOnlyReason: 'The extract marks the translation as ambiguous and does not provide a stable prediction rule for automated scoring.',
+            check: () => false
+        },
+        {
+            name: 'Moon Navamsa and Day/Night Aspect Yoga (BPHS Ch. 37)',
+            shloka: 'Ch. 37, shlokas 2-4',
+            method: 'For a day birth, the Moon is in its own/friendly Navamsa and aspected by Jupiter; for a night birth, it is in its own/friendly Navamsa and aspected by Venus. The extract also describes contrary results when these conditions are reversed.',
+            result: 'The text associates the matching conditions with wealth and happiness, and the reverse conditions with little or no wealth.',
+            vargaApplicability: 'D1 Rashi and D9 Navamsa',
+            referenceOnlyReason: 'Requires reliable day/night birth classification, Navamsa dignity, and verified aspect data.',
+            check: () => false
+        },
+        {
+            name: 'Sunapha Yoga',
+            shloka: 'Ch. 37, shlokas 7-10',
+            method: 'Any planet other than the Sun occupies the 2nd from the Moon.',
+            result: 'The text associates Sunapha Yoga with self-earned resources, intelligence, and public regard.',
+            check: c => !!(c.planets && c.planets.Moon &&
+                hasPlanetAtHouse(c, Object.keys(c.planets).filter(name => name !== 'Sun' && name !== 'Moon'),
+                    (Number(c.planets.Moon.house) % 12) + 1))
+        },
+        {
+            name: 'Anapha Yoga',
+            shloka: 'Ch. 37, shlokas 7-10',
+            method: 'Any planet other than the Sun occupies the 12th from the Moon.',
+            result: 'The text associates Anapha Yoga with health, virtue, happiness, and good conduct.',
+            check: c => !!(c.planets && c.planets.Moon &&
+                hasPlanetAtHouse(c, Object.keys(c.planets).filter(name => name !== 'Sun' && name !== 'Moon'),
+                    ((Number(c.planets.Moon.house) + 10) % 12) + 1))
+        },
+        {
+            name: 'Durdhara Yoga',
+            shloka: 'Ch. 37, shlokas 7-10',
+            method: 'Planets other than the Sun occupy both the 2nd and 12th from the Moon.',
+            result: 'The text associates Durdhara Yoga with enjoyment, generosity, wealth, conveyances, and attendants.',
+            check: c => {
+                if (!c.planets || !c.planets.Moon) return false;
+                const qualifying = Object.keys(c.planets).filter(name => name !== 'Sun' && name !== 'Moon');
+                const moonHouse = Number(c.planets.Moon.house);
+                return hasPlanetAtHouse(c, qualifying, (moonHouse % 12) + 1) &&
+                    hasPlanetAtHouse(c, qualifying, ((moonHouse + 10) % 12) + 1);
+            }
+        },
+        {
+            name: 'Kemadruma Yoga',
+            shloka: 'Ch. 37, shlokas 11-13',
+            method: 'Excluding the Sun, no planet is with the Moon or in the 2nd/12th from it, and no planet occupies a kendra from the Ascendant.',
+            result: 'The text associates Kemadruma Yoga with hardship, reproach, and lack of learning or resources.',
+            check: c => {
+                if (!c.planets || !c.planets.Moon || !c.asc) return false;
+                const moon = c.planets.Moon;
+                const moonHouse = Number(moon.house);
+                const nonSun = Object.keys(c.planets).filter(name => name !== 'Sun' && name !== 'Moon');
+                const moonSign = getSignIndex(moon);
+                const withMoon = nonSun.some(name => {
+                    const sign = getSignIndex(c.planets[name]);
+                    return Number(c.planets[name].house) === moonHouse ||
+                        (sign >= 0 && sign === moonSign);
+                });
+                const flanking = nonSun.some(name => {
+                    const house = Number(c.planets[name].house);
+                    return house === (moonHouse % 12) + 1 ||
+                        house === ((moonHouse + 10) % 12) + 1;
+                });
+                const angular = nonSun.some(name => isKendra(Number(c.planets[name].house)));
+                return !withMoon && !flanking && !angular;
+            }
+        },
+        {
+            name: 'Vesi Yoga',
+            shloka: 'Ch. 38, shlokas 1-4',
+            method: 'Any planet other than the Moon occupies the 2nd from the Sun; the text gives contrary/mixed results when the planet is malefic.',
+            result: 'The text describes truthfulness, a long frame, happiness, and limited wealth for the benefic form.',
+            check: c => !!(c.planets && c.planets.Sun &&
+                hasPlanetAtHouse(c, Object.keys(c.planets).filter(name => name !== 'Moon' && name !== 'Sun'),
+                    (Number(c.planets.Sun.house) % 12) + 1))
+        },
+        {
+            name: 'Vosi/Vasi Yoga',
+            shloka: 'Ch. 38, shlokas 1-4',
+            method: 'Any planet other than the Moon occupies the 12th from the Sun; the text gives contrary/mixed results when the planet is malefic.',
+            result: 'The text associates the benefic form with skill, generosity, fame, learning, and strength.',
+            check: c => !!(c.planets && c.planets.Sun &&
+                hasPlanetAtHouse(c, Object.keys(c.planets).filter(name => name !== 'Moon' && name !== 'Sun'),
+                    ((Number(c.planets.Sun.house) + 10) % 12) + 1))
+        },
+        {
+            name: 'Ubhayachari Yoga',
+            shloka: 'Ch. 38, shlokas 1-4',
+            method: 'Planets other than the Moon occupy both the 2nd and 12th from the Sun; the text gives contrary/mixed results when malefics form it.',
+            result: 'The text associates the benefic form with happiness and elevated status.',
+            check: c => {
+                if (!c.planets || !c.planets.Sun) return false;
+                const sunHouse = Number(c.planets.Sun.house);
+                const qualifying = Object.keys(c.planets).filter(name => name !== 'Moon' && name !== 'Sun');
+                return hasPlanetAtHouse(c, qualifying, (sunHouse % 12) + 1) &&
+                    hasPlanetAtHouse(c, qualifying, ((sunHouse + 10) % 12) + 1);
+            }
+        },
+        {
+            name: 'Adhi Yoga from Moon (BPHS Ch. 37)',
+            shloka: 'Ch. 37, shloka 5',
+            method: 'Natural benefics occupy the 6th, 7th, and 8th from the Moon; assess the result by their strength.',
+            result: 'The text grades the result from military or ministerial authority to high status according to planetary strength.',
+            check: c => {
+                if (!c.planets || !c.planets.Moon) return false;
+                const moonHouse = Number(c.planets.Moon.house);
+                return [5, 6, 7].every(offset => {
+                    const target = ((moonHouse - 1 + offset) % 12) + 1;
+                    return hasPlanetAtHouse(c, NABHASA_BENEFICS.filter(name => name !== 'Moon'), target);
+                });
+            }
+        },
+        {
+            name: 'Dhana Yoga from Moon (BPHS Ch. 37)',
+            shloka: 'Ch. 37, shloka 6',
+            method: 'Count natural benefics in the 3rd, 6th, 10th, and 11th from the Moon; one, two, or three benefics indicate increasing wealth.',
+            result: 'The text grades wealth according to the number of benefics occupying Upachaya houses from the Moon.',
+            check: c => {
+                if (!c.planets || !c.planets.Moon) return false;
+                const moonHouse = Number(c.planets.Moon.house);
+                return [2, 5, 9, 10].some(offset => {
+                    const target = ((moonHouse - 1 + offset) % 12) + 1;
+                    return hasPlanetAtHouse(c, NABHASA_BENEFICS.filter(name => name !== 'Moon'), target);
+                });
+            }
+        },
+        {
+            name: 'Raja Yoga from 5th and 9th Lords (BPHS Ch. 39)',
+            shloka: 'Ch. 39, shlokas 33-34',
+            method: 'The 5th and 9th lords are conjunct, mutually aspect, or occupy mutual 7th houses.',
+            result: 'The text associates the relationship with high status, with results qualified by the chart and planetary strength.',
+            check: c => {
+                if (!c.asc || !c.planets) return false;
+                const ascSn = Number(c.asc.sn) || 0;
+                const fifthName = lordOfHouse(ascSn, 5);
+                const ninthName = lordOfHouse(ascSn, 9);
+                const fifth = c.planets[fifthName];
+                const ninth = c.planets[ninthName];
+                if (!fifth || !ninth || !fifth.house || !ninth.house) return false;
+                return Number(fifth.house) === Number(ninth.house) ||
+                    (hasAspect(fifthName, Number(fifth.house), Number(ninth.house)) &&
+                        hasAspect(ninthName, Number(ninth.house), Number(fifth.house)));
+            }
+        },
+        {
+            name: 'Raja Yoga from 4th and 10th Lords (BPHS Ch. 39)',
+            shloka: 'Ch. 39, shloka 35',
+            method: 'The 4th and 10th lords exchange houses, and both are aspected by the 5th and 9th lords.',
+            result: 'The text associates the complete combination with elevated status.',
+            check: c => {
+                if (!c.asc || !c.planets) return false;
+                const ascSn = Number(c.asc.sn) || 0;
+                const l4Name = lordOfHouse(ascSn, 4);
+                const l10Name = lordOfHouse(ascSn, 10);
+                const l5Name = lordOfHouse(ascSn, 5);
+                const l9Name = lordOfHouse(ascSn, 9);
+                const l4 = c.planets[l4Name];
+                const l10 = c.planets[l10Name];
+                const l5 = c.planets[l5Name];
+                const l9 = c.planets[l9Name];
+                if (!l4 || !l10 || !l5 || !l9 ||
+                    Number(l4.house) !== 10 || Number(l10.house) !== 4) return false;
+                const aspectorsReachBothLords = [[l5Name, l5], [l9Name, l9]].every(([name, aspector]) =>
+                    [l4, l10].some(target => {
+                        const fromHouse = Number(aspector.house);
+                        const toHouse = Number(target.house);
+                        return fromHouse === toHouse || hasAspect(name, fromHouse, toHouse);
+                    }));
+                return aspectorsReachBothLords;
+            }
+        },
+        {
+            name: 'Raja Yoga from 5th, 10th, 4th and Ascendant Lords (BPHS Ch. 39)',
+            shloka: 'Ch. 39, shloka 36',
+            method: 'The 5th, 10th, 4th, and Ascendant lords all occupy the 9th house.',
+            result: 'The text describes a ruler whose reputation spreads widely.',
+            check: c => {
+                if (!c.asc || !c.planets) return false;
+                const ascSn = Number(c.asc.sn) || 0;
+                return [1, 4, 5, 10].every(house => {
+                    const lord = c.planets[lordOfHouse(ascSn, house)];
+                    return lord && Number(lord.house) === 9;
+                });
+            }
+        },
+        {
+            name: 'Raja Yoga from Kendra and Trikona Lords (BPHS Ch. 39)',
+            shloka: 'Ch. 39, shloka 37',
+            method: 'The 4th or 10th lord is conjunct the 5th or 9th lord.',
+            result: 'The text associates the conjunction of these house lords with elevated status.',
+            check: c => {
+                if (!c.asc || !c.planets) return false;
+                const ascSn = Number(c.asc.sn) || 0;
+                const kendraLords = [4, 10].map(h => c.planets[lordOfHouse(ascSn, h)]).filter(Boolean);
+                const trikonaLords = [5, 9].map(h => c.planets[lordOfHouse(ascSn, h)]).filter(Boolean);
+                return kendraLords.some(kendra =>
+                    trikonaLords.some(trikona => Number(kendra.house) === Number(trikona.house)));
+            }
+        },
+        {
+            name: 'Raja Yoga from 5th Lord in a Kendra (BPHS Ch. 39)',
+            shloka: 'Ch. 39, shloka 38',
+            method: 'The 5th lord is in the 1st, 4th, or 10th with the 9th lord or Ascendant lord.',
+            result: 'The text associates the combination with high status.',
+            check: c => {
+                if (!c.asc || !c.planets) return false;
+                const ascSn = Number(c.asc.sn) || 0;
+                const l5 = c.planets[lordOfHouse(ascSn, 5)];
+                const l9 = c.planets[lordOfHouse(ascSn, 9)];
+                const l1 = c.planets[lordOfHouse(ascSn, 1)];
+                return !!(l5 && [1, 4, 10].includes(Number(l5.house)) &&
+                    ((l9 && Number(l9.house) === Number(l5.house)) ||
+                        (l1 && Number(l1.house) === Number(l5.house))));
+            }
+        },
+        {
+            name: 'Raja Yoga from Jupiter in the 9th (BPHS Ch. 39)',
+            shloka: 'Ch. 39, shloka 39',
+            method: 'Jupiter occupies its own sign in the 9th and is conjunct Venus or the 5th lord.',
+            result: 'The text associates the combination with elevated status.',
+            check: c => {
+                if (!c.asc || !c.planets || !c.planets.Jupiter) return false;
+                const ascSn = Number(c.asc.sn) || 0;
+                const jupiter = c.planets.Jupiter;
+                const fifthLord = c.planets[lordOfHouse(ascSn, 5)];
+                const sign = getSignIndex(jupiter);
+                const ownSign = sign >= 0 && signLord(YOGA_SIGNS()[sign]) === 'Jupiter';
+                return Number(jupiter.house) === 9 && ownSign &&
+                    ((c.planets.Venus && Number(c.planets.Venus.house) === 9) ||
+                        (fifthLord && Number(fifthLord.house) === 9));
+            }
+        },
+        {
+            name: 'Raja Yoga from Moon and Venus (BPHS Ch. 39)',
+            shloka: 'Ch. 39, shloka 41',
+            method: 'The Moon and Venus are in mutual 3rd/11th houses or mutually aspect each other.',
+            result: 'The text associates the relationship with Raja Yoga results.',
+            check: c => {
+                if (!c.planets || !c.planets.Moon || !c.planets.Venus) return false;
+                const moon = Number(c.planets.Moon.house);
+                const venus = Number(c.planets.Venus.house);
+                const distance = houseCount(moon, venus);
+                return distance === 3 || distance === 11 ||
+                    (hasAspect('Moon', moon, venus) && hasAspect('Venus', venus, moon));
+            }
+        },
+        {
+            name: 'Raja Yoga from Benefics in Houses 1, 2, and 4 (BPHS Ch. 39)',
+            shloka: 'Ch. 39, shloka 17',
+            method: 'Natural benefics occupy the 1st, 2nd, and 4th houses, with a natural malefic in the 3rd.',
+            result: 'The text associates the full combination with high status.',
+            check: c => !!(c.planets &&
+                [1, 2, 4].every(house => hasPlanetAtHouse(c, NABHASA_BENEFICS, house)) &&
+                hasPlanetAtHouse(c, CLASSICAL_MALEFICS, 3))
+        },
+        {
+            name: 'Wealth Yoga from Exalted Benefic in the 2nd (BPHS Ch. 39)',
+            shloka: 'Ch. 39, shloka 18',
+            method: 'The Moon, Jupiter, Venus, or Mercury is exalted in the 2nd house.',
+            result: 'The text associates this placement with wealth.',
+            check: c => !!(c.planets && ['Moon', 'Jupiter', 'Venus', 'Mercury'].some(name =>
+                c.planets[name] && Number(c.planets[name].house) === 2 && isExalted(name, c.planets[name])))
+        },
+        {
+            name: 'Raja Yoga from Debilitated Planets in 3rd, 6th, and 8th (BPHS Ch. 39)',
+            shloka: 'Ch. 39, shloka 19',
+            method: 'Debilitated planets occupy the 3rd, 6th, and 8th; the Ascendant lord is strong and aspects the Ascendant.',
+            result: 'The text associates the complete combination with elevated status.',
+            check: c => {
+                if (!c.asc || !c.planets) return false;
+                const debilitatedAt = house => Object.keys(c.planets).some(name => {
+                    const pos = c.planets[name];
+                    return pos && Number(pos.house) === house &&
+                        (pos.status === 'Debil.' || pos.status === 'Debilitated');
+                });
+                const ascLordName = lordOfHouse(Number(c.asc.sn) || 0, 1);
+                const ascLord = c.planets[ascLordName];
+                return [3, 6, 8].every(debilitatedAt) && ascLord && isStrong(ascLord) &&
+                    ascLord.house && hasAspect(ascLordName, Number(ascLord.house), 1);
+            }
+        },
+        {
+            name: 'Raja Yoga from Weak Dusthana Lords (BPHS Ch. 39)',
+            shloka: 'Ch. 39, shloka 20',
+            method: 'The 6th, 8th, and 12th lords are debilitated, in enemy signs, or combust; the Ascendant lord is strong and aspects the Ascendant.',
+            result: 'The text associates the complete combination with elevated status.',
+            check: c => {
+                if (!c.asc || !c.planets) return false;
+                const ascSn = Number(c.asc.sn) || 0;
+                const weakLord = house => {
+                    const name = lordOfHouse(ascSn, house);
+                    const pos = c.planets[name];
+                    if (!pos) return false;
+                    const sign = getSignIndex(pos);
+                    const dispositor = sign >= 0 ? signLord(YOGA_SIGNS()[sign]) : null;
+                    const relationships = window.ASTRO_CONSTANTS && window.ASTRO_CONSTANTS.NATURAL_RELATIONSHIPS;
+                    const enemy = pos.status === 'Enemy' || pos.status === 'Enemy Sign' ||
+                        (dispositor && relationships && relationships[name] &&
+                            relationships[name][dispositor] === 'Enemy');
+                    return pos.status === 'Debil.' || pos.status === 'Debilitated' || enemy ||
+                        pos.isCombust || pos.combust || pos.status === 'Combust';
+                };
+                const ascLordName = lordOfHouse(ascSn, 1);
+                const ascLord = c.planets[ascLordName];
+                return [6, 8, 12].every(weakLord) && ascLord && isStrong(ascLord) &&
+                    ascLord.house && hasAspect(ascLordName, Number(ascLord.house), 1);
+            }
+        },
+        {
+            name: 'Raja Yoga from the 10th Lord or Benefic Kendras (BPHS Ch. 39)',
+            shloka: 'Ch. 39, shloka 21',
+            method: 'The 10th lord in its own or exaltation sign aspects the Ascendant, or natural benefics occupy the kendras.',
+            result: 'The text associates either condition with Raja Yoga results.',
+            check: c => {
+                if (!c.asc || !c.planets) return false;
+                const ascSn = Number(c.asc.sn) || 0;
+                const lord10Name = lordOfHouse(ascSn, 10);
+                const lord10 = c.planets[lord10Name];
+                const sign = getSignIndex(lord10);
+                const ownOrExalted = lord10 && (isExalted(lord10Name, lord10) ||
+                    (sign >= 0 && signLord(YOGA_SIGNS()[sign]) === lord10Name));
+                const aspectsLagna = lord10 && lord10.house &&
+                    hasAspect(lord10Name, Number(lord10.house), 1);
+                const beneficsInKendras = [1, 4, 7, 10].some(house =>
+                    hasPlanetAtHouse(c, NABHASA_BENEFICS, house));
+                return !!((ownOrExalted && aspectsLagna) || beneficsInKendras);
+            }
+        },
+        {
+            name: 'Raja Yoga from Exalted Planets (BPHS Ch. 39)',
+            shloka: 'Ch. 39, shlokas 44-46',
+            method: 'One to three exalted planets indicate one form; four or five exalted or Moolatrikona planets indicate another; six exalted planets indicate the strongest form.',
+            result: 'The text grades elevated status by the number and dignity of planets, with birth circumstances also qualifying some results.',
+            check: c => {
+                if (!c.planets) return false;
+                const planets = NABHASA_PLANETS.filter(name => c.planets[name]);
+                const exalted = planets.filter(name => isExalted(name, c.planets[name])).length;
+                const exaltedOrMoola = planets.filter(name => isExalted(name, c.planets[name]) ||
+                    c.planets[name].status === 'Mool' || c.planets[name].status === 'Moolatrikona').length;
+                return (exalted >= 1 && exalted <= 3) ||
+                    [4, 5].includes(exaltedOrMoola) || exalted === 6;
+            }
+        },
+        {
+            name: 'Raja Yoga from Exalted Benefic (BPHS Ch. 39)',
+            shloka: 'Ch. 39, shloka 47',
+            method: 'Jupiter, Venus, or Mercury is exalted while a natural benefic occupies a kendra.',
+            result: 'The text associates the combination with high status.',
+            check: c => {
+                if (!c.planets) return false;
+                const exaltedBenefic = ['Jupiter', 'Venus', 'Mercury'].some(name =>
+                    c.planets[name] && isExalted(name, c.planets[name]));
+                const beneficKendra = NABHASA_BENEFICS.some(name =>
+                    c.planets[name] && isKendra(Number(c.planets[name].house)));
+                return exaltedBenefic && beneficKendra;
+            }
+        },
+        {
+            name: 'Raja Yoga from Benefics in Kendras (BPHS Ch. 39)',
+            shloka: 'Ch. 39, shloka 48',
+            method: 'Natural benefics occupy kendras and natural malefics occupy the 3rd, 6th, or 11th houses.',
+            result: 'The text associates the combination with elevated status.',
+            check: c => {
+                if (!c.planets) return false;
+                const benefics = NABHASA_BENEFICS.filter(name => c.planets[name]);
+                const malefics = CLASSICAL_MALEFICS.filter(name => c.planets[name]);
+                return benefics.length > 0 && malefics.length > 0 &&
+                    benefics.every(name => isKendra(Number(c.planets[name].house))) &&
+                    malefics.every(name => [3, 6, 11].includes(Number(c.planets[name].house)));
+            }
+        },
+        {
+            name: 'Karakamsa and Atmakaraka Raja Yogas (BPHS Ch. 39)',
+            shloka: 'Ch. 39, shlokas 3-11 and 22',
+            method: 'The chapter evaluates the Atmakaraka, Chara Putrakaraka, Karakamsa, Lagna lord, and 5th lord, including dignity, conjunction, aspect, and placement relationships.',
+            result: 'The text grades Raja Yoga results by planetary strength and the specified karaka relationships.',
+            vargaApplicability: 'D1 Rashi and D9 Navamsa/Karakamsa',
+            referenceOnlyReason: 'Requires Chara Karaka, Karakamsa, or Arudha calculations not available in the chart data used by this evaluator.',
+            check: () => false
+        },
+        {
+            name: 'Special Lagna Raja Yogas (BPHS Ch. 39)',
+            shloka: 'Ch. 39, shlokas 12, 15, and 24',
+            method: 'The source examines aspects to the natal, Hora, and Ghatika Lagnas and exalted/own-sign placements relative to these special ascendants.',
+            result: 'The text associates the specified special-Lagna configurations with Raja Yoga.',
+            vargaApplicability: 'D1-derived natal, Hora, and Ghatika Lagnas',
+            referenceOnlyReason: 'Hora Lagna and Ghatika Lagna are not part of the current yoga chart input.',
+            check: () => false
+        },
+        {
+            name: 'Shadvarga Raja Yoga (BPHS Ch. 39)',
+            shloka: 'Ch. 39, shlokas 13-14 and 25',
+            method: 'The source tests a planet occupying or aspecting the Lagna across Rashi, Hora, Drekkana, Trimsamsa, Navamsa, and Dvadasamsa, with results graded by aspect strength.',
+            result: 'The text associates the cross-varga formation with Raja Yoga.',
+            vargaApplicability: 'Shadvarga: D1, D2, D3, D30, D9, and D12 (cross-chart rule)',
+            referenceOnlyReason: 'The chart analyzer does not calculate the source-specific aspects across all six divisions.',
+            check: () => false
+        },
+        {
+            name: 'Vargottama Raja Yogas (BPHS Ch. 39)',
+            shloka: 'Ch. 39, shlokas 42-43',
+            method: 'The Moon or Lagna is Vargottama and receives aspects from the number of planets specified in the text; the Moon-based and Lagna-based forms have separate criteria.',
+            result: 'The text associates these Vargottama configurations with high status.',
+            vargaApplicability: 'D1 Rashi and D9 Navamsa',
+            referenceOnlyReason: 'Requires verified Vargottama status and source-specific aspect counting across divisional charts.',
+            check: () => false
+        },
+        {
+            name: 'Arudha Raja Yogas (BPHS Ch. 39)',
+            shloka: 'Ch. 39, shlokas 16, 23, and 26-31',
+            method: 'The source gives several formations based on Arudha Lagna, Dara Pada, Arudha Pada, benefic/exalted occupants, and aspects.',
+            result: 'The text associates the stated Arudha relationships with status; some relationships are described as adverse.',
+            vargaApplicability: 'D1 Rashi (Arudha calculations)',
+            referenceOnlyReason: 'Arudha Lagna, Dara Pada, Argala, and the required aspect relationships are not computed by this evaluator.',
+            check: () => false
+        },
+        {
+            name: 'Birth-Time Raja Yoga (BPHS Ch. 39)',
+            shloka: 'Ch. 39, shloka 40',
+            method: 'Birth occurs within two and a half ghatis (about 60 minutes) of the local daytime or nighttime midpoint.',
+            result: 'The text associates the specified birth-time window with high status.',
+            vargaApplicability: 'D1 Rashi with location and birth-time inputs',
+            referenceOnlyReason: 'Accurate sunrise, sunset, location, and birth-time calculations are required.',
+            check: () => false
+        }
+    );
 
     BPHS_NAMED_YOGAS.forEach(definition => {
         NEW_YOGAS.push({
@@ -4489,11 +5051,19 @@ const NEW_YOGAS = [];
             planets: [],
             keywords: ['BPHS', 'classical yoga'],
             methodOfCalculation: definition.method,
-            cause: 'This placement rule is taken from the named yoga section of Brihat Parashara Hora Shastra.',
+            cause: definition.method,
             description: definition.method,
             result: definition.result,
-            nullification: 'The evaluator checks the stated formation rule only; weigh strength, affliction, and source-specific variants separately.',
+            nullification: definition.referenceOnlyReason
+                ? `Reference only: ${definition.referenceOnlyReason}`
+                : 'The evaluator checks the stated formation rule only; weigh strength, affliction, and source-specific variants separately.',
             referenceShloka: `BPHS, ${definition.shloka}.`,
+            source: 'BPHS',
+            varga: 1,
+            vargaApplicability: definition.vargaApplicability || 'D1 Rashi (natal chart)',
+            referenceOnlyReason: definition.referenceOnlyReason || '',
+            remediesSpecified: false,
+            remedyNote: 'No specific remedy is stated in the cited BPHS passage; none is inferred.',
             strength: 'Moderate',
             remedies: [],
             mantras: [],
@@ -4537,6 +5107,11 @@ const NEW_YOGAS = [];
                 : 'Interpret with the full chart; this evaluator checks the classical placement pattern only.',
             referenceShloka: definition.referenceShloka ||
                 `BPHS, Ch. 35, shloka ${definition.shloka} (formation); effects in shloka ${definition.effects}.`,
+            source: 'BPHS',
+            varga: 1,
+            vargaApplicability: 'D1 Rashi (natal chart)',
+            remediesSpecified: false,
+            remedyNote: 'No specific remedy is stated in the cited BPHS passage; none is inferred.',
             strength: 'Moderate',
             remedies: [],
             mantras: [],
@@ -4556,18 +5131,34 @@ const NEW_YOGAS = [];
         });
     });
 
-// Merge NEW_YOGAS into YOGAS_DATA, skipping any name that already exists
-// (kept idempotent/defensive even though there are no known collisions
-// with the yogas defined above).
+// Source-backed definitions take precedence over generic entries with the same name.
 (function mergeMissingYogas() {
-    const existingNames = new Set(window.YOGAS_DATA.map(y => y && y.name));
+    const existingByName = new Map(window.YOGAS_DATA
+        .filter(y => y && y.name)
+        .map(y => [y.name, y]));
     let addedCount = 0;
     NEW_YOGAS.forEach(yoga => {
-        if (!existingNames.has(yoga.name)) {
+        const existing = existingByName.get(yoga.name);
+        if (!existing) {
             window.YOGAS_DATA.push(yoga);
-            existingNames.add(yoga.name);
+            existingByName.set(yoga.name, yoga);
             addedCount++;
+        } else if (yoga.source === 'BPHS') {
+            Object.assign(existing, yoga);
         }
+    });
+
+    window.YOGAS_DATA.forEach(yoga => {
+        if (!yoga || typeof yoga.referenceShloka !== 'string' ||
+            !/\bBPHS\b/i.test(yoga.referenceShloka)) return;
+        yoga.source = yoga.source || (/Saravali/i.test(yoga.referenceShloka) ? 'Saravali and BPHS' : 'BPHS');
+        yoga.varga = Number.isInteger(yoga.varga) ? yoga.varga : 1;
+        yoga.vargaApplicability = yoga.vargaApplicability || 'D1 Rashi (natal chart)';
+        yoga.remediesSpecified = false;
+        yoga.remedyNote = 'No specific remedy is stated in the cited classical passage; none is inferred.';
+        yoga.remedies = [];
+        yoga.mantras = [];
+        yoga.deities = [];
     });
     console.log(`yogas_data.js: merged ${addedCount} additional yoga(s) — total now ${window.YOGAS_DATA.length}.`);
 })();
@@ -4654,6 +5245,7 @@ window.getYogaRemedies = function(yogaName) {
         remedies: yoga.remedies || [],
         mantras: yoga.mantras || [],
         deities: yoga.deities || [],
+        remedyNote: yoga.remedyNote || '',
         effect: yoga.result || yoga.effect || '',
         keywords: yoga.keywords || []
     };
