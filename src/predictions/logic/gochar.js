@@ -429,8 +429,9 @@ window.GOCHAR = {
             transitPlanetsMap: transitPlanets, ascSignNum: ascSignNum, lords: L,
             lagnesh: lagnesh, mdLord: mdLord, adLord: adLord
         });
-
+const avastha = this.getAvasthaGochar(params.dashaInfo, natalPlanets, transitPlanets, ascSignNum);
         return {
+             avastha: avastha,
             date: params.currentDate, ascSignNum: ascSignNum, moonSignNum: moonSignNum,
             sunSignNum: sunSignNum, transitAscSignNum: transitAscSignNum,
             activeHousesLagna: activeHousesLagna, activeHousesMoon: activeHousesMoon, activeHousesToday: activeHousesToday,
@@ -556,6 +557,63 @@ window.GOCHAR = {
         return `<details style="margin-top:6px;">
                   <summary style="cursor:pointer;color:#9b6fff;font-size:10.5px;font-weight:bold;">☯ Benefic / Malefic Effect of Each Transiting Planet Right Now</summary>
                   <div style="margin-top:6px;">${rows}</div>
+                </details>`;
+    },
+    
+    // ===================== 27 AVASTHA + RASHI-TULYA NAVAMSHA (dasha & gochar) =====================
+    // R = ((L + P) x 2 x Y) mod 27, L = natal lagna sign no. (1-12), P = sign no. of the planet.
+    // Dasha: P = natal sign of the dasha lord.  Gochar: P = sign the planet transits now.
+    getAvasthaGochar: function (dashaInfo, natalPlanets, transitPlanets, ascSignNum) {
+        const AV = window.DASHA_AVASTHA;
+        if (!AV || ascSignNum === undefined) return null;
+        const L = (ascSignNum % 12) + 1;
+        const mk = (planet, sn) => {
+            if (sn === undefined || sn === null) return null;
+            const r = AV.avasthaNumber(L, (sn % 12) + 1, planet);
+            if (!r) return null;
+            return Object.assign({ planet: planet, signNum: sn }, AV.AVASTHAS[r]);
+        };
+        const dasha = [];
+        [['mahadasha', 'Mahadasha'], ['antardasha', 'Antardasha'], ['pratyantar', 'Pratyantar'], ['sukshma', 'Sookshma']].forEach(function (pair) {
+            const d = dashaInfo && dashaInfo[pair[0]];
+            if (!d || !d.lord || !natalPlanets[d.lord]) return;
+            const nat = mk(d.lord, natalPlanets[d.lord].sn);
+            const tr = transitPlanets[d.lord] ? mk(d.lord, transitPlanets[d.lord].sn) : null;
+            if (nat) dasha.push({ level: pair[1], lord: d.lord, natal: nat, transit: tr });
+        });
+        const transit = this.PLANETS9.map(function (p) {
+            return transitPlanets[p] ? mk(p, transitPlanets[p].sn) : null;
+        }).filter(Boolean);
+        const rt = AV.rashiTulya();
+        const md = dasha.length ? dasha[0].natal : null;
+        const ad = dasha.length > 1 ? dasha[1].natal : null;
+        return { dasha: dasha, transit: transit, rashiTulya: rt,
+                 combinedMD: AV.combinedReading(rt, md), combinedAD: AV.combinedReading(rt, ad) };
+    },
+
+    _renderAvastha: function (av) {
+        if (!av) return '';
+        const col = { good: '#2AFFCC', mixed: '#FFD84D', bad: '#FF4477' };
+        const line = (a, tag) => `<span style="color:${col[a.nature]};font-weight:bold;">${tag}${a.n}. ${a.hi}</span> ⇒ ${a.res}`;
+        const dRows = av.dasha.map(function (d) {
+            return `<div style="margin-top:5px;padding:5px 8px;border-left:3px solid ${col[d.natal.nature]};font-size:9.5px;">
+                <b>${d.level}: ${d.lord}</b><br>
+                ${line(d.natal, 'दशा अवस्था — ')}
+                ${d.transit ? '<br>' + line(d.transit, 'गोचर अवस्था (अभी) — ') : ''}
+              </div>`;
+        }).join('');
+        const tRows = av.transit.map(function (a) {
+            return `<div style="font-size:9.5px;margin-top:2px;"><b>${a.planet}</b> → ${line(a, '')}</div>`;
+        }).join('');
+        const rt = av.rashiTulya;
+        const rtHtml = rt ? `<div style="margin-top:6px;font-size:9.5px;"><b>राशि-तुल्य नवांश:</b> ${rt.count}/${rt.total} ग्रह लग्नांश/भाग्यांश/कर्मांश/लाभांश में
+              ${rt.rajaYoga ? '<span style="color:#2AFFCC">· राजयोग संकेत</span>' : '<span style="color:var(--muted)">· राजयोग संकेत नहीं</span>'}
+              <div>MD फल: ${av.combinedMD || '—'} · AD फल: ${av.combinedAD || '—'}</div>
+              <div style="font-size:8px;color:var(--muted);">सीमा 5 ग्रह एक अनुमान है (वीडियो में सीमा नहीं दी)।</div></div>` : '';
+        return `<details style="margin-top:6px;" open>
+                  <summary style="cursor:pointer;color:#FFD84D;font-size:10.5px;font-weight:bold;">🪔 दशा अवस्था (27) + गोचर अवस्था + राशि-तुल्य नवांश</summary>
+                  ${dRows}${rtHtml}
+                  <details style="margin-top:6px;"><summary style="cursor:pointer;font-size:9.5px;color:var(--muted);">सभी ग्रहों की गोचर अवस्था</summary>${tRows}</details>
                 </details>`;
     },
 

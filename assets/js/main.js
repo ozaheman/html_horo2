@@ -4171,7 +4171,7 @@ function updateActiveDashas() {
     return `<div class="ad-block" style="border-color:${col}22;background:${col}0A;">
       <div class="ad-level">${level}</div>
       <div style="display:flex;align-items:baseline;gap:6px;">
-        <span class="ad-lord" style="color:${col};">${label}</span>
+         <span class="ad-lord" style="color:${col};">${label}</span>${(window.DASHA_AVASTHA && /^(MAHA|ANTAR|PRATY)/.test(level)) ? window.DASHA_AVASTHA.badgeForLord(d.lord) : ''}
         <span class="ad-dates">${_fmtShort(d.start)} → ${_fmtShort(d.end)}</span>
       </div>
       <div style="display:flex;justify-content:space-between;margin-top:1px;">

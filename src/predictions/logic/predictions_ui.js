@@ -946,7 +946,14 @@ async function updatePredictionsDisplay() {
       // 1. CURRENT DASHA INFO
       const dashaInfo = PREDICTION_FORECASTING.getCurrentDashaInfo(targetDate);
       html += renderCurrentDashaSection(dashaInfo);
-
+     // 1.1 DASHA AVASTHA (27) + RASHI-TULYA NAVAMSHA + GOCHAR AVASTHA
+      if (window.DASHA_AVASTHA) {
+        try {
+          html += window.DASHA_AVASTHA.renderDashaSection(dashaInfo);
+          html += window.DASHA_AVASTHA.renderRashiTulyaSection();
+          html += window.DASHA_AVASTHA.renderGocharSection(targetDate);
+        } catch (e) { console.warn('Dasha Avastha section failed:', e); }
+      }
       await showProgress('Projecting Dasha Timeline...');
       // 2. UPCOMING DASHA CHANGES
       const dashaTimeline = PREDICTION_FORECASTING.projectDashaTimeline(
