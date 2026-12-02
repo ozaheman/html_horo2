@@ -4171,7 +4171,7 @@ function updateActiveDashas() {
     return `<div class="ad-block" style="border-color:${col}22;background:${col}0A;">
       <div class="ad-level">${level}</div>
       <div style="display:flex;align-items:baseline;gap:6px;">
-         <span class="ad-lord" style="color:${col};">${label}</span>${(window.DASHA_AVASTHA && /^(MAHA|ANTAR|PRATY)/.test(level)) ? window.DASHA_AVASTHA.badgeForLord(d.lord) : ''}
+        <span class="ad-lord" style="color:${col};">${label}</span>${(window.DASHA_AVASTHA && /^(MAHA|ANTAR|PRATY)/.test(level)) ? window.DASHA_AVASTHA.badgeForLord(d.lord) : ''}
         <span class="ad-dates">${_fmtShort(d.start)} → ${_fmtShort(d.end)}</span>
       </div>
       <div style="display:flex;justify-content:space-between;margin-top:1px;">
@@ -6698,20 +6698,30 @@ function renderAll() {
       // Detect D9 Yogas (Navamsa)
       let yogasD9 = [];
       try {
-        const asc9Lon = (BIRTH_ASC.sid * 9) % 360;
-        const asc9SignIdx = Math.floor(asc9Lon / 30);
-        const d9Planets = {};
-        for (const [p, d] of Object.entries(BIRTH_PLANETS)) {
-          const d9Lon = (d.sid * 9) % 360;
-          const pSignIdx = Math.floor(d9Lon / 30);
-          const house = ((pSignIdx - asc9SignIdx + 12) % 12) + 1;
-          d9Planets[p] = { sid: d9Lon, longitude: d9Lon, house: house };
+        // Full D9 chart (sn / sign / deg / house / status per planet) so yoga evaluators work on real data
+        let birthChartD9;
+        if (typeof calculateDivisionalChartPlanets === 'function' && typeof calculateDivisionalLagna === 'function') {
+          const d1Asc = Number.isFinite(BIRTH_ASC.sid)
+            ? Object.assign({}, BIRTH_ASC, { sn: Math.floor((((BIRTH_ASC.sid % 360) + 360) % 360) / 30), deg: (((BIRTH_ASC.sid % 360) + 360) % 360) % 30 })
+            : BIRTH_ASC;
+          birthChartD9 = {
+            planets: calculateDivisionalChartPlanets(BIRTH_PLANETS, 9, d1Asc),
+            houses: window.CURRENT_HOUSES || {},
+            asc: calculateDivisionalLagna(d1Asc, 9)
+          };
+          birthChartD9.__label = 'D9';
+        } else {
+          const asc9Lon = (BIRTH_ASC.sid * 9) % 360;
+          const asc9SignIdx = Math.floor(asc9Lon / 30);
+          const d9Planets = {};
+          for (const [p, d] of Object.entries(BIRTH_PLANETS)) {
+            const d9Lon = (d.sid * 9) % 360;
+            const pSignIdx = Math.floor(d9Lon / 30);
+            const house = ((pSignIdx - asc9SignIdx + 12) % 12) + 1;
+            d9Planets[p] = { sid: d9Lon, longitude: d9Lon, sn: pSignIdx, deg: d9Lon % 30, house: house };
+          }
+          birthChartD9 = { planets: d9Planets, houses: window.CURRENT_HOUSES || {}, asc: { sid: asc9Lon, longitude: asc9Lon, sn: asc9SignIdx, deg: asc9Lon % 30 } };
         }
-        const birthChartD9 = {
-          planets: d9Planets,
-          houses: window.CURRENT_HOUSES || {}, // Simplified: using D1 houses
-          asc: { sid: asc9Lon, longitude: asc9Lon }
-        };
         yogasD9 = detectAllYogasInChart(birthChartD9, 'D9');
       } catch (e) { }
 

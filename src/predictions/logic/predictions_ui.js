@@ -954,6 +954,11 @@ async function updatePredictionsDisplay() {
           html += window.DASHA_AVASTHA.renderGocharSection(targetDate);
         } catch (e) { console.warn('Dasha Avastha section failed:', e); }
       }
+      // 1.2 GOLDEN / DIFFICULT PERIODS (navamsha-year progression)
+      if (window.NAVAMSHA_YEARS) {
+        try { html += window.NAVAMSHA_YEARS.renderSection(birthDate, targetDate); }
+        catch (e) { console.warn('Navamsha year progression failed:', e); }
+      }
       await showProgress('Projecting Dasha Timeline...');
       // 2. UPCOMING DASHA CHANGES
       const dashaTimeline = PREDICTION_FORECASTING.projectDashaTimeline(
@@ -1435,7 +1440,7 @@ function renderDashaTimelineSection(timeline) {
     html += `
       <div style="margin-top:8px;padding-top:6px;border-top:1px solid rgba(155,111,255,.15);">
         <div style="display:flex;justify-content:space-between;align-items:center;">
-          <span style="font-weight:700;font-size:10px;color:var(--text);">${title} ${event.lord}${getKharBadge(event.lord)}</span>
+          <span style="font-weight:700;font-size:10px;color:var(--text);">${title} ${event.lord}${getKharBadge(event.lord)}${window.DASHA_AVASTHA && event.lord ? window.DASHA_AVASTHA.badgeForLord(event.lord) : ''}</span>
           <span class="pred-date">${dateStr}</span>
         </div>
         ${event.significance ? `<div style="font-size:9px;color:var(--muted);margin-top:2px;">${event.significance}</div>` : ''}

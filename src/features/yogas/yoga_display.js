@@ -567,7 +567,7 @@ function renderYogaTile(yoga, shouldHideByDefault = false) {
     const referenceAttr = isReference ? 'data-reference="true"' : '';
     
     let html = `
-        <div class="yoga-tile ${quality}" data-yoga-name="${yoga.name}" data-yoga-quality="${quality}" ${referenceAttr} ${displayStyle}>
+        <div class="yoga-tile ${quality}" data-yoga-name="${yoga.name}" data-yoga-varga="${yoga.varga || ''}" data-yoga-quality="${quality}" ${referenceAttr} ${displayStyle}>
             <div class="yoga-name">${yoga.name} ${referenceLabel}</div>
             <span class="yoga-strength-badge ${strengthClass}">
                 💪 ${yoga.strength?.level || 'Moderate'} Strength ${yoga.varga ? `(${yoga.varga})` : ''}
@@ -578,7 +578,7 @@ function renderYogaTile(yoga, shouldHideByDefault = false) {
                     ${keywords.map(k => `<span class="keyword-tag">${k}</span>`).join('')}
                 </div>
             ` : ''}
-            <button class="yoga-remedies-btn" onclick="showYogaDetailModal('${yoga.name}'); return false;">
+            <button class="yoga-remedies-btn" onclick="showYogaDetailModal('${yoga.name}', '${yoga.varga || ''}'); return false;">
                 📖 View Remedies
             </button>
         </div>
@@ -610,7 +610,7 @@ function attachYogaTileListeners() {
         tile.addEventListener('click', function(e) {
             if (e.target.closest('.yoga-remedies-btn')) return;
             const yogaName = this.getAttribute('data-yoga-name');
-            showYogaDetailModal(yogaName);
+            showYogaDetailModal(yogaName, this.getAttribute('data-yoga-varga') || '');
         });
     });
 }
@@ -652,9 +652,12 @@ function attachFilterListeners() {
  * Show detailed yoga information in modal
  * @param {String} yogaName - Name of the yoga
  */
-function showYogaDetailModal(yogaName) {
-    const yoga = window.getYogaByName(yogaName);
+function showYogaDetailModal(yogaName, varga) {
+    // Prefer the evaluated result (carries rationale + the exact chart it was tested on)
+    const hit = window.YOGA_TRACE ? window.YOGA_TRACE.lookup(yogaName, varga) : null;
+    const yoga = hit ? hit.analysis : window.getYogaByName(yogaName);
     if (!yoga) return;
+    window.__yogaModalHit = hit;
     
     let modalHTML = `
         <div class="yoga-modal-overlay active" onclick="closeYogaModal()">
@@ -686,8 +689,9 @@ function showYogaDetailModal(yogaName) {
  * @returns {String} HTML for modal body
  */
 function renderYogaDetailContent(yoga) {
-    let html = `
-        ${yoga.rationale ? `
+    const traceHtml = (window.YOGA_TRACE && window.__yogaModalHit) ? window.YOGA_TRACE.render(yoga, window.__yogaModalHit) : '';
+    let html = traceHtml + `
+        ${(!traceHtml && yoga.rationale) ? `
         <div class="remedy-section" style="background: rgba(0,188,212,0.05); border-left-color: #00bcd4;">
             <div class="remedy-section-title" style="color: #008ba3;">Logic / How it Occurred</div>
             <div style="color: #333; line-height: 1.6; font-weight: 500; font-style: italic;">"${yoga.rationale}"</div>
