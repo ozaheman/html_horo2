@@ -48,7 +48,12 @@
     <span class="lbl">EPHEM:</span>
     <select id="ephemSel" style="background:var(--panel);border:1px solid var(--border2);color:var(--text);padding:3px 7px;border-radius:2px;font-size:11px;font-family:'Courier New',monospace;">
       <option value="swiss" selected>Swiss Ephem (WASM)</option>
-      <option value="vsop87">VSOP87 (Heliocentric)</option>
+      <option value="vsop87">Built-in approx (~0.05°)</option>
+    </select>
+    <span class="lbl" title="Rahu/Ketu: mean node is the Vedic standard; true node differs by up to 1.7°">NODE:</span>
+    <select id="nodeSel" style="background:var(--panel);border:1px solid var(--border2);color:var(--text);padding:3px 7px;border-radius:2px;font-size:11px;font-family:'Courier New',monospace;">
+      <option value="mean" selected>Mean Rahu</option>
+      <option value="true">True Rahu</option>
     </select>
   </div>
   <div class="tb2">
@@ -143,6 +148,9 @@
       <label><input type="checkbox" id="chk64Navamsha"> <span style="color:var(--rose);font-weight:bold;">64th Navamsha transits</span></label>
       <label><input type="checkbox" id="chkKaalPurush" checked> <span style="color:var(--gold);font-weight:bold;">⚖ Kaal Purush Karaka Panel</span></label>
       <label><input type="checkbox" id="chkShortNames"> <span style="color:#FFAAEE;">Short Planet Names</span></label>
+      <label title="Thicken a planet's line while it is within 3° of the natal Ascendant degree"><input type="checkbox" id="chkAscOrbThick" checked> <span style="color:#2AFFCC;font-weight:bold;font-size:10px;">━ Thick line within ±3° of Asc</span></label>
+      <label title="Show a ±3° tag (with closest approach) on a planet's line while it transits near the natal Ascendant degree"><input type="checkbox" id="chkAscOrbLabel" checked> <span style="color:#2AFFCC;font-weight:bold;font-size:10px;">⌖ Show ±3° tag near Asc</span></label>
+
       <label><input type="checkbox" id="chkShowDignity" checked> <span style="color:var(--gold);font-weight:bold;font-size:10px;">↑↓ Exalt/Debil/Combust</span></label>
       
       <label><input type="checkbox" id="chkShowAspectPlanets" checked> <span style="color:var(--gold);">Show Aspect Planets</span></label>
@@ -1030,7 +1038,7 @@
                     <div class="fg"><label>Ephemeris</label>
                         <select id="fEphem">
                             <option value="swiss" selected>Swiss Ephem (WASM)</option>
-                            <option value="vsop87">VSOP87 (Meeus/Heliocentric)</option>
+                            <option value="vsop87">Built-in approx (~0.05°)</option>
                         </select>
                     </div>
                     <div class="fg"><label>House System</label>
@@ -1102,12 +1110,31 @@
 
 <div id="tooltip"></div>
 
-<script type="module">
+<script>
+  // Visible warning whenever the Swiss Ephemeris is not active (otherwise the app silently uses the approximate engine)
+  function ephemBanner(msg) {
+    let b = document.getElementById('ephemBanner');
+    if (!msg) { if (b) b.remove(); return; }
+    if (!b) {
+      b = document.createElement('div'); b.id = 'ephemBanner';
+      b.style.cssText = 'position:fixed;top:0;left:0;right:0;z-index:99999;background:#7a1f1f;color:#fff;font:12px/1.4 Trebuchet MS,Arial;padding:6px 36px 6px 12px;text-align:center;';
+      b.innerHTML = '<span id="ephemBannerMsg"></span><span style="position:absolute;right:12px;top:4px;cursor:pointer;font-size:16px;" onclick="this.parentNode.remove()">×</span>';
+      document.body.appendChild(b);
+    }
+    b.querySelector('#ephemBannerMsg').textContent = msg;
+  }
+  window.ephemBanner = ephemBanner;
+  if (location.protocol === 'file:') {
+    document.addEventListener('DOMContentLoaded', () => ephemBanner('⚠ Opened from file:// — browsers block the Swiss Ephemeris (WASM) here, so charts use the approximate engine and may differ from online charts. Start the app with serve_offline.py (then open http://localhost:8000).'));
+  }
+</script>
+<script type="module" onerror="window.ephemBanner && window.ephemBanner('⚠ Could not load src/core/swisseph.js (Swiss Ephemeris). Charts are using the approximate engine and may differ from online charts. Serve the folder over http://localhost (serve_offline.py) and make sure swisseph.js, swisseph.wasm and swisseph.data are in src/core/.')">
   import SwissEph from './src/core/swisseph.js';
   window.swe = new SwissEph();
   window.sweLoaded = false;
   window.swe.initSwissEph().then(() => {
     window.sweLoaded = true;
+    ephemBanner(null);
     console.log("Swiss Ephemeris WASM module loaded!");
     if (typeof updateBirthPreview === 'function') updateBirthPreview();
     if (typeof BIRTH !== 'undefined' && BIRTH.ephem === 'swiss') {
@@ -1121,6 +1148,7 @@
     }
   }).catch(error => {
     console.error('Swiss Ephemeris initialization failed:', error);
+    ephemBanner('⚠ Swiss Ephemeris failed to load (' + (error && error.message || error) + '). Charts are using the approximate engine. Check that swisseph.js, swisseph.wasm and swisseph.data are in the same folder and the page is served over http://localhost, not file://.');
     if (typeof updateBirthPreview === 'function') updateBirthPreview();
   });
 </script>

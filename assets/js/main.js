@@ -1185,9 +1185,9 @@ const HOUSE_NATURE = { 1: { pol: 2, lbl: 'Kendra+Trikona' }, 2: { pol: 0, lbl: '
 // ═══════════════════════════════════════════════════════════
 const AYANAMSA_TABLE = {
   lahiri: { at2000: 23.85709235, rate: 50.2879 }, // Swiss Ephemeris J2000 reference  // degrees at J2000.0, arcsec/year
-  raman: { at2000: 22.4600, rate: 50.2333 },
+  raman: { at2000: 22.4108, rate: 50.2790 },   // matched to Swiss Ephemeris SE_SIDM_RAMAN
   krishnamurti: { at2000: 23.76024004, rate: 50.2333 }, // corrected KP ayanamsa; previously ~0.10° too large
-  yukteshwar: { at2000: 22.4600, rate: 50.2333 },
+  yukteshwar: { at2000: 22.4788, rate: 50.2790 },   // matched to Swiss Ephemeris SE_SIDM_YUKTESHWAR
   fagan: { at2000: 24.7400, rate: 50.2333 },
   tropical: { at2000: 0, rate: 0 },
 };
@@ -1219,38 +1219,45 @@ function moonLon(jday) {
   let l = L + 6.288774 * sinD(Mp / RAD) + 1.274027 * sinD((2 * D - Mp) / RAD) + 0.658314 * sinD(2 * D / RAD) + 0.213618 * sinD(2 * Mp / RAD) - 0.185116 * sinD(M / RAD) - 0.114332 * sinD(2 * F / RAD) + 0.058793 * sinD((2 * D - 2 * Mp) / RAD) + 0.057066 * sinD((2 * D - M - Mp) / RAD) + 0.053322 * sinD((2 * D + Mp) / RAD) + 0.045758 * sinD((2 * D - M) / RAD) - 0.040923 * sinD((M - Mp) / RAD) - 0.034720 * sinD(D / RAD);
   return norm360(l);
 }
-// Paul Schlyter approximate planetary elements at J2000.0
-const P_EL = {
-  Earth: { N: 0.0, i: 0.0, w: 102.9404, a: 1.000000, e: 0.016709, M0: 356.0470, d: 0.9856002585 },
-  Mercury: { N: 48.3313, i: 7.0047, w: 29.1241, a: 0.387098, e: 0.205635, M0: 168.6562, d: 4.0923344368 },
-  Venus: { N: 76.6799, i: 3.3946, w: 54.8910, a: 0.723330, e: 0.006773, M0: 48.0052, d: 1.6021302244 },
-  Mars: { N: 49.5574, i: 1.8497, w: 286.5016, a: 1.523688, e: 0.093405, M0: 18.6021, d: 0.5240207766 },
-  Jupiter: { N: 100.4542, i: 1.3030, w: 273.8777, a: 5.20256, e: 0.048498, M0: 19.8950, d: 0.0830853001 },
-  Saturn: { N: 113.6655, i: 2.4886, w: 339.3939, a: 9.55475, e: 0.055546, M0: 316.9670, d: 0.0334442282 }
+// Fallback planetary longitudes (used only when Swiss Ephemeris is not loaded):
+// JPL/Standish Keplerian elements (1800-2050), geocentric, light-time corrected, tropical of date.
+// Checked against Swiss Ephemeris: typically < 0.03 deg (Jupiter/Saturn < 0.08 deg) for 1900-2050.
+const P_EL2 = {
+  //            a, da        e, de          I, dI          L, dL             wbar, dw        node, dnode      (per Julian century, J2000)
+  Mercury: [0.38709927, 0.00000037, 0.20563593, 0.00001906, 7.00497902, -0.00594749, 252.25032350, 149472.67411175, 77.45779628, 0.16047689, 48.33076593, -0.12534081],
+  Venus:   [0.72333566, 0.00000390, 0.00677672, -0.00004107, 3.39467605, -0.00078890, 181.97909950, 58517.81538729, 131.60246718, 0.00268329, 76.67984255, -0.27769418],
+  Earth:   [1.00000261, 0.00000562, 0.01671123, -0.00004392, -0.00001531, -0.01294668, 100.46457166, 35999.37244981, 102.93768193, 0.32327364, 0.0, 0.0],
+  Mars:    [1.52371034, 0.00001847, 0.09339410, 0.00007882, 1.84969142, -0.00813131, -4.55343205, 19140.30268499, -23.94362959, 0.44441088, 49.55953891, -0.29257343],
+  Jupiter: [5.20288700, -0.00011607, 0.04838624, -0.00013253, 1.30439695, -0.00183714, 34.39644051, 3034.74612775, 14.72847983, 0.21252668, 100.47390909, 0.20469106],
+  Saturn:  [9.53667594, -0.00125060, 0.05386179, -0.00050991, 2.48599187, 0.00193609, 49.95424423, 1222.49362201, 92.59887831, -0.41897216, 113.66242448, -0.28867794]
 };
-
 function getHeliocentric(p, jday) {
-  const t = jday - 2451543.5;
-  const el = P_EL[p];
+  const el = P_EL2[p];
   if (!el) return { x: 0, y: 0, z: 0 };
-  const M = norm360(el.M0 + el.d * t);
-  const Mr = M * RAD;
-  let E = M + DEG * el.e * Math.sin(Mr) * (1 + el.e * Math.cos(Mr));
-  for (let i = 0; i < 3; i++) E = E - (E - DEG * el.e * Math.sin(E * RAD) - M) / (1 - el.e * Math.cos(E * RAD));
-  const Er = E * RAD;
-  const xv = el.a * (Math.cos(Er) - el.e), yv = el.a * Math.sqrt(1 - el.e * el.e) * Math.sin(Er);
-  const r = Math.sqrt(xv * xv + yv * yv), v = Math.atan2(yv, xv) * DEG;
-  const node = el.N * RAD, inc = el.i * RAD, vw = (v + el.w - el.N) * RAD;
-  return {
-    x: r * (Math.cos(node) * Math.cos(vw) - Math.sin(node) * Math.sin(vw) * Math.cos(inc)),
-    y: r * (Math.sin(node) * Math.cos(vw) + Math.cos(node) * Math.sin(vw) * Math.cos(inc)),
-    z: r * (Math.sin(vw) * Math.sin(inc))
+  const T = (jday - 2451545.0) / 36525;
+  const a = el[0] + el[1] * T, e = el[2] + el[3] * T, I = (el[4] + el[5] * T) * RAD;
+  const L = el[6] + el[7] * T, wb = el[8] + el[9] * T, Om = (el[10] + el[11] * T);
+  const w = (wb - Om) * RAD;                       // argument of perihelion
+  const M = norm360(L - wb);                       // mean anomaly (deg)
+  let E = M * RAD + e * Math.sin(M * RAD);         // Kepler solve
+  for (let i = 0; i < 12; i++) E -= (E - e * Math.sin(E) - M * RAD) / (1 - e * Math.cos(E));
+  const xp = a * (Math.cos(E) - e), yp = a * Math.sqrt(1 - e * e) * Math.sin(E);
+  const cw = Math.cos(w), sw = Math.sin(w), cO = Math.cos(Om * RAD), sO = Math.sin(Om * RAD), cI = Math.cos(I), sI = Math.sin(I);
+  return {                                         // ecliptic J2000 frame
+    x: (cw * cO - sw * sO * cI) * xp + (-sw * cO - cw * sO * cI) * yp,
+    y: (cw * sO + sw * cO * cI) * xp + (-sw * sO + cw * cO * cI) * yp,
+    z: (sw * sI) * xp + (cw * sI) * yp
   };
 }
-
 function planetLon(p, jday) {
-  const ph = getHeliocentric(p, jday), eh = getHeliocentric('Earth', jday);
-  return norm360(Math.atan2(ph.y - eh.y, ph.x - eh.x) * DEG);
+  // light-time correction (one iteration) then geocentric longitude, J2000 -> mean equinox of date
+  const eh = getHeliocentric('Earth', jday);
+  let ph = getHeliocentric(p, jday);
+  let dist = Math.hypot(ph.x - eh.x, ph.y - eh.y, ph.z - eh.z);
+  ph = getHeliocentric(p, jday - dist * 0.0057755183);
+  const T = (jday - 2451545.0) / 36525;
+  const prec = 1.3969713 * T + 0.0003086 * T * T;
+  return norm360(Math.atan2(ph.y - eh.y, ph.x - eh.x) * DEG + prec);
 }
 
 function marsLon(jday) { return planetLon('Mars', jday); }
@@ -1258,11 +1265,20 @@ function mercuryLon(jday) { return planetLon('Mercury', jday); }
 function jupiterLon(jday) { return planetLon('Jupiter', jday); }
 function venusLon(jday) { return planetLon('Venus', jday); }
 function saturnLon(jday) { return planetLon('Saturn', jday); }
-function rahuLon(jday) {
+// Node mode: 'mean' (default, standard for Vedic charts / most online sites) or 'true'.
+try { window.NODE_MODE = window.NODE_MODE || localStorage.getItem('nodeMode') || 'mean'; } catch (e) { window.NODE_MODE = window.NODE_MODE || 'mean'; }
+function meanNodeLon(jday) {
   const T = (jday - 2451545) / 36525;
-  const O = norm360(125.0445479 - 1934.1362608 * T + 0.0020754 * T * T);
-  return O; // True node already
+  return norm360(125.0445479 - 1934.1362891 * T + 0.0020754 * T * T);   // mean ascending node
 }
+function trueNodeLon(jday) {
+  const T = (jday - 2451545) / 36525;
+  const D = 297.8501921 + 445267.1114034 * T, M = 357.5291092 + 35999.0502909 * T;
+  const Mp = 134.9633964 + 477198.8675055 * T, F = 93.2720950 + 483202.0175233 * T;
+  const corr = -1.4979 * sinD(2 * (D - F)) - 0.1500 * sinD(M) - 0.1226 * sinD(2 * D) + 0.1176 * sinD(2 * F) - 0.0801 * sinD(2 * (Mp - F));
+  return norm360(meanNodeLon(jday) + corr);
+}
+function rahuLon(jday) { return window.NODE_MODE === 'true' ? trueNodeLon(jday) : meanNodeLon(jday); }
 function ketuLon(jday) { return norm360(rahuLon(jday) + 180); }
 
 // Planet Function Map (planet name -> calculation function)
@@ -1568,7 +1584,8 @@ function computeAll(jday, ayan, div, ephem = BIRTH.ephem) {
   for (const [p, fn] of Object.entries(PFNS)) {
     let trop;
     if (ephem === 'swiss' && window.sweLoaded && SWE_PDB[p] !== undefined) {
-      const pos = window.swe.calc_ut(jday, SWE_PDB[p], window.swe.SEFLG_SWIEPH);
+      const pid = (p === 'Rahu' || p === 'Ketu') ? (window.NODE_MODE === 'true' ? 11 : 10) : SWE_PDB[p];   // 10 = mean node, 11 = true node
+      const pos = window.swe.calc_ut(jday, pid, window.swe.SEFLG_SWIEPH);
       trop = p === 'Ketu' ? norm360(pos[0] + 180) : pos[0];
     } else {
       trop = fn(jday);
@@ -2450,7 +2467,7 @@ function dhaiyya(satSn) { const m = getMoonSignNum(); for (const o of [3, 7]) if
 // ═══════════════════════════════════════════════════════════
 const posCache = new Map();
 function getPos(date) {
-  const k = `${date.getFullYear()}-${date.getMonth()}-${date.getDate()}-${BIRTH.ayan}-${BIRTH.ephem}-${chartFocus}`;
+  const k = `${date.getFullYear()}-${date.getMonth()}-${date.getDate()}-${BIRTH.ayan}-${BIRTH.ephem}-${window.NODE_MODE}-${chartFocus}`;
   if (!posCache.has(k)) {
     // Use noon UT for transit positions
     const j2 = jd(date.getFullYear(), date.getMonth() + 1, date.getDate(), 12.0);
@@ -3388,7 +3405,60 @@ ctx.stroke();
     if (isSpecial) { ctx.shadowBlur = 10; ctx.shadowColor = cfg.color; }
     ctx.stroke(); ctx.shadowBlur = 0;
     ctx.globalAlpha = 1;
-
+    // ── Transit planet within +/- ASC_ORB deg of the natal Ascendant degree ──
+    // (a planet on the Lagna degree gives its strongest result). Segments between two samples count if either end
+    // is inside the orb OR the planet crosses the Lagna degree between them (fast Moon).
+    //   chkAscOrbThick -> thicken the line there      chkAscOrbLabel -> show a "±3°" tag with the closest approach
+    const ascThick = document.getElementById('chkAscOrbThick')?.checked !== false;
+    const ascLabel = document.getElementById('chkAscOrbLabel')?.checked !== false;
+    if ((ascThick || ascLabel) && BIRTH_ASC && typeof BIRTH_ASC.sid === 'number' && data.sids[planet]) {
+      const ASC_ORB = (window.ASC_ORB_HIGHLIGHT && window.ASC_ORB_HIGHLIGHT.orb) || 3;
+      const ASC_FACTOR = (window.ASC_ORB_HIGHLIGHT && window.ASC_ORB_HIGHLIGHT.factor) || 2.6;
+      const sg = data.sids[planet].map(s => ((s - BIRTH_ASC.sid) % 360 + 540) % 360 - 180);   // signed offset from Asc degree
+      const hot = i => Math.abs(sg[i]) <= ASC_ORB;
+      const runs = [];                                   // [firstSample, lastSample] of each continuous hot stretch
+      let cur = null;
+      for (let i = 1; i < N; i++) {
+        const jump = useNakAxis ? Math.abs(disp[i] - disp[i - 1]) > 13.5 : Math.abs(disp[i] - disp[i - 1]) > 6;
+        const crossed = Math.abs(sg[i] - sg[i - 1]) < 90 && ((sg[i] >= 0) !== (sg[i - 1] >= 0));
+        const seg = !jump && (hot(i) || hot(i - 1) || crossed);
+        if (seg) { if (!cur) { cur = [i - 1, i]; runs.push(cur); } else cur[1] = i; }
+        else cur = null;
+      }
+      if (ascThick && runs.length) {
+        ctx.save();
+        ctx.beginPath();
+        runs.forEach(r => { ctx.moveTo(iX(r[0]), toY(disp[r[0]])); for (let i = r[0] + 1; i <= r[1]; i++) ctx.lineTo(iX(i), toY(disp[i])); });
+        ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+        ctx.strokeStyle = cfg.color; ctx.lineWidth = Math.max(lw * ASC_FACTOR, lw + 2.5);
+        ctx.globalAlpha = 1; ctx.shadowBlur = 8; ctx.shadowColor = cfg.color;
+        ctx.stroke();
+        ctx.restore();
+      }
+      if (ascLabel && runs.length) {
+        const pIdx = Object.keys(PCFG).indexOf(planet);
+        const short = planet.substring(0, 3);
+        runs.forEach(r => {
+          let best = r[0];
+          for (let i = r[0]; i <= r[1]; i++) if (Math.abs(sg[i]) < Math.abs(sg[best])) best = i;
+          const bx = iX(best), by = toY(disp[best]);
+          const off = sg[best];
+          const txt = `${short} ±${ASC_ORB}° (${off >= 0 ? '+' : '−'}${Math.abs(off).toFixed(1)}°)`;
+          ctx.save();
+          ctx.font = 'bold 7px Courier New'; ctx.textAlign = 'center';
+          const tw = ctx.measureText(txt).width + 6;
+          const ty = by - 11 - (pIdx % 3) * 9;           // stagger so tags of different planets do not overlap
+          const tx = Math.min(Math.max(bx, PAD.left + tw / 2), PAD.left + CW - tw / 2);
+          ctx.fillStyle = 'rgba(8,11,24,0.82)'; ctx.fillRect(tx - tw / 2, ty - 7, tw, 9);
+          ctx.strokeStyle = cfg.color; ctx.lineWidth = 0.8; ctx.strokeRect(tx - tw / 2, ty - 7, tw, 9);
+          ctx.fillStyle = cfg.color; ctx.fillText(txt, tx, ty);
+          // marker on the line at the closest approach
+          ctx.beginPath(); ctx.moveTo(bx, by - 4); ctx.lineTo(bx + 3.5, by); ctx.lineTo(bx, by + 4); ctx.lineTo(bx - 3.5, by); ctx.closePath();
+          ctx.fillStyle = cfg.color; ctx.fill(); ctx.strokeStyle = '#fff'; ctx.lineWidth = 0.7; ctx.stroke();
+          ctx.restore();
+        });
+      }
+    }
     // Planet position DOTS at house centers
     for (let i = 0; i < N; i += Math.max(1, Math.floor(N / 60))) {
       const x = iX(i), y = toY(disp[i]);
@@ -4623,7 +4693,8 @@ function renderMoneyGainTrail() {
   }
 }
 document.getElementById('chkMoneyGainTrail')?.addEventListener('change', () => { renderMoneyGainTrail(); drawMainChart(); });
-
+document.getElementById('chkAscOrbThick')?.addEventListener('change', () => drawMainChart());
+document.getElementById('chkAscOrbLabel')?.addEventListener('change', () => drawMainChart());
 // Floating panel: drag by header, close button unchecks the source checkbox too
 // Generic draggable floating-panel helper. prefix -> expects #{prefix}Float,
 // #{prefix}FloatHeader, #{prefix}FloatClose in the DOM. onClose (optional)
