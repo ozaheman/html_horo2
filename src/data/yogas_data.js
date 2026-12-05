@@ -1,11 +1,11 @@
-// src/yogas_data.js
+// src/data/yogas_data.js
 // Comprehensive Vedic Astrology Yogas Database - All 90+ Yoga Types
 // Categories: Natal Yogas (~40+), Pancha Mahapurusha (5), Muhurta Yogas, Avatar Yogas (10),
 // Deity Yogas (35+), Nakshatra Yogas (27), Tithi/Vaar Yogas, Drishti Yogas, 
 // Element/Dosha Yogas, Spiritual Yogas, Kala Yogas
 // Each yoga includes: formation, effect, strength, remedies, mantras, deities
 
-// src/yogas_data.js
+// src/data/yogas_data.js
 // Comprehensive Vedic Astrology Yogas Database - All 90+ Yoga Types
 // Categories: Natal Yogas (~40+), Pancha Mahapurusha (5), Muhurta Yogas, Avatar Yogas (10),
 // Deity Yogas (35+), Nakshatra Yogas (27), Tithi/Vaar Yogas, Drishti Yogas, 

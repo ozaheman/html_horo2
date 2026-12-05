@@ -1157,6 +1157,10 @@ function runMarriageAnalysis() {
       console.log('MARRIAGE TIMING (1/2/7 METHOD) ANALYSIS RENDERED');
     }
   } catch (e) { console.error('MARRIAGE TIMING ANALYSIS FAIL', e); }
+  // 2.92 Spouse temperament, mediator, distance and D9 first-to-fourth marriage (marriage_rules_ext.js)
+  try {
+    if (window.MARRIAGE_RULES_EXT && BIRTH_PLANETS && BIRTH_ASC) el.innerHTML += window.MARRIAGE_RULES_EXT.renderForPanel({ planets: BIRTH_PLANETS, asc: BIRTH_ASC });
+  } catch (e) { console.error('MARRIAGE RULES EXT FAIL', e); }
   
    // 2.95 KP (Krishnamurti Paddhati) CSL-Based 7th House & Negate-House
   // Analysis — a complementary, independently-computed system alongside

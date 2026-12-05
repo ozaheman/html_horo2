@@ -3405,6 +3405,7 @@ ctx.stroke();
     if (isSpecial) { ctx.shadowBlur = 10; ctx.shadowColor = cfg.color; }
     ctx.stroke(); ctx.shadowBlur = 0;
     ctx.globalAlpha = 1;
+
     // ── Transit planet within +/- ASC_ORB deg of the natal Ascendant degree ──
     // (a planet on the Lagna degree gives its strongest result). Segments between two samples count if either end
     // is inside the orb OR the planet crosses the Lagna degree between them (fast Moon).
@@ -3459,6 +3460,7 @@ ctx.stroke();
         });
       }
     }
+
     // Planet position DOTS at house centers
     for (let i = 0; i < N; i += Math.max(1, Math.floor(N / 60))) {
       const x = iX(i), y = toY(disp[i]);
@@ -4576,6 +4578,11 @@ function renderDashaPanel() {
     try { html += window.KP_PREDICTION_13.renderForPanel({sectionClass:'dt-section',now:ref}); }
     catch (e) { console.error('KP Part 13 verification and event analysis failed',e); }
   }
+  // KP Crorepati (wealth) yoga: sub-lords of cusps 1,2,3,6,10,11 and their house significations
+  if (window.KP_HARISH_REFERENCE && typeof window.KP_HARISH_REFERENCE.renderCrorepati === 'function') {
+    try { html += window.KP_HARISH_REFERENCE.renderCrorepati({ sectionClass: 'dt-section', now: ref }); }
+    catch (e) { console.error('KP crorepati yoga failed:', e); }
+  }
   c.innerHTML = html;
 }
 
@@ -4695,6 +4702,7 @@ function renderMoneyGainTrail() {
 document.getElementById('chkMoneyGainTrail')?.addEventListener('change', () => { renderMoneyGainTrail(); drawMainChart(); });
 document.getElementById('chkAscOrbThick')?.addEventListener('change', () => drawMainChart());
 document.getElementById('chkAscOrbLabel')?.addEventListener('change', () => drawMainChart());
+
 // Floating panel: drag by header, close button unchecks the source checkbox too
 // Generic draggable floating-panel helper. prefix -> expects #{prefix}Float,
 // #{prefix}FloatHeader, #{prefix}FloatClose in the DOM. onClose (optional)
@@ -5322,6 +5330,16 @@ document.getElementById('btnSearchActivated').addEventListener('click', searchAc
 
 // Ayanamsa / Ephem selectors
 document.getElementById('ayanamsaSel').addEventListener('change', e => { BIRTH.ayan = e.target.value; clearCache(); recalcBirth(); rebuildDashas(); YOGINI = buildYoginiDasha(); renderAll(); });
+(function () {
+  const ns = document.getElementById('nodeSel');
+  if (!ns) return;
+  ns.value = window.NODE_MODE || 'mean';
+  ns.addEventListener('change', e => {
+    window.NODE_MODE = e.target.value;
+    try { localStorage.setItem('nodeMode', e.target.value); } catch (x) { }
+    clearCache(); recalcBirth(); rebuildDashas(); YOGINI = buildYoginiDasha(); renderAll();
+  });
+})();
 document.getElementById('ephemSel').addEventListener('change', e => { BIRTH.ephem = e.target.value; clearCache(); recalcBirth(); rebuildDashas(); YOGINI = buildYoginiDasha(); renderAll(); });
 
 // Wheel zoom
@@ -7900,6 +7918,12 @@ function runBusinessAnalysis() {
     catch (e) { console.warn('KP business reference failed:', e); }
   }
 
+  // Yogi / Sahayogi / Avayogi graha: placement in D1 + D10, gemstone rule, dasha windows
+  if (window.YOGI_GRAHA?.renderBusinessPanel) {
+    try { el.insertAdjacentHTML('beforeend', window.YOGI_GRAHA.renderBusinessPanel()); }
+    catch (e) { console.warn('Yogi graha panel failed:', e); }
+  }
+
   var charts = [
     { div: 1, label: 'D1', name: 'Rasi (Birth Chart)' },
     { div: 2, label: 'D2', name: 'Hora (Wealth)' },
@@ -8800,10 +8824,15 @@ document.getElementById('btnNakConj')?.addEventListener('click', () => openConjP
 document.getElementById('closeConj').addEventListener('click', () => { document.getElementById('conjPanel').classList.remove('open'); conjOpen = false; });
 
 document.getElementById('btnBizAnalysis').addEventListener('click', runBusinessAnalysis);
+// Language toggle (A / अ in the Predictions panel): re-render panels whose new sections are bilingual
+window.addEventListener('i18nchange', function () {
+  try { if (document.getElementById('bizPanel')?.classList.contains('open')) runBusinessAnalysis(); } catch (e) { console.warn(e); }
+  try { if (typeof renderDashaPanel === 'function') renderDashaPanel(); } catch (e) { console.warn(e); }
+});
 document.getElementById('closeBiz').addEventListener('click', function () { document.getElementById('bizPanel').classList.remove('open'); });
 document.getElementById('btnMarriageAnalysis')?.addEventListener('click', () => {
   if (typeof runMarriageAnalysis === 'function') runMarriageAnalysis();
-  else console.error('runMarriageAnalysis is not defined — src/marriage.js failed to load (check the file exists at that path and the browser console/network tab for a 404).');
+  else console.error('runMarriageAnalysis is not defined — src/features/marriage/marriage.js failed to load (check the file exists at that path and the browser console/network tab for a 404).');
 });
 document.getElementById('closeMarriage').addEventListener('click', function () { document.getElementById('marriagePanel').classList.remove('open'); });
 document.getElementById('closeMatching')?.addEventListener('click', function () { document.getElementById('matchingPanel').classList.remove('open'); });
@@ -9047,7 +9076,7 @@ async function showYogasPanel() {
   contentEl.innerHTML = '<div style="padding:40px;text-align:center;color:var(--muted);font-size:12px;">Loading Yogas Analysis via Background Worker...</div>';
 
   if (!window.panelWorker) {
-    window.panelWorker = new Worker('./src/predictions/logic/panel_worker.js');
+    window.panelWorker = new Worker('./src/predictions/ui/panel_worker.js');
     setupPanelWorkerMessages();
   }
 
@@ -9090,7 +9119,7 @@ document.getElementById('closeHit')?.addEventListener('click', () => {
 });
 document.getElementById('btnGenerateHitReport')?.addEventListener('click', () => {
   if (!window.panelWorker) {
-    window.panelWorker = new Worker('./src/predictions/logic/panel_worker.js');
+    window.panelWorker = new Worker('./src/predictions/ui/panel_worker.js');
     setupPanelWorkerMessages();
   }
   const btn = document.getElementById('btnGenerateHitReport');

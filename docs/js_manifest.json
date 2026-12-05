@@ -1,0 +1,3812 @@
+{
+ "generated": "2026-12-05",
+ "files": [
+  {
+   "path": "archive/broken/chart_combination_engine.js",
+   "was": "src/predictions/combo/chart_combination_engine.js",
+   "status": "archived",
+   "order": null,
+   "kb": 0,
+   "lines": 2,
+   "syntax": "ERROR: Invalid or unexpected token",
+   "loadError": "",
+   "globals": [],
+   "md5": "4582c40a"
+  },
+  {
+   "path": "archive/duplicates/bions_jemini_prediction.js",
+   "was": "src/bions/b/jemini_prediction.js",
+   "status": "archived",
+   "order": null,
+   "kb": 2,
+   "lines": 40,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "76a63ffd"
+  },
+  {
+   "path": "archive/duplicates/marriagexx.js",
+   "was": "src/features/marriage/marriagexx.js",
+   "status": "archived",
+   "order": null,
+   "kb": 6,
+   "lines": 127,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "d1439731"
+  },
+  {
+   "path": "archive/duplicates/predictions_navamsha_analysis.js",
+   "was": "src/predictions/navamsha_analysis.js",
+   "status": "archived",
+   "order": null,
+   "kb": 0,
+   "lines": 1,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "d41d8cd9"
+  },
+  {
+   "path": "assets/js/main.js",
+   "was": "",
+   "status": "loaded",
+   "order": 113,
+   "kb": 519,
+   "lines": 9758,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "BIRTH",
+    "BIRTH_ASC",
+    "BIRTH_JD",
+    "BIRTH_PLANETS",
+    "BIRTH_SAHAMS",
+    "BTR_WORKING_TIME",
+    "CURRENT_ASCENDANT",
+    "CURRENT_DIV",
+    "CURRENT_HOUSES",
+    "CURRENT_PLANETARY_POSITIONS",
+    "GetDivisionalSign2",
+    "HORA_ACTIVITIES",
+    "KP_PLACIDUS_CUSPS",
+    "LAGNA_HORA_MAPPING",
+    "LORDS",
+    "NAK_LORDS",
+    "NODE_MODE",
+    "PANCHANG_UI_DATE",
+    "PANCHANG_UI_TAB",
+    "SHOW_CUSP_CHART",
+    "SIGNS",
+    "SIGNSYM",
+    "VARSHA_CHART",
+    "VCOL",
+    "VIMSH",
+    "VORD",
+    "VYRS",
+    "Writesvg",
+    "YOGINI",
+    "_charanLabel",
+    "_dashaPct",
+    "_fmtDur",
+    "_fmtShort",
+    "_getPlanetColor",
+    "_lordCell",
+    "_lordNakPada",
+    "_pAbbr",
+    "_pCol",
+    "advTick",
+    "alignTick",
+    "animateTransit",
+    "appendComparisonTable",
+    "applyChakraZoomTransform",
+    "applyImportedBirthProfile",
+    "birthJD",
+    "buildBirthProfileData",
+    "buildChakraData",
+    "buildPdfAsc",
+    "buildPdfPlanets",
+    "buildSeries",
+    "buildVimsh",
+    "buildYoginiDasha",
+    "buildYoginiSubs",
+    "calcAscendant",
+    "calcSunriseSunset",
+    "calculateBhavaChalit",
+    "calculateTransitScore",
+    "chogQuality",
+    "clearCache",
+    "closeChakraFloat",
+    "computeAll",
+    "computeAllVargas",
+    "computeAsc",
+    "computeBTRCandidateChart",
+    "computePreviewChart",
+    "computeSAV",
+    "contH",
+    "cosD",
+    "deleteProfile",
+    "dhaiyya",
+    "dignityBadgeHTML",
+    "dignityGlyph",
+    "displayMuhurtaResults",
+    "dms",
+    "drawComparisonOverlay",
+    "drawDChart",
+    "drawDashaBar",
+    "drawMainChart",
+    "exportAllProfilesXML",
+    "exportBirthProfile",
+    "filterYogas",
+    "findAspects",
+    "findConjs",
+    "findGeneralMuhurta",
+    "findNextPanchangTransition",
+    "findVedicTransitAspects",
+    "fix360",
+    "fmtCompact",
+    "fmtD",
+    "fmtDay",
+    "fmtFracTime",
+    "fmtFull",
+    "fmtTick",
+    "formatComparisonDegree",
+    "generateChakraChartSVG",
+    "get10thLord",
+    "getAyanamsa",
+    "getBNNReportHTML",
+    "getChakraZoomState",
+    "getChartPlanetsForDiv",
+    "getChogadiya",
+    "getComparisonActivePeriods",
+    "getComparisonCharts",
+    "getComparisonKP",
+    "getComparisonNatal",
+    "getDailyLagnas",
+    "getDashDesc",
+    "getDetailedHoraList",
+    "getDetailedMuhurtList",
+    "getDignityMark",
+    "getDragAfterElement",
+    "getElementType",
+    "getHeliocentric",
+    "getHexVar",
+    "getHora",
+    "getKPLords",
+    "getKarana",
+    "getMoneyGainSets",
+    "getMoonNakLord",
+    "getMoonSignNum",
+    "getNakshatra",
+    "getNakshatraConjEffect",
+    "getPanchangTimelineData",
+    "getPersonalHoraInsight",
+    "getPlanetDignity",
+    "getPlanetDisplayDetails",
+    "getPlanetSlotsForBhava",
+    "getPos",
+    "getSavedProfiles",
+    "getSignDir",
+    "getSignNature",
+    "getSubLord",
+    "getTickInt",
+    "getTithi",
+    "getVara",
+    "getVedicAspects",
+    "getVimsh",
+    "getYoga",
+    "getYogini",
+    "importAllProfilesXML",
+    "initActivatedPanel",
+    "initChakraZoom",
+    "initFloatingPanelDrag",
+    "initPrashna",
+    "isCombust",
+    "isHouseActivated",
+    "isRetrograde",
+    "jd",
+    "jupiterLon",
+    "karanaQuality",
+    "ketuLon",
+    "knotR",
+    "loadCelebIntoForm",
+    "loadDefaultProfile",
+    "loadPartnerProfile",
+    "loadProfile",
+    "marsLon",
+    "meanNodeLon",
+    "mercuryLon",
+    "moonLon",
+    "nakDeityOf",
+    "nakLordOf",
+    "nakshatraQuality",
+    "navamsaSignOf",
+    "navamshaRashiName",
+    "navamshaRashiNum",
+    "navamshaSignIndex0",
+    "openBTRPanel",
+    "openChakraFloat",
+    "openConjPanel",
+    "openDashaPanel",
+    "panchangValueFns",
+    "panelWorker",
+    "parseProfilesXML",
+    "partnerProfileKey",
+    "planetLon",
+    "populateMundaneChartOptions",
+    "populateMundaneSelects",
+    "predictMarriageTime",
+    "previewSavedProfile",
+    "profileToBirth",
+    "qNorm",
+    "qs",
+    "qualityLegendHTML",
+    "rahuLon",
+    "rebuildDashas",
+    "recalcBirth",
+    "redrawPartnerOverlay",
+    "refreshPartnerProfiles",
+    "render24hDialSVG",
+    "renderAll",
+    "renderAshtakvargaPanel",
+    "renderChakraDetailsPanel",
+    "renderConjCards",
+    "renderDashaPanel",
+    "renderDashaTransitPanel",
+    "renderMoneyGainTrail",
+    "renderMultiRingDialSVG",
+    "renderPanchangTimelineSVG",
+    "renderPartnerChartGrid",
+    "renderPartnerComparison",
+    "renderPartnerDetailTables",
+    "renderPreviewChart",
+    "renderSahdharmPanel",
+    "renderSvgChart",
+    "resetBTRTime",
+    "resetPanchangToToday",
+    "resortConj",
+    "runBTR",
+    "runBusinessAnalysis",
+    "runPrashna",
+    "s2h",
+    "sadeSati",
+    "saturnLon",
+    "saveBirthProfile",
+    "scoreConj",
+    "searchActivatedCombined",
+    "setDefaultProfile",
+    "setDisp",
+    "setPanchangDateFromInput",
+    "setVarshaMode",
+    "setupAutoCanvas",
+    "setupCanvas",
+    "setupDraggable",
+    "setupPanelWorkerMessages",
+    "shiftBTRTime",
+    "shiftPanchangDate",
+    "showPanchang",
+    "showPrashnaQuestions",
+    "showVarshaphala",
+    "showYogasPanel",
+    "signElement",
+    "signQuality",
+    "sinD",
+    "sunLon",
+    "switchHoraTab",
+    "tanD",
+    "tick",
+    "tithiQuality",
+    "toSid",
+    "toggleDTree",
+    "toggleKPPanel",
+    "togglePartnerComparison",
+    "togglePrashnaRules",
+    "toggleTransitFullScreen",
+    "trueNodeLon",
+    "updateActiveDashas",
+    "updateAlerts",
+    "updateBirthPreview",
+    "updateCurrentTbl",
+    "updateDashaList",
+    "updateDchartTitle",
+    "updateKaalPurushPanel",
+    "updatePlanetTable",
+    "updateRange",
+    "updateSavedProfilesList",
+    "updateYoginiList",
+    "vargottamaAmsaNum",
+    "venusLon",
+    "wrapChakraZoomable",
+    "yogaQuality"
+   ],
+   "md5": "50bde88f"
+  },
+  {
+   "path": "src/core/constant.js",
+   "was": "",
+   "status": "loaded",
+   "order": 1,
+   "kb": 61,
+   "lines": 1138,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "ASTRO_CONSTANTS"
+   ],
+   "md5": "04eb0ecf"
+  },
+  {
+   "path": "src/core/muhurta_panchanga.js",
+   "was": "",
+   "status": "NOT LOADED",
+   "order": null,
+   "kb": 70,
+   "lines": 433,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "5be6cbe0"
+  },
+  {
+   "path": "src/core/panchang_engine.js",
+   "was": "",
+   "status": "loaded",
+   "order": 55,
+   "kb": 35,
+   "lines": 544,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "PANCHANG_ENGINE"
+   ],
+   "md5": "90391105"
+  },
+  {
+   "path": "src/core/step2step_panchang.js",
+   "was": "",
+   "status": "loaded",
+   "order": 67,
+   "kb": 182,
+   "lines": 3066,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "STEP2STEP_PANCHANG",
+    "_s2sGetNakDetails",
+    "buildJaiminiSection",
+    "buildParivartanAndDualLordshipSection",
+    "buildPropertyYogaSection",
+    "buildTaraChakraAndMoolTrikonaSection",
+    "getHouseKeywords",
+    "refreshVarshaphala",
+    "renderLordTaraAnalysis",
+    "renderVarshaphalaPrediction",
+    "showMaasaphalaMonth"
+   ],
+   "md5": "642cc36c"
+  },
+  {
+   "path": "src/core/swisseph.js",
+   "was": "",
+   "status": "module",
+   "order": null,
+   "kb": 50,
+   "lines": 1557,
+   "syntax": "ok (ES module)",
+   "loadError": "",
+   "globals": [],
+   "md5": "a38f27cc"
+  },
+  {
+   "path": "src/core/swisseph_offline_data.js",
+   "was": "",
+   "status": "generated (imported by swisseph.js)",
+   "order": null,
+   "kb": 16439,
+   "lines": 3,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "9666e79c"
+  },
+  {
+   "path": "src/core/vrat_festival_engine.js",
+   "was": "",
+   "status": "loaded",
+   "order": 56,
+   "kb": 15,
+   "lines": 198,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "VRAT_FESTIVAL_ENGINE"
+   ],
+   "md5": "6e529aa8"
+  },
+  {
+   "path": "src/data/celebrities_data.js",
+   "was": "",
+   "status": "loaded",
+   "order": 11,
+   "kb": 37,
+   "lines": 341,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "CELEBRITY_DATABASE"
+   ],
+   "md5": "f6b99fe1"
+  },
+  {
+   "path": "src/data/yogas_data.js",
+   "was": "",
+   "status": "loaded",
+   "order": 5,
+   "kb": 308,
+   "lines": 5290,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "BENEFICS",
+    "MALEFICS",
+    "YOGAS_DATA",
+    "YOGA_SIGNS",
+    "anyBeneficAspecting",
+    "anyBeneficIn",
+    "calculateYogaStrength",
+    "getAllYogas",
+    "getNabhasaPositions",
+    "getNavamsaSignIndex",
+    "getSignIndex",
+    "getYogaByName",
+    "getYogaRemedies",
+    "getYogasByCategory",
+    "getYogasByQuality",
+    "getYogasForDisplay",
+    "hasAllHousesOccupied",
+    "hasAspect",
+    "hasBeneficsAtRelativeHouses",
+    "hasPlanetAtHouse",
+    "houseCount",
+    "isDusthana",
+    "isExalted",
+    "isInNavamsaKendraOrTrikonaOrExalted",
+    "isKendra",
+    "isKendraTrikona",
+    "isOwnExaltedOrFriendly",
+    "isStrong",
+    "isTrikona",
+    "lordOfHouse",
+    "matchesNabhasaRule",
+    "planetsAtHouse",
+    "signLord"
+   ],
+   "md5": "560c24b0"
+  },
+  {
+   "path": "src/features/ashtakvarga/ashtakvarga_core.js",
+   "was": "",
+   "status": "loaded",
+   "order": 13,
+   "kb": 51,
+   "lines": 927,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "ASHTAKVARGA"
+   ],
+   "md5": "41c1a330"
+  },
+  {
+   "path": "src/features/ashtakvarga/ashtakvarga_display.js",
+   "was": "",
+   "status": "loaded",
+   "order": 15,
+   "kb": 36,
+   "lines": 538,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "ASHTAKVARGA_DISPLAY"
+   ],
+   "md5": "c9493f2f"
+  },
+  {
+   "path": "src/features/ashtakvarga/ashtakvarga_secrets.js",
+   "was": "",
+   "status": "loaded",
+   "order": 14,
+   "kb": 45,
+   "lines": 691,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "ASHTAKVARGA_SECRETS_DISPLAY"
+   ],
+   "md5": "2e1727f8"
+  },
+  {
+   "path": "src/features/btr/BTR_D24_method.js",
+   "was": "",
+   "status": "loaded",
+   "order": 4,
+   "kb": 22,
+   "lines": 376,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "BTR_D24_METHOD"
+   ],
+   "md5": "4eb1d1e0"
+  },
+  {
+   "path": "src/features/lalkitab/lalkitab.js",
+   "was": "",
+   "status": "loaded",
+   "order": 107,
+   "kb": 5,
+   "lines": 154,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "LAL_KITAB"
+   ],
+   "md5": "b1ed4921"
+  },
+  {
+   "path": "src/features/lalkitab/lalkitab_cause.js",
+   "was": "",
+   "status": "loaded",
+   "order": 105,
+   "kb": 10,
+   "lines": 134,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "LAL_KITAB_CAUSE"
+   ],
+   "md5": "efe90a9f"
+  },
+  {
+   "path": "src/features/lalkitab/lalkitab_remedies.js",
+   "was": "",
+   "status": "loaded",
+   "order": 106,
+   "kb": 10,
+   "lines": 135,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "LAL_KITAB_REMEDIES"
+   ],
+   "md5": "909b81b3"
+  },
+  {
+   "path": "src/features/marriage/marriage.js",
+   "was": "",
+   "status": "loaded",
+   "order": 3,
+   "kb": 171,
+   "lines": 2813,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "ANUKARI_RULES",
+    "BNN_NAK_PROPERTIES",
+    "BNN_PROPERTY_YOGAS",
+    "BNN_REMEDY_RITUALS",
+    "BNN_SPIRITUAL_YOGAS",
+    "BNN_YOGAS",
+    "MP_aspectsSign",
+    "MP_connected",
+    "MP_connectsToSign",
+    "MP_houseFromAsc",
+    "MP_isDebilitated",
+    "MP_isExalted",
+    "MP_isMalefic",
+    "MP_isOwnSign",
+    "MP_nakIndex",
+    "MP_nakInfo",
+    "MP_natRel",
+    "UPAGRAHA_EFFECTS",
+    "analyzeSagesMethodology",
+    "calculateAge",
+    "calculateAgeTriggers",
+    "calculateArgala",
+    "calculateArudhaLagna",
+    "calculateCharaDasha",
+    "calculateCharkarakas",
+    "calculateDashaMarriageScore",
+    "calculateEarlyMarriageScore",
+    "calculateLateMarriageScore",
+    "calculateMarriageProbability",
+    "calculatePrecisionScore",
+    "calculateSunTransitMonths",
+    "calculateTransitMarriageScore",
+    "calculateUpagrahas",
+    "calculateUpapadaLagna",
+    "calculateVivahaSaham",
+    "checkJaiminiAspect",
+    "checkKendraTrikona",
+    "checkMarriageAgeYogas",
+    "checkVedicAspect",
+    "findParivartana",
+    "generateAdvancedReport",
+    "generateRefinedResearchReport",
+    "getAnukariPlanets",
+    "getBNNConversations",
+    "getBhavatBhavaFromHouse",
+    "getDarakarakaInfo",
+    "getGoodNatureMarriageAfflictionChecks",
+    "getJaiminiReportHTML",
+    "getKarakaStrength",
+    "getLifeAfterMarriageAnalysis",
+    "getMarriageTimingAnalysis",
+    "getNavamsaAdhipatiLifelongConnection",
+    "getProbLabel",
+    "getSadeSatiDetails",
+    "getSaturnReturnDetails",
+    "getSpouseFeatureQualityProfile",
+    "getTimingSutras",
+    "getTransitCycleHTML",
+    "getUpapadaCharKarakaVerdict",
+    "renderBhavatBhavaFromSeventh",
+    "renderGoodNatureMarriageAfflictionChecks",
+    "renderLifeAfterMarriageAnalysis",
+    "renderMarriageTimingAnalysis",
+    "renderNavamsaAdhipatiConnections",
+    "renderSpouseFeatureQualityProfile",
+    "renderStepByStepMarriagePanel",
+    "renderUpapadaCharKarakaVerdict",
+    "runBNNAnalysis",
+    "runCompleteMarriageTiming",
+    "runMarriageAnalysis",
+    "runStepByStepMarriagePanel",
+    "scanAdvancedMarriageDates",
+    "scanVivahaSahamTransits",
+    "updateProbabilityTimeline"
+   ],
+   "md5": "a63c7c37"
+  },
+  {
+   "path": "src/features/marriage/marriage_rules_ext.js",
+   "was": "",
+   "status": "loaded",
+   "order": 112,
+   "kb": 8,
+   "lines": 102,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "MARRIAGE_RULES_EXT"
+   ],
+   "md5": "13f96a93"
+  },
+  {
+   "path": "src/features/marriage/matching.js",
+   "was": "",
+   "status": "loaded",
+   "order": 43,
+   "kb": 11,
+   "lines": 219,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "MATCHING",
+    "doChartMatching"
+   ],
+   "md5": "b5ade88d"
+  },
+  {
+   "path": "src/features/marriage/sahdharm_sambandh_predictor.js",
+   "was": "",
+   "status": "loaded",
+   "order": 52,
+   "kb": 92,
+   "lines": 1455,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "SAHDHARM_SAMBANDH_PREDICTOR"
+   ],
+   "md5": "285705fb"
+  },
+  {
+   "path": "src/features/yogas/yoga_display.js",
+   "was": "",
+   "status": "loaded",
+   "order": 7,
+   "kb": 32,
+   "lines": 905,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "addYogaDashboardStyles",
+    "attachFilterListeners",
+    "attachYogaTileListeners",
+    "closeYogaModal",
+    "initializeYogaDashboard",
+    "renderFilterButtons",
+    "renderSummarySection",
+    "renderYogaDetailContent",
+    "renderYogaTile",
+    "renderYogasDashboard",
+    "showYogaDetailModal",
+    "toggleAllYogas"
+   ],
+   "md5": "9fb3ba86"
+  },
+  {
+   "path": "src/features/yogas/yoga_divisional_analysis.js",
+   "was": "",
+   "status": "loaded",
+   "order": 9,
+   "kb": 22,
+   "lines": 565,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "analyzeYogasAcrossDivisionalCharts",
+    "calculateDivisionalChartPlanets",
+    "calculateDivisionalLagna",
+    "calculateNavamsaPosition",
+    "castDivisionalChart",
+    "determineNakshatra",
+    "generateDivisionalYogaDisplay",
+    "getNavamsaStartSign",
+    "getVargaData",
+    "showDivisionalYogaAnalysis",
+    "showDivisionalYogas",
+    "summarizeDivisionalYogaFormations"
+   ],
+   "md5": "66e86fc0"
+  },
+  {
+   "path": "src/features/yogas/yoga_engine.js",
+   "was": "",
+   "status": "loaded",
+   "order": 6,
+   "kb": 26,
+   "lines": 649,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "buildThemedYogaSection",
+    "calculateOverallYogaIndex",
+    "calculateYogaStrengthLevel",
+    "compileRemedySuggestions",
+    "detectAllYogasInChart",
+    "findSupportingFactors",
+    "generateComprehensiveYogaReport",
+    "generateDonationSuggestions",
+    "generateRemedyPlan",
+    "generateRitualSuggestions",
+    "getTopYogasByStrength",
+    "getYogaRemedyDetails",
+    "recommendedDaysAndTimings"
+   ],
+   "md5": "39f766ad"
+  },
+  {
+   "path": "src/features/yogas/yoga_formation_trace.js",
+   "was": "",
+   "status": "loaded",
+   "order": 10,
+   "kb": 18,
+   "lines": 244,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "YOGA_TRACE",
+    "__yogaTraceInstalled"
+   ],
+   "md5": "6ae78c44"
+  },
+  {
+   "path": "src/features/yogas/yoga_helpers.js",
+   "was": "",
+   "status": "NOT LOADED",
+   "order": null,
+   "kb": 0,
+   "lines": 15,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "ff36abef"
+  },
+  {
+   "path": "src/features/yogas/yoga_implementations.js",
+   "was": "",
+   "status": "loaded",
+   "order": 8,
+   "kb": 43,
+   "lines": 920,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "YOGA_IMPLEMENTATIONS",
+    "enhanceYogaImplementations",
+    "getSignLord"
+   ],
+   "md5": "945be23c"
+  },
+  {
+   "path": "src/predictions/analysis/AI_prediction.js",
+   "was": "src/predictions/logic/AI_prediction.js",
+   "status": "loaded",
+   "order": 108,
+   "kb": 131,
+   "lines": 2550,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "AI_PREDICTION"
+   ],
+   "md5": "30edf238"
+  },
+  {
+   "path": "src/predictions/analysis/Tushar_roy.js",
+   "was": "src/predictions/logic/Tushar_roy.js",
+   "status": "loaded",
+   "order": 46,
+   "kb": 11,
+   "lines": 257,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "TUSHAR_ROY",
+    "viewTusharTopic"
+   ],
+   "md5": "ec219e43"
+  },
+  {
+   "path": "src/predictions/analysis/advanced_analysis.js",
+   "was": "src/predictions/logic/advanced_analysis.js",
+   "status": "loaded",
+   "order": 19,
+   "kb": 19,
+   "lines": 535,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "PREDICTION_ADVANCED"
+   ],
+   "md5": "818c96d1"
+  },
+  {
+   "path": "src/predictions/analysis/analysis.js",
+   "was": "src/predictions/logic/analysis.js",
+   "status": "loaded",
+   "order": 12,
+   "kb": 15,
+   "lines": 431,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "PREDICTION_ANALYSIS",
+    "getNakshatraLord",
+    "getNakshatraNature",
+    "getNakshatraReference"
+   ],
+   "md5": "a723b541"
+  },
+  {
+   "path": "src/predictions/analysis/disease_predictor.js",
+   "was": "src/predictions/logic/disease_predictor.js",
+   "status": "loaded",
+   "order": 53,
+   "kb": 31,
+   "lines": 513,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "DISEASE_PREDICTOR"
+   ],
+   "md5": "0ba96ff4"
+  },
+  {
+   "path": "src/predictions/analysis/generic_analyzer.js",
+   "was": "src/predictions/logic/generic_analyzer.js",
+   "status": "loaded",
+   "order": 35,
+   "kb": 9,
+   "lines": 185,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "GENERIC_ANALYZER",
+    "extractContext"
+   ],
+   "md5": "6850d9ba"
+  },
+  {
+   "path": "src/predictions/analysis/graha_maitri.js",
+   "was": "src/predictions/logic/graha_maitri.js",
+   "status": "loaded",
+   "order": 49,
+   "kb": 5,
+   "lines": 98,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "GRAHA_MAITRI"
+   ],
+   "md5": "40158de8"
+  },
+  {
+   "path": "src/predictions/analysis/hit_astrology.js",
+   "was": "src/predictions/logic/hit_astrology.js",
+   "status": "loaded",
+   "order": 61,
+   "kb": 13,
+   "lines": 252,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "HitAstrologyEngine"
+   ],
+   "md5": "82bffab7"
+  },
+  {
+   "path": "src/predictions/analysis/karra_analysis.js",
+   "was": "src/predictions/logic/karra_analysis.js",
+   "status": "loaded",
+   "order": 69,
+   "kb": 3,
+   "lines": 87,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "KARRA_ANALYSIS"
+   ],
+   "md5": "f98388ee"
+  },
+  {
+   "path": "src/predictions/analysis/kashyapa_nadi.js",
+   "was": "src/predictions/logic/kashyapa_nadi.js",
+   "status": "loaded",
+   "order": 45,
+   "kb": 7,
+   "lines": 171,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "KASHYAPA_NADI",
+    "getCurrentPlanets",
+    "getHoraLordNow"
+   ],
+   "md5": "35bdcb83"
+  },
+  {
+   "path": "src/predictions/analysis/mundane_astrology.js",
+   "was": "src/predictions/logic/mundane_astrology.js",
+   "status": "loaded",
+   "order": 54,
+   "kb": 20,
+   "lines": 405,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "MUNDANE_ASTROLOGY"
+   ],
+   "md5": "0e4986d9"
+  },
+  {
+   "path": "src/predictions/analysis/numerology.js",
+   "was": "src/predictions/logic/numerology.js",
+   "status": "loaded",
+   "order": 104,
+   "kb": 3,
+   "lines": 104,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "NUMEROLOGY"
+   ],
+   "md5": "f3d36740"
+  },
+  {
+   "path": "src/predictions/analysis/sankhya_prasna.js",
+   "was": "src/predictions/logic/sankhya_prasna.js",
+   "status": "loaded",
+   "order": 44,
+   "kb": 5,
+   "lines": 136,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "SANKHYA_PRASNA",
+    "checkRelationship"
+   ],
+   "md5": "2cdf922e"
+  },
+  {
+   "path": "src/predictions/analysis/shadbala.js",
+   "was": "src/predictions/logic/shadbala.js",
+   "status": "loaded",
+   "order": 48,
+   "kb": 4,
+   "lines": 128,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "SHADBALA"
+   ],
+   "md5": "e7c8e61f"
+  },
+  {
+   "path": "src/predictions/analysis/translations.js",
+   "was": "src/predictions/logic/translations.js",
+   "status": "loaded",
+   "order": 70,
+   "kb": 2,
+   "lines": 57,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "I18N"
+   ],
+   "md5": "de6b3a2f"
+  },
+  {
+   "path": "src/predictions/bnn/bnn_engine.js",
+   "was": "src/predictions/logic/bnn_engine.js",
+   "status": "loaded",
+   "order": 72,
+   "kb": 23,
+   "lines": 515,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "BNN_ENGINE"
+   ],
+   "md5": "b4a8572e"
+  },
+  {
+   "path": "src/predictions/bnn/bnn_logic.js",
+   "was": "src/predictions/logic/bnn_logic.js",
+   "status": "loaded",
+   "order": 73,
+   "kb": 112,
+   "lines": 1823,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "buildBnnChartDataFromNatal",
+    "findActivatedPlanetsForProgressionRound",
+    "findBnnDbExcerpts",
+    "generateBnnPrediction",
+    "generateCareerSaturnCombinationsHtml",
+    "generateCareerSaturnCombinationsHtml3",
+    "generateCorePrinciplesHtml",
+    "generateEducationAnalysisHtml",
+    "generateEducationMercuryCombinationsHtml",
+    "generateHealthPatternsHtml",
+    "generateKarmicPathHtml",
+    "generateKarmicPathHtml2",
+    "generateMarriageObstaclesLoveHtml",
+    "generateNatalBnnAnalysis",
+    "generateProfessionHtml",
+    "generateProgenyIssuesHtml",
+    "generateProgressionHtml",
+    "generatePropertyVenusCombinationsHtml",
+    "generateSpecialYogasHtml",
+    "generateTransitHtml",
+    "getBnnHeroIdentifier",
+    "getYearlyProgressionPrediction",
+    "isBnnRetro",
+    "renderBnnDbExcerptsHtml",
+    "renderBnnEngineSectionHtml",
+    "renderNatalBnnAnalysisHtml",
+    "runBnnEngineSection"
+   ],
+   "md5": "79e85acd"
+  },
+  {
+   "path": "src/predictions/bnn/bnn_prediction.js",
+   "was": "src/predictions/logic/bnn_prediction.js",
+   "status": "loaded",
+   "order": 71,
+   "kb": 245,
+   "lines": 2323,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "PLANET_IDS",
+    "planetNames"
+   ],
+   "md5": "56964382"
+  },
+  {
+   "path": "src/predictions/classical/astrology_knowledge.js",
+   "was": "src/predictions/logic/astrology_knowledge.js",
+   "status": "loaded",
+   "order": 36,
+   "kb": 24,
+   "lines": 205,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "ASTRO_KNOWLEDGE",
+    "getAstrologyInsight"
+   ],
+   "md5": "dbdd1aaa"
+  },
+  {
+   "path": "src/predictions/classical/bphs_predictions.js",
+   "was": "src/predictions/logic/bphs_predictions.js",
+   "status": "loaded",
+   "order": 40,
+   "kb": 27,
+   "lines": 295,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "BPHS_PREDICTIONS"
+   ],
+   "md5": "e1342f92"
+  },
+  {
+   "path": "src/predictions/classical/classical_sources.js",
+   "was": "src/predictions/logic/classical_sources.js",
+   "status": "loaded",
+   "order": 21,
+   "kb": 43,
+   "lines": 957,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "CLASSICAL_SOURCES"
+   ],
+   "md5": "da42e7f8"
+  },
+  {
+   "path": "src/predictions/classical/laghu_parashari_predictions.js",
+   "was": "src/predictions/logic/laghu_parashari_predictions.js",
+   "status": "loaded",
+   "order": 41,
+   "kb": 38,
+   "lines": 637,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "LAGHU_PARASHARI_PREDICTIONS"
+   ],
+   "md5": "714ac1c9"
+  },
+  {
+   "path": "src/predictions/classical/phaladeepika.js",
+   "was": "src/predictions/logic/phaladeepika.js",
+   "status": "loaded",
+   "order": 20,
+   "kb": 21,
+   "lines": 406,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "PREDICTION_PHALADEEPIKA"
+   ],
+   "md5": "db32a141"
+  },
+  {
+   "path": "src/predictions/classical/phaladeepika_predictions.js",
+   "was": "src/predictions/logic/phaladeepika_predictions.js",
+   "status": "loaded",
+   "order": 42,
+   "kb": 24,
+   "lines": 504,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "PHALADEEPIKA_PREDICTIONS"
+   ],
+   "md5": "6b5f633a"
+  },
+  {
+   "path": "src/predictions/classical/saravali_conjunctions.js",
+   "was": "src/predictions/logic/saravali_conjunctions.js",
+   "status": "loaded",
+   "order": 37,
+   "kb": 22,
+   "lines": 176,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "SARAVALI_CONJUNCTIONS"
+   ],
+   "md5": "36ed8f5d"
+  },
+  {
+   "path": "src/predictions/classical/saravali_prediction.js",
+   "was": "src/predictions/logic/saravali_prediction.js",
+   "status": "NOT LOADED",
+   "order": null,
+   "kb": 6,
+   "lines": 145,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "2f9d7e66"
+  },
+  {
+   "path": "src/predictions/classical/saravali_volume_1.js",
+   "was": "src/predictions/logic/saravali_volume_1.js",
+   "status": "loaded",
+   "order": 38,
+   "kb": 31,
+   "lines": 468,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "SARAVALI_VOLUME_1"
+   ],
+   "md5": "aa237074"
+  },
+  {
+   "path": "src/predictions/classical/saravali_volume_2.js",
+   "was": "src/predictions/logic/saravali_volume_2.js",
+   "status": "loaded",
+   "order": 39,
+   "kb": 34,
+   "lines": 376,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "SARAVALI_VOLUME_2"
+   ],
+   "md5": "e4215edf"
+  },
+  {
+   "path": "src/predictions/db/ASTROLOGY_MADE_EASY_db.js",
+   "was": "",
+   "status": "loaded",
+   "order": 26,
+   "kb": 241,
+   "lines": 2,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "ASTROLOGY_MADE_EASY_DB"
+   ],
+   "md5": "b57ad9cf"
+  },
+  {
+   "path": "src/predictions/db/Astro_pathshala_db.js",
+   "was": "",
+   "status": "loaded",
+   "order": 24,
+   "kb": 221,
+   "lines": 2,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "ASTRO_PATHSHALA_DB"
+   ],
+   "md5": "98de9942"
+  },
+  {
+   "path": "src/predictions/db/Saral_jyotish_db.js",
+   "was": "",
+   "status": "loaded",
+   "order": 23,
+   "kb": 1059,
+   "lines": 2,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "SARAL_JYOTISH_DB"
+   ],
+   "md5": "a7b780cb"
+  },
+  {
+   "path": "src/predictions/db/TATHASTU_Anubhav_db.js",
+   "was": "",
+   "status": "loaded",
+   "order": 29,
+   "kb": 9611,
+   "lines": 2,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "TATHASTU_ANUBHAV_DB"
+   ],
+   "md5": "ccb350e8"
+  },
+  {
+   "path": "src/predictions/db/Tushar_roy_db.js",
+   "was": "",
+   "status": "loaded",
+   "order": 22,
+   "kb": 5080,
+   "lines": 2,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "TUSHAR_DB"
+   ],
+   "md5": "f0de8cb7"
+  },
+  {
+   "path": "src/predictions/db/Tusharr_roy___Videos_db.js",
+   "was": "",
+   "status": "loaded",
+   "order": 31,
+   "kb": 10005,
+   "lines": 2,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "TUSHARR_ROY___VIDEOS_DB"
+   ],
+   "md5": "c3b0187c"
+  },
+  {
+   "path": "src/predictions/db/arun_pandit_db.js",
+   "was": "",
+   "status": "loaded",
+   "order": 25,
+   "kb": 533,
+   "lines": 2,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "ARUN_PANDIT_DB"
+   ],
+   "md5": "5ef30236"
+  },
+  {
+   "path": "src/predictions/db/bnn_db.js",
+   "was": "",
+   "status": "loaded",
+   "order": 27,
+   "kb": 596,
+   "lines": 2,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "BNN_DB"
+   ],
+   "md5": "b734bfa8"
+  },
+  {
+   "path": "src/predictions/db/custom_db_en.js",
+   "was": "src/predictions/logic/custom_db_en.js",
+   "status": "loaded",
+   "order": 33,
+   "kb": 57,
+   "lines": 2498,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "ASTRO_CUSTOM_DB_EN"
+   ],
+   "md5": "f942dafc"
+  },
+  {
+   "path": "src/predictions/db/custom_db_hi.js",
+   "was": "src/predictions/logic/custom_db_hi.js",
+   "status": "loaded",
+   "order": 34,
+   "kb": 71,
+   "lines": 2498,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "ASTRO_CUSTOM_DB_HI"
+   ],
+   "md5": "02e3c11d"
+  },
+  {
+   "path": "src/predictions/db/kaalpurush_astrology_db.js",
+   "was": "",
+   "status": "loaded",
+   "order": 28,
+   "kb": 2134,
+   "lines": 2,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "KAALPURUSH_ASTROLOGY_DB"
+   ],
+   "md5": "baf0ccdd"
+  },
+  {
+   "path": "src/predictions/db/the_professor_db.js",
+   "was": "",
+   "status": "loaded",
+   "order": 30,
+   "kb": 271,
+   "lines": 2,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "THE_PROFESSOR_DB"
+   ],
+   "md5": "fb4cae28"
+  },
+  {
+   "path": "src/predictions/db/vedang_jyotis_by_shiv_sharma_db.js",
+   "was": "",
+   "status": "loaded",
+   "order": 32,
+   "kb": 99,
+   "lines": 2,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "VEDANG_JYOTIS_BY_SHIV_SHARMA_DB"
+   ],
+   "md5": "11a8673e"
+  },
+  {
+   "path": "src/predictions/dev/test_verification.js",
+   "was": "src/predictions/logic/test_verification.js",
+   "status": "loaded",
+   "order": 103,
+   "kb": 6,
+   "lines": 178,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "TEST_RESULTS",
+    "runSystemTests",
+    "runTests"
+   ],
+   "md5": "d9576a2e"
+  },
+  {
+   "path": "src/predictions/divisional/navamsa88.js",
+   "was": "src/predictions/logic/navamsa88.js",
+   "status": "loaded",
+   "order": 2,
+   "kb": 18,
+   "lines": 375,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "NAVAMSA_88"
+   ],
+   "md5": "95cf01a2"
+  },
+  {
+   "path": "src/predictions/divisional/navamsha_analysis.js",
+   "was": "src/predictions/logic/navamsha_analysis.js",
+   "status": "loaded",
+   "order": 65,
+   "kb": 56,
+   "lines": 731,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "NAVAMSHA_ANALYSIS"
+   ],
+   "md5": "b816a33f"
+  },
+  {
+   "path": "src/predictions/experimental/combo/comprehensive_prediction_engine.js",
+   "was": "src/predictions/combo/comprehensive_prediction_engine.js",
+   "status": "experimental (not loaded)",
+   "order": null,
+   "kb": 13,
+   "lines": 202,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "7761849d"
+  },
+  {
+   "path": "src/predictions/experimental/demo/chart_demo.js",
+   "was": "src/predictions/demo/chart_demo.js",
+   "status": "experimental (not loaded)",
+   "order": null,
+   "kb": 4,
+   "lines": 123,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "b777b64a"
+  },
+  {
+   "path": "src/predictions/experimental/index_engine.js",
+   "was": "src/predictions/index_engine.js",
+   "status": "experimental (not loaded)",
+   "order": null,
+   "kb": 6,
+   "lines": 158,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "560f761e"
+  },
+  {
+   "path": "src/predictions/jaimini/jaimini_rules_ext.js",
+   "was": "",
+   "status": "loaded",
+   "order": 111,
+   "kb": 23,
+   "lines": 265,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "JAIMINI_RULES_EXT"
+   ],
+   "md5": "216c91da"
+  },
+  {
+   "path": "src/predictions/jaimini/jemini_prediction.js",
+   "was": "src/predictions/logic/jemini_prediction.js",
+   "status": "loaded",
+   "order": 109,
+   "kb": 41,
+   "lines": 707,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "JEMINI_PREDICTION"
+   ],
+   "md5": "70bc7352"
+  },
+  {
+   "path": "src/predictions/jaimini/jemini_prediction_b.js",
+   "was": "src/predictions/logic/jemini_prediction_b.js",
+   "status": "NOT LOADED",
+   "order": null,
+   "kb": 2,
+   "lines": 43,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "b96926ea"
+  },
+  {
+   "path": "src/predictions/jaimini/varga_text_analysis.js",
+   "was": "src/predictions/logic/varga_text_analysis.js",
+   "status": "loaded",
+   "order": 110,
+   "kb": 34,
+   "lines": 663,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "VARGA_TEXT_ANALYSIS"
+   ],
+   "md5": "4757e5a7"
+  },
+  {
+   "path": "src/predictions/kp/KP_family_events.js",
+   "was": "src/predictions/logic/KP_family_events.js",
+   "status": "loaded",
+   "order": 99,
+   "kb": 10,
+   "lines": 89,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "KP_FAMILY_EVENTS"
+   ],
+   "md5": "5709f6bc"
+  },
+  {
+   "path": "src/predictions/kp/KP_harish_reference.js",
+   "was": "src/predictions/logic/KP_harish_reference.js",
+   "status": "loaded",
+   "order": 79,
+   "kb": 23,
+   "lines": 219,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "KP_CROREPATI",
+    "KP_HARISH_REFERENCE"
+   ],
+   "md5": "c47c7c2d"
+  },
+  {
+   "path": "src/predictions/kp/KP_placidus.js",
+   "was": "src/predictions/logic/KP_placidus.js",
+   "status": "loaded",
+   "order": 77,
+   "kb": 6,
+   "lines": 134,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "KP_PLACIDUS"
+   ],
+   "md5": "f13187d3"
+  },
+  {
+   "path": "src/predictions/kp/KP_prediction.js",
+   "was": "src/predictions/logic/KP_prediction.js",
+   "status": "loaded",
+   "order": 78,
+   "kb": 368,
+   "lines": 4901,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "KP_PREDICTION"
+   ],
+   "md5": "80562264"
+  },
+  {
+   "path": "src/predictions/kp/KP_prediction_10.js",
+   "was": "src/predictions/logic/KP_prediction_10.js",
+   "status": "loaded",
+   "order": 88,
+   "kb": 42,
+   "lines": 576,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "KP_PREDICTION_10"
+   ],
+   "md5": "93c72f57"
+  },
+  {
+   "path": "src/predictions/kp/KP_prediction_11.js",
+   "was": "src/predictions/logic/KP_prediction_11.js",
+   "status": "loaded",
+   "order": 89,
+   "kb": 51,
+   "lines": 213,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "KP_PREDICTION_11"
+   ],
+   "md5": "1d77d045"
+  },
+  {
+   "path": "src/predictions/kp/KP_prediction_12.js",
+   "was": "src/predictions/logic/KP_prediction_12.js",
+   "status": "loaded",
+   "order": 92,
+   "kb": 19,
+   "lines": 296,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "KP_PREDICTION_12"
+   ],
+   "md5": "6924fbfc"
+  },
+  {
+   "path": "src/predictions/kp/KP_prediction_13.js",
+   "was": "src/predictions/logic/KP_prediction_13.js",
+   "status": "loaded",
+   "order": 98,
+   "kb": 12,
+   "lines": 161,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "KP_PREDICTION_13"
+   ],
+   "md5": "c8896852"
+  },
+  {
+   "path": "src/predictions/kp/KP_prediction_14_ansh.js",
+   "was": "src/predictions/logic/KP_prediction_14_ansh.js",
+   "status": "loaded",
+   "order": 101,
+   "kb": 32,
+   "lines": 116,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "KP_PREDICTION_14"
+   ],
+   "md5": "799db9e2"
+  },
+  {
+   "path": "src/predictions/kp/KP_prediction_2.js",
+   "was": "src/predictions/logic/KP_prediction_2.js",
+   "status": "loaded",
+   "order": 80,
+   "kb": 58,
+   "lines": 878,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "KP_PREDICTION_2"
+   ],
+   "md5": "6454d9b6"
+  },
+  {
+   "path": "src/predictions/kp/KP_prediction_3.js",
+   "was": "src/predictions/logic/KP_prediction_3.js",
+   "status": "loaded",
+   "order": 81,
+   "kb": 101,
+   "lines": 821,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "KP_PREDICTION_3"
+   ],
+   "md5": "58a4559d"
+  },
+  {
+   "path": "src/predictions/kp/KP_prediction_4.js",
+   "was": "src/predictions/logic/KP_prediction_4.js",
+   "status": "loaded",
+   "order": 82,
+   "kb": 27,
+   "lines": 373,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "KP_PREDICTION_4"
+   ],
+   "md5": "28a6b85b"
+  },
+  {
+   "path": "src/predictions/kp/KP_prediction_5.js",
+   "was": "src/predictions/logic/KP_prediction_5.js",
+   "status": "loaded",
+   "order": 83,
+   "kb": 66,
+   "lines": 705,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "KP_PREDICTION_5"
+   ],
+   "md5": "7cf2ede5"
+  },
+  {
+   "path": "src/predictions/kp/KP_prediction_6.js",
+   "was": "src/predictions/logic/KP_prediction_6.js",
+   "status": "loaded",
+   "order": 84,
+   "kb": 22,
+   "lines": 244,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "KP_PREDICTION_6"
+   ],
+   "md5": "3e81e4e7"
+  },
+  {
+   "path": "src/predictions/kp/KP_prediction_7.js",
+   "was": "src/predictions/logic/KP_prediction_7.js",
+   "status": "loaded",
+   "order": 85,
+   "kb": 16,
+   "lines": 293,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "KP_PREDICTION_7"
+   ],
+   "md5": "6d9b0f62"
+  },
+  {
+   "path": "src/predictions/kp/KP_prediction_8.js",
+   "was": "src/predictions/logic/KP_prediction_8.js",
+   "status": "loaded",
+   "order": 86,
+   "kb": 92,
+   "lines": 1066,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "KP8_filterLib",
+    "KP8_showDetail",
+    "KP_PREDICTION_8"
+   ],
+   "md5": "a54af630"
+  },
+  {
+   "path": "src/predictions/kp/KP_prediction_9.js",
+   "was": "src/predictions/logic/KP_prediction_9.js",
+   "status": "loaded",
+   "order": 87,
+   "kb": 29,
+   "lines": 498,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "KP9_applyHouses",
+    "KP9_clearHouses",
+    "KP9_runSearch",
+    "KP9_toggleHouse",
+    "KP9_togglePast",
+    "KP9_toggleResult",
+    "KP9_toggleSukshma",
+    "KP_PREDICTION_9"
+   ],
+   "md5": "d200be71"
+  },
+  {
+   "path": "src/predictions/kp/KP_result_strength.js",
+   "was": "src/predictions/logic/KP_result_strength.js",
+   "status": "loaded",
+   "order": 91,
+   "kb": 35,
+   "lines": 464,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "KP_RESULT_STRENGTH",
+    "_again"
+   ],
+   "md5": "b7abf246"
+  },
+  {
+   "path": "src/predictions/kp/KP_wealth_rules_ext.js",
+   "was": "",
+   "status": "loaded",
+   "order": 93,
+   "kb": 8,
+   "lines": 86,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "KP_WEALTH_RULES_EXT"
+   ],
+   "md5": "7f2167b0"
+  },
+  {
+   "path": "src/predictions/kp/RKP.js",
+   "was": "src/predictions/logic/RKP.js",
+   "status": "loaded",
+   "order": 102,
+   "kb": 27,
+   "lines": 466,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "RKP_ASTROLOGY"
+   ],
+   "md5": "24f4d6e1"
+  },
+  {
+   "path": "src/predictions/kp/kp_crorepati.js",
+   "was": "src/predictions/logic/kp_crorepati.js",
+   "status": "NOT LOADED",
+   "order": null,
+   "kb": 15,
+   "lines": 207,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "2940c414"
+  },
+  {
+   "path": "src/predictions/kp/nakshatra_reference.js",
+   "was": "src/predictions/logic/nakshatra_reference.js",
+   "status": "loaded",
+   "order": 90,
+   "kb": 59,
+   "lines": 296,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "NAKSHATRA_REFERENCE"
+   ],
+   "md5": "ce90f12a"
+  },
+  {
+   "path": "src/predictions/kp/saral_family_events.js",
+   "was": "src/predictions/logic/saral_family_events.js",
+   "status": "loaded",
+   "order": 100,
+   "kb": 3,
+   "lines": 35,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "SARAL_FAMILY_EVENTS"
+   ],
+   "md5": "7fc85878"
+  },
+  {
+   "path": "src/predictions/muhurta/ap_prediction_day.js",
+   "was": "src/predictions/logic/ap_prediction_day.js",
+   "status": "loaded",
+   "order": 62,
+   "kb": 17,
+   "lines": 141,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "AP_PREDICTION_DAY"
+   ],
+   "md5": "82708916"
+  },
+  {
+   "path": "src/predictions/muhurta/ap_prediction_tithi.js",
+   "was": "src/predictions/logic/ap_prediction_tithi.js",
+   "status": "loaded",
+   "order": 63,
+   "kb": 29,
+   "lines": 253,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "AP_PREDICTION_TITHI"
+   ],
+   "md5": "7ce73f7b"
+  },
+  {
+   "path": "src/predictions/muhurta/ap_prediction_yoga.js",
+   "was": "src/predictions/logic/ap_prediction_yoga.js",
+   "status": "loaded",
+   "order": 64,
+   "kb": 33,
+   "lines": 502,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "AP_PREDICTION_YOGA"
+   ],
+   "md5": "2991a45e"
+  },
+  {
+   "path": "src/predictions/muhurta/business_muhurta_calendar.js",
+   "was": "src/predictions/logic/business_muhurta_calendar.js",
+   "status": "loaded",
+   "order": 57,
+   "kb": 67,
+   "lines": 980,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "BUSINESS_MUHURTA",
+    "KP_MUHURTA"
+   ],
+   "md5": "e868cb8b"
+  },
+  {
+   "path": "src/predictions/muhurta/business_tarachakra.js",
+   "was": "src/predictions/logic/business_tarachakra.js",
+   "status": "loaded",
+   "order": 59,
+   "kb": 34,
+   "lines": 695,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "analyzeD9BusinessType",
+    "buildGridHTML",
+    "buildPlanetaryBirthStarsHTML",
+    "buildTaraChakra",
+    "buildTaraDetailCard",
+    "checkBusinessTaraProfiles",
+    "elementOfSign",
+    "getAtiMitraPlanet",
+    "getNakshatrasByRuler",
+    "renderAshtakvargaBusinessSection",
+    "renderD9BusinessType",
+    "renderNavamsa88BusinessSection",
+    "renderTaraChakra",
+    "renderTaraProfileResults",
+    "taraEscape",
+    "taraProfileRelation",
+    "taraSavedProfileMoon"
+   ],
+   "md5": "b2e73933"
+  },
+  {
+   "path": "src/predictions/muhurta/guru_trikona_dhanagam.js",
+   "was": "src/predictions/logic/guru_trikona_dhanagam.js",
+   "status": "loaded",
+   "order": 58,
+   "kb": 20,
+   "lines": 352,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "GURU_TRIKONA_DHANAGAM"
+   ],
+   "md5": "76d44a83"
+  },
+  {
+   "path": "src/predictions/muhurta/hora_analysis.js",
+   "was": "src/predictions/logic/hora_analysis.js",
+   "status": "loaded",
+   "order": 50,
+   "kb": 55,
+   "lines": 937,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "HORA_ANALYSIS",
+    "showHoraAnalysis"
+   ],
+   "md5": "c764719d"
+  },
+  {
+   "path": "src/predictions/muhurta/yogi_graha.js",
+   "was": "src/predictions/logic/yogi_graha.js",
+   "status": "loaded",
+   "order": 60,
+   "kb": 25,
+   "lines": 226,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "YOGI_GRAHA"
+   ],
+   "md5": "d45fb698"
+  },
+  {
+   "path": "src/predictions/nakshatra/karana_ext.js",
+   "was": "",
+   "status": "loaded",
+   "order": 95,
+   "kb": 8,
+   "lines": 68,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "KARANA_RULES_EXT"
+   ],
+   "md5": "f4d2ec06"
+  },
+  {
+   "path": "src/predictions/nakshatra/nakshatra_personality_data.js",
+   "was": "",
+   "status": "loaded",
+   "order": 94,
+   "kb": 13,
+   "lines": 304,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "NAKSHATRA_PERSONALITY"
+   ],
+   "md5": "544e8a3e"
+  },
+  {
+   "path": "src/predictions/nakshatra/nakshatra_rules_ext.js",
+   "was": "",
+   "status": "loaded",
+   "order": 97,
+   "kb": 16,
+   "lines": 152,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "NAKSHATRA_RULES_EXT"
+   ],
+   "md5": "22ef328a"
+  },
+  {
+   "path": "src/predictions/nakshatra/pancha_pakshi.js",
+   "was": "",
+   "status": "loaded",
+   "order": 96,
+   "kb": 3,
+   "lines": 35,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "PANCHA_PAKSHI"
+   ],
+   "md5": "3e414cd2"
+  },
+  {
+   "path": "src/predictions/timing/dasha_avastha.js",
+   "was": "src/predictions/logic/dasha_avastha.js",
+   "status": "loaded",
+   "order": 17,
+   "kb": 15,
+   "lines": 240,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "DASHA_AVASTHA"
+   ],
+   "md5": "fe4bc38b"
+  },
+  {
+   "path": "src/predictions/timing/dasha_transit_relations.js",
+   "was": "src/predictions/logic/dasha_transit_relations.js",
+   "status": "loaded",
+   "order": 51,
+   "kb": 18,
+   "lines": 331,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "DASHA_TRANSIT_RELATIONS"
+   ],
+   "md5": "b45769fb"
+  },
+  {
+   "path": "src/predictions/timing/forecasting.js",
+   "was": "src/predictions/logic/forecasting.js",
+   "status": "loaded",
+   "order": 16,
+   "kb": 16,
+   "lines": 432,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "PREDICTION_FORECASTING"
+   ],
+   "md5": "785c5a1f"
+  },
+  {
+   "path": "src/predictions/timing/gochar.js",
+   "was": "src/predictions/logic/gochar.js",
+   "status": "loaded",
+   "order": 75,
+   "kb": 51,
+   "lines": 846,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "GOCHAR"
+   ],
+   "md5": "cdc970c0"
+  },
+  {
+   "path": "src/predictions/timing/navamsha_year_progression.js",
+   "was": "src/predictions/logic/navamsha_year_progression.js",
+   "status": "loaded",
+   "order": 18,
+   "kb": 15,
+   "lines": 191,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "NAVAMSHA_YEARS"
+   ],
+   "md5": "47ff08b0"
+  },
+  {
+   "path": "src/predictions/timing/sahams.js",
+   "was": "src/predictions/logic/sahams.js",
+   "status": "loaded",
+   "order": 47,
+   "kb": 12,
+   "lines": 313,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "CALCULATE_SAHAMS",
+    "GET_SAHAM_ACTIVATIONS",
+    "IS_SAHAM_ACTIVE",
+    "SAHAMS",
+    "calculateBasicSaham",
+    "getSignNumber",
+    "isBetweenShortArc",
+    "norm360"
+   ],
+   "md5": "70562701"
+  },
+  {
+   "path": "src/predictions/timing/sawhney_event_timing.js",
+   "was": "src/predictions/logic/sawhney_event_timing.js",
+   "status": "loaded",
+   "order": 76,
+   "kb": 19,
+   "lines": 349,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "SAWHNEY_TIMING"
+   ],
+   "md5": "94895884"
+  },
+  {
+   "path": "src/predictions/timing/sudarshan_chakra.js",
+   "was": "src/predictions/logic/sudarshan_chakra.js",
+   "status": "loaded",
+   "order": 68,
+   "kb": 31,
+   "lines": 612,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "SUDARSHAN_CHAKRA"
+   ],
+   "md5": "1f2736a6"
+  },
+  {
+   "path": "src/predictions/timing/varshaphala.js",
+   "was": "src/predictions/logic/varshaphala.js",
+   "status": "loaded",
+   "order": 66,
+   "kb": 27,
+   "lines": 565,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "VARSHAPHALA"
+   ],
+   "md5": "25efb54e"
+  },
+  {
+   "path": "src/predictions/ui/panel_worker.js",
+   "was": "src/predictions/logic/panel_worker.js",
+   "status": "worker",
+   "order": null,
+   "kb": 3,
+   "lines": 64,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "f31bfa40"
+  },
+  {
+   "path": "src/predictions/ui/predictions_ui.js",
+   "was": "src/predictions/logic/predictions_ui.js",
+   "status": "loaded",
+   "order": 74,
+   "kb": 112,
+   "lines": 2325,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [
+    "PREDICTIONS_UI",
+    "clearProgress",
+    "divLon",
+    "drawChartInPredictionPanel",
+    "drawSudarshanChakraInPanel",
+    "fmtDeg",
+    "formatDateDisplay",
+    "formatDateISO",
+    "formatJD",
+    "initPredictionsUI",
+    "kpRedrawVisibleCharts",
+    "kpSelectWorkflowTab",
+    "makeEditable",
+    "renderAstrologyKnowledgeSection",
+    "renderCurrentDashaSection",
+    "renderDailyCombinationsSection",
+    "renderDashaTimelineSection",
+    "renderGroupedSahamAnalysis",
+    "renderKarraCareerSection",
+    "renderKpWorkflow",
+    "renderMarriageTimingSection",
+    "renderMultiChartAnalysisSection",
+    "renderNatalDegreesSection",
+    "renderOptimalDatesSection",
+    "renderSahamsSection",
+    "renderSudarshanChakraInfoSection",
+    "renderVarshaphalaSection",
+    "savePredictionOverride",
+    "shiftPredDate",
+    "showProgress",
+    "updateMarriagePanel",
+    "updatePredictionsDisplay"
+   ],
+   "md5": "7fdbbec0"
+  },
+  {
+   "path": "tests/CHECK_PREDICTIONS.js",
+   "was": "CHECK_PREDICTIONS.js",
+   "status": "test (node)",
+   "order": null,
+   "kb": 10,
+   "lines": 268,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "26269a9c"
+  },
+  {
+   "path": "tests/COMPREHENSIVE_TEST.js",
+   "was": "COMPREHENSIVE_TEST.js",
+   "status": "test (node)",
+   "order": null,
+   "kb": 14,
+   "lines": 256,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "62261359"
+  },
+  {
+   "path": "tests/CONSOLE_TEST.js",
+   "was": "CONSOLE_TEST.js",
+   "status": "test (node)",
+   "order": null,
+   "kb": 12,
+   "lines": 217,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "ebd8b2bd"
+  },
+  {
+   "path": "tests/YOGA_VALIDATOR.js",
+   "was": "YOGA_VALIDATOR.js",
+   "status": "test (node)",
+   "order": null,
+   "kb": 6,
+   "lines": 102,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "8ffc8e8f"
+  },
+  {
+   "path": "tests/test.js",
+   "was": "test.js",
+   "status": "test (node)",
+   "order": null,
+   "kb": 1,
+   "lines": 32,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "7ec33f6d"
+  },
+  {
+   "path": "tests/test_asc.js",
+   "was": "test_asc.js",
+   "status": "test (node)",
+   "order": null,
+   "kb": 1,
+   "lines": 31,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "f1a45463"
+  },
+  {
+   "path": "tests/test_navamsa.js",
+   "was": "test_navamsa.js",
+   "status": "test (node)",
+   "order": null,
+   "kb": 0,
+   "lines": 8,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "a2b86664"
+  },
+  {
+   "path": "tests/test_structure_validation.js",
+   "was": "test_structure_validation.js",
+   "status": "test (node)",
+   "order": null,
+   "kb": 12,
+   "lines": 259,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "a7aad72b"
+  },
+  {
+   "path": "tools/analyze_stubs.js",
+   "was": "analyze_stubs.js",
+   "status": "tool (node)",
+   "order": null,
+   "kb": 4,
+   "lines": 117,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "af48ab33"
+  },
+  {
+   "path": "tools/analyze_stubs_comprehensive.js",
+   "was": "analyze_stubs_comprehensive.js",
+   "status": "tool (node)",
+   "order": null,
+   "kb": 9,
+   "lines": 236,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "188adddf"
+  },
+  {
+   "path": "tools/analyze_stubs_simple.js",
+   "was": "analyze_stubs_simple.js",
+   "status": "tool (node)",
+   "order": null,
+   "kb": 3,
+   "lines": 78,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "ebd7be2f"
+  },
+  {
+   "path": "tools/check_braces.js",
+   "was": "check_braces.js",
+   "status": "tool (node)",
+   "order": null,
+   "kb": 0,
+   "lines": 13,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "27919076"
+  },
+  {
+   "path": "tools/db_build/build_new_dbs.js",
+   "was": "src/predictions/logic/build_new_dbs.js",
+   "status": "tool (node)",
+   "order": null,
+   "kb": 3,
+   "lines": 75,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "b8aa61cc"
+  },
+  {
+   "path": "tools/db_build/build_tushar_db.js",
+   "was": "src/predictions/db/build_tushar_db.js",
+   "status": "tool (node)",
+   "order": null,
+   "kb": 2,
+   "lines": 55,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "c95281d6"
+  },
+  {
+   "path": "tools/db_build/generate_custom_db.js",
+   "was": "src/predictions/db/generate_custom_db.js",
+   "status": "tool (node)",
+   "order": null,
+   "kb": 4,
+   "lines": 92,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "b417133b"
+  },
+  {
+   "path": "tools/js_manifest.js",
+   "was": "",
+   "status": "tool (node)",
+   "order": null,
+   "kb": 8,
+   "lines": 112,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "87c749ca"
+  },
+  {
+   "path": "tools/make_offline.js",
+   "was": "make_offline.js",
+   "status": "tool (node)",
+   "order": null,
+   "kb": 0,
+   "lines": 8,
+   "syntax": "ok",
+   "loadError": "",
+   "globals": [],
+   "md5": "7f0feded"
+  },
+  {
+   "path": "wasm/swisseph.js",
+   "was": "",
+   "status": "wasm glue",
+   "order": null,
+   "kb": 71,
+   "lines": 3,
+   "syntax": "ok (ES module)",
+   "loadError": "",
+   "globals": [],
+   "md5": "7d497313"
+  }
+ ],
+ "loadSmokeTest": [
+  {
+   "file": "constant.js",
+   "err": null,
+   "globals": [
+    "ASTRO_CONSTANTS"
+   ]
+  },
+  {
+   "file": "navamsa88.js",
+   "err": null,
+   "globals": [
+    "NAVAMSA_88"
+   ]
+  },
+  {
+   "file": "marriage.js",
+   "err": null,
+   "globals": [
+    "ANUKARI_RULES",
+    "BNN_NAK_PROPERTIES",
+    "BNN_PROPERTY_YOGAS",
+    "BNN_REMEDY_RITUALS",
+    "BNN_SPIRITUAL_YOGAS",
+    "BNN_YOGAS",
+    "MP_aspectsSign",
+    "MP_connected",
+    "MP_connectsToSign",
+    "MP_houseFromAsc",
+    "MP_isDebilitated",
+    "MP_isExalted",
+    "MP_isMalefic",
+    "MP_isOwnSign",
+    "MP_nakIndex",
+    "MP_nakInfo",
+    "MP_natRel",
+    "UPAGRAHA_EFFECTS",
+    "analyzeSagesMethodology",
+    "calculateAge",
+    "calculateAgeTriggers",
+    "calculateArgala",
+    "calculateArudhaLagna",
+    "calculateCharaDasha",
+    "calculateCharkarakas",
+    "calculateDashaMarriageScore",
+    "calculateEarlyMarriageScore",
+    "calculateLateMarriageScore",
+    "calculateMarriageProbability",
+    "calculatePrecisionScore",
+    "calculateSunTransitMonths",
+    "calculateTransitMarriageScore",
+    "calculateUpagrahas",
+    "calculateUpapadaLagna",
+    "calculateVivahaSaham",
+    "checkJaiminiAspect",
+    "checkKendraTrikona",
+    "checkMarriageAgeYogas",
+    "checkVedicAspect",
+    "findParivartana",
+    "generateAdvancedReport",
+    "generateRefinedResearchReport",
+    "getAnukariPlanets",
+    "getBNNConversations",
+    "getBhavatBhavaFromHouse",
+    "getDarakarakaInfo",
+    "getGoodNatureMarriageAfflictionChecks",
+    "getJaiminiReportHTML",
+    "getKarakaStrength",
+    "getLifeAfterMarriageAnalysis",
+    "getMarriageTimingAnalysis",
+    "getNavamsaAdhipatiLifelongConnection",
+    "getProbLabel",
+    "getSadeSatiDetails",
+    "getSaturnReturnDetails",
+    "getSpouseFeatureQualityProfile",
+    "getTimingSutras",
+    "getTransitCycleHTML",
+    "getUpapadaCharKarakaVerdict",
+    "renderBhavatBhavaFromSeventh",
+    "renderGoodNatureMarriageAfflictionChecks",
+    "renderLifeAfterMarriageAnalysis",
+    "renderMarriageTimingAnalysis",
+    "renderNavamsaAdhipatiConnections",
+    "renderSpouseFeatureQualityProfile",
+    "renderStepByStepMarriagePanel",
+    "renderUpapadaCharKarakaVerdict",
+    "runBNNAnalysis",
+    "runCompleteMarriageTiming",
+    "runMarriageAnalysis",
+    "runStepByStepMarriagePanel",
+    "scanAdvancedMarriageDates",
+    "scanVivahaSahamTransits",
+    "updateProbabilityTimeline"
+   ]
+  },
+  {
+   "file": "BTR_D24_method.js",
+   "err": null,
+   "globals": [
+    "BTR_D24_METHOD"
+   ]
+  },
+  {
+   "file": "yogas_data.js",
+   "err": null,
+   "globals": [
+    "BENEFICS",
+    "MALEFICS",
+    "YOGAS_DATA",
+    "YOGA_SIGNS",
+    "anyBeneficAspecting",
+    "anyBeneficIn",
+    "calculateYogaStrength",
+    "getAllYogas",
+    "getNabhasaPositions",
+    "getNavamsaSignIndex",
+    "getSignIndex",
+    "getYogaByName",
+    "getYogaRemedies",
+    "getYogasByCategory",
+    "getYogasByQuality",
+    "getYogasForDisplay",
+    "hasAllHousesOccupied",
+    "hasAspect",
+    "hasBeneficsAtRelativeHouses",
+    "hasPlanetAtHouse",
+    "houseCount",
+    "isDusthana",
+    "isExalted",
+    "isInNavamsaKendraOrTrikonaOrExalted",
+    "isKendra",
+    "isKendraTrikona",
+    "isOwnExaltedOrFriendly",
+    "isStrong",
+    "isTrikona",
+    "lordOfHouse",
+    "matchesNabhasaRule",
+    "planetsAtHouse",
+    "signLord"
+   ]
+  },
+  {
+   "file": "yoga_engine.js",
+   "err": null,
+   "globals": [
+    "buildThemedYogaSection",
+    "calculateOverallYogaIndex",
+    "calculateYogaStrengthLevel",
+    "compileRemedySuggestions",
+    "detectAllYogasInChart",
+    "findSupportingFactors",
+    "generateComprehensiveYogaReport",
+    "generateDonationSuggestions",
+    "generateRemedyPlan",
+    "generateRitualSuggestions",
+    "getTopYogasByStrength",
+    "getYogaRemedyDetails",
+    "recommendedDaysAndTimings"
+   ]
+  },
+  {
+   "file": "yoga_display.js",
+   "err": null,
+   "globals": [
+    "addYogaDashboardStyles",
+    "attachFilterListeners",
+    "attachYogaTileListeners",
+    "closeYogaModal",
+    "initializeYogaDashboard",
+    "renderFilterButtons",
+    "renderSummarySection",
+    "renderYogaDetailContent",
+    "renderYogaTile",
+    "renderYogasDashboard",
+    "showYogaDetailModal",
+    "toggleAllYogas"
+   ]
+  },
+  {
+   "file": "yoga_implementations.js",
+   "err": null,
+   "globals": [
+    "YOGA_IMPLEMENTATIONS",
+    "enhanceYogaImplementations",
+    "getSignLord"
+   ]
+  },
+  {
+   "file": "yoga_divisional_analysis.js",
+   "err": null,
+   "globals": [
+    "analyzeYogasAcrossDivisionalCharts",
+    "calculateDivisionalChartPlanets",
+    "calculateDivisionalLagna",
+    "calculateNavamsaPosition",
+    "castDivisionalChart",
+    "determineNakshatra",
+    "generateDivisionalYogaDisplay",
+    "getNavamsaStartSign",
+    "getVargaData",
+    "showDivisionalYogaAnalysis",
+    "showDivisionalYogas",
+    "summarizeDivisionalYogaFormations"
+   ]
+  },
+  {
+   "file": "yoga_formation_trace.js",
+   "err": null,
+   "globals": [
+    "YOGA_TRACE",
+    "__yogaTraceInstalled"
+   ]
+  },
+  {
+   "file": "celebrities_data.js",
+   "err": null,
+   "globals": [
+    "CELEBRITY_DATABASE"
+   ]
+  },
+  {
+   "file": "analysis.js",
+   "err": null,
+   "globals": [
+    "PREDICTION_ANALYSIS",
+    "getNakshatraLord",
+    "getNakshatraNature",
+    "getNakshatraReference"
+   ]
+  },
+  {
+   "file": "ashtakvarga_core.js",
+   "err": null,
+   "globals": [
+    "ASHTAKVARGA"
+   ]
+  },
+  {
+   "file": "ashtakvarga_secrets.js",
+   "err": null,
+   "globals": [
+    "ASHTAKVARGA_SECRETS_DISPLAY"
+   ]
+  },
+  {
+   "file": "ashtakvarga_display.js",
+   "err": null,
+   "globals": [
+    "ASHTAKVARGA_DISPLAY"
+   ]
+  },
+  {
+   "file": "forecasting.js",
+   "err": null,
+   "globals": [
+    "PREDICTION_FORECASTING"
+   ]
+  },
+  {
+   "file": "dasha_avastha.js",
+   "err": null,
+   "globals": [
+    "DASHA_AVASTHA"
+   ]
+  },
+  {
+   "file": "navamsha_year_progression.js",
+   "err": null,
+   "globals": [
+    "NAVAMSHA_YEARS"
+   ]
+  },
+  {
+   "file": "advanced_analysis.js",
+   "err": null,
+   "globals": [
+    "PREDICTION_ADVANCED"
+   ]
+  },
+  {
+   "file": "phaladeepika.js",
+   "err": null,
+   "globals": [
+    "PREDICTION_PHALADEEPIKA"
+   ]
+  },
+  {
+   "file": "classical_sources.js",
+   "err": null,
+   "globals": [
+    "CLASSICAL_SOURCES"
+   ]
+  },
+  {
+   "file": "Tushar_roy_db.js",
+   "err": null,
+   "globals": [
+    "TUSHAR_DB"
+   ]
+  },
+  {
+   "file": "Saral_jyotish_db.js",
+   "err": null,
+   "globals": [
+    "SARAL_JYOTISH_DB"
+   ]
+  },
+  {
+   "file": "Astro_pathshala_db.js",
+   "err": null,
+   "globals": [
+    "ASTRO_PATHSHALA_DB"
+   ]
+  },
+  {
+   "file": "arun_pandit_db.js",
+   "err": null,
+   "globals": [
+    "ARUN_PANDIT_DB"
+   ]
+  },
+  {
+   "file": "ASTROLOGY_MADE_EASY_db.js",
+   "err": null,
+   "globals": [
+    "ASTROLOGY_MADE_EASY_DB"
+   ]
+  },
+  {
+   "file": "bnn_db.js",
+   "err": null,
+   "globals": [
+    "BNN_DB"
+   ]
+  },
+  {
+   "file": "kaalpurush_astrology_db.js",
+   "err": null,
+   "globals": [
+    "KAALPURUSH_ASTROLOGY_DB"
+   ]
+  },
+  {
+   "file": "TATHASTU_Anubhav_db.js",
+   "err": null,
+   "globals": [
+    "TATHASTU_ANUBHAV_DB"
+   ]
+  },
+  {
+   "file": "the_professor_db.js",
+   "err": null,
+   "globals": [
+    "THE_PROFESSOR_DB"
+   ]
+  },
+  {
+   "file": "Tusharr_roy___Videos_db.js",
+   "err": null,
+   "globals": [
+    "TUSHARR_ROY___VIDEOS_DB"
+   ]
+  },
+  {
+   "file": "vedang_jyotis_by_shiv_sharma_db.js",
+   "err": null,
+   "globals": [
+    "VEDANG_JYOTIS_BY_SHIV_SHARMA_DB"
+   ]
+  },
+  {
+   "file": "custom_db_en.js",
+   "err": null,
+   "globals": [
+    "ASTRO_CUSTOM_DB_EN"
+   ]
+  },
+  {
+   "file": "custom_db_hi.js",
+   "err": null,
+   "globals": [
+    "ASTRO_CUSTOM_DB_HI"
+   ]
+  },
+  {
+   "file": "generic_analyzer.js",
+   "err": null,
+   "globals": [
+    "GENERIC_ANALYZER",
+    "extractContext"
+   ]
+  },
+  {
+   "file": "astrology_knowledge.js",
+   "err": null,
+   "globals": [
+    "ASTRO_KNOWLEDGE",
+    "getAstrologyInsight"
+   ]
+  },
+  {
+   "file": "saravali_conjunctions.js",
+   "err": null,
+   "globals": [
+    "SARAVALI_CONJUNCTIONS"
+   ]
+  },
+  {
+   "file": "saravali_volume_1.js",
+   "err": null,
+   "globals": [
+    "SARAVALI_VOLUME_1"
+   ]
+  },
+  {
+   "file": "saravali_volume_2.js",
+   "err": null,
+   "globals": [
+    "SARAVALI_VOLUME_2"
+   ]
+  },
+  {
+   "file": "bphs_predictions.js",
+   "err": null,
+   "globals": [
+    "BPHS_PREDICTIONS"
+   ]
+  },
+  {
+   "file": "laghu_parashari_predictions.js",
+   "err": null,
+   "globals": [
+    "LAGHU_PARASHARI_PREDICTIONS"
+   ]
+  },
+  {
+   "file": "phaladeepika_predictions.js",
+   "err": null,
+   "globals": [
+    "PHALADEEPIKA_PREDICTIONS"
+   ]
+  },
+  {
+   "file": "matching.js",
+   "err": null,
+   "globals": [
+    "MATCHING",
+    "doChartMatching"
+   ]
+  },
+  {
+   "file": "sankhya_prasna.js",
+   "err": null,
+   "globals": [
+    "SANKHYA_PRASNA",
+    "checkRelationship"
+   ]
+  },
+  {
+   "file": "kashyapa_nadi.js",
+   "err": null,
+   "globals": [
+    "KASHYAPA_NADI",
+    "getCurrentPlanets",
+    "getHoraLordNow"
+   ]
+  },
+  {
+   "file": "Tushar_roy.js",
+   "err": null,
+   "globals": [
+    "TUSHAR_ROY",
+    "viewTusharTopic"
+   ]
+  },
+  {
+   "file": "sahams.js",
+   "err": null,
+   "globals": [
+    "CALCULATE_SAHAMS",
+    "GET_SAHAM_ACTIVATIONS",
+    "IS_SAHAM_ACTIVE",
+    "SAHAMS",
+    "calculateBasicSaham",
+    "getSignNumber",
+    "isBetweenShortArc",
+    "norm360"
+   ]
+  },
+  {
+   "file": "shadbala.js",
+   "err": null,
+   "globals": [
+    "SHADBALA"
+   ]
+  },
+  {
+   "file": "graha_maitri.js",
+   "err": null,
+   "globals": [
+    "GRAHA_MAITRI"
+   ]
+  },
+  {
+   "file": "hora_analysis.js",
+   "err": null,
+   "globals": [
+    "HORA_ANALYSIS",
+    "showHoraAnalysis"
+   ]
+  },
+  {
+   "file": "dasha_transit_relations.js",
+   "err": null,
+   "globals": [
+    "DASHA_TRANSIT_RELATIONS"
+   ]
+  },
+  {
+   "file": "sahdharm_sambandh_predictor.js",
+   "err": null,
+   "globals": [
+    "SAHDHARM_SAMBANDH_PREDICTOR"
+   ]
+  },
+  {
+   "file": "disease_predictor.js",
+   "err": null,
+   "globals": [
+    "DISEASE_PREDICTOR"
+   ]
+  },
+  {
+   "file": "mundane_astrology.js",
+   "err": null,
+   "globals": [
+    "MUNDANE_ASTROLOGY"
+   ]
+  },
+  {
+   "file": "panchang_engine.js",
+   "err": null,
+   "globals": [
+    "PANCHANG_ENGINE"
+   ]
+  },
+  {
+   "file": "vrat_festival_engine.js",
+   "err": null,
+   "globals": [
+    "VRAT_FESTIVAL_ENGINE"
+   ]
+  },
+  {
+   "file": "business_muhurta_calendar.js",
+   "err": null,
+   "globals": [
+    "BUSINESS_MUHURTA",
+    "KP_MUHURTA"
+   ]
+  },
+  {
+   "file": "guru_trikona_dhanagam.js",
+   "err": null,
+   "globals": [
+    "GURU_TRIKONA_DHANAGAM"
+   ]
+  },
+  {
+   "file": "business_tarachakra.js",
+   "err": null,
+   "globals": [
+    "analyzeD9BusinessType",
+    "buildGridHTML",
+    "buildPlanetaryBirthStarsHTML",
+    "buildTaraChakra",
+    "buildTaraDetailCard",
+    "checkBusinessTaraProfiles",
+    "elementOfSign",
+    "getAtiMitraPlanet",
+    "getNakshatrasByRuler",
+    "renderAshtakvargaBusinessSection",
+    "renderD9BusinessType",
+    "renderNavamsa88BusinessSection",
+    "renderTaraChakra",
+    "renderTaraProfileResults",
+    "taraEscape",
+    "taraProfileRelation",
+    "taraSavedProfileMoon"
+   ]
+  },
+  {
+   "file": "yogi_graha.js",
+   "err": null,
+   "globals": [
+    "YOGI_GRAHA"
+   ]
+  },
+  {
+   "file": "hit_astrology.js",
+   "err": null,
+   "globals": [
+    "HitAstrologyEngine"
+   ]
+  },
+  {
+   "file": "ap_prediction_day.js",
+   "err": null,
+   "globals": [
+    "AP_PREDICTION_DAY"
+   ]
+  },
+  {
+   "file": "ap_prediction_tithi.js",
+   "err": null,
+   "globals": [
+    "AP_PREDICTION_TITHI"
+   ]
+  },
+  {
+   "file": "ap_prediction_yoga.js",
+   "err": null,
+   "globals": [
+    "AP_PREDICTION_YOGA"
+   ]
+  },
+  {
+   "file": "navamsha_analysis.js",
+   "err": null,
+   "globals": [
+    "NAVAMSHA_ANALYSIS"
+   ]
+  },
+  {
+   "file": "varshaphala.js",
+   "err": null,
+   "globals": [
+    "VARSHAPHALA"
+   ]
+  },
+  {
+   "file": "step2step_panchang.js",
+   "err": null,
+   "globals": [
+    "STEP2STEP_PANCHANG",
+    "_s2sGetNakDetails",
+    "buildJaiminiSection",
+    "buildParivartanAndDualLordshipSection",
+    "buildPropertyYogaSection",
+    "buildTaraChakraAndMoolTrikonaSection",
+    "getHouseKeywords",
+    "refreshVarshaphala",
+    "renderLordTaraAnalysis",
+    "renderVarshaphalaPrediction",
+    "showMaasaphalaMonth"
+   ]
+  },
+  {
+   "file": "sudarshan_chakra.js",
+   "err": null,
+   "globals": [
+    "SUDARSHAN_CHAKRA"
+   ]
+  },
+  {
+   "file": "karra_analysis.js",
+   "err": null,
+   "globals": [
+    "KARRA_ANALYSIS"
+   ]
+  },
+  {
+   "file": "translations.js",
+   "err": null,
+   "globals": [
+    "I18N"
+   ]
+  },
+  {
+   "file": "bnn_prediction.js",
+   "err": null,
+   "globals": [
+    "PLANET_IDS",
+    "planetNames"
+   ]
+  },
+  {
+   "file": "bnn_engine.js",
+   "err": null,
+   "globals": [
+    "BNN_ENGINE"
+   ]
+  },
+  {
+   "file": "bnn_logic.js",
+   "err": null,
+   "globals": [
+    "buildBnnChartDataFromNatal",
+    "findActivatedPlanetsForProgressionRound",
+    "findBnnDbExcerpts",
+    "generateBnnPrediction",
+    "generateCareerSaturnCombinationsHtml",
+    "generateCareerSaturnCombinationsHtml3",
+    "generateCorePrinciplesHtml",
+    "generateEducationAnalysisHtml",
+    "generateEducationMercuryCombinationsHtml",
+    "generateHealthPatternsHtml",
+    "generateKarmicPathHtml",
+    "generateKarmicPathHtml2",
+    "generateMarriageObstaclesLoveHtml",
+    "generateNatalBnnAnalysis",
+    "generateProfessionHtml",
+    "generateProgenyIssuesHtml",
+    "generateProgressionHtml",
+    "generatePropertyVenusCombinationsHtml",
+    "generateSpecialYogasHtml",
+    "generateTransitHtml",
+    "getBnnHeroIdentifier",
+    "getYearlyProgressionPrediction",
+    "isBnnRetro",
+    "renderBnnDbExcerptsHtml",
+    "renderBnnEngineSectionHtml",
+    "renderNatalBnnAnalysisHtml",
+    "runBnnEngineSection"
+   ]
+  },
+  {
+   "file": "predictions_ui.js",
+   "err": null,
+   "globals": [
+    "PREDICTIONS_UI",
+    "clearProgress",
+    "divLon",
+    "drawChartInPredictionPanel",
+    "drawSudarshanChakraInPanel",
+    "fmtDeg",
+    "formatDateDisplay",
+    "formatDateISO",
+    "formatJD",
+    "initPredictionsUI",
+    "kpRedrawVisibleCharts",
+    "kpSelectWorkflowTab",
+    "makeEditable",
+    "renderAstrologyKnowledgeSection",
+    "renderCurrentDashaSection",
+    "renderDailyCombinationsSection",
+    "renderDashaTimelineSection",
+    "renderGroupedSahamAnalysis",
+    "renderKarraCareerSection",
+    "renderKpWorkflow",
+    "renderMarriageTimingSection",
+    "renderMultiChartAnalysisSection",
+    "renderNatalDegreesSection",
+    "renderOptimalDatesSection",
+    "renderSahamsSection",
+    "renderSudarshanChakraInfoSection",
+    "renderVarshaphalaSection",
+    "savePredictionOverride",
+    "shiftPredDate",
+    "showProgress",
+    "updateMarriagePanel",
+    "updatePredictionsDisplay"
+   ]
+  },
+  {
+   "file": "gochar.js",
+   "err": null,
+   "globals": [
+    "GOCHAR"
+   ]
+  },
+  {
+   "file": "sawhney_event_timing.js",
+   "err": null,
+   "globals": [
+    "SAWHNEY_TIMING"
+   ]
+  },
+  {
+   "file": "KP_placidus.js",
+   "err": null,
+   "globals": [
+    "KP_PLACIDUS"
+   ]
+  },
+  {
+   "file": "KP_prediction.js",
+   "err": null,
+   "globals": [
+    "KP_PREDICTION"
+   ]
+  },
+  {
+   "file": "KP_harish_reference.js",
+   "err": null,
+   "globals": [
+    "KP_CROREPATI",
+    "KP_HARISH_REFERENCE"
+   ]
+  },
+  {
+   "file": "KP_prediction_2.js",
+   "err": null,
+   "globals": [
+    "KP_PREDICTION_2"
+   ]
+  },
+  {
+   "file": "KP_prediction_3.js",
+   "err": null,
+   "globals": [
+    "KP_PREDICTION_3"
+   ]
+  },
+  {
+   "file": "KP_prediction_4.js",
+   "err": null,
+   "globals": [
+    "KP_PREDICTION_4"
+   ]
+  },
+  {
+   "file": "KP_prediction_5.js",
+   "err": null,
+   "globals": [
+    "KP_PREDICTION_5"
+   ]
+  },
+  {
+   "file": "KP_prediction_6.js",
+   "err": null,
+   "globals": [
+    "KP_PREDICTION_6"
+   ]
+  },
+  {
+   "file": "KP_prediction_7.js",
+   "err": null,
+   "globals": [
+    "KP_PREDICTION_7"
+   ]
+  },
+  {
+   "file": "KP_prediction_8.js",
+   "err": null,
+   "globals": [
+    "KP8_filterLib",
+    "KP8_showDetail",
+    "KP_PREDICTION_8"
+   ]
+  },
+  {
+   "file": "KP_prediction_9.js",
+   "err": null,
+   "globals": [
+    "KP9_applyHouses",
+    "KP9_clearHouses",
+    "KP9_runSearch",
+    "KP9_toggleHouse",
+    "KP9_togglePast",
+    "KP9_toggleResult",
+    "KP9_toggleSukshma",
+    "KP_PREDICTION_9"
+   ]
+  },
+  {
+   "file": "KP_prediction_10.js",
+   "err": null,
+   "globals": [
+    "KP_PREDICTION_10"
+   ]
+  },
+  {
+   "file": "KP_prediction_11.js",
+   "err": null,
+   "globals": [
+    "KP_PREDICTION_11"
+   ]
+  },
+  {
+   "file": "nakshatra_reference.js",
+   "err": null,
+   "globals": [
+    "NAKSHATRA_REFERENCE"
+   ]
+  },
+  {
+   "file": "KP_result_strength.js",
+   "err": null,
+   "globals": [
+    "KP_RESULT_STRENGTH",
+    "_again"
+   ]
+  },
+  {
+   "file": "KP_prediction_12.js",
+   "err": null,
+   "globals": [
+    "KP_PREDICTION_12"
+   ]
+  },
+  {
+   "file": "KP_wealth_rules_ext.js",
+   "err": null,
+   "globals": [
+    "KP_WEALTH_RULES_EXT"
+   ]
+  },
+  {
+   "file": "nakshatra_personality_data.js",
+   "err": null,
+   "globals": [
+    "NAKSHATRA_PERSONALITY"
+   ]
+  },
+  {
+   "file": "karana_ext.js",
+   "err": null,
+   "globals": [
+    "KARANA_RULES_EXT"
+   ]
+  },
+  {
+   "file": "pancha_pakshi.js",
+   "err": null,
+   "globals": [
+    "PANCHA_PAKSHI"
+   ]
+  },
+  {
+   "file": "nakshatra_rules_ext.js",
+   "err": null,
+   "globals": [
+    "NAKSHATRA_RULES_EXT"
+   ]
+  },
+  {
+   "file": "KP_prediction_13.js",
+   "err": null,
+   "globals": [
+    "KP_PREDICTION_13"
+   ]
+  },
+  {
+   "file": "KP_family_events.js",
+   "err": null,
+   "globals": [
+    "KP_FAMILY_EVENTS"
+   ]
+  },
+  {
+   "file": "saral_family_events.js",
+   "err": null,
+   "globals": [
+    "SARAL_FAMILY_EVENTS"
+   ]
+  },
+  {
+   "file": "KP_prediction_14_ansh.js",
+   "err": null,
+   "globals": [
+    "KP_PREDICTION_14"
+   ]
+  },
+  {
+   "file": "RKP.js",
+   "err": null,
+   "globals": [
+    "RKP_ASTROLOGY"
+   ]
+  },
+  {
+   "file": "test_verification.js",
+   "err": null,
+   "globals": [
+    "TEST_RESULTS",
+    "runSystemTests",
+    "runTests"
+   ]
+  },
+  {
+   "file": "numerology.js",
+   "err": null,
+   "globals": [
+    "NUMEROLOGY"
+   ]
+  },
+  {
+   "file": "lalkitab_cause.js",
+   "err": null,
+   "globals": [
+    "LAL_KITAB_CAUSE"
+   ]
+  },
+  {
+   "file": "lalkitab_remedies.js",
+   "err": null,
+   "globals": [
+    "LAL_KITAB_REMEDIES"
+   ]
+  },
+  {
+   "file": "lalkitab.js",
+   "err": null,
+   "globals": [
+    "LAL_KITAB"
+   ]
+  },
+  {
+   "file": "AI_prediction.js",
+   "err": null,
+   "globals": [
+    "AI_PREDICTION"
+   ]
+  },
+  {
+   "file": "jemini_prediction.js",
+   "err": null,
+   "globals": [
+    "JEMINI_PREDICTION"
+   ]
+  },
+  {
+   "file": "varga_text_analysis.js",
+   "err": null,
+   "globals": [
+    "VARGA_TEXT_ANALYSIS"
+   ]
+  },
+  {
+   "file": "jaimini_rules_ext.js",
+   "err": null,
+   "globals": [
+    "JAIMINI_RULES_EXT"
+   ]
+  },
+  {
+   "file": "marriage_rules_ext.js",
+   "err": null,
+   "globals": [
+    "MARRIAGE_RULES_EXT"
+   ]
+  },
+  {
+   "file": "main.js",
+   "err": null,
+   "globals": [
+    "BIRTH",
+    "BIRTH_ASC",
+    "BIRTH_JD",
+    "BIRTH_PLANETS",
+    "BIRTH_SAHAMS",
+    "BTR_WORKING_TIME",
+    "CURRENT_ASCENDANT",
+    "CURRENT_DIV",
+    "CURRENT_HOUSES",
+    "CURRENT_PLANETARY_POSITIONS",
+    "GetDivisionalSign2",
+    "HORA_ACTIVITIES",
+    "KP_PLACIDUS_CUSPS",
+    "LAGNA_HORA_MAPPING",
+    "LORDS",
+    "NAK_LORDS",
+    "NODE_MODE",
+    "PANCHANG_UI_DATE",
+    "PANCHANG_UI_TAB",
+    "SHOW_CUSP_CHART",
+    "SIGNS",
+    "SIGNSYM",
+    "VARSHA_CHART",
+    "VCOL",
+    "VIMSH",
+    "VORD",
+    "VYRS",
+    "Writesvg",
+    "YOGINI",
+    "_charanLabel",
+    "_dashaPct",
+    "_fmtDur",
+    "_fmtShort",
+    "_getPlanetColor",
+    "_lordCell",
+    "_lordNakPada",
+    "_pAbbr",
+    "_pCol",
+    "advTick",
+    "alignTick",
+    "animateTransit",
+    "appendComparisonTable",
+    "applyChakraZoomTransform",
+    "applyImportedBirthProfile",
+    "birthJD",
+    "buildBirthProfileData",
+    "buildChakraData",
+    "buildPdfAsc",
+    "buildPdfPlanets",
+    "buildSeries",
+    "buildVimsh",
+    "buildYoginiDasha",
+    "buildYoginiSubs",
+    "calcAscendant",
+    "calcSunriseSunset",
+    "calculateBhavaChalit",
+    "calculateTransitScore",
+    "chogQuality",
+    "clearCache",
+    "closeChakraFloat",
+    "computeAll",
+    "computeAllVargas",
+    "computeAsc",
+    "computeBTRCandidateChart",
+    "computePreviewChart",
+    "computeSAV",
+    "contH",
+    "cosD",
+    "deleteProfile",
+    "dhaiyya",
+    "dignityBadgeHTML",
+    "dignityGlyph",
+    "displayMuhurtaResults",
+    "dms",
+    "drawComparisonOverlay",
+    "drawDChart",
+    "drawDashaBar",
+    "drawMainChart",
+    "exportAllProfilesXML",
+    "exportBirthProfile",
+    "filterYogas",
+    "findAspects",
+    "findConjs",
+    "findGeneralMuhurta",
+    "findNextPanchangTransition",
+    "findVedicTransitAspects",
+    "fix360",
+    "fmtCompact",
+    "fmtD",
+    "fmtDay",
+    "fmtFracTime",
+    "fmtFull",
+    "fmtTick",
+    "formatComparisonDegree",
+    "generateChakraChartSVG",
+    "get10thLord",
+    "getAyanamsa",
+    "getBNNReportHTML",
+    "getChakraZoomState",
+    "getChartPlanetsForDiv",
+    "getChogadiya",
+    "getComparisonActivePeriods",
+    "getComparisonCharts",
+    "getComparisonKP",
+    "getComparisonNatal",
+    "getDailyLagnas",
+    "getDashDesc",
+    "getDetailedHoraList",
+    "getDetailedMuhurtList",
+    "getDignityMark",
+    "getDragAfterElement",
+    "getElementType",
+    "getHeliocentric",
+    "getHexVar",
+    "getHora",
+    "getKPLords",
+    "getKarana",
+    "getMoneyGainSets",
+    "getMoonNakLord",
+    "getMoonSignNum",
+    "getNakshatra",
+    "getNakshatraConjEffect",
+    "getPanchangTimelineData",
+    "getPersonalHoraInsight",
+    "getPlanetDignity",
+    "getPlanetDisplayDetails",
+    "getPlanetSlotsForBhava",
+    "getPos",
+    "getSavedProfiles",
+    "getSignDir",
+    "getSignNature",
+    "getSubLord",
+    "getTickInt",
+    "getTithi",
+    "getVara",
+    "getVedicAspects",
+    "getVimsh",
+    "getYoga",
+    "getYogini",
+    "importAllProfilesXML",
+    "initActivatedPanel",
+    "initChakraZoom",
+    "initFloatingPanelDrag",
+    "initPrashna",
+    "isCombust",
+    "isHouseActivated",
+    "isRetrograde",
+    "jd",
+    "jupiterLon",
+    "karanaQuality",
+    "ketuLon",
+    "knotR",
+    "loadCelebIntoForm",
+    "loadDefaultProfile",
+    "loadPartnerProfile",
+    "loadProfile",
+    "marsLon",
+    "meanNodeLon",
+    "mercuryLon",
+    "moonLon",
+    "nakDeityOf",
+    "nakLordOf",
+    "nakshatraQuality",
+    "navamsaSignOf",
+    "navamshaRashiName",
+    "navamshaRashiNum",
+    "navamshaSignIndex0",
+    "openBTRPanel",
+    "openChakraFloat",
+    "openConjPanel",
+    "openDashaPanel",
+    "panchangValueFns",
+    "panelWorker",
+    "parseProfilesXML",
+    "partnerProfileKey",
+    "planetLon",
+    "populateMundaneChartOptions",
+    "populateMundaneSelects",
+    "predictMarriageTime",
+    "previewSavedProfile",
+    "profileToBirth",
+    "qNorm",
+    "qs",
+    "qualityLegendHTML",
+    "rahuLon",
+    "rebuildDashas",
+    "recalcBirth",
+    "redrawPartnerOverlay",
+    "refreshPartnerProfiles",
+    "render24hDialSVG",
+    "renderAll",
+    "renderAshtakvargaPanel",
+    "renderChakraDetailsPanel",
+    "renderConjCards",
+    "renderDashaPanel",
+    "renderDashaTransitPanel",
+    "renderMoneyGainTrail",
+    "renderMultiRingDialSVG",
+    "renderPanchangTimelineSVG",
+    "renderPartnerChartGrid",
+    "renderPartnerComparison",
+    "renderPartnerDetailTables",
+    "renderPreviewChart",
+    "renderSahdharmPanel",
+    "renderSvgChart",
+    "resetBTRTime",
+    "resetPanchangToToday",
+    "resortConj",
+    "runBTR",
+    "runBusinessAnalysis",
+    "runPrashna",
+    "s2h",
+    "sadeSati",
+    "saturnLon",
+    "saveBirthProfile",
+    "scoreConj",
+    "searchActivatedCombined",
+    "setDefaultProfile",
+    "setDisp",
+    "setPanchangDateFromInput",
+    "setVarshaMode",
+    "setupAutoCanvas",
+    "setupCanvas",
+    "setupDraggable",
+    "setupPanelWorkerMessages",
+    "shiftBTRTime",
+    "shiftPanchangDate",
+    "showPanchang",
+    "showPrashnaQuestions",
+    "showVarshaphala",
+    "showYogasPanel",
+    "signElement",
+    "signQuality",
+    "sinD",
+    "sunLon",
+    "switchHoraTab",
+    "tanD",
+    "tick",
+    "tithiQuality",
+    "toSid",
+    "toggleDTree",
+    "toggleKPPanel",
+    "togglePartnerComparison",
+    "togglePrashnaRules",
+    "toggleTransitFullScreen",
+    "trueNodeLon",
+    "updateActiveDashas",
+    "updateAlerts",
+    "updateBirthPreview",
+    "updateCurrentTbl",
+    "updateDashaList",
+    "updateDchartTitle",
+    "updateKaalPurushPanel",
+    "updatePlanetTable",
+    "updateRange",
+    "updateSavedProfilesList",
+    "updateYoginiList",
+    "vargottamaAmsaNum",
+    "venusLon",
+    "wrapChakraZoomable",
+    "yogaQuality"
+   ]
+  }
+ ]
+}

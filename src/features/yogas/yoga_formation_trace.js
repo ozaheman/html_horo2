@@ -23,6 +23,8 @@
   const registry = {};            // key "Name|D9" -> { analysis, chart }
   const lastChart = {};           // "D9" -> chart
 
+  const isHi = () => !!(global.I18N && global.I18N.current === 'hi');
+  const T = (en, hi) => (isHi() ? hi : en);
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const vKey = v => 'D' + (Number(String(v == null ? 1 : v).replace(/\D/g, '')) || 1);
   const key = (name, varga) => name + '|' + vKey(varga);
@@ -108,10 +110,10 @@
   const TD = 'padding:3px 6px;border-bottom:1px solid #e3e3e3;text-align:left;';
 
   function evidenceTable(chart, items) {
-    if (!items.length) return '<div style="color:#777;font-size:12px;">The evaluator did not name specific planets; use the house-lord map below to verify by hand.</div>';
+    if (!items.length) return '<div style="color:#777;font-size:12px;">' + T('The evaluator did not name specific planets; use the house-lord map below to verify by hand.', 'मूल्यांकन ने विशेष ग्रहों के नाम नहीं दिए; नीचे के भाव-स्वामी मानचित्र से हाथ से जाँचें।') + '</div>';
     const rows = items.map(it => {
       const p = chart.planets && chart.planets[it.planet];
-      if (!p) return `<tr><td style="${TD}">${it.planet}</td><td style="${TD}" colspan="6">not present in this chart</td></tr>`;
+      if (!p) return `<tr><td style="${TD}">${it.planet}</td><td style="${TD}" colspan="6">${T('not present in this chart', 'इस चार्ट में उपलब्ध नहीं')}</td></tr>`;
       const sn = planetSign(p), d = planetDeg(p), h = houseOf(chart, p);
       const d1 = p.d1Sign ? ` <span style="color:#999">(D1: ${esc(p.d1Sign)} ${p.d1Degree != null ? Number(p.d1Degree).toFixed(1) + '°' : ''})</span>` : '';
       return `<tr><td style="${TD}"><b>${it.planet}</b></td><td style="${TD}">${esc(it.roles.join(', ') || '—')}</td>
@@ -119,7 +121,7 @@
         <td style="${TD}">${d == null ? '—' : d.toFixed(2) + '°'}</td><td style="${TD}">${esc(p.status || '—')}</td>
         <td style="${TD}">${p.retro || p.isRetrograde ? 'R' : ''}${p.combust ? ' C' : ''}</td></tr>`;
     }).join('');
-    return `<div style="overflow-x:auto;"><table style="${TBL}"><tr style="color:#888;"><th style="${TD}">Planet</th><th style="${TD}">Role</th><th style="${TD}">Sign</th><th style="${TD}">House</th><th style="${TD}">Deg</th><th style="${TD}">Status</th><th style="${TD}">R/C</th></tr>${rows}</table></div>`;
+    return `<div style="overflow-x:auto;"><table style="${TBL}"><tr style="color:#888;"><th style="${TD}">${T('Planet', 'ग्रह')}</th><th style="${TD}">${T('Role', 'भूमिका')}</th><th style="${TD}">${T('Sign', 'राशि')}</th><th style="${TD}">${T('House', 'भाव')}</th><th style="${TD}">${T('Deg', 'अंश')}</th><th style="${TD}">${T('Status', 'स्थिति')}</th><th style="${TD}">R/C</th></tr>${rows}</table></div>`;
   }
 
   function houseLordMap(chart, highlight) {
@@ -132,8 +134,8 @@
       rows.push(`<tr style="${hl}"><td style="${TD}">H${h}</td><td style="${TD}">${esc(signName(sn))}</td><td style="${TD}">${esc(lord)}</td>
         <td style="${TD}">${p ? esc(signName(ps)) + ' (H' + ph + ')' : '—'}</td></tr>`);
     }
-    return `<details><summary style="cursor:pointer;color:#008ba3;font-size:12px;">House-lord map of ${esc(chart.__label || 'this chart')} (Lagna ${esc(signName(asc))}) — click to verify by hand</summary>
-      <table style="${TBL}margin-top:4px;"><tr style="color:#888;"><th style="${TD}">House</th><th style="${TD}">Sign</th><th style="${TD}">Lord</th><th style="${TD}">Lord placed in</th></tr>${rows.join('')}</table></details>`;
+    return `<details><summary style="cursor:pointer;color:#008ba3;font-size:12px;">${T('House-lord map of', 'भाव-स्वामी मानचित्र:')} ${esc(chart.__label || T('this chart', 'यह चार्ट'))} (${T('Lagna', 'लग्न')} ${esc(signName(asc))}) — ${T('click to verify by hand', 'हाथ से जाँचने के लिए खोलें')}</summary>
+      <table style="${TBL}margin-top:4px;"><tr style="color:#888;"><th style="${TD}">${T('House', 'भाव')}</th><th style="${TD}">${T('Sign', 'राशि')}</th><th style="${TD}">${T('Lord', 'स्वामी')}</th><th style="${TD}">${T('Lord placed in', 'स्वामी कहाँ')}</th></tr>${rows.join('')}</table></details>`;
   }
 
   function checklist(chart, items, yoga) {
@@ -142,12 +144,12 @@
       const p = chart.planets && chart.planets[it.planet];
       if (!p) return;
       const sn = planetSign(p), h = houseOf(chart, p), d = planetDeg(p);
-      li.push(`☐ ${it.planet}${it.roles.length ? ' (' + esc(it.roles.join(', ')) + ')' : ''} is in <b>${esc(signName(sn))}</b>, house ${h}${d != null ? ', ' + d.toFixed(1) + '°' : ''} of this chart`);
+      li.push(`☐ ${it.planet}${it.roles.length ? ' (' + esc(it.roles.join(', ')) + ')' : ''} ${T('is in', 'स्थित है')} <b>${esc(signName(sn))}</b>, ${T('house', 'भाव')} ${h}${d != null ? ', ' + d.toFixed(1) + '°' : ''} ${T('of this chart', 'इस चार्ट में')}`);
     });
-    li.push('☐ Rule text (Formation above) matches what the evaluator tested');
-    li.push('☐ Conjunction/aspect orb used by the engine (conjunction = same sign within 8°) is acceptable to you');
-    if (yoga.nullification) li.push('☐ Cancellation conditions below are NOT present in this chart');
-    li.push('☐ Same combination re-checked in the classical text cited below');
+    li.push('☐ ' + T('Rule text (Formation above) matches what the evaluator tested', 'नियम-पाठ (ऊपर Formation) वही है जो मूल्यांकन ने जाँचा'));
+    li.push('☐ ' + T('Conjunction/aspect orb used by the engine (conjunction = same sign within 8°) is acceptable to you', 'इंजन की युति/दृष्टि कक्षा (युति = एक राशि में 8° के भीतर) आपको स्वीकार्य है'));
+    if (yoga.nullification) li.push('☐ ' + T('Cancellation conditions below are NOT present in this chart', 'नीचे के भंग/निरस्तीकरण योग इस चार्ट में नहीं हैं'));
+    li.push('☐ ' + T('Same combination re-checked in the classical text cited below', 'वही संयोजन नीचे दिए शास्त्रीय स्रोत में दोबारा मिलाया'));
     return `<div style="font-size:12px;line-height:1.9;color:#444;">${li.join('<br>')}</div>`;
   }
 
@@ -175,14 +177,14 @@
       } catch (e) { why = 'evaluation error'; }
       const official = scope.indexOf(v) !== -1;
       return `<tr><td style="${TD}">D${v}</td>
-        <td style="${TD}color:${formed ? '#2e7d32' : '#999'};font-weight:${formed ? 700 : 400};">${formed ? 'Formed' : 'No'}</td>
+        <td style="${TD}color:${formed ? '#2e7d32' : '#999'};font-weight:${formed ? 700 : 400};">${formed ? T('Formed', 'बना') : T('No', 'नहीं')}</td>
         <td style="${TD}">${official ? 'official' : '<i style="color:#999">exploratory</i>'}</td>
         <td style="${TD}">${esc(why)}</td></tr>`;
     }).join('');
     if (!rows) return '';
-    return `<details><summary style="cursor:pointer;color:#008ba3;font-size:12px;">Where else does it form? (all vargas)</summary>
-      <div style="font-size:11px;color:#777;margin:3px 0;">"official" = vargas this yoga is declared for in the data; "exploratory" = same rule run on that varga, for comparison only (classical texts judge most yogas from D1).</div>
-      <div style="overflow-x:auto;"><table style="${TBL}"><tr style="color:#888;"><th style="${TD}">Varga</th><th style="${TD}">Result</th><th style="${TD}">Scope</th><th style="${TD}">Reason</th></tr>${rows}</table></div></details>`;
+    return `<details><summary style="cursor:pointer;color:#008ba3;font-size:12px;">${T('Where else does it form? (all vargas)', 'यह और कहाँ बनता है? (सभी वर्ग)')}</summary>
+      <div style="font-size:11px;color:#777;margin:3px 0;">${T('"official" = vargas this yoga is declared for in the data; "exploratory" = same rule run on that varga, for comparison only (classical texts judge most yogas from D1).', '"official" = डेटा में जिन वर्गों के लिए यह योग घोषित है; "exploratory" = उसी नियम को उस वर्ग पर चलाया, केवल तुलना के लिए (शास्त्रीय ग्रंथ अधिकांश योग D1 से देखते हैं)।')}</div>
+      <div style="overflow-x:auto;"><table style="${TBL}"><tr style="color:#888;"><th style="${TD}">${T('Varga', 'वर्ग')}</th><th style="${TD}">${T('Result', 'परिणाम')}</th><th style="${TD}">${T('Scope', 'दायरा')}</th><th style="${TD}">${T('Reason', 'कारण')}</th></tr>${rows}</table></div></details>`;
   }
 
   // ---------------- main renderer ----------------
@@ -195,45 +197,45 @@
     let html = '';
 
     if (!chart) {
-      return box('How it forms in the current chart', '<div style="color:#555;font-size:13px;">No chart evaluation is stored for this yoga yet. Re-render the chart, then reopen this yoga.</div>');
+      return box(T('How it forms in the current chart', 'वर्तमान चार्ट में यह कैसे बनता है'), '<div style="color:#555;font-size:13px;">' + T('No chart evaluation is stored for this yoga yet. Re-render the chart, then reopen this yoga.', 'इस योग का अभी कोई चार्ट-मूल्यांकन संग्रहीत नहीं है। चार्ट दोबारा बनाकर यह योग फिर खोलें।') + '</div>');
     }
     chart.__label = chart.__label || vk;
 
     const formed = !!a.detected;
     const vcolor = formed ? '#2e7d32' : '#757575';
     const verdict = `<div style="display:inline-block;padding:3px 10px;border-radius:12px;background:${vcolor}22;color:${vcolor};font-weight:700;font-size:12px;">
-        ${formed ? '✔ FORMED' : '✖ NOT FORMED'} in ${esc(vk)} (Lagna ${esc(signName(ascSign(chart)))})</div>`;
+        ${formed ? T('✔ FORMED', '✔ बना हुआ') : T('✖ NOT FORMED', '✖ नहीं बना')} ${T('in', 'में')} ${esc(vk)} (${T('Lagna', 'लग्न')} ${esc(signName(ascSign(chart)))})</div>`;
 
     const reason = formed
       ? (a.rationale ? `<div style="margin-top:8px;color:#333;font-style:italic;line-height:1.6;">"${esc(a.rationale)}"</div>`
-                     : '<div style="margin-top:8px;color:#777;font-size:12px;">The evaluator returned true without a written reason — use the evidence table to confirm it by hand.</div>')
-      : '<div style="margin-top:8px;color:#777;font-size:12px;">The rule below was tested on this chart and the condition was not met (reference only). The house-lord map shows the actual positions the rule looks at.</div>';
+                     : '<div style="margin-top:8px;color:#777;font-size:12px;">' + T('The evaluator returned true without a written reason — use the evidence table to confirm it by hand.', 'मूल्यांकन ने बिना कारण लिखे "हाँ" दिया — प्रमाण तालिका से हाथ से पुष्टि करें।') + '</div>')
+      : '<div style="margin-top:8px;color:#777;font-size:12px;">' + T('The rule below was tested on this chart and the condition was not met (reference only). The house-lord map shows the actual positions the rule looks at.', 'नीचे का नियम इस चार्ट पर जाँचा गया और शर्त पूरी नहीं हुई (केवल संदर्भ)। भाव-स्वामी मानचित्र वे वास्तविक स्थितियाँ दिखाता है जिन्हें नियम देखता है।') + '</div>';
 
     const items = formed ? involvedPlanets(a.rationale, tpl.description) : involvedPlanets('', tpl.description);
     const hh = mentionedHouses(a.rationale);
 
-    html += box('How it forms in the current chart (' + esc(vk) + ')',
+    html += box(T('How it forms in the current chart', 'वर्तमान चार्ट में यह कैसे बनता है') + ' (' + esc(vk) + ')',
       verdict + reason +
-      `<div style="margin-top:10px;font-weight:600;color:#008ba3;font-size:12px;">${formed ? 'Evidence — planets involved' : 'Planets the rule refers to'}</div>` + evidenceTable(chart, items) +
+      `<div style="margin-top:10px;font-weight:600;color:#008ba3;font-size:12px;">${formed ? T('Evidence — planets involved', 'प्रमाण — शामिल ग्रह') : T('Planets the rule refers to', 'नियम में उल्लिखित ग्रह')}</div>` + evidenceTable(chart, items) +
       `<div style="margin-top:8px;">${houseLordMap(chart, hh)}</div>`);
 
-    html += box('Manual verification checklist', checklist(chart, items, tpl), 'rgba(76,175,80,0.05)');
+    html += box(T('Manual verification checklist', 'हाथ से जाँच की सूची'), checklist(chart, items, tpl), 'rgba(76,175,80,0.05)');
 
     if (a.supportingFactors && (a.supportingFactors.length || Object.keys(a.supportingFactors).length) && formed) {
       const sf = a.supportingFactors, lines = [];
       if (Array.isArray(sf)) sf.forEach(x => lines.push(esc(typeof x === 'string' ? x : JSON.stringify(x))));
       else Object.keys(sf).forEach(k => { const v = sf[k]; if (Array.isArray(v) && v.length) lines.push('<b>' + esc(k) + ':</b> ' + v.map(x => esc(typeof x === 'string' ? x : JSON.stringify(x))).join('; ')); });
-      if (lines.length) html += box('Supporting factors found', '<div style="font-size:12px;color:#444;line-height:1.7;">' + lines.join('<br>') + '</div>', 'rgba(255,193,7,0.06)');
+      if (lines.length) html += box(T('Supporting factors found', 'सहायक कारक मिले'), '<div style="font-size:12px;color:#444;line-height:1.7;">' + lines.join('<br>') + '</div>', 'rgba(255,193,7,0.06)');
     }
 
     html += '<div style="margin:6px 0;">' + acrossVargas(tpl) + '</div>';
 
     const ref = tpl.referenceShloka;
-    html += box('Cross-reference (shloka / source)',
+    html += box(T('Cross-reference (shloka / source)', 'संदर्भ मिलान (श्लोक / स्रोत)'),
       `<div style="font-size:12px;color:#444;line-height:1.7;">
-        <b>Rule as stored:</b> ${esc(tpl.description || '—')}<br>
-        ${tpl.methodOfCalculation ? '<b>Method:</b> ' + esc(tpl.methodOfCalculation) + '<br>' : ''}
-        <b>Source note:</b> ${ref ? esc(ref) : '<span style="color:#b71c1c;">No source/verse is recorded for this yoga in the data. Add <code>referenceShloka</code> (text + chapter/verse) to its entry in yogas_data.js before treating it as verified.</span>'}
+        <b>${T('Rule as stored', 'संग्रहीत नियम')}:</b> ${esc(tpl.description || '—')}<br>
+        ${tpl.methodOfCalculation ? '<b>' + T('Method', 'विधि') + ':</b> ' + esc(tpl.methodOfCalculation) + '<br>' : ''}
+        <b>${T('Source note', 'स्रोत-टिप्पणी')}:</b> ${ref ? esc(ref) : '<span style="color:#b71c1c;">' + T('No source/verse is recorded for this yoga in the data. Add <code>referenceShloka</code> (text + chapter/verse) to its entry in yogas_data.js before treating it as verified.', 'इस योग के लिए डेटा में कोई स्रोत/श्लोक दर्ज नहीं है। सत्यापित मानने से पहले yogas_data.js में इसकी प्रविष्टि में <code>referenceShloka</code> (पाठ + अध्याय/श्लोक) जोड़ें।') + '</span>'}
        </div>`, 'rgba(156,39,176,0.05)');
     return html;
   }
