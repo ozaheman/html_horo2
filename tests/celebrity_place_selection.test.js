@@ -1,0 +1,27 @@
+const assert = require('assert');
+const fs = require('fs');
+const vm = require('vm');
+const source = fs.readFileSync(__dirname + '/../assets/js/main.js', 'utf8');
+const end = source.indexOf("// 'change' fires once a selection is committed");
+const snippet = source.slice(0, end);
+const nodes = {};
+['fName','fDate','fTime','fCity','fLat','fLon','fUtc','fTz','fAyan','fGender','partnerDate','partnerTime','partnerLat','partnerLon','calcResult','partnerSearchResults'].forEach(id => nodes[id] = {value:'',style:{},textContent:''});
+const context = {document:{getElementById:id=>nodes[id]||null},window:{},updateBirthPreview:()=>{context.previewCount++},previewCount:0};
+vm.createContext(context);
+vm.runInContext(snippet, context);
+const celebrity = {name:'Test Person',date:'1980-04-05',time:'09:30',city:'Test City',lat:12.5,lon:-45.25,utcOff:3.5,tz:'Etc/GMT-4',ayan:'lahiri',gender:'female'};
+assert.strictEqual(context.window.loadCelebObject(celebrity,'test'), true);
+assert.strictEqual(nodes.fName.value,'Test Person');
+assert.strictEqual(nodes.fDate.value,'1980-04-05');
+assert.strictEqual(nodes.fLat.value,12.5);
+assert.strictEqual(nodes.fTz.value,'Etc/GMT-4');
+assert.strictEqual(context.previewCount,1);
+// Missing values must not clear existing manual entries.
+nodes.fLat.value='99';
+context.window.loadCelebObject({name:'Partial Person'},'test');
+assert.strictEqual(nodes.fLat.value,'99');
+assert.strictEqual(context.window.applyPartnerCeleb(celebrity),true);
+assert.strictEqual(nodes.partnerDate.value,'05/04/1980');
+assert.strictEqual(nodes.partnerTime.value,'09:30');
+assert.strictEqual(nodes.partnerLon.value,-45.25);
+console.log('Celebrity selection mapping tests: passed');

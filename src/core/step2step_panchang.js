@@ -302,6 +302,12 @@ const getPlanetSafe = (name) => {
         </div>
       `;
     }
+    // 5C. KARMA (10th) AND SANGHATIKA (16th) NAKSHATRA (bilingual; nakshatra/karma_sanghatika_ext.js)
+    try {
+      if (window.KARMA_NAK_EXT && planets && ascendant) {
+        html += window.KARMA_NAK_EXT.renderNatal({ natalPlanets: planets, natalAsc: ascendant });
+      }
+    } catch (karmaErr) { console.warn('Karma/Sanghatika nakshatra section failed:', karmaErr); }
     // ============================================================
     // 6. PANCHANG PREDICTIONS SECTION (if available)
     // ============================================================

@@ -10,7 +10,41 @@
  * Khar Points (64th Navamsha, 22nd Drekkana), and Vish (Poisonous) Navamshas.
  */
 
+// Resolve divisional sign consistently with the application's main.js divLon().
+// navamsha_analysis.js loads before main.js, so this helper resolves the global
+// function at call time and has a local fallback for D2, D3 and D9.
+function getVargaSignSafe(longitude, division) {
+    const raw = Number(longitude);
+    if (!Number.isFinite(raw)) return null;
+    const lon = ((raw % 360) + 360) % 360;
+
+    if (typeof window.getVargaData === 'function') {
+        const result = window.getVargaData(lon, division);
+        if (result && Number.isFinite(Number(result.sign))) return Number(result.sign);
+    }
+    if (typeof window.divLon === 'function') {
+        const result = window.divLon(lon, division);
+        if (Number.isFinite(Number(result))) return Math.floor((((Number(result) % 360) + 360) % 360) / 30);
+    }
+
+    const sign = Math.floor(lon / 30);
+    const degree = lon % 30;
+    if (division === 3) return (sign + Math.floor(degree / 10) * 4) % 12;
+    if (division === 9) {
+        const starts = [0, 9, 6, 3, 0, 9, 6, 3, 0, 9, 6, 3];
+        return (starts[sign] + Math.min(8, Math.floor(degree / (30 / 9)))) % 12;
+    }
+    if (division === 2) {
+        const target = sign % 2 === 0
+            ? (degree < 15 ? 4 : 3)
+            : (degree < 15 ? 3 : 4);
+        return target;
+    }
+    return null;
+}
+
 window.NAVAMSHA_ANALYSIS = {
+    getVargaSign: getVargaSignSafe,
     getSignLord: function(signIndex) {
         return window.ASTRO_CONSTANTS.SIGN_LORDS[signIndex];
     },
@@ -100,8 +134,8 @@ window.NAVAMSHA_ANALYSIS = {
         
         // Karakamsa
         if (karakas.AK) {
-            let akD9 = typeof getVargaData === 'function' ? getVargaData(karakas.AK.totalLon, 9).sign : 0;
-            results.KarakamsaSign = window.ASTRO_CONSTANTS.SIGNS[akD9];
+            let akD9 = getVargaSignSafe(karakas.AK.totalLon, 9);
+            results.KarakamsaSign = akD9 === null ? '-' : window.ASTRO_CONSTANTS.SIGNS[akD9];
         } else {
             results.KarakamsaSign = '-';
         }
@@ -120,29 +154,29 @@ window.NAVAMSHA_ANALYSIS = {
 
         // 2. Khar Points
         // 64th Navamsha = 210 degrees from Planet
-        if (planets.Moon && typeof getVargaData === 'function') {
+        if (planets.Moon) {
             let moonLon = planets.Moon.longitude !== undefined ? planets.Moon.longitude : planets.Moon.sid;
             let khar64Lon = (moonLon + 210) % 360;
-            let navamsha64th = getVargaData(khar64Lon, 9).sign;
-            results.Khar64Lord = this.getSignLord(navamsha64th);
+            let navamsha64th = getVargaSignSafe(khar64Lon, 9);
+            results.Khar64Lord = navamsha64th === null ? '-' : this.getSignLord(navamsha64th);
         } else {
             results.Khar64Lord = '-';
         }
 
         // 64th Navamsha (4th sign from Ascendant's Navamsha sign)
-        if (typeof getVargaData === 'function') {
+        if (Number.isFinite(Number(ascLon))) {
             let khar64AscLon = (ascLon + 210) % 360;
-            let navamsha64th_asc = getVargaData(khar64AscLon, 9).sign;
-            results.Khar64Lord_Asc = this.getSignLord(navamsha64th_asc);
+            let navamsha64th_asc = getVargaSignSafe(khar64AscLon, 9);
+            results.Khar64Lord_Asc = navamsha64th_asc === null ? '-' : this.getSignLord(navamsha64th_asc);
         } else {
             results.Khar64Lord_Asc = '-';
         }
 
         // 22nd Drekkana = 210 degrees from Ascendant
-        if (typeof getVargaData === 'function') {
+        if (Number.isFinite(Number(ascLon))) {
             let drekkana22Lon = (ascLon + 210) % 360;
-            let drekkana22nd = getVargaData(drekkana22Lon, 3).sign;
-            results.Khar22Lord = this.getSignLord(drekkana22nd);
+            let drekkana22nd = getVargaSignSafe(drekkana22Lon, 3);
+            results.Khar22Lord = drekkana22nd === null ? '-' : this.getSignLord(drekkana22nd);
         } else {
             results.Khar22Lord = '-';
         }
@@ -162,13 +196,13 @@ window.NAVAMSHA_ANALYSIS = {
              let startDeg = (signD1 * rasiMultiplier) + (navIndex * navamsaLength);
              let endDeg = startDeg + navamsaLength;
              
-             let navamsa64Sign = typeof getVargaData === 'function' ? getVargaData(kharPointLon, 9).sign : 0;
+             let navamsa64Sign = getVargaSignSafe(kharPointLon, 9);
 
              return {
                  name: name,
                  rasi64: signD1,
                  navamsa64Sign: navamsa64Sign,
-                 navamsa64Lord: this.getSignLord(navamsa64Sign),
+                 navamsa64Lord: navamsa64Sign === null ? '-' : this.getSignLord(navamsa64Sign),
                  pointLon: parseFloat(kharPointLon.toFixed(4)),
                  startDeg: parseFloat(startDeg.toFixed(4)),
                  endDeg: parseFloat(endDeg.toFixed(4))
@@ -207,10 +241,8 @@ window.NAVAMSHA_ANALYSIS = {
 
                 if (isVish) {
                     let isSunHora = false;
-                    if (typeof getVargaData === 'function') {
-                        let hora = getVargaData(lon, 2).sign;
-                        if (hora === 4) isSunHora = true;
-                    }
+                    const hora = getVargaSignSafe(lon, 2);
+                    if (hora === 4) isSunHora = true;
 
                     results.vishPlanets.push({
                         name: p,
@@ -411,7 +443,7 @@ window.NAVAMSHA_ANALYSIS = {
     function buildD9Context(planets, ascendant) {
         const ascLon = getLon(ascendant);
         const d1AscSign = Math.floor(ascLon / 30);
-        const d9AscSign = typeof getVargaData === 'function' ? getVargaData(ascLon, 9).sign : Math.floor(((ascLon * 9) % 360) / 30);
+        const d9AscSign = getVargaSignSafe(ascLon, 9);
 
         const ctx = { d1AscSign, d9AscSign, planets: {} };
 
@@ -420,7 +452,7 @@ window.NAVAMSHA_ANALYSIS = {
             if (!planets[p]) return;
             const lon = getLon(planets[p]);
             const d1Sign = Math.floor(lon / 30);
-            const d9Sign = typeof getVargaData === 'function' ? getVargaData(lon, 9).sign : Math.floor(((lon * 9) % 360) / 30);
+            const d9Sign = getVargaSignSafe(lon, 9);
             const d9House = ((d9Sign - d9AscSign + 12) % 12) + 1;
             ctx.planets[p] = {
                 lon: lon,

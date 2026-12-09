@@ -1,0 +1,28 @@
+--- /tmp/orig_z/assets/js/main.js	2026-12-08 12:07:04.675774174 +0000
++++ assets/js/main.js	2026-12-08 12:07:04.809061697 +0000
+@@ -8059,6 +8059,15 @@
+       console.log('ASHTAKAVARGA BUSINESS SECRETS RENDERED');
+     }
+   } catch (e) { console.error('ASHTAKAVARGA BUSINESS SECRETS FAIL', e); }
++  // 1.64 STEP-BY-STEP BUSINESS READING (karma nakshatra, 73rd navamsha, dasha test) + D10 DEITIES (step_by_step_ext.js, deity_ext.js)
++  try {
++    if (BIRTH_PLANETS && BIRTH_ASC && window.STEP_BY_STEP_EXT) {
++      let dCtx = {};
++      try { const ref = (typeof TODAY !== 'undefined') ? TODAY : new Date(); const md = (typeof getVimsh === 'function') ? getVimsh(ref) : null; const ad = md && md.subs ? md.subs.find(s => ref >= s.start && ref < s.end) : null; dCtx = { md: md ? md.lord : null, ad: ad ? ad.lord : null }; } catch (e2) { dCtx = {}; }
++      el.innerHTML += window.STEP_BY_STEP_EXT.renderForBusinessPanel({ planets: BIRTH_PLANETS, asc: BIRTH_ASC, dasha: dCtx });
++      if (window.DEITY_EXT) el.innerHTML += window.DEITY_EXT.renderForPanel({ planets: BIRTH_PLANETS, asc: BIRTH_ASC, only: 'd10', title: 'D10 Deities: career direction' });
++    }
++  } catch (e) { console.error('STEP-BY-STEP BUSINESS FAIL', e); }
+   // 1.65 PANCHANG + BUSINESS MUHURTA + AUSPICIOUS CALENDAR GENERATOR
+   try {
+     if (window.PANCHANG_ENGINE && window.BUSINESS_MUHURTA && window.BIRTH) {
+@@ -9520,7 +9529,8 @@
+   const report = window.DISEASE_PREDICTOR.generateReport(window.BIRTH_PLANETS, window.BIRTH_ASC, dashaCtx);
+   contentEl.innerHTML = (window.KP_PREDICTION_11?.renderForDiseasePanel
+     ? window.KP_PREDICTION_11.renderForDiseasePanel() : '') + window.DISEASE_PREDICTOR.renderHTML(report) +
+-    (window.END_OF_LIFE_EXT ? window.END_OF_LIFE_EXT.renderForPanel({ planets: window.BIRTH_PLANETS, asc: window.BIRTH_ASC }) : '');
++    (window.END_OF_LIFE_EXT ? window.END_OF_LIFE_EXT.renderForPanel({ planets: window.BIRTH_PLANETS, asc: window.BIRTH_ASC }) : '') +
++    (window.STEP_BY_STEP_EXT ? window.STEP_BY_STEP_EXT.renderForDiseasePanel({ planets: window.BIRTH_PLANETS, asc: window.BIRTH_ASC, dasha: dashaCtx }) : '');
+   contentEl.dataset.generated = '1';
+ }
+ document.getElementById('btnGenerateDiseaseReport')?.addEventListener('click', renderDiseasePanel);

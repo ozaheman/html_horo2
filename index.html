@@ -405,6 +405,13 @@
     <select id="partnerProfile"></select>
     <p id="partnerProfileHint" role="status"></p>
     <label id="partnerOverlayControl" hidden><input type="checkbox" id="partnerOverlay" checked> Overlay partner on Mini Charts</label>
+    <div id="partnerMiniAnalysisControls" class="partner-mini-analysis-controls">
+      <strong>Mini-chart analysis layers</strong>
+      <label><input type="checkbox" id="chkPartnerDhanagam" checked> <span style="color:var(--gold);">💰 Money Gain Trail · Jupiter Dhanagam Yoga</span></label>
+      <label><input type="checkbox" id="chkPartner64Navamsha" checked> <span style="color:var(--rose);">64th Navamsha transit hits</span></label>
+      <small>Markers are calculated separately from each partner’s natal chart and the shared comparison date. In an overlay, current-native markers use gold/rose and partner markers use violet tones.</small>
+    </div>
+    <div id="partnerMiniAnalysisSummary" aria-live="polite"></div>
     <p id="partnerComparisonDate"></p>
     <details class="partner-data">
       <summary>Natal Planet Details · D1</summary>
@@ -903,7 +910,11 @@
           <option value="">-- Custom Inputs Below --</option>
         </select>
       </div>
-
+   <div class="fg" style="margin-bottom:10px;">
+        <label>🔎 Search Celebrity</label>
+        <input id="partnerSearch" type="search" autocomplete="off" placeholder="Type a name, place or year">
+        <div id="partnerSearchResults" style="display:none;max-height:240px;overflow:auto;margin-top:4px;background:var(--bg2);border:1px solid var(--border2);border-radius:4px;"></div>
+      </div>
       <div class="form-grid">
         <div class="fg">
           <label>Partner Date (DD/MM/YYYY)</label>
@@ -955,6 +966,11 @@
             <div class="modal-col-left" style="flex:0 0 calc(100% - 350px - 24px); min-width:0;">
                 <div class="sec-title" style="margin-top:0; margin-bottom:10px;">★ Celebrity Database</div>
                 <div class="form-grid" style="margin-bottom:20px; background:rgba(200,168,75,0.05); padding:10px; border-radius:4px; border:1px solid rgba(200,168,75,0.15);">
+                          <div class="fg" style="grid-column:1 / -1;">
+                        <label>🔎 Search Celebrity (all categories, incl. 7,700+ extra)</label>
+                        <input id="celebSearch" type="search" autocomplete="off" placeholder="Type a name, place or year — e.g. shah rukh, mumbai, 1965">
+                        <div id="celebSearchResults" style="display:none;max-height:260px;overflow:auto;margin-top:4px;background:var(--bg2);border:1px solid var(--border2);border-radius:4px;"></div>
+                    </div>
                     <div class="fg">
                         <label>Select Profession</label>
                         <select id="celebProfession">
@@ -1018,8 +1034,10 @@
                         <label>City / Location</label>
                         <div style="display:flex;gap:4px;">
                             <input id="fCity" placeholder="City name" value="Vadnagar, Gujarat, India" style="flex:1;min-width:0;">
-                            <button type="button" id="btnGeocodeCity" class="btn" title="Auto-fill Latitude/Longitude from city name" style="padding:0 8px;font-size:11px;white-space:nowrap;border-color:var(--cyan);color:var(--cyan);background:transparent;">📍 Locate</button>
+                            <button type="button" id="btnGeocodeCity" class="btn" title="Find coordinates for the entered birthplace" style="padding:0 8px;font-size:11px;white-space:nowrap;border-color:var(--cyan);color:var(--cyan);background:transparent;">📍 Place → Coordinates</button>
                         </div>
+                        <div id="birthPlaceLookupResults" style="display:none;max-height:150px;overflow:auto;margin-top:5px;border:1px solid var(--border);border-radius:4px;"></div>
+                        <button type="button" id="btnUseDeviceLocation" class="btn" style="margin-top:5px;padding:4px 8px;font-size:10px;border-color:var(--gold);color:var(--gold);background:transparent;">◎ Use device GPS</button>
                     </div>
                     <div class="fg"><label>Latitude (°N+/S-)</label><input type="number" id="fLat" step="0.0001" value="23.78"></div>
                     <div class="fg"><label>Longitude (°E+/W-)</label><input type="number" id="fLon" step="0.0001" value="72.63"></div>
@@ -1166,7 +1184,8 @@
 <script src="./src/features/yogas/yoga_divisional_analysis.js"></script>
 <script src="./src/features/yogas/yoga_formation_trace.js"></script>
 <script src="./src/data/celebrities_data.js"></script>
-
+<script src="./src/data/celebrities_extra.js"></script>
+<script src="./src/data/celebrity_search.js"></script>
 <!-- Prediction System Files -->
  
  
@@ -1262,10 +1281,14 @@
 <!-- Part 12: wealth planet positive/negative KP significators and Dasha finder -->
 <script src="./src/predictions/kp/KP_prediction_12.js"></script>
   <script src="./src/predictions/kp/KP_wealth_rules_ext.js"></script>
+  <script src="./src/predictions/kp/chalit_rules_ext.js"></script>
   <script src="./src/predictions/nakshatra/nakshatra_personality_data.js"></script>
   <script src="./src/predictions/nakshatra/karana_ext.js"></script>
   <script src="./src/predictions/nakshatra/pancha_pakshi.js"></script>
   <script src="./src/predictions/nakshatra/nakshatra_rules_ext.js"></script>
+  <script src="./src/predictions/nakshatra/karma_sanghatika_ext.js"></script>
+  <script src="./src/predictions/analysis/end_of_life_ext.js"></script>
+  <script src="./src/predictions/analysis/violent_death_ext.js"></script>
 <script src="./src/predictions/kp/KP_prediction_13.js"></script>
 <script src="./src/predictions/kp/KP_family_events.js"></script>
 <script src="./src/predictions/kp/saral_family_events.js"></script>
@@ -1288,6 +1311,9 @@
 <script src="./src/predictions/jaimini/varga_text_analysis.js"></script>
   <script src="./src/predictions/jaimini/jaimini_rules_ext.js"></script>
   <script src="./src/features/marriage/marriage_rules_ext.js"></script>
+  <script src="./src/features/marriage/spouse_name_ext.js"></script>
+  <script src="./src/predictions/deity/deity_ext.js"></script>
+  <script src="./src/predictions/analysis/step_by_step_ext.js"></script>
 
 <!-- Scripts moved -->
 <script src="./assets/js/main.js"></script>

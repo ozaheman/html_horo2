@@ -41,6 +41,57 @@ function loadCelebIntoForm(name, profession) {
     if (typeof updateBirthPreview === 'function') updateBirthPreview();
   }
 }
+// Apply a selected search result to the birth form. Only fields present in the
+// selected record are replaced; absent values never erase manually entered data.
+window.loadCelebObject = function (celeb, group) {
+  if (!celeb || typeof celeb !== 'object') return false;
+  const set = (id, value) => {
+    const el = document.getElementById(id);
+    if (el && value !== undefined && value !== null && value !== '') el.value = value;
+  };
+  set('fName', celeb.name);
+  set('fDate', celeb.date ? String(celeb.date).split('T')[0] : '');
+  set('fTime', celeb.time);
+  set('fCity', celeb.city);
+  set('fLat', celeb.lat);
+  set('fLon', celeb.lon);
+  set('fUtc', celeb.utcOff);
+  set('fTz', celeb.tz || celeb.timezone);
+  set('fAyan', celeb.ayan);
+  set('fGender', celeb.gender);
+  const res = document.getElementById('calcResult');
+  if (res) {
+    const warnings = [celeb.approx ? 'birth time is approximate' : '', celeb.locApprox ? 'birthplace coordinates are approximate' : '', celeb.lat == null || celeb.lon == null ? 'coordinates are missing — use Locate' : ''].filter(Boolean);
+    res.style.display = 'block';
+    res.style.color = warnings.length ? 'var(--gold)' : 'var(--cyan)';
+    res.textContent = `Selected ${celeb.name || 'celebrity'}${group ? ' · ' + group : ''}. ${warnings.length ? 'Check: ' + warnings.join('; ') + '.' : 'Birth fields replaced from selected record.'} Review details, then click Calculate & Close.`;
+  }
+  if (typeof updateBirthPreview === 'function') updateBirthPreview();
+  return true;
+};
+
+// Celebrity selection in Chart Matching fills the partner data fields.
+window.applyPartnerCeleb = function (celeb) {
+  if (!celeb || typeof celeb !== 'object') return false;
+  const set = (id, value) => {
+    const el = document.getElementById(id);
+    if (el && value !== undefined && value !== null && value !== '') el.value = value;
+  };
+  if (celeb.date) {
+    const parts = String(celeb.date).split('T')[0].split('-');
+    if (parts.length === 3) set('partnerDate', `${parts[2]}/${parts[1]}/${parts[0]}`);
+  }
+  set('partnerTime', celeb.time);
+  set('partnerLat', celeb.lat);
+  set('partnerLon', celeb.lon);
+  const status = document.getElementById('partnerSearchResults');
+  if (status) {
+    status.style.display = 'block';
+    status.textContent = `Loaded ${celeb.name || 'selected person'} into partner fields. ${celeb.approx ? 'Birth time is approximate. ' : ''}${celeb.locApprox ? 'Birthplace coordinates are approximate.' : ''}`;
+  }
+  return true;
+};
+
 // 'change' fires once a selection is committed; 'input' also fires as some browsers
 // let you arrow/scroll through the open <select> options, so the preview updates live.
 ['change', 'input'].forEach(evt => {
@@ -1616,12 +1667,12 @@ function s2h(signNum, ascSignNum) {
 }
 
 // ═══════════════════════════════════════════════════════════
-//  BIRTH DATA  (7 Oct 1977 · 23:45 IST · Bombay Santa Cruz)
-//  Exact coordinates: 72E50 / 19N05  UTC-5:30 (IST = +5:30)
+//  BIRTH DATA — default profile (reference PDF chart is declared separately below)
+//  Default birth profile: 17 Sep 1950 · 11:00 IST · Vadnagar, Gujarat
 // ═══════════════════════════════════════════════════════════
 window.BIRTH = {
   name: 'Native · 17 Sep 1950',
-  date: new Date(1950, 9, 17, 11,00, 0),
+  date: new Date(1950, 8, 17, 11,00, 0),
   lat: 23.78, lon: 72.63, utcOff: 5.5,   // 19N05 / 72E50
   city: 'Vadnagar, Gujarat, India',
   gender: 'male',
@@ -2896,6 +2947,7 @@ function drawDChart(cvId, customData) {
       }
     }
   }
+  if (customData?.analysisMarkers) drawMiniAnalysisMarkers(ctx, CE, customData.analysisMarkers);
 }
 
 
@@ -5017,45 +5069,80 @@ document.getElementById('calcBirth').addEventListener('click', () => {
 });
 
 // ═══════════════════════════════════════════════════════════
-//  GEOCODE CITY → LAT/LON (OpenStreetMap Nominatim, free/no-key)
+//  PLACE LOOKUP → LAT/LON (OpenStreetMap Nominatim)
+//  Show several matches so ambiguous place names are not silently misapplied.
 // ═══════════════════════════════════════════════════════════
+const placeLookupBox = document.getElementById('birthPlaceLookupResults');
 document.getElementById('btnGeocodeCity')?.addEventListener('click', async () => {
   const btn = document.getElementById('btnGeocodeCity');
-  const cityVal = (document.getElementById('fCity').value || '').trim();
+  const cityVal = (document.getElementById('fCity')?.value || '').trim();
   const res = document.getElementById('calcResult');
   if (!cityVal) {
-    if (res) { res.style.display = 'block'; res.style.color = 'var(--rose)'; res.innerHTML = '⚠ Enter a city name first.'; }
+    if (res) { res.style.display = 'block'; res.style.color = 'var(--rose)'; res.textContent = 'Enter a birthplace or location first.'; }
     return;
   }
   const origLabel = btn.textContent;
-  btn.textContent = '⏳ Locating…'; btn.disabled = true;
+  btn.textContent = 'Locating…'; btn.disabled = true;
   try {
-    const url = `https://nominatim.openstreetmap.org/search?format=json&limit=1&q=${encodeURIComponent(cityVal)}`;
+    const url = `https://nominatim.openstreetmap.org/search?format=json&addressdetails=1&limit=5&q=${encodeURIComponent(cityVal)}`;
     const resp = await fetch(url, { headers: { 'Accept': 'application/json' } });
     if (!resp.ok) throw new Error('HTTP ' + resp.status);
     const data = await resp.json();
-    if (data && data.length) {
-      const lat = parseFloat(data[0].lat), lon = parseFloat(data[0].lon);
-      document.getElementById('fLat').value = lat.toFixed(4);
-      document.getElementById('fLon').value = lon.toFixed(4);
-      if (res) {
-        res.style.display = 'block'; res.style.color = 'var(--cyan)';
-        res.innerHTML = `📍 Found "${data[0].display_name}" → Lat ${lat.toFixed(4)}, Lon ${lon.toFixed(4)}. Please double-check the UTC Offset for this location.`;
-      }
-      if (typeof updateBirthPreview === 'function') updateBirthPreview();
-    } else if (res) {
-      res.style.display = 'block'; res.style.color = 'var(--rose)';
-      res.innerHTML = `⚠ No match found for "${cityVal}". Try a more specific name (e.g. "City, Country") or enter Lat/Lon manually.`;
+    if (!data.length) throw new Error('No matching place found. Try adding the region or country.');
+    if (placeLookupBox) {
+      placeLookupBox.innerHTML = '<div style="padding:6px 8px;color:var(--muted);font-size:11px;">Choose the correct matching place:</div>';
+      data.forEach((item) => {
+        const option = document.createElement('button');
+        option.type = 'button';
+        option.className = 'btn';
+        option.style.cssText = 'display:block;width:100%;text-align:left;margin:0;border-radius:0;padding:7px 9px;font-size:11px;white-space:normal;';
+        option.textContent = item.display_name;
+        option.addEventListener('click', () => {
+          const lat = Number(item.lat), lon = Number(item.lon);
+          if (!Number.isFinite(lat) || !Number.isFinite(lon)) return;
+          document.getElementById('fLat').value = lat.toFixed(6);
+          document.getElementById('fLon').value = lon.toFixed(6);
+          if (res) {
+            res.style.display = 'block'; res.style.color = 'var(--cyan)';
+            res.textContent = `Coordinates selected: ${item.display_name} · ${lat.toFixed(6)}, ${lon.toFixed(6)}. Verify historical UTC offset for the birth date.`;
+          }
+          placeLookupBox.style.display = 'none';
+          if (typeof updateBirthPreview === 'function') updateBirthPreview();
+        });
+        placeLookupBox.appendChild(option);
+      });
+      placeLookupBox.style.display = 'block';
     }
+    if (res) { res.style.display = 'block'; res.style.color = 'var(--cyan)'; res.textContent = `${data.length} place match(es) found. Select the correct birthplace below.`; }
   } catch (err) {
-    console.error('Geocode failed:', err);
-    if (res) {
-      res.style.display = 'block'; res.style.color = 'var(--rose)';
-      res.innerHTML = '⚠ Could not reach the location lookup service. Please enter Latitude/Longitude manually.';
-    }
+    console.error('Place lookup failed:', err);
+    if (res) { res.style.display = 'block'; res.style.color = 'var(--rose)'; res.textContent = 'Could not find that place: ' + err.message; }
   } finally {
     btn.textContent = origLabel; btn.disabled = false;
   }
+});
+
+// Optional device GPS: this is the device's current position, not necessarily
+// the person's historical birthplace. It is kept separate from place search.
+document.getElementById('btnUseDeviceLocation')?.addEventListener('click', () => {
+  const btn = document.getElementById('btnUseDeviceLocation');
+  const res = document.getElementById('calcResult');
+  if (!navigator.geolocation) {
+    if (res) { res.style.display = 'block'; res.style.color = 'var(--rose)'; res.textContent = 'This browser does not support device location. Use the birthplace search instead.'; }
+    return;
+  }
+  btn.disabled = true; btn.textContent = 'Getting GPS…';
+  navigator.geolocation.getCurrentPosition((pos) => {
+    const lat = pos.coords.latitude, lon = pos.coords.longitude;
+    document.getElementById('fLat').value = lat.toFixed(6);
+    document.getElementById('fLon').value = lon.toFixed(6);
+    if (res) { res.style.display = 'block'; res.style.color = 'var(--gold)'; res.textContent = `Device location: ${lat.toFixed(6)}, ${lon.toFixed(6)}. This is your current device position, not automatically the historical birthplace.`; }
+    btn.disabled = false; btn.textContent = '◎ Use device GPS';
+    if (typeof updateBirthPreview === 'function') updateBirthPreview();
+  }, (err) => {
+    if (res) { res.style.display = 'block'; res.style.color = 'var(--rose)'; res.textContent = 'Device location unavailable: ' + err.message; }
+    btn.disabled = false; btn.textContent = '◎ Use device GPS';
+  }, { enableHighAccuracy: true, timeout: 12000, maximumAge: 60000 });
 });
 
 // ═══════════════════════════════════════════════════════════
@@ -6927,6 +7014,8 @@ partnerProfile.addEventListener('change', () => {
   redrawPartnerOverlay();
 });
 partnerOverlay.addEventListener('change', redrawPartnerOverlay);
+document.getElementById('chkPartnerDhanagam')?.addEventListener('change', redrawPartnerOverlay);
+document.getElementById('chkPartner64Navamsha')?.addEventListener('change', redrawPartnerOverlay);
 //partnerOverlay.addEventListener('change', renderPartnerComparison);
 document.getElementById('actPlanetChecks').addEventListener('change', renderPartnerComparison);
 
@@ -6960,6 +7049,27 @@ function getComparisonCharts(birth, natal, transit, julian) {
   return [natal.d1, natal.d9, reference(transitAsc), reference(natal.d1.asc), reference(moonAsc)];
 }
 
+function drawMiniAnalysisMarkers(ctx, centers, markers) {
+  const byHouse = new Map();
+  (markers || []).forEach(marker => {
+    if (!marker || !Number.isInteger(marker.house) || marker.house < 1 || marker.house > 12) return;
+    if (!byHouse.has(marker.house)) byHouse.set(marker.house, []);
+    byHouse.get(marker.house).push(marker);
+  });
+  ctx.save();
+  byHouse.forEach((items, house) => {
+    const center = centers[house];
+    if (!center) return;
+    items.forEach((marker, index) => {
+      ctx.font = 'bold 7px Courier New';
+      ctx.textAlign = 'center';
+      ctx.fillStyle = marker.kind === 'DG' ? '#FFD700' : '#FF6688';
+      ctx.fillText(marker.kind, center.x + 17, center.y - 15 + index * 8);
+    });
+  });
+  ctx.restore();
+}
+
 function drawComparisonOverlay(ctx, centers, current) {
   const layers = [current, current.overlay].map((chart, index) => {
     const houses = Array.from({ length: 12 }, () => []);
@@ -6967,7 +7077,7 @@ function drawComparisonOverlay(ctx, centers, current) {
       if (['Uranus', 'Neptune', 'Pluto'].includes(name)) continue;
       houses[(planet.sn - chart.asc.sn + 12) % 12].push(name.slice(0, 2));
     }
-    return { houses, sign: chart.asc.sn, color: getHexVar(index === 0 ? '--cyan' : '--violet') };
+    return { houses, sign: chart.asc.sn, color: getHexVar(index === 0 ? '--cyan' : '--violet'), markers: chart.analysisMarkers || [] };
   });
   ctx.textAlign = 'center';
   ctx.font = 'bold 9px Courier New';
@@ -6986,7 +7096,121 @@ function drawComparisonOverlay(ctx, centers, current) {
       ctx.fillStyle = row.color;
       ctx.fillText(row.text, center.x, center.y + 3 + (index - (rows.length - 1) / 2) * 10);
     });
+    layers.forEach((layer, layerIndex) => {
+      const markers = layer.markers.filter(marker => marker.house === house + 1);
+      markers.forEach((marker, markerIndex) => {
+        ctx.font = 'bold 7px Courier New';
+        ctx.textAlign = 'center';
+        ctx.fillStyle = marker.kind === 'DG'
+          ? (layerIndex === 0 ? '#FFD700' : '#D7B5FF')
+          : (layerIndex === 0 ? '#FF6688' : '#B58BFF');
+        ctx.fillText(marker.kind, center.x + 17, center.y + 22 + layerIndex * 8 + markerIndex * 7);
+      });
+    });
   }
+  ctx.textAlign = 'left';
+}
+
+function comparisonLongitude(position) {
+  if (!position) return null;
+  if (Number.isFinite(Number(position.sid))) return norm360(Number(position.sid));
+  if (Number.isFinite(Number(position.sn)) && Number.isFinite(Number(position.deg))) {
+    return norm360(Number(position.sn) * 30 + Number(position.deg));
+  }
+  return null;
+}
+
+function comparisonAngularDistance(a, b) {
+  const difference = Math.abs(norm360(a) - norm360(b));
+  return Math.min(difference, 360 - difference);
+}
+
+function getPartnerMiniAnalysis(person, chart) {
+  const markers = [];
+  const summary = { dhanagam: null, khar64: [] };
+  if (!person?.natal?.d1 || !person.transit || !chart?.asc) return { markers, summary };
+
+  if (document.getElementById('chkPartnerDhanagam')?.checked && window.GURU_TRIKONA_DHANAGAM) {
+    try {
+      const d1 = person.natal.d1;
+      const sets = person.natal.dhanagamSets ||
+        (person.natal.dhanagamSets = window.GURU_TRIKONA_DHANAGAM.computeDhanagamSets(d1.planets, d1.asc.sn));
+      const jupiter = person.transit.Jupiter;
+      if (jupiter && Number.isFinite(Number(jupiter.sn))) {
+        const result = window.GURU_TRIKONA_DHANAGAM.evaluateMoment(sets, {
+          sn: Number(jupiter.sn), deg: Number(jupiter.deg), retro: !!jupiter.retro
+        });
+        summary.dhanagam = result;
+        if (result.active) {
+          const house = ((Number(jupiter.sn) - chart.asc.sn + 12) % 12) + 1;
+          markers.push({ kind: 'DG', house });
+        }
+      }
+    } catch (error) {
+      console.warn('Partner Dhanagam mini-chart analysis unavailable:', error);
+    }
+  }
+
+  if (document.getElementById('chkPartner64Navamsha')?.checked) {
+    const natal = person.natal.d1;
+    const targets = [];
+    const ascSid = comparisonLongitude(natal.asc);
+    if (ascSid !== null) targets.push({ label: 'Lagna', sid: norm360(ascSid + 210) });
+    const moonSid = comparisonLongitude(natal.planets?.Moon);
+    if (moonSid !== null) targets.push({ label: 'Moon', sid: norm360(moonSid + 210) });
+    for (const [planet, position] of Object.entries(natal.planets || {})) {
+      if (['Uranus', 'Neptune', 'Pluto', 'Moon'].includes(planet)) continue;
+      const sid = comparisonLongitude(position);
+      if (sid !== null) targets.push({ label: planet, sid: norm360(sid + 210) });
+    }
+    const orb = 30 / 9 / 2;
+    for (const [transitPlanet, position] of Object.entries(person.transit)) {
+      if (['Uranus', 'Neptune', 'Pluto'].includes(transitPlanet)) continue;
+      const transitSid = comparisonLongitude(position);
+      if (transitSid === null) continue;
+      const hits = targets.map(target => ({ ...target, distance: comparisonAngularDistance(transitSid, target.sid) }))
+        .filter(target => target.distance <= orb);
+      if (!hits.length) continue;
+      const house = ((Number(position.sn) - chart.asc.sn + 12) % 12) + 1;
+      markers.push({ kind: '64', house });
+      summary.khar64.push({ transitPlanet, hits });
+    }
+  }
+  return { markers, summary };
+}
+
+function renderPartnerMiniAnalysisSummary(people, summaries) {
+  const container = document.getElementById('partnerMiniAnalysisSummary');
+  if (!container) return;
+  container.replaceChildren();
+  people.forEach((person, index) => {
+    if (!person) return;
+    const summary = summaries[index];
+    const card = document.createElement('div');
+    card.className = 'partner-mini-analysis-card';
+    const heading = document.createElement('strong');
+    heading.textContent = (index === 0 ? 'Current · ' : 'Partner · ') + person.birth.name;
+    card.append(heading);
+    if (document.getElementById('chkPartnerDhanagam')?.checked) {
+      const result = summary?.dhanagam;
+      const line = document.createElement('div');
+      line.style.color = '#FFD700';
+      line.textContent = !result ? 'Dhanagam: unavailable' : result.active
+        ? 'Dhanagam: Jupiter in gain trikona · ' + result.matches.map(match => `${match.basis}${match.isPeak ? ' (peak)' : ''}`).join('; ')
+        : 'Dhanagam: no active Jupiter gain-sign match';
+      card.append(line);
+    }
+    if (document.getElementById('chkPartner64Navamsha')?.checked) {
+      const line = document.createElement('div');
+      line.style.color = '#FF6688';
+      const hits = summary?.khar64 || [];
+      line.textContent = hits.length
+        ? '64th Navamsha: ' + hits.map(hit => `${hit.transitPlanet} → ${hit.hits.map(target => target.label).join('/')}`).join('; ')
+        : '64th Navamsha: no transit planet within 1°40′';
+      card.append(line);
+    }
+    container.append(card);
+  });
 }
 
 function renderPartnerComparison() {
@@ -7016,12 +7240,24 @@ function renderPartnerComparison() {
   }
 
   const overlay = Boolean(selected && partnerOverlay.checked);
+  const currentPerson = { birth: BIRTH, natal: currentNatal, transit: currentTransit, charts: current };
+  const miniAnalysisSummaries = [];
   comparisonMiniIds.forEach((id, index) => {
     const chart = current[index + 2];
-    drawDChart(id, overlay
-      ? { ...chart, width: 260, overlay: selected.charts[index + 2] }
-      : { ...chart, width: 180 });
+    const currentAnalysis = getPartnerMiniAnalysis(currentPerson, chart);
+    miniAnalysisSummaries[0] = currentAnalysis.summary;
+    const currentLayer = { ...chart, analysisMarkers: currentAnalysis.markers };
+    if (overlay) {
+      const partnerChart = selected.charts[index + 2];
+      const partnerAnalysis = getPartnerMiniAnalysis(selected, partnerChart);
+      miniAnalysisSummaries[1] = partnerAnalysis.summary;
+      drawDChart(id, { ...currentLayer, width: 260,
+        overlay: { ...partnerChart, analysisMarkers: partnerAnalysis.markers } });
+    } else {
+      drawDChart(id, { ...currentLayer, width: 180 });
+    }
   });
+  renderPartnerMiniAnalysisSummary(overlay ? [currentPerson, selected] : [currentPerson], miniAnalysisSummaries);
   const legend = document.getElementById('partnerMiniLegend');
   legend.hidden = !overlay;
   if (overlay) {
@@ -8059,6 +8295,15 @@ function runBusinessAnalysis() {
       console.log('ASHTAKAVARGA BUSINESS SECRETS RENDERED');
     }
   } catch (e) { console.error('ASHTAKAVARGA BUSINESS SECRETS FAIL', e); }
+  // 1.64 STEP-BY-STEP BUSINESS READING (karma nakshatra, 73rd navamsha, dasha test) + D10 DEITIES (step_by_step_ext.js, deity_ext.js)
+  try {
+    if (BIRTH_PLANETS && BIRTH_ASC && window.STEP_BY_STEP_EXT) {
+      let dCtx = {};
+      try { const ref = (typeof TODAY !== 'undefined') ? TODAY : new Date(); const md = (typeof getVimsh === 'function') ? getVimsh(ref) : null; const ad = md && md.subs ? md.subs.find(s => ref >= s.start && ref < s.end) : null; dCtx = { md: md ? md.lord : null, ad: ad ? ad.lord : null }; } catch (e2) { dCtx = {}; }
+      el.innerHTML += window.STEP_BY_STEP_EXT.renderForBusinessPanel({ planets: BIRTH_PLANETS, asc: BIRTH_ASC, dasha: dCtx });
+      if (window.DEITY_EXT) el.innerHTML += window.DEITY_EXT.renderForPanel({ planets: BIRTH_PLANETS, asc: BIRTH_ASC, only: 'd10', title: 'D10 Deities: career direction' });
+    }
+  } catch (e) { console.error('STEP-BY-STEP BUSINESS FAIL', e); }
   // 1.65 PANCHANG + BUSINESS MUHURTA + AUSPICIOUS CALENDAR GENERATOR
   try {
     if (window.PANCHANG_ENGINE && window.BUSINESS_MUHURTA && window.BIRTH) {
@@ -9502,7 +9747,7 @@ document.getElementById('btnDiseasePredictor')?.addEventListener('click', () => 
 document.getElementById('closeDisease')?.addEventListener('click', () => {
   document.getElementById('diseasePanel').style.transform = 'translateX(100%)';
 });
-document.getElementById('btnGenerateDiseaseReport')?.addEventListener('click', () => {
+function renderDiseasePanel() {
   const contentEl = document.getElementById('diseaseContent');
   if (!window.DISEASE_PREDICTOR || !window.BIRTH_PLANETS || !window.BIRTH_ASC) {
     contentEl.innerHTML = '<div style="text-align:center;padding:40px 20px;color:var(--muted);font-family:Courier New,monospace;font-size:11px;">Please set birth details first, then try again.</div>';
@@ -9519,7 +9764,17 @@ document.getElementById('btnGenerateDiseaseReport')?.addEventListener('click', (
 
   const report = window.DISEASE_PREDICTOR.generateReport(window.BIRTH_PLANETS, window.BIRTH_ASC, dashaCtx);
   contentEl.innerHTML = (window.KP_PREDICTION_11?.renderForDiseasePanel
-    ? window.KP_PREDICTION_11.renderForDiseasePanel() : '') + window.DISEASE_PREDICTOR.renderHTML(report);
+    ? window.KP_PREDICTION_11.renderForDiseasePanel() : '') + window.DISEASE_PREDICTOR.renderHTML(report) +
+    (window.END_OF_LIFE_EXT ? window.END_OF_LIFE_EXT.renderForPanel({ planets: window.BIRTH_PLANETS, asc: window.BIRTH_ASC }) : '') +
+    (window.VIOLENT_DEATH_EXT ? window.VIOLENT_DEATH_EXT.renderForPanel({ planets: window.BIRTH_PLANETS, asc: window.BIRTH_ASC }) : '') +
+    (window.STEP_BY_STEP_EXT ? window.STEP_BY_STEP_EXT.renderForDiseasePanel({ planets: window.BIRTH_PLANETS, asc: window.BIRTH_ASC, dasha: dashaCtx }) : '');
+  contentEl.dataset.generated = '1';
+}
+document.getElementById('btnGenerateDiseaseReport')?.addEventListener('click', renderDiseasePanel);
+// Re-render the disease report when the language is toggled (the End-of-life card is bilingual)
+window.addEventListener('i18nchange', () => {
+  const el = document.getElementById('diseaseContent');
+  if (el && el.dataset.generated === '1') renderDiseasePanel();
 });
 
 

@@ -1161,6 +1161,10 @@ function runMarriageAnalysis() {
   try {
     if (window.MARRIAGE_RULES_EXT && BIRTH_PLANETS && BIRTH_ASC) el.innerHTML += window.MARRIAGE_RULES_EXT.renderForPanel({ planets: BIRTH_PLANETS, asc: BIRTH_ASC });
   } catch (e) { console.error('MARRIAGE RULES EXT FAIL', e); }
+  // 2.925 Upapada, 7th-lord nakshatra chain and spouse first-letter clues (spouse_name_ext.js)
+  try {
+    if (window.SPOUSE_NAME_EXT && BIRTH_PLANETS && BIRTH_ASC) el.innerHTML += window.SPOUSE_NAME_EXT.renderForPanel({ planets: BIRTH_PLANETS, asc: BIRTH_ASC });
+  } catch (e) { console.error('SPOUSE NAME EXT FAIL', e); }
   
    // 2.95 KP (Krishnamurti Paddhati) CSL-Based 7th House & Negate-House
   // Analysis — a complementary, independently-computed system alongside

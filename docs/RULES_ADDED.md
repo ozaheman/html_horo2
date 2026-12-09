@@ -28,6 +28,26 @@ Source: KP Astrology Decodes with Harish. **Updated** (KP Part 12 already listed
 | Birth karana personality (11) | Astro Arun Pandit | New (the app only had the muhurta use of karanas). |
 | Pancha Pakshi birth bird and the five bird types | Astro Arun Pandit plus two published tables | New. |
 
+## Bhava Chalit (`src/predictions/kp/chalit_rules_ext.js`, new block in the KP "References" stage)
+Source: Nakshatra Tak (Aditya Dwivedi). **New**: table of Rashi vs Chalit house for the nine planets, and the lecture's rules: area of activity, benefic into kendra/trikona, planet into 6/8/12, yoga and dosha stability (Gajakesari, Angarak, Moon/Sun-Rahu, Dharma-Karmadhipati), dasha lord's Chalit house, Lagna lord into 6/8/12, bhava sandhi, transits on Chalit houses, full or partial Manglik. Checked on the lecture's example (Mars Rashi 1st, Chalit 12th). The lecture contradicts itself on a dosha present only in Chalit (first "no meaning", then "result nearly exhausted"); both statements are shown and flagged. The 1.5-degree sandhi orb is this app's choice. Manglik houses used: 1, 2, 4, 7, 8, 12.
+
+## Karma (10th) and Sanghatika (16th) nakshatra, bilingual EN/HI (`src/predictions/nakshatra/karma_sanghatika_ext.js`)
+Source: Nakshatra Tak (Pt. Aditya Dwivedi), videos on the 10th and 16th nakshatra. **New**; the Moon's nakshatra is the starting point and the 27-row table was checked against the transcript (Ashwini to Magha, Mrigashira to Chitra, Anuradha to Uttara Bhadrapada, Moola to Ashwini, Revati to Ashlesha).
+| Panel | What shows |
+|---|---|
+| Prediction (KP "References" stage) and Step-by-step panchang | Karma star and its lord, the lord's house with the 12-house result and what happens when it is afflicted, 10th-lord check; Sanghatika star, planets sitting in it, lord in 6/8/12, maraka link, running dasha; all 12 house results, 7 rules and the planet-wise table (collapsed). |
+| Gochar | House lords crossing the Karma star (lagna, 2nd, 3rd, 4th, 5th, 6th, 8th, 9th, 10th, 12th lords) and the Sanghatika star (all 12 lords); Moon in either star today; malefic or benefic transit in the Sanghatika star. |
+| Forecast | Karma/Sanghatika lens for the running Mahadasha and Antardasha plus the same transit checks. |
+Operational choices (the lecture describes these in words): a lord is "afflicted" if debilitated, combust, or in the same sign as Saturn, Mars, Rahu or Ketu. Pushkara and death-degree navamsha tests for the Sanghatika lord are not computed. Maraka planets = lords of two of the 2nd, 3rd, 6th, 7th, 8th, 11th, 12th, plus Sun or Moon when they own the 2nd or 7th. Karma-star transit rules were only given for 10 of the 12 house lords (none for the 7th and 11th); the app shows nothing for those.
+The language follows the A / अ toggle (`I18N.current`) and the panel re-renders on `i18nchange`.
+
+## End-of-life tendencies in the Disease panel (`src/predictions/analysis/end_of_life_ext.js`), bilingual EN/HI
+Source: Nakshatra Tak "Mrityu kab, kahan, kaise hogi". **New**: place from the modality of the 8th sign (away from home, at home, on the way or in hospital), kind of final illness from the 8th sign and planets in the 8th (Sun/Leo, Moon/Cancer, Mars/Aries-Scorpio, Mercury/Gemini-Virgo, Jupiter/Sagittarius-Pisces, Venus/Taurus-Libra, Saturn-Rahu/Capricorn-Aquarius), and ease or difficulty at the end from malefics (Sun, Mars, Saturn, Rahu) and benefics (Jupiter, Venus, Mercury, waxing Moon) in the 8th. The card has its own A / अ toggle and the disease panel re-renders when the language changes.
+**Left out on purpose: the death year or period.** The lecture's timing formula averages the age of the birth weekday with an age for the birth sign and then matches the 2nd/7th/8th lord dashas. The transcript gives only the weekday ages (listed for reference on the card) and one sign example (Pisces 61), so the formula cannot be applied without guessing the other eleven values, and the app does not output death dates. If you hold the sign-wise table from Jataka Parijata or Saravali, tell me and I can decide with you how it should be shown.
+
+## Language coverage
+New modules from this round are fully bilingual. The existing report text of the Disease panel and the earlier extension modules (Jaimini, marriage, KP wealth, Chalit, birth nakshatra/karana/Pancha Pakshi) are still English only; `I18N.t()` only swaps the words in its small dictionary.
+
 ## Research notes (what the transcripts did not give, or got different)
 - **Pancha Pakshi nakshatra-to-bird table** is not in the lecture. Taken from two published tables that agree (Shukla: Ashwini-Mrigashira Vulture, Ardra-Purva Phalguni Owl, Uttara Phalguni-Vishakha Crow, Anuradha-Uttara Ashadha Cock, Shravana-Revati Peacock; Krishna reversed: Peacock, Cock, Crow, Owl, Vulture). Other schools differ. Friend/enemy lists were left out because the two sources contradict each other.
 - **Karana lords**: the seven movable lords and deities in the lecture match Brihat Samhita and standard panchang texts. Shakuni = Rahu / Kali appears in one table. Lords of Chatushpada, Naga and Kimstughna are not confirmed by other sources and are marked unverified.
@@ -35,10 +55,20 @@ Source: KP Astrology Decodes with Harish. **Updated** (KP Part 12 already listed
 - **Standard rules the lecturers assume but do not state**: Jaimini argala houses (2, 4, 11 and 5th secondary; obstructions 12, 10, 3, 9), 5th lord for Scorpio and Aquarius (Mars, Saturn), date numbers for planets other than Sun, Mars and Ketu. Marked STANDARD or "not stated in the lecture" in the app text.
 
 ## Not added
-- **Bhava Chalit (10 rules)**: not on your list; not added.
 - **Pancha Pakshi daily time cycle** (Rule, Eat, Walk, Sleep, Die by yama): needs sunrise/sunset and bird-activity tables not in the sources.
 - **Nakshatras 19-27 detail and Jyeshtha/Vishakha/Anuradha men/women/career text**: the supplied summary does not contain it.
+- **Fourth video ("naam se jaane pati patni me kiski mrityu pehle")**: the transcript text you pasted says it has no captions, so nothing from it was used.
 - **ChatGPT share link**: the page returned no readable content, so nothing from it was used.
 
 ## Not tested
 Everything was tested by loading the scripts in a stubbed browser and running the new functions on sample charts (and the lectures' own examples). The panels were not opened in a real browser. The KP wealth block needs real birth data (cusps) to run; its verdict logic was tested on mock rows.
+
+## Deities, spouse name, step-by-step (see `docs/DEITY_AND_SPOUSE_NAME_UPDATE.md`)
+| Item | Status | Where |
+|---|---|---|
+| Ishta Devta by Karakamsa, planet-deity tables, Jyotirlinga | New | Jaimini panel, Step-by-Step tab |
+| D10 amsha deities, Karmesha career path | New | Jaimini panel, Business panel, Step-by-Step tab |
+| Upapada, 7th-lord nakshatra chain, spouse first-letter clues | New | Marriage panel, Jaimini panel |
+| Step-by-step disease reading with examples | New | Disease panel |
+| Step-by-step business reading with examples | New | Business panel |
+| 12-step live method | New | Step-by-Step tab |

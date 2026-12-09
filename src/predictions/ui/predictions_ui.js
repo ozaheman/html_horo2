@@ -291,14 +291,15 @@ function renderKpWorkflow(rawHtml) {
     p11: 'Krishnamurti 249-division book references',
     strength: 'Result strength · A/B/C/D levels, DBA and event checklist',
     nakref: 'Nakshatra reference · akshar, shakti, temperament',
-    nakrules: 'Birth nakshatra · personality, Gandmool, Tara, karana, Pancha Pakshi'
+    nakrules: 'Birth nakshatra · personality, Gandmool, Tara, karana, Pancha Pakshi',
+    chalit: 'Bhava Chalit reading rules · Rashi vs Chalit house shifts'
   };
   const stages = [
     { key: 'overview', title: 'Overview', number: '01', desc: 'Start with the running Dasha, then inspect the underlying cusps and significators.', ids: ['p7','core'] },
     { key: 'wealth', title: 'Wealth & career', number: '02', desc: 'Check money-house promise first, then rank Mahadasha/Antardasha periods.', ids: ['p13','p12','kpwr','p6'] },
     { key: 'events', title: 'Events & timing', number: '03', desc: 'Select an event promise, then send its house numbers to the timing finder.', ids: ['p8','p9','strength'] },
     { key: 'advanced', title: 'Advanced rules', number: '04', desc: 'Optional supplementary techniques, separate from the primary event promise.', ids: ['p2','p3','p4'] },
-    { key: 'library', title: 'References', number: '05', desc: 'Detailed rule tables and 249-division reference entries.', ids: ['p5','p11','nakref','nakrules'] }
+    { key: 'library', title: 'References', number: '05', desc: 'Detailed rule tables and 249-division reference entries.', ids: ['p5','p11','nakref','nakrules','chalit'] }
   ];
   const has = (id) => !!byKey[id]?.trim();
   const nav = stages.map((stage, i) => `
@@ -427,6 +428,13 @@ async function updatePredictionsDisplay() {
           gocharChartConfigsToRender = chartConfigs;
 
           html += window.GOCHAR.renderHTML(analysis, chartConfigs);
+          // Transit of house lords and malefics/benefics through the Karma (10th) and Sanghatika (16th) nakshatras
+          if (window.KARMA_NAK_EXT) {
+            html += window.KARMA_NAK_EXT.renderGochar({
+              natalPlanets: window.BIRTH_PLANETS, natalAsc: window.BIRTH_ASC, transitPlanets: transitPlanets,
+              mahaLord: dashaInfo?.mahadasha?.lord, adLord: dashaInfo?.antardasha?.lord
+            });
+          }
         } catch (gErr) {
           console.error('Gochar analysis failed:', gErr);
           html += `<div class="pred-item"><div class="pred-title">⚠️ Gochar analysis error</div><div class="pred-detail">${gErr.message}</div></div>`;
@@ -741,11 +749,22 @@ async function updatePredictionsDisplay() {
           if (window.NAKSHATRA_RULES_EXT) {
             try {
               html += window.NAKSHATRA_RULES_EXT.renderForPanel({
-                natalPlanets: window.BIRTH_PLANETS,
+                natalPlanets: window.BIRTH_PLANETS, natalAsc: window.BIRTH_ASC,
                 mahaLord: dashaInfo?.mahadasha?.lord, adLord: dashaInfo?.antardasha?.lord,
                 sectionClass: 'pred-section-title'
               });
             } catch (nakRulesErr) { console.error('Nakshatra rules ext failed:', nakRulesErr); }
+          }
+          // Bhava Chalit reading rules (Rashi vs Chalit house shifts, yoga stability, dasha result, Manglik)
+          html += '<!--kp:block:chalit-->';
+          if (window.CHALIT_RULES_EXT) {
+            try {
+              html += window.CHALIT_RULES_EXT.renderForPanel({
+                natalPlanets: window.BIRTH_PLANETS, asc: window.BIRTH_ASC,
+                mahaLord: dashaInfo?.mahadasha?.lord, adLord: dashaInfo?.antardasha?.lord,
+                sectionClass: 'pred-section-title'
+              });
+            } catch (chalitErr) { console.error('Chalit rules ext failed:', chalitErr); }
           }
           html = html.slice(0, kpHtmlStart) + renderKpWorkflow(html.slice(kpHtmlStart));
         } catch (kpMainErr) {
@@ -842,6 +861,13 @@ async function updatePredictionsDisplay() {
       } else {
         html += `<div class="pred-item">Error: step2step_panchang.js module not found</div>`;
       }
+      // Live 12-step prediction method on the birth chart (+ deities), step_by_step_ext.js / deity_ext.js
+      try {
+        if (window.STEP_BY_STEP_EXT && window.BIRTH_PLANETS && window.BIRTH_ASC) {
+          html += window.STEP_BY_STEP_EXT.renderForStepsPanel({ planets: window.BIRTH_PLANETS, asc: window.BIRTH_ASC, dasha: (() => { try { const di = window.PREDICTION_FORECASTING ? window.PREDICTION_FORECASTING.getCurrentDashaInfo(new Date()) : null; return { md: di?.mahadasha?.lord, ad: di?.antardasha?.lord }; } catch (e) { return {}; } })() });
+          if (window.DEITY_EXT) html += window.DEITY_EXT.renderForPanel({ planets: window.BIRTH_PLANETS, asc: window.BIRTH_ASC });
+        }
+      } catch (s2sErr) { console.error('Step-by-step ext failed:', s2sErr); }
     } else if (mode === 'comprehensive') {
       const classicalFlatDB = [];
       if (window.ASTRO_KNOWLEDGE) {
@@ -979,6 +1005,17 @@ async function updatePredictionsDisplay() {
           html += window.DASHA_AVASTHA.renderRashiTulyaSection();
           html += window.DASHA_AVASTHA.renderGocharSection(targetDate);
         } catch (e) { console.warn('Dasha Avastha section failed:', e); }
+      }
+
+      // 1.15 KARMA (10th) / SANGHATIKA (16th) NAKSHATRA: dasha lens + current transits
+      if (window.KARMA_NAK_EXT) {
+        try {
+          html += window.KARMA_NAK_EXT.renderForecast({
+            natalPlanets: window.BIRTH_PLANETS, natalAsc: window.BIRTH_ASC,
+            transitPlanets: (typeof getPos === 'function') ? getPos(targetDate) : null,
+            mahaLord: dashaInfo?.mahadasha?.lord, adLord: dashaInfo?.antardasha?.lord
+          });
+        } catch (e) { console.warn('Karma/Sanghatika forecast section failed:', e); }
       }
 
       // 1.2 GOLDEN / DIFFICULT PERIODS (navamsha-year progression)

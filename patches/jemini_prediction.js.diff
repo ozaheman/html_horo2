@@ -1,0 +1,16 @@
+--- /tmp/orig_z/src/predictions/jaimini/jemini_prediction.js	2026-12-08 12:07:03.833972660 +0000
++++ src/predictions/jaimini/jemini_prediction.js	2026-12-08 12:07:04.810343475 +0000
+@@ -603,6 +603,13 @@
+         html += x.gk + x.formulas + x.dasha + x.aspects;
+     }
+ 
++    // Deities (Ishta Devta, D10 deities, Jyotirlinga) and Upapada / spouse-name clues
++    try {
++        const ctxAsc = (global.BIRTH_ASC && global.BIRTH_ASC.sn !== undefined) ? global.BIRTH_ASC : { sn: analysis.lagnaIndex, deg: 0 };
++        if (global.DEITY_EXT) html += global.DEITY_EXT.renderForPanel({ planets: analysis.planets, asc: ctxAsc });
++        if (global.SPOUSE_NAME_EXT) html += global.SPOUSE_NAME_EXT.renderForPanel({ planets: analysis.planets, asc: ctxAsc });
++    } catch (e) { console.error('Jaimini deity/spouse blocks failed', e); }
++
+     html += `<div style="font-size:9px;color:rgba(255,255,255,.35);line-height:1.6;border:1px dashed rgba(255,255,255,.1);border-radius:4px;padding:10px;margin-bottom:12px;">
+         <strong style="color:rgba(255,255,255,.55);">Jaimini principles used</strong><br>
+         • Movable signs aspect fixed signs (except adjacent); fixed aspect movable (except adjacent); dual aspect other duals.<br>

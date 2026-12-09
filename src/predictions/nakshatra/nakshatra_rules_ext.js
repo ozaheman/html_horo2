@@ -143,6 +143,7 @@ function renderForPanel(ctx) {
       h += det(`Pancha Pakshi birth bird: ${b.bird}`, line('Born in:', `${b.nakshatra}, ${b.paksha} paksha`) + line('Type:', i.title) + line('Style:', i.strategy) + line('Career:', i.career) + line('Weakness:', i.weakness) +
         '<div style="font-size:9.5px;color:rgba(255,255,255,.45);">Birth bird from the standard nakshatra table (the lecture does not list it). The five activities of each bird (Rule, Eat, Walk, Sleep, Die) and the daily time cycle are not computed here.</div>', false);
     }
+    if (global.KARMA_NAK_EXT && ctx && ctx.natalAsc) h += global.KARMA_NAK_EXT.renderNatal({ natalPlanets: ctx.natalPlanets, natalAsc: ctx.natalAsc, mahaLord: ctx.mahaLord, adLord: ctx.adLord });
     return h;
   } catch (e) { console.error('Nakshatra rules ext failed', e); return ''; }
 }

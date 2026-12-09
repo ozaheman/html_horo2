@@ -1,0 +1,12 @@
+--- /tmp/orig_z/index.html	2026-12-08 12:07:03.605077350 +0000
++++ index.html	2026-12-08 12:07:04.798047844 +0000
+@@ -1291,6 +1291,9 @@
+ <script src="./src/predictions/jaimini/varga_text_analysis.js"></script>
+   <script src="./src/predictions/jaimini/jaimini_rules_ext.js"></script>
+   <script src="./src/features/marriage/marriage_rules_ext.js"></script>
++  <script src="./src/features/marriage/spouse_name_ext.js"></script>
++  <script src="./src/predictions/deity/deity_ext.js"></script>
++  <script src="./src/predictions/analysis/step_by_step_ext.js"></script>
+ 
+ <!-- Scripts moved -->
+ <script src="./assets/js/main.js"></script>
