@@ -7281,6 +7281,7 @@ function renderPartnerComparison() {
   const transitInstant = new Date(Math.round((julian - 2440587.5) * 864e5));
   renderPartnerChartGrid(people, transitInstant);
   renderPartnerDetailTables(people, transitInstant);
+  window.SPOUSE_NAME_ANALYSIS?.render(people);
 }
 
 function renderPartnerChartGrid(people, transitInstant) {
