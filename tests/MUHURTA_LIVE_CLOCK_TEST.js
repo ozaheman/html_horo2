@@ -1,0 +1,12 @@
+const fs=require('fs'),assert=require('assert');
+const js=fs.readFileSync('assets/js/main.js','utf8');
+const css=fs.readFileSync('assets/css/main.css','utf8');
+assert.match(js,/let TODAY = new Date\(\)/);
+assert.match(js,/const BW = Math\.max\(1, w\)/);
+assert.match(js,/muhurta-current-strip/);
+assert.match(js,/Current Nakshatra/);
+assert.match(js,/muhurta-now-line/);
+assert.match(js,/setInterval\(\(\) => \{/);
+assert.match(css,/\.muhurta-now-line/);
+assert.match(css,/\.muhurta-current-strip/);
+console.log('Muhurta live clock and aligned dasha marker checks passed');

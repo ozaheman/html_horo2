@@ -24,3 +24,20 @@ A user may enter an actual spouse name in Roman transliteration. The feature com
 - D9 is used only as a cross-check; it does not prove a name.
 - Results depend on correct birth time, place, timezone, ayanamsa, and ephemeris.
 - The result is a research aid and must not be presented as an identity match, certainty, or marriage decision rule.
+
+
+## Nakshatra calculation verification update
+The Partner Comparison cross-check table now exposes the chart (D1/D9), normalized sidereal longitude, Nakshatra, Vimshottari Nakshatra lord, Pada, and the selected Chandra-akshara syllable for each indicator. The table uses the same explicit North-Indian 27 × 4 akshara convention as the existing `SPOUSE_NAME_EXT` module. Regional tables and transliterations differ; this is not a universal phonetic mapping. The seven-karaka Darakaraka convention remains explicitly stated and is not silently mixed with an eight-karaka convention.
+
+Automated regression coverage enumerates all 108 Nakshatra-Pada cells, verifies pada transitions and 0°/360° wraparound, checks invalid numeric input, confirms Nakshatra-lord output, and checks that D1 and D9 indicators are labeled separately. This validates the software mapping against the declared table; it does not validate predictive accuracy.
+
+
+## Actual-name phonetic comparison update
+The optional name comparison now accepts Roman transliteration/IAST and Devanagari input. Roman diacritics are normalized (for example, ś/ṣ to sh and ṭ/ḍ/ṇ to t/d/n). Devanagari is converted with a small consonant, vowel, and matra transliteration table before comparing the opening sound with generated aksharas. The comparison is an approximate opening-syllable match; it is not a full transliteration engine, does not cover every Indian script or regional pronunciation, and cannot establish identity or compatibility. A non-match is explicitly not treated as a negative relationship result.
+
+Regression cases include Devanagari `चूड़ामणि` → `chu`, `छाया` → `chh`, `शिव` → `sh`, and IAST `Śānti` → `sha`, plus a negative-match safety assertion.
+
+
+## Business hiring Muhurta Akshara table
+
+The Business > Hiring New Staff scenario uses the 27-row, four-Pada syllable table supplied for that feature. It displays all four syllables for the selected Muhurta Nakshatra and highlights the selected Pada. This hiring helper is separate from spouse-name inference and is a traditional supplementary cross-check, not an employment eligibility criterion. Automated tests verify all 108 cells.

@@ -2605,7 +2605,7 @@ function findConjs(sd, ed) {
 // ═══════════════════════════════════════════════════════════
 //  STATE
 // ═══════════════════════════════════════════════════════════
-const TODAY = new Date();
+let TODAY = new Date();
 let centerDate = new Date(TODAY);
 let winDays = 365;
 let activePlanets = new Set(Object.keys(PCFG));
@@ -3717,10 +3717,13 @@ function drawDashaBar(cvId, timeline, colMap, small = false) {
   const barH = small ? 14 : 20;
   const { ctx, w, h } = setupAutoCanvas(cv, barH);
   ctx.fillStyle = getHexVar('--bg3'); ctx.fillRect(0, 0, w, h);
-  const BW = w - PAD.left - PAD.right;
+  // The dasha canvas starts immediately after the fixed VIMSH/YOGINI label.
+  // Do NOT apply the main chart's PAD.left/PAD.right again: that double-indented
+  // every bar and made its dates drift away from the transit chart's time axis.
+  const BW = Math.max(1, w);
   const sd = new Date(centerDate.getTime() - winDays / 2 * 864e5);
   const ed = new Date(centerDate.getTime() + winDays / 2 * 864e5);
-  const dx = d => PAD.left + ((d - sd) / (ed - sd)) * BW;
+  const dx = d => ((d - sd) / (ed - sd)) * BW;
   for (const d of timeline) {
     if (d.end < sd || d.start > ed) continue;
     const s = new Date(Math.max(d.start, sd)), e = new Date(Math.min(d.end, ed));
@@ -4751,7 +4754,11 @@ function renderMoneyGainTrail() {
     statusEl.innerHTML = `<div style="font-size:9px;font-weight:bold;color:var(--gold,#FFD700);margin-bottom:2px;">📍 Current Status (${centerDate.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' })}) — Jupiter in ${SIGNS[transitNow.sn]}</div>` + window.GURU_TRIKONA_DHANAGAM.renderMomentBadge(evalNow);
   }
 }
-document.getElementById('chkMoneyGainTrail')?.addEventListener('change', () => { renderMoneyGainTrail(); drawMainChart(); });
+document.getElementById('chkMoneyGainTrail')?.addEventListener('change', () => {
+  renderMoneyGainTrail();
+  drawMainChart();
+  redrawPartnerOverlay();
+});
 document.getElementById('chkAscOrbThick')?.addEventListener('change', () => drawMainChart());
 document.getElementById('chkAscOrbLabel')?.addEventListener('change', () => drawMainChart());
 
@@ -5314,12 +5321,240 @@ for (const [p, cfg] of Object.entries(PCFG)) {
 document.getElementById('prevBtn').addEventListener('click', () => { centerDate = new Date(centerDate.getTime() - winDays * .5 * 864e5); renderAll(); });
 document.getElementById('nextBtn').addEventListener('click', () => { centerDate = new Date(centerDate.getTime() + winDays * .5 * 864e5); renderAll(); });
 document.getElementById('todayBtn').addEventListener('click', () => { centerDate = new Date(TODAY); renderAll(); });
+// Muhurta row follows the currently selected transit date.
+
 
 // Feature buttons
 const btnV = document.getElementById('btnVimsh'), btnY = document.getElementById('btnYogini');
 const btnC = document.getElementById('btnConj'), btnO = document.getElementById('btnOverlay');
 btnV.addEventListener('click', () => { showVimsh = !showVimsh; btnV.classList.toggle('active', showVimsh); document.getElementById('vimshRow').style.display = showVimsh ? 'flex' : 'none'; if (showVimsh) drawDashaBar('vimshBar', VIMSH, VCOL); });
 btnY.addEventListener('click', () => { showYogini = !showYogini; btnY.classList.toggle('active', showYogini); document.getElementById('yoginiRow').style.display = showYogini ? 'flex' : 'none'; if (showYogini) drawDashaBar('yoginiBar', YOGINI, YCOL); });
+const btnMuhurta = document.getElementById('btnMuhurta');
+btnMuhurta?.addEventListener('click', () => {
+  const row = document.getElementById('muhurtaTimingRow');
+  const showing = row.style.display !== 'none';
+  row.style.display = showing ? 'none' : 'flex';
+  btnMuhurta.classList.toggle('active', !showing);
+  btnMuhurta.setAttribute('aria-expanded', String(!showing));
+  if (!showing) renderDailyMuhurtaTiming();
+});
+
+function renderDailyMuhurtaTiming() {
+  const panel = document.getElementById('muhurtaTimingPanel');
+  if (!panel) return;
+  const engine = window.PANCHANG_ENGINE;
+  const lat = Number(BIRTH && BIRTH.lat), lon = Number(BIRTH && BIRTH.lon);
+  const rawOffset = BIRTH && (BIRTH.utcOff ?? BIRTH.utcOffsetHours);
+  const offset = Number.isFinite(Number(rawOffset)) ? Number(rawOffset) : -centerDate.getTimezoneOffset() / 60;
+  panel.replaceChildren();
+  if (!engine || typeof engine.compute !== 'function' || !Number.isFinite(lat) || !Number.isFinite(lon)) {
+    const msg = document.createElement('div'); msg.className = 'muhurta-timing-empty';
+    msg.textContent = 'Muhurta timing unavailable: set valid birth/place latitude and longitude, then try again.';
+    panel.append(msg); return;
+  }
+  let panchang;
+  try { panchang = engine.compute(centerDate, lat, lon, offset); }
+  catch (error) {
+    console.warn('Daily Muhurta timing unavailable:', error);
+    const msg = document.createElement('div'); msg.className = 'muhurta-timing-empty';
+    msg.textContent = 'Could not calculate Muhurta timing for this date and location.';
+    panel.append(msg); return;
+  }
+  if (!panchang || (!panchang.sunrise && !panchang.sunset)) {
+    const msg = document.createElement('div'); msg.className = 'muhurta-timing-empty';
+    msg.textContent = 'Sunrise/sunset could not be calculated for this location and date. Check the coordinates.';
+    panel.append(msg); return;
+  }
+  const format = value => {
+    if (!value) return '—';
+    if (typeof engine.fmtTime === 'function') return engine.fmtTime(value, panchang.utcOffsetHours ?? offset);
+    return new Date(value).toLocaleTimeString([], { hour:'2-digit', minute:'2-digit' });
+  };
+  const good = [], bad = [];
+  if (panchang.brahma) good.push({name:'Brahma Muhurta',window:panchang.brahma});
+  if (panchang.abhijit && !panchang.abhijit.malefic) good.push({name:'Abhijit Muhurta',window:panchang.abhijit});
+  if (panchang.abhijit && panchang.abhijit.malefic) bad.push({name:'Abhijit (Wednesday caution)',window:panchang.abhijit});
+  (panchang.chogadiya || []).forEach(item => {
+    const quality = String(item && item.quality || '').toLowerCase();
+    const entry = {name:(item.name || 'Choghadiya') + (item.period === 'night' ? ' (night)' : ''),window:item};
+    if (['good','auspicious','excellent','very good'].includes(quality)) good.push(entry);
+    else if (['bad','inauspicious','poor','very bad'].includes(quality)) bad.push(entry);
+  });
+  if (panchang.inauspicious) {
+    if (panchang.inauspicious.rahuKaal) bad.push({name:'Rahu Kaal',window:panchang.inauspicious.rahuKaal});
+    if (panchang.inauspicious.yamaganda) bad.push({name:'Yamaganda',window:panchang.inauspicious.yamaganda});
+    if (panchang.inauspicious.gulikaKaal) bad.push({name:'Gulika Kaal',window:panchang.inauspicious.gulikaKaal});
+  }
+
+  // A civil-day 00:00–24:00 axis in the active location's UTC offset.
+  const localAnchor = new Date(centerDate.getTime() + offset * 3600000);
+  const dayStart = Date.UTC(localAnchor.getUTCFullYear(), localAnchor.getUTCMonth(), localAnchor.getUTCDate()) - offset * 3600000;
+  const dayEnd = dayStart + 86400000;
+  const pct = d => Math.max(0, Math.min(100, ((new Date(d).getTime() - dayStart) / 86400000) * 100));
+  // Live clock and Nakshatra are calculated for the active chart/place coordinates.
+  const now = new Date();
+  let currentPanchang = null;
+  try { currentPanchang = engine.compute(now, lat, lon, offset); } catch (_) {}
+  const currentStrip = document.createElement('div');
+  currentStrip.className = 'muhurta-current-strip';
+  const currentClock = document.createElement('strong');
+  currentClock.textContent = 'CURRENT LOCAL TIME · ' + format(now);
+  const currentNak = document.createElement('span');
+  const nakInfo = currentPanchang && currentPanchang.nakshatra;
+  const moonSid = currentPanchang && Number(currentPanchang.moonSid);
+  const signNames = ['Aries','Taurus','Gemini','Cancer','Leo','Virgo','Libra','Scorpio','Sagittarius','Capricorn','Aquarius','Pisces'];
+  const signLords = ['Mars','Venus','Mercury','Moon','Sun','Mercury','Venus','Mars','Jupiter','Saturn','Saturn','Jupiter'];
+  const moonSignIndex = Number.isFinite(moonSid) ? Math.floor((((moonSid % 360) + 360) % 360) / 30) : -1;
+  const rashiName = moonSignIndex >= 0 ? signNames[moonSignIndex] : 'Unavailable';
+  const rashiLord = moonSignIndex >= 0 ? signLords[moonSignIndex] : 'Unavailable';
+  currentNak.textContent = 'Current Nakshatra · ' + ((nakInfo && nakInfo.name) || 'Unavailable') +
+    (nakInfo && nakInfo.pada ? ` · Pada ${nakInfo.pada}` : '') + ` · Rashi ${rashiName} · Rashi lord ${rashiLord}`;
+  currentStrip.append(currentClock, currentNak);
+  panel.append(currentStrip);
+
+  // Active muhurta: report overlapping windows separately; an inauspicious period
+  // takes precedence in the overall status, without hiding simultaneous Hora/Choghadiya.
+  const activeBox = document.createElement('section'); activeBox.className = 'muhurta-active-now';
+  const activeTitle = document.createElement('strong'); activeTitle.textContent = 'ACTIVE MUHURTA NOW'; activeBox.append(activeTitle);
+  const activeItems = [];
+  const isActive = w => w && w.start && w.end && now >= new Date(w.start) && now < new Date(w.end);
+  const addActive = (name, w, quality) => { if (isActive(w)) activeItems.push({name, window:w, quality}); };
+  (currentPanchang && currentPanchang.chogadiya || []).forEach(x => addActive(`${x.name || 'Choghadiya'} (${x.period || 'period'})`, x, String(x.quality || 'neutral').toLowerCase()));
+  (currentPanchang && currentPanchang.hora || []).forEach(x => addActive(`Hora ${x.hora || ''} · ${x.lord || ''}`, x, 'neutral'));
+  const badNow = currentPanchang && currentPanchang.inauspicious || {};
+  addActive('Rahu Kaal', badNow.rahuKaal, 'bad'); addActive('Yamaganda', badNow.yamaganda, 'bad'); addActive('Gulika Kaal', badNow.gulikaKaal, 'bad');
+  addActive('Abhijit Muhurta', currentPanchang && currentPanchang.abhijit, currentPanchang && currentPanchang.abhijit && currentPanchang.abhijit.malefic ? 'bad' : 'good');
+  addActive('Brahma Muhurta', currentPanchang && currentPanchang.brahma, 'good');
+  const badActive = activeItems.some(x => ['bad','inauspicious','poor','very bad'].includes(x.quality));
+  const goodActive = activeItems.some(x => ['good','auspicious','excellent','very good'].includes(x.quality));
+  const status = document.createElement('span'); status.className = 'muhurta-active-status ' + (badActive ? 'bad' : goodActive ? 'good' : 'neutral');
+  status.textContent = badActive ? 'CAUTION PERIOD ACTIVE' : goodActive ? 'AUSPICIOUS PERIOD ACTIVE' : activeItems.length ? 'MIXED / NEUTRAL PERIOD' : 'NO SPECIAL WINDOW ACTIVE';
+  activeBox.append(status);
+  const activeList = document.createElement('div'); activeList.className = 'muhurta-active-list';
+  activeItems.forEach(x => { const row=document.createElement('span'); row.className='muhurta-active-chip '+(['bad','inauspicious','poor','very bad'].includes(x.quality)?'bad':['good','auspicious','excellent','very good'].includes(x.quality)?'good':'neutral'); row.textContent=x.name+' · '+format(x.window.start)+'–'+format(x.window.end); activeList.append(row); });
+  if (!activeItems.length) { const none=document.createElement('span'); none.className='muhurta-no-windows'; none.textContent='No named Choghadiya, Hora, Rahu/Yama/Gulika, Abhijit or Brahma window is active at this moment.'; activeList.append(none); }
+  activeBox.append(activeList);
+  const natalMoonSid = window.BIRTH_PLANETS && window.BIRTH_PLANETS.Moon && Number(window.BIRTH_PLANETS.Moon.sid);
+  const mp = window.MUHURTA_PANCHANGA;
+  if (Number.isFinite(natalMoonSid) && Number.isFinite(moonSid) && mp && typeof mp.tarabala === 'function') {
+    try {
+      const tara = mp.tarabala(natalMoonSid, moonSid);
+      const taraLine=document.createElement('div'); taraLine.className='muhurta-tara-line';
+      taraLine.textContent = `Janma Nakshatra Tara Chakra · ${tara.name || 'Tara '+tara.tara} · ${tara.rating || (tara.good ? 'Favourable' : 'Caution')} · ${tara.effect || tara.cycleNote || ''}`;
+      activeBox.append(taraLine);
+    } catch (e) { console.warn('Current Tara Chakra unavailable:', e); }
+  } else {
+    const taraLine=document.createElement('div'); taraLine.className='muhurta-tara-line';
+    taraLine.textContent='Janma Tara Chakra · Set a natal Moon position to calculate the current transit Nakshatra relation.'; activeBox.append(taraLine);
+  }
+  panel.append(activeBox);
+
+  const heat = document.createElement('section'); heat.className = 'muhurta-heatmap-wrap';
+  const heatHead=document.createElement('div');heatHead.className='muhurta-heatmap-head';
+  const heatTitle=document.createElement('strong');heatTitle.textContent='24-HOUR MUHURTA HEATMAP';
+  const heatDate=document.createElement('span');heatDate.textContent=`${typeof engine.fmtDate === 'function' ? engine.fmtDate(centerDate, offset) : centerDate.toLocaleDateString()} · UTC${offset >= 0 ? '+' : ''}${offset}`;
+  heatHead.append(heatTitle,heatDate);heat.append(heatHead);
+  const map=document.createElement('div');map.className='muhurta-heatmap';map.setAttribute('role','img');map.setAttribute('aria-label','24-hour heatmap of Hora, Choghadiya, auspicious windows and caution periods');
+  const makeTrack=(cls)=>{const el=document.createElement('div');el.className='muhurta-heatmap-track '+cls;map.append(el);return el;};
+  const chDayTrack=makeTrack('choghadiya-day-track'),chNightTrack=makeTrack('choghadiya-night-track'),horaTrack=makeTrack('hora-track'),badTrack=makeTrack('caution-track'),goodTrack=makeTrack('good-track');
+  const axis=document.createElement('div');axis.className='muhurta-heatmap-axis';map.append(axis);heat.append(map);
+  const legend=document.createElement('div');legend.className='muhurta-heatmap-legend';
+  [['mh-good','Auspicious'],['mh-bad','Avoid / caution'],['mh-hora','Hora'],['mh-neutral','Choghadiya']].forEach(([cls,label])=>{const item=document.createElement('span');const swatch=document.createElement('i');swatch.className=cls;const text=document.createElement('span');text.textContent=label;item.append(swatch,text);legend.append(item);});
+  heat.append(legend);
+  const dayNightNote=document.createElement('div'); dayNightNote.className='muhurta-day-night-note';
+  dayNightNote.textContent='DAY: sunrise → sunset  |  NIGHT: sunset → next sunrise  |  Full local 24-hour view'; heat.append(dayNightNote);
+  const addSegment = (track, item, cls, label, title) => {
+    if (!item || !item.start || !item.end) return;
+    const a = Math.max(dayStart, new Date(item.start).getTime()), b = Math.min(dayEnd, new Date(item.end).getTime());
+    if (b <= a) return;
+    const el = document.createElement('div'); el.className = 'mh-segment ' + cls;
+    el.style.left = pct(a) + '%'; el.style.width = Math.max(.35, pct(b)-pct(a)) + '%';
+    el.title = title || label; if (label) el.textContent = label; track.append(el);
+  };
+  (panchang.chogadiya || []).forEach(x => addSegment(x.period === 'night' ? chNightTrack : chDayTrack, x, 'mh-chog-' + (x.quality || 'neutral'), x.name || '', `${x.period === 'night' ? 'Night' : 'Day'} · ${x.name || 'Choghadiya'} · ${format(x.start)}–${format(x.end)} · ${x.quality || 'neutral'}`));
+  (panchang.hora || []).forEach(x => addSegment(horaTrack, x, 'mh-hora-segment', (x.lord || '').slice(0,3), `Hora ${x.hora}: ${x.lord} · ${format(x.start)}–${format(x.end)}`));
+  bad.forEach(x => addSegment(badTrack, x.window, 'mh-bad-segment', '', `${x.name} · ${format(x.window.start)}–${format(x.window.end)}`));
+  good.forEach(x => addSegment(goodTrack, x.window, 'mh-good-segment', '', `${x.name} · ${format(x.window.start)}–${format(x.window.end)}`));
+  for (let h=0; h<=24; h+=3) { const tick=document.createElement('span'); tick.style.left=(h/24*100)+'%'; tick.textContent=String(h).padStart(2,'0')+':00'; axis.append(tick); }
+  // Draw the live-time marker only when the displayed heatmap is today's local day.
+  const nowLocal = new Date(now.getTime() + offset * 3600000);
+  const nowDayStart = Date.UTC(nowLocal.getUTCFullYear(), nowLocal.getUTCMonth(), nowLocal.getUTCDate()) - offset * 3600000;
+  if (nowDayStart === dayStart) {
+    const nowLine = document.createElement('div');
+    nowLine.className = 'muhurta-now-line';
+    nowLine.style.left = pct(now) + '%';
+    nowLine.title = 'Current time ' + format(now) + ' · ' + ((currentPanchang && currentPanchang.nakshatra && currentPanchang.nakshatra.name) || 'Nakshatra unavailable');
+    const nowLabel = document.createElement('span');
+    nowLabel.textContent = 'NOW';
+    nowLine.append(nowLabel);
+    map.append(nowLine);
+  }
+  panel.append(heat);
+
+  const grid = document.createElement('div'); grid.className = 'muhurta-detail-grid';
+  const makeGroup = (title, entries, kind) => {
+    const box=document.createElement('section'); box.className='muhurta-timing-group '+kind;
+    const heading=document.createElement('strong'); heading.textContent=title; box.append(heading);
+    entries.filter(x=>x && x.window && x.window.start && x.window.end).forEach(x=>{
+      const row=document.createElement('div'); row.className='muhurta-window-row';
+      const name=document.createElement('span'); name.textContent=x.name;
+      const time=document.createElement('span'); time.textContent=`${format(x.window.start)}–${format(x.window.end)}`;
+      row.append(name,time); box.append(row);
+    });
+    if(box.children.length===1){const empty=document.createElement('div');empty.className='muhurta-no-windows';empty.textContent='No windows available';box.append(empty);}
+    grid.append(box);
+  };
+  makeGroup('Auspicious windows',good,'good'); makeGroup('Avoid / caution windows',bad,'bad');
+  const horaBox=document.createElement('section'); horaBox.className='muhurta-timing-group hora-list';
+  const horaTitle=document.createElement('strong'); horaTitle.textContent='Planetary Hora'; horaBox.append(horaTitle);
+  (panchang.hora || []).forEach(x=>{const row=document.createElement('div');row.className='muhurta-window-row';const n=document.createElement('span');n.textContent=`${x.hora}. ${x.lord}`;const t=document.createElement('span');t.textContent=`${format(x.start)}–${format(x.end)}`;row.append(n,t);horaBox.append(row);});
+  grid.append(horaBox);
+  const panchangBox=document.createElement('section'); panchangBox.className='muhurta-timing-group panchang-factors';
+  const pTitle=document.createElement('strong'); pTitle.textContent='Panchang factors'; panchangBox.append(pTitle);
+  const selectedMoonSign = Number.isFinite(Number(panchang.moonSid)) ? Math.floor((((Number(panchang.moonSid)%360)+360)%360)/30) : -1;
+  const factorRows=[['Vara',panchang.vara?.name],['Tithi',panchang.tithi?.name ? `${panchang.tithi.paksha || ''} ${panchang.tithi.name}` : ''],['Nakshatra',panchang.nakshatra?.name ? `${panchang.nakshatra.name}${panchang.nakshatra.pada ? ' · Pada '+panchang.nakshatra.pada : ''}` : ''],['Moon Rashi',selectedMoonSign>=0?signNames[selectedMoonSign]:''],['Rashi Lord',selectedMoonSign>=0?signLords[selectedMoonSign]:''],['Yoga',panchang.yoga?.name],['Karana',panchang.karana?.name],['Sunrise',format(panchang.sunrise)],['Sunset',format(panchang.sunset)]];
+  factorRows.forEach(([k,v])=>{if(!v)return;const r=document.createElement('div');r.className='muhurta-window-row';const a=document.createElement('span');a.textContent=k;const b=document.createElement('span');b.textContent=v;r.append(a,b);panchangBox.append(r);});
+  if(panchang.karana?.name==='Vishti' || panchang.karana?.bhadraMalefic){const n=document.createElement('div');n.className='muhurta-caution-note';n.textContent='Bhadra / Vishti caution: avoid auspicious beginnings during its malefic phase.';panchangBox.append(n);}
+  if(panchang.yoga?.nature==='bad'||panchang.yoga?.nature==='severe-bad'){const n=document.createElement('div');n.className='muhurta-caution-note';n.textContent=`Yoga caution: ${panchang.yoga.name} is classified as ${panchang.yoga.nature}.`;panchangBox.append(n);}
+  grid.append(panchangBox); panel.append(grid);
+
+  // Use the app's dedicated festival engine and its lunar-month/tithi adapter.
+  const festivalEngine=window.VRAT_FESTIVAL_ENGINE;
+  if(festivalEngine && typeof festivalEngine.fromPanchangEngineResult==='function' && typeof festivalEngine.detect==='function'){
+    const detected=festivalEngine.detect(festivalEngine.fromPanchangEngineResult(panchang));
+    if(detected && ((detected.festivals||[]).length || (detected.vrats||[]).length)){
+      const fest=document.createElement('section');fest.className='muhurta-festival-strip';
+      const title=document.createElement('strong');title.textContent='🪔 Festival / auspicious-day observance';fest.append(title);
+      (detected.festivals||[]).forEach(f=>{const item=document.createElement('div');item.className='muhurta-festival-item';const name=document.createElement('b');name.textContent=f.name||'Festival';const deity=document.createElement('span');deity.textContent=f.deity||'';const noteText=document.createElement('small');noteText.textContent=f.note||'';item.append(name,deity,noteText);fest.append(item);});
+      (detected.vrats||[]).forEach(v=>{const item=document.createElement('div');item.className='muhurta-vrat-item';item.textContent=`${v.name}${v.deity?' · '+v.deity:''}`;fest.append(item);});
+      panel.append(fest);
+    }
+  }
+  if(panchang.specialYogas?.guruPushyaYoga || panchang.specialYogas?.raviPushyaYoga){
+    const tag=document.createElement('div');tag.className='muhurta-special-yoga';tag.textContent=panchang.specialYogas.guruPushyaYoga?'⭐ Guru Pushya Yoga — traditionally favoured for commerce and wealth.':'⭐ Ravi Pushya Yoga — traditionally regarded as a broadly auspicious day.';panel.append(tag);
+  }
+  const note=document.createElement('div');note.className='muhurta-timing-empty';
+  note.textContent='Traditional Panchang guidance, not a guarantee. Festival observance can vary by region, sunrise rule and calendar tradition; use local Panchang confirmation for major ceremonies.';
+  panel.append(note);
+}
+
+
+// Keep the shared TODAY reference current so transit and Vimshottari/Yogini
+// canvases use the same vertical "now" position. Refresh visible Muhurta panel too.
+if (!window.__liveAstroClockTimer) {
+  window.__liveAstroClockTimer = setInterval(() => {
+    TODAY = new Date();
+    if (document.visibilityState === 'visible') {
+      try { renderAll(); } catch (error) { console.warn('Live timeline refresh skipped:', error); }
+      const row = document.getElementById('muhurtaTimingRow');
+      if (row && row.style.display !== 'none') {
+        try { renderDailyMuhurtaTiming(); } catch (error) { console.warn('Live Muhurta refresh skipped:', error); }
+      }
+    }
+  }, 60000);
+}
+
+
 btnC.addEventListener('click', () => { showConj = !showConj; btnC.classList.toggle('active', showConj); if (showConj) openConjPanel(); else { document.getElementById('conjPanel').classList.remove('open'); conjOpen = false; } renderAll(); });
 btnO.addEventListener('click', togglePartnerComparison);
 document.getElementById('btnDashaExplorer')?.addEventListener('click', () => {
@@ -6943,6 +7178,8 @@ function renderAll() {
   updateAlerts();
   updateDashaList();
   updateYoginiList();
+
+  if (document.getElementById('muhurtaTimingRow')?.style.display !== 'none') renderDailyMuhurtaTiming();
 }
 
 // ═══════════════════════════════════════════════════════════
@@ -7125,12 +7362,17 @@ function comparisonAngularDistance(a, b) {
   return Math.min(difference, 360 - difference);
 }
 
+function isPartnerDhanagamEnabled() {
+  return !!document.getElementById('chkMoneyGainTrail')?.checked &&
+    !!document.getElementById('chkPartnerDhanagam')?.checked;
+}
+
 function getPartnerMiniAnalysis(person, chart) {
   const markers = [];
   const summary = { dhanagam: null, khar64: [] };
   if (!person?.natal?.d1 || !person.transit || !chart?.asc) return { markers, summary };
 
-  if (document.getElementById('chkPartnerDhanagam')?.checked && window.GURU_TRIKONA_DHANAGAM) {
+  if (isPartnerDhanagamEnabled() && window.GURU_TRIKONA_DHANAGAM) {
     try {
       const d1 = person.natal.d1;
       const sets = person.natal.dhanagamSets ||
@@ -7191,7 +7433,7 @@ function renderPartnerMiniAnalysisSummary(people, summaries) {
     const heading = document.createElement('strong');
     heading.textContent = (index === 0 ? 'Current · ' : 'Partner · ') + person.birth.name;
     card.append(heading);
-    if (document.getElementById('chkPartnerDhanagam')?.checked) {
+    if (isPartnerDhanagamEnabled()) {
       const result = summary?.dhanagam;
       const line = document.createElement('div');
       line.style.color = '#FFD700';
@@ -7289,11 +7531,11 @@ function renderPartnerChartGrid(people, transitInstant) {
   const expanded = new Set(Array.from(grid.querySelectorAll('details[open]'), item => item.dataset.house));
   grid.replaceChildren();
   const width = Math.min(226, Math.max(125, Math.floor(grid.clientWidth / 2) - 20));
-  const makeCell = title => {
+  const makeCell = (title, extraClass = '') => {
     const cell = document.createElement('section');
     const heading = document.createElement('h3');
     heading.textContent = title;
-    cell.className = 'partner-chart-cell';
+    cell.className = 'partner-chart-cell' + (extraClass ? ' ' + extraClass : '');
     cell.append(heading);
     grid.append(cell);
     return cell;
@@ -7324,19 +7566,24 @@ function renderPartnerChartGrid(people, transitInstant) {
   });
 
   people.forEach(person => {
-    const cell = makeCell('Vimshottari Dasha');
+    const cell = makeCell('Vimshottari Dasha', 'partner-dasha-cell');
     if (!person) return;
     const periods = getComparisonActivePeriods(person.natal.dashas, transitInstant);
     if (!periods.length) cell.append('No dasha for this date.');
     for (const [label, period] of periods) {
       const line = document.createElement('p');
-      line.textContent = `${label} · ${period.lord} · until ${_fmtShort(period.end)}`;
+      line.className = 'partner-dasha-period';
+      const name = document.createElement('span');
+      const until = document.createElement('span');
+      name.textContent = `${label} · ${period.lord}`;
+      until.textContent = `Until ${_fmtShort(period.end)}`;
+      line.append(name, until);
       cell.append(line);
     }
   });
 
   people.forEach(person => {
-    const cell = makeCell('Yogini Dasha');
+    const cell = makeCell('Yogini Dasha', 'partner-dasha-cell');
     if (!person) return;
     const period = person.natal.yogini.find(item => transitInstant >= item.start && transitInstant < item.end);
     if (!period) {
@@ -7348,7 +7595,12 @@ function renderPartnerChartGrid(people, transitInstant) {
     for (const [label, active] of [['Main', period], ['Sub-period', sub]]) {
       if (!active) continue;
       const line = document.createElement('p');
-      line.textContent = `${label} · ${active.lord} (${active.planet}) · until ${_fmtShort(active.end)}`;
+      line.className = 'partner-dasha-period';
+      const name = document.createElement('span');
+      const until = document.createElement('span');
+      name.textContent = `${label} · ${active.lord} (${active.planet})`;
+      until.textContent = `Until ${_fmtShort(active.end)}`;
+      line.append(name, until);
       cell.append(line);
     }
   });

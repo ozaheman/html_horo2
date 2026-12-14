@@ -279,6 +279,7 @@ function renderKpWorkflow(rawHtml) {
     core: 'KP foundation · cusps, significators and natal chart',
     p7: 'Running Mahadasha → Antardasha and career signatures',
     p13: 'Verified promise and Dasha result checks',
+    kp15: 'KP · Significators, Dasha and event timing',
     p12: 'Wealth significators and money periods',
     kpwr: 'Wealth judging rules · Mahadasha first, star lord overrides planet',
     p6: 'Wealth sources and profession',
@@ -297,7 +298,7 @@ function renderKpWorkflow(rawHtml) {
   const stages = [
     { key: 'overview', title: 'Overview', number: '01', desc: 'Start with the running Dasha, then inspect the underlying cusps and significators.', ids: ['p7','core'] },
     { key: 'wealth', title: 'Wealth & career', number: '02', desc: 'Check money-house promise first, then rank Mahadasha/Antardasha periods.', ids: ['p13','p12','kpwr','p6'] },
-    { key: 'events', title: 'Events & timing', number: '03', desc: 'Select an event promise, then send its house numbers to the timing finder.', ids: ['p8','p9','strength'] },
+    { key: 'events', title: 'Events & timing', number: '03', desc: 'Check the event-specific cusp promise, then inspect MD/AD/PD activation and timing windows.', ids: ['kp15','p8','p9','strength'] },
     { key: 'advanced', title: 'Advanced rules', number: '04', desc: 'Optional supplementary techniques, separate from the primary event promise.', ids: ['p2','p3','p4'] },
     { key: 'library', title: 'References', number: '05', desc: 'Detailed rule tables and 249-division reference entries.', ids: ['p5','p11','nakref','nakrules','chalit'] }
   ];
@@ -310,7 +311,7 @@ function renderKpWorkflow(rawHtml) {
     const blocks = stage.ids.filter(has).map((id) => {
       const expanded = (stage.key === 'overview' && (id === 'p7' || id === 'harish')) ||
                        (stage.key === 'wealth' && id === 'p13') ||
-                       (stage.key === 'events' && id === 'p9');
+                       (stage.key === 'events' && (id === 'kp15' || id === 'p9'));
       return `<details class="kp-workflow-block" data-kp-block="${id}"${expanded ? ' open' : ''}>
           <summary>${labels[id]}</summary><div class="kp-workflow-block-body">${byKey[id]}</div>
         </details>`;
@@ -651,6 +652,17 @@ async function updatePredictionsDisplay() {
             } catch (kp8Err) {
               console.error('KP Part 8 analysis failed:', kp8Err);
               html += `<div class="pred-item"><div class="pred-title">⚠️ KP Part 8 analysis error</div><div class="pred-detail">${kp8Err.message}</div></div>`;
+            }
+          }
+          // KP Part 15 — complete significator hierarchy, event-specific CSL promise,
+          // MD/AD/PD/Sookshma/Prana timing and target-date Sun trigger check.
+          html += '<!--kp:block:kp15-->';
+          if (window.KP_PREDICTION_15) {
+            try { html += window.KP_PREDICTION_15.renderForPanel({
+              sectionClass:'pred-section-title', now:targetDate, vimsh:window.VIMSH, transitPlanets:transitPlanets
+            }); } catch (kp15Err) {
+              console.error('KP Part 15 significator/timing analysis failed:', kp15Err);
+              html += '<div class="pred-item">KP Significators/Dasha timing could not be rendered: '+String(kp15Err.message||kp15Err)+'</div>';
             }
           }
           // KP Part 9 — Event Timing Finder across the real 5-level

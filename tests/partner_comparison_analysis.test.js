@@ -25,6 +25,7 @@ function extractFunction(name) {
 
 const controls = {
   chkPartnerDhanagam: { checked: true },
+  chkMoneyGainTrail: { checked: true },
   chkPartner64Navamsha: { checked: true }
 };
 const calls = [];
@@ -42,6 +43,7 @@ const windowStub = {
 const documentStub = { getElementById: id => controls[id] || null };
 const norm360 = value => ((value % 360) + 360) % 360;
 const functions = [
+  extractFunction('isPartnerDhanagamEnabled'),
   extractFunction('comparisonLongitude'),
   extractFunction('comparisonAngularDistance'),
   extractFunction('getPartnerMiniAnalysis')
@@ -68,6 +70,14 @@ assert.ok(result.markers.some(marker => marker.kind === 'DG' && marker.house ===
 assert.ok(result.markers.some(marker => marker.kind === '64' && marker.house === 8));
 assert.ok(result.markers.some(marker => marker.kind === '64' && marker.house === 9));
 assert.equal(result.summary.khar64.length, 2, 'Mars and Saturn should hit the Lagna and Moon 64th points');
+const partnerB = {
+  birth: { name: 'Partner B' },
+  natal: { d1: { asc: { sid: 30, sn: 1 }, planets: { Moon: { sid: 60, sn: 2 }, Jupiter: { sid: 90, sn: 3 } } } },
+  transit: { Jupiter: { sid: 65, sn: 2, deg: 5, retro: false } }
+};
+const partnerBResult = api.getPartnerMiniAnalysis(partnerB, { asc: { sid: 30, sn: 1 } });
+assert.ok(partnerBResult.markers.some(marker => marker.kind === 'DG' && marker.house === 2), 'The selected partner must receive an independently calculated Dhanagam marker');
+assert.equal(calls.length, 2, 'Each partner must calculate Dhanagam sets from their own natal chart');
 
 controls.chkPartnerDhanagam.checked = false;
 controls.chkPartner64Navamsha.checked = true;
@@ -81,6 +91,15 @@ const onlyDhanagam = api.getPartnerMiniAnalysis(person, { asc: { sid: 0, sn: 0 }
 assert.ok(onlyDhanagam.markers.some(marker => marker.kind === 'DG'));
 assert.equal(onlyDhanagam.markers.some(marker => marker.kind === '64'), false, '64th Navamsha can be disabled without disabling Dhanagam');
 
+controls.chkPartnerDhanagam.checked = true;
+controls.chkPartner64Navamsha.checked = false;
+controls.chkMoneyGainTrail.checked = false;
+const masterDisabled = api.getPartnerMiniAnalysis(person, { asc: { sid: 0, sn: 0 } });
+assert.equal(masterDisabled.markers.some(marker => marker.kind === 'DG'), false, 'Main Money Gain Trail toggle must govern partner Dhanagam markers');
+controls.chkMoneyGainTrail.checked = true;
+controls.chkPartnerDhanagam.checked = false;
+const panelDisabled = api.getPartnerMiniAnalysis(person, { asc: { sid: 0, sn: 0 } });
+assert.equal(panelDisabled.markers.some(marker => marker.kind === 'DG'), false, 'Partner mini-chart layer can still be disabled independently');
 controls.chkPartnerDhanagam.checked = false;
 const disabled = api.getPartnerMiniAnalysis(person, { asc: { sid: 0, sn: 0 } });
 assert.equal(disabled.markers.length, 0, 'Both analysis layers can be switched off');

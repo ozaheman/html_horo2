@@ -122,6 +122,56 @@ window.BUSINESS_MUHURTA = {
         }
     ],
 
+    // North-Indian Chandra-akshara convention, aligned with SPOUSE_NAME_EXT.AKSHAR.
+    // Used only to display the selected Muhurta Nakshatra/Pada syllable.
+    // Traditional four-pada name syllables supplied for the Business > Hiring Staff check.
+    // Array order is the standard 27-Nakshatra order; each row is Pada 1..4.
+    NAKSHATRA_AKSHARAS: [
+        ['Chu','Che','Cho','La'],       // Ashwini
+        ['Lee','Lu','Le','Lo'],         // Bharani
+        ['Aa','Ee','U','E'],            // Krittika
+        ['O','Va','Vi','Vu'],           // Rohini
+        ['Ve','Vo','Ka','Ke'],          // Mrigashira
+        ['Ku','Gha','Na','Chha'],       // Ardra
+        ['Ke','Ko','Ha','Hi'],          // Punarvasu
+        ['Hu','He','Ho','Da'],          // Pushya
+        ['Di','Du','De','Do'],          // Ashlesha
+        ['Ma','Mi','Mu','Me'],          // Magha
+        ['Mo','Ta','Ti','Tu'],          // Purva Phalguni
+        ['Te','To','Pa','Pi'],          // Uttara Phalguni
+        ['Pu','Sha','Na','Tha'],        // Hasta
+        ['Pe','Po','Ra','Re'],          // Chitra
+        ['Ru','Re','Ro','Ta'],          // Swati
+        ['Ti','Te','Tu','To'],          // Vishakha
+        ['Na','Ni','Nu','Ne'],          // Anuradha
+        ['No','Ya','Yi','Yu'],          // Jyeshtha
+        ['Ye','Yo','Ba','Bi'],          // Mula
+        ['Bu','Dha','Bha','Pha'],       // Purva Ashadha
+        ['Bhe','Bho','Ja','Ji'],        // Uttara Ashadha
+        ['Khi','Khu','Khe','Kho'],      // Shravana
+        ['Ga','Gi','Gu','Ge'],          // Dhanishta
+        ['Go','Sa','Si','Su'],          // Shatabhisha
+        ['Se','So','Da','Di'],          // Purva Bhadrapada
+        ['Du','Tha','Jha','Na'],        // Uttara Bhadrapada
+        ['De','Do','Cha','Chi']         // Revati
+    ],
+
+    getNakshatraAksharas: function (nakshatra) {
+        if (!nakshatra || !nakshatra.name) return null;
+        const names = ['Ashwini','Bharani','Krittika','Rohini','Mrigashira','Ardra','Punarvasu','Pushya','Ashlesha','Magha','Purva Phalguni','Uttara Phalguni','Hasta','Chitra','Swati','Vishakha','Anuradha','Jyeshtha','Mula','Purva Ashadha','Uttara Ashadha','Shravana','Dhanishta','Shatabhisha','Purva Bhadrapada','Uttara Bhadrapada','Revati'];
+        const key = String(nakshatra.name).trim().toLowerCase();
+        const idx = names.findIndex(name => name.toLowerCase() === key);
+        return idx < 0 ? null : this.NAKSHATRA_AKSHARAS[idx].slice();
+    },
+
+    getMuhurtaAkshara: function (nakshatra) {
+        if (!nakshatra || !Number.isInteger(Number(nakshatra.pada))) return null;
+        const pada = Number(nakshatra.pada);
+        if (pada < 1 || pada > 4) return null;
+        const syllables = this.getNakshatraAksharas(nakshatra);
+        return syllables ? syllables[pada - 1] : null;
+    },
+
     // ===================== SCORING =====================
 
     /** Score one Panchang moment against one scenario. Returns {score, verdict, reasons[]}. */
@@ -393,7 +443,10 @@ window.BUSINESS_MUHURTA = {
 
         const rows = scored.map(s => {
             const c = this._verdictColor(s.verdict);
-            const staffNote = s.scenario.id === 'hire_staff' ? `<div style="margin-top:3px;font-size:8.5px;color:var(--cyan);">Preferred Nakshatras: ${s.scenario.nakshatras.join(', ')}</div>` : '';
+            const staffSyllables = s.scenario.id === 'hire_staff' ? this.getNakshatraAksharas(panchang.nakshatra) : null;
+            const staffAkshara = s.scenario.id === 'hire_staff' ? this.getMuhurtaAkshara(panchang.nakshatra) : null;
+            const staffSyllableList = staffSyllables ? staffSyllables.map((syllable, index) => `<span style="${index + 1 === Number(panchang.nakshatra.pada) ? 'font-weight:700;color:var(--gold);text-decoration:underline;' : ''}">${syllable}</span>`).join(' · ') : 'Not available';
+            const staffNote = s.scenario.id === 'hire_staff' ? `<div style="margin-top:3px;font-size:8.5px;color:var(--cyan);">Preferred Nakshatras: ${s.scenario.nakshatras.join(', ')}</div><div style="margin-top:3px;font-size:8.5px;color:var(--cyan);"><b>${panchang.nakshatra.name} Aksharas (Pada 1–4):</b> ${staffSyllableList}</div><div style="margin-top:2px;font-size:8.5px;color:var(--cyan);"><b>Selected Muhurta Pada ${panchang.nakshatra.pada}:</b> ${staffAkshara || 'Not available'}. Optional traditional cross-check: compare with the candidate’s Janma Nakshatra/name syllable; this is not a hiring eligibility rule.</div>` : '';
             return `<label style="display:flex;gap:6px;align-items:flex-start;cursor:pointer;margin-top:6px;padding:6px 8px;border:1px solid ${c}44;border-left:3px solid ${c};border-radius:4px;background:${c}0A;">
                 <input type="checkbox" class="bmScenarioChk" value="${s.scenario.id}" style="margin-top:3px;flex-shrink:0;">
                 <span style="flex:1;">

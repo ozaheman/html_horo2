@@ -21,3 +21,10 @@ The Partner Comparison panel now provides two independently selectable mini-char
 - 64th Navamsha checks use the same 210° offset and half-one-Navamsha orb convention documented in the existing Kaal Purush / 64th Navamsha code.
 - A marker indicates an astrological transit condition under the project's chosen convention. It is not a prediction or guarantee of financial outcome or adverse events.
 - Mini-chart marker labels: `DG` = Jupiter Dhanagam gain-sign match; `64` = a transit planet is within the 64th Navamsha orb of at least one natal reference point.
+
+
+## Follow-up UI integration
+
+- The main `Money Gain Trail (Jupiter Dhanagam Yoga)` checkbox now governs Dhanagam markers in Partner Comparison mini-chart overlays. The partner-panel layer checkbox remains an optional secondary disable switch. With a saved partner selected and overlay enabled, each person's Jupiter is evaluated against that person's own D1 Dhanagam sets and a `DG` marker is placed in the relevant transit-house mini-chart.
+- Vimshottari and Yogini summaries use the same two-column card width as the partner mini charts, with compact aligned period/end-date rows.
+- A `MUHURTA` button sits beside `YOGINI`. It opens a timing summary below the dasha rows, showing Brahma/Abhijit and auspicious Choghadiya windows separately from Rahu Kaal, Yamaganda, Gulika Kaal, and Wednesday's Abhijit caution. Calculations use the app's Panchang engine and the active birth-location coordinates/timezone.

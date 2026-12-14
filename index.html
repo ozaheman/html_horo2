@@ -18,6 +18,24 @@
 </style>
 </head>
 <body>
+<div id="devicePreviewBar" class="device-preview-bar" role="toolbar" aria-label="Device preview controls">
+  <div class="dp-brand"><span class="dp-icon">▣</span><strong>DEVICE PREVIEW</strong><span class="dp-current" id="dpCurrent">Desktop · 1440 px</span></div>
+  <div class="dp-presets" role="group" aria-label="Screen size">
+    <button type="button" class="dp-btn active" data-device="desktop" title="Desktop 1440 pixels">▰ Desktop</button>
+    <button type="button" class="dp-btn" data-device="laptop" title="Laptop 1280 pixels">▱ Laptop</button>
+    <button type="button" class="dp-btn" data-device="tablet" title="Tablet 768 pixels">▯ Tablet</button>
+    <button type="button" class="dp-btn" data-device="mobile" title="Mobile 390 pixels">▯ Mobile</button>
+    <button type="button" class="dp-btn" data-device="mobile-small" title="Small phone 360 pixels">▯ Small</button>
+  </div>
+  <div class="dp-tools">
+    <label class="dp-width-label" for="dpWidth">Width</label><input id="dpWidth" type="number" min="320" max="2560" step="10" value="1440" aria-label="Custom preview width in pixels"><span>px</span>
+    <button type="button" class="dp-btn" id="dpRotate" title="Rotate device orientation">↻ Rotate</button>
+    <button type="button" class="dp-btn" id="dpFit" title="Fit preview to available desktop space">Fit</button>
+    <button type="button" class="dp-btn" id="dpReset" title="Return to real browser width">↗ Actual</button>
+    <button type="button" class="dp-close" id="dpHide" title="Hide device preview toolbar">×</button>
+  </div>
+</div>
+<button type="button" id="dpShow" class="dp-show" hidden>▣ Device preview</button>
 <div class="app">
 <!-- TOP BAR -->
 <div class="top-bar">
@@ -69,6 +87,7 @@
     <div class="sep"></div>
     <button class="btn violet" id="btnVimsh">⊙ VIMSHOTTARI</button>
     <button class="btn" id="btnYogini" style="border-color:rgba(42,255,204,.3);color:rgba(42,255,204,.5);">☽ YOGINI</button>
+    <button class="btn gold" id="btnMuhurta" title="Show auspicious and avoidable daily timing windows" aria-controls="muhurtaTimingRow" aria-expanded="false">☀ MUHURTA</button>
         <button class="btn" id="btnDashaExplorer" title="Full Dasha Explorer — all 5 Vimshottari levels + Yogini" style="border-color:rgba(155,111,255,.5);color:rgba(200,150,255,.8);">⊛ DASHAS</button>
     <div class="sep"></div>
     <button class="btn rose" id="btnConj">⊕ CONJUNCTIONS</button>
@@ -297,6 +316,12 @@
         <div class="dasha-lbl">YOGINI</div>
         <div style="flex:1;"><canvas id="yoginiBar" height="26"></canvas></div>
       </div>
+      <div class="dasha-row muhurta-timing-row" id="muhurtaTimingRow" style="display:none;" aria-live="polite">
+        <div class="dasha-lbl">MUHURTA</div>
+        <div id="muhurtaTimingPanel" class="muhurta-timing-panel">
+          <div class="muhurta-timing-empty">Select MUHURTA to calculate today's auspicious and avoidable windows for the birth-location timezone.</div>
+        </div>
+      </div>
         <div class="dasha-row" id="dashaTransitRow" style="align-items:flex-start;">
         <div class="dasha-lbl">
           <button id="btnDashaTransitFX" class="btn" style="font-size:9px;padding:3px 6px;">TRANSIT FX</button>
@@ -407,9 +432,9 @@
     <label id="partnerOverlayControl" hidden><input type="checkbox" id="partnerOverlay" checked> Overlay partner on Mini Charts</label>
     <div id="partnerMiniAnalysisControls" class="partner-mini-analysis-controls">
       <strong>Mini-chart analysis layers</strong>
-      <label><input type="checkbox" id="chkPartnerDhanagam" checked> <span style="color:var(--gold);">💰 Money Gain Trail · Jupiter Dhanagam Yoga</span></label>
+      <label><input type="checkbox" id="chkPartnerDhanagam" checked> <span style="color:var(--gold);">💰 Dhanagam markers (requires main Money Gain Trail toggle)</span></label>
       <label><input type="checkbox" id="chkPartner64Navamsha" checked> <span style="color:var(--rose);">64th Navamsha transit hits</span></label>
-      <small>Markers are calculated separately from each partner’s natal chart and the shared comparison date. In an overlay, current-native markers use gold/rose and partner markers use violet tones.</small>
+      <small>Dhanagam markers also require the main Money Gain Trail checkbox to be on. Each partner is calculated from their own natal chart and the shared comparison date; current-native markers use gold and partner markers use violet.</small>
     </div>
     <div id="partnerMiniAnalysisSummary" aria-live="polite"></div>
     <details class="partner-data" id="partnerSpouseNameSection" open>
@@ -1294,6 +1319,7 @@
   <script src="./src/predictions/analysis/end_of_life_ext.js"></script>
   <script src="./src/predictions/analysis/violent_death_ext.js"></script>
 <script src="./src/predictions/kp/KP_prediction_13.js"></script>
+<script src="./src/predictions/kp/KP_prediction_15_significators_timing.js"></script>
 <script src="./src/predictions/kp/KP_family_events.js"></script>
 <script src="./src/predictions/kp/saral_family_events.js"></script>
 <!-- Part 14: book 249-division Ansh Phale, with Diseases/Business panel results -->
@@ -1322,5 +1348,30 @@
 <!-- Scripts moved -->
 <script src="./src/features/marriage/spouse_name_analysis.js"></script>
 <script src="./assets/js/main.js"></script>
+
+<script>
+/* DEVICE_PREVIEW_INIT */
+(function(){
+  const bar=document.getElementById('devicePreviewBar'); if(!bar) return;
+  const app=document.querySelector('.app'), widthInput=document.getElementById('dpWidth'), current=document.getElementById('dpCurrent');
+  const presets={desktop:{w:1440,h:900,label:'Desktop'},laptop:{w:1280,h:800,label:'Laptop'},tablet:{w:768,h:1024,label:'Tablet'},mobile:{w:390,h:844,label:'Mobile'},'mobile-small':{w:360,h:780,label:'Small phone'}};
+  let active='desktop', rotated=false, fit=false;
+  function apply(w,label,key){
+    w=Math.max(320,Math.min(2560,Math.round(Number(w)||1440))); document.body.classList.add('device-preview-active');
+    document.body.dataset.device=key||'custom'; document.body.style.setProperty('--device-preview-width',w+'px');
+    widthInput.value=w; current.textContent=(label||'Custom')+' · '+w+' px';
+    document.querySelectorAll('.dp-btn[data-device]').forEach(b=>b.classList.toggle('active',b.dataset.device===(key||'')));
+    if(app) app.setAttribute('aria-label',(label||'Custom')+' responsive preview');
+  }
+  Object.entries(presets).forEach(([key,p])=>{const b=bar.querySelector('[data-device="'+key+'"]'); if(b)b.addEventListener('click',()=>{active=key;rotated=false;apply(p.w,p.label,key);});});
+  widthInput.addEventListener('change',()=>{active='custom';apply(widthInput.value,'Custom','custom');});
+  document.getElementById('dpRotate').addEventListener('click',()=>{rotated=!rotated;const p=presets[active]||{w:Number(widthInput.value),h:900,label:'Custom'};apply(rotated?(p.h||900):p.w, (p.label||'Custom')+(rotated?' landscape':' portrait'), 'custom');});
+  document.getElementById('dpFit').addEventListener('click',()=>{const w=Math.max(320,Math.min(2560,window.innerWidth-24));active='fit';apply(w,'Fit to window','custom');});
+  document.getElementById('dpReset').addEventListener('click',()=>{document.body.classList.remove('device-preview-active');delete document.body.dataset.device;document.body.style.removeProperty('--device-preview-width');current.textContent='Actual browser width';widthInput.value=Math.min(2560,window.innerWidth);document.querySelectorAll('.dp-btn[data-device]').forEach(b=>b.classList.remove('active'));});
+  document.getElementById('dpHide').addEventListener('click',()=>{bar.hidden=true;document.getElementById('dpShow').hidden=false;});
+  document.getElementById('dpShow').addEventListener('click',()=>{bar.hidden=false;document.getElementById('dpShow').hidden=true;});
+  apply(1440,'Desktop','desktop');
+})();
+</script>
 </body>
 </html>
