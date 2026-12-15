@@ -1215,6 +1215,9 @@ const PCFG = {
   Saturn: { color: '#7788CC', sym: '♄', lw: 2.5, nat: 'malefic' },
   Rahu: { color: '#AAAAAA', sym: '☊', lw: 2.0, nat: 'malefic' },
   Ketu: { color: '#BB8833', sym: '☋', lw: 2.0, nat: 'malefic' },
+  Uranus: { color: '#66D9EF', sym: '♅', lw: 1.4, nat: 'outer' },
+  Neptune: { color: '#7B8CFF', sym: '♆', lw: 1.4, nat: 'outer' },
+  Pluto: { color: '#C084FC', sym: '♇', lw: 1.4, nat: 'outer' },
 };
 const HMEAN = { 1: 'Self', 2: 'Wealth', 3: 'Siblings', 4: 'Home', 5: 'Children', 6: 'Enemies', 7: 'Partner', 8: 'Transform', 9: 'Dharma', 10: 'Career', 11: 'Gains', 12: 'Moksha' };
 
@@ -1333,6 +1336,29 @@ function rahuLon(jday) { return window.NODE_MODE === 'true' ? trueNodeLon(jday) 
 function ketuLon(jday) { return norm360(rahuLon(jday) + 180); }
 
 // Planet Function Map (planet name -> calculation function)
+// Low-precision geocentric outer-planet fallback (Schlyter-style orbital elements).
+// Swiss Ephemeris is preferred when loaded; this fallback keeps outer planets available offline.
+function outerPlanetGeoLon(name, jday) {
+  const d = jday - 2451543.5;
+  const earth = { N: 0, i: 0, w: 282.9404 + 4.70935e-5*d, a: 1.0, e: 0.016709 - 1.151e-9*d, M: 356.0470 + 0.9856002585*d };
+  const el = {
+    Uranus: {N:74.0005+1.3978e-5*d,i:0.7733-1.9e-9*d,w:96.6612+3.0565e-5*d,a:19.18171-1.55e-8*d,e:0.047318+7.45e-9*d,M:142.5905+0.011725806*d},
+    Neptune:{N:131.7806+3.0173e-5*d,i:1.7700-2.55e-7*d,w:272.8461-6.027e-5*d,a:30.05826+3.313e-8*d,e:0.008606+2.15e-9*d,M:260.2471+0.005995147*d},
+    Pluto:{N:110.30347,i:17.14175,w:113.76329,a:39.48168677,e:0.24880766,M:14.53+0.0039757*d}
+  }[name];
+  const xyz = (o) => {
+    const rad=Math.PI/180, M=((o.M%360)+360)%360*rad;
+    let E=M; for(let k=0;k<8;k++) E -= (E-o.e*Math.sin(E)-M)/(1-o.e*Math.cos(E));
+    const xv=o.a*(Math.cos(E)-o.e), yv=o.a*Math.sqrt(1-o.e*o.e)*Math.sin(E);
+    const v=Math.atan2(yv,xv), rr=Math.hypot(xv,yv), N=o.N*rad, i=o.i*rad, w=o.w*rad;
+    const x=rr*(Math.cos(N)*Math.cos(v+w)-Math.sin(N)*Math.sin(v+w)*Math.cos(i));
+    const y=rr*(Math.sin(N)*Math.cos(v+w)+Math.cos(N)*Math.sin(v+w)*Math.cos(i));
+    const z=rr*Math.sin(v+w)*Math.sin(i); return [x,y,z];
+  };
+  const a=xyz(el), e=xyz(earth);
+  return norm360(Math.atan2(a[1]-e[1],a[0]-e[0])*180/Math.PI);
+}
+
 const PFNS = {
   'Sun': sunLon,
   'Moon': moonLon,
@@ -1342,7 +1368,10 @@ const PFNS = {
   'Venus': venusLon,
   'Saturn': saturnLon,
   'Rahu': rahuLon,
-  'Ketu': ketuLon
+  'Ketu': ketuLon,
+  'Uranus': (jd) => outerPlanetGeoLon('Uranus', jd),
+  'Neptune': (jd) => outerPlanetGeoLon('Neptune', jd),
+  'Pluto': (jd) => outerPlanetGeoLon('Pluto', jd)
 };
 
 // ═══════════════════════════════════════════════════════════
@@ -1542,7 +1571,7 @@ function divLon(siderealLon, div) {
 // ═══════════════════════════════════════════════════════════
 //  RETROGRADE DETECTION
 // ═══════════════════════════════════════════════════════════
-const SWE_PDB = { Sun: 0, Moon: 1, Mercury: 2, Venus: 3, Mars: 4, Jupiter: 5, Saturn: 6, Rahu: 11, Ketu: 11 };
+const SWE_PDB = { Sun: 0, Moon: 1, Mercury: 2, Venus: 3, Mars: 4, Jupiter: 5, Saturn: 6, Uranus: 7, Neptune: 8, Pluto: 9, Rahu: 11, Ketu: 11 };
 
 function isRetrograde(planet, jday, ephem = BIRTH.ephem) {
   if (planet === 'Sun' || planet === 'Moon' || planet === 'Rahu' || planet === 'Ketu') return false;
@@ -2788,7 +2817,7 @@ function drawDChart(cvId, customData) {
   }
   const hmap = {}; for (let i = 1; i <= 12; i++)hmap[i] = [];
   if (planetsData) {
-    Object.entries(planetsData).filter(([p]) => !['Uranus', 'Neptune', 'Pluto'].includes(p))
+    Object.entries(planetsData)
       .sort((a, b) => parseFloat(a[1].deg) - parseFloat(b[1].deg))
       .forEach(([p, pd]) => {
         // Recompute house relative to the chart's ascendant sign
@@ -2889,6 +2918,30 @@ function drawDChart(cvId, customData) {
       ctx.font = 'italic 6px Courier New';
       ctx.fillStyle = getHexVar('--muted');
       ctx.fillText('drishti', c.x, c.y - 19);
+    }
+  }
+
+  // Optional Arudha markers on the Rasi chart (AL=A1, UL=A12).
+  if (!customData && (document.getElementById('chkShowAL')?.checked || document.getElementById('chkShowUL')?.checked)) {
+    const ar = calculateArudhaMarkers(ascData, planetsData);
+    if (ar) {
+      const drawPada=(key,label,color)=>{
+        const item=ar[key]; if(!item) return;
+        const c=CE[item.chartHouse]; if(!c) return;
+        ctx.save(); ctx.textAlign='center'; ctx.font='bold 8px Courier New';
+        ctx.fillStyle=color; ctx.fillText(`${label}:${SIGNSYM[item.sign]||item.signName.substring(0,2)}`,c.x,c.y+28);
+        ctx.restore();
+      };
+      if(document.getElementById('chkShowAL')?.checked) drawPada('AL','AL','#42D9FF');
+      if(document.getElementById('chkShowUL')?.checked) drawPada('UL','UL','#FF8BCB');
+    }
+  }
+  if (!customData && document.getElementById('chkShowUpagrahas')?.checked) {
+    const up=calculateUpagrahas();
+    if(up) for(const [name,pt,color] of [['Gulika',up.Gulika,'#FFB347'],['Maandi',up.Mandi,'#C084FC']]) {
+      const c=CE[pt.house]; if(!c) continue;
+      ctx.save(); ctx.textAlign='center'; ctx.font='bold 7px Courier New'; ctx.fillStyle=color;
+      ctx.fillText(`${name==='Gulika'?'Gu':'Ma'}:${pt.sign.substring(0,3)}`,c.x,c.y+38); ctx.restore();
     }
   }
 
@@ -3992,6 +4045,30 @@ function updatePlanetTable() {
       <td style="font-family:Courier New,monospace;font-size:9px;color:var(--gold);font-weight:600;">${pd.sb != null ? pd.sb.toFixed(2) : ''}</td>
       <td style="font-weight:900;color:var(--violet);font-size:9px;">${showKarakas ? (pd.karaka || '') : ''}</td>`;
     tbl.appendChild(r);
+  }
+  // Calculated special points are kept separate from physical grahas.
+  const ar = calculateArudhaMarkers(BIRTH_ASC, BIRTH_PLANETS);
+  if (ar) {
+    const showAL = document.getElementById('chkShowAL')?.checked;
+    const showUL = document.getElementById('chkShowUL')?.checked;
+    if (showAL || showUL) {
+      const row=document.createElement('tr'); row.style.cssText='border-top:1px solid var(--border3);';
+      row.innerHTML=`<td colspan="13" style="padding:5px 3px;color:var(--muted);font-size:8px;">ARUDHA PADA · ${showAL?`<b style="color:#42D9FF">AL / A1: ${ar.AL?.signName||'Unavailable'}</b>`:''} ${showUL?`<b style="color:#FF8BCB;margin-left:8px">UL / A12: ${ar.UL?.signName||'Unavailable'}</b>`:''} · A7: ${ar.A7?.signName||'Unavailable'} (Darapada)</td>`;
+      tbl.appendChild(row);
+    }
+  }
+  if (document.getElementById('chkShowUpagrahas')?.checked) {
+    const up=calculateUpagrahas();
+    const row=document.createElement('tr'); row.style.cssText='border-top:1px solid var(--border3);';
+    row.innerHTML='<td colspan="13" style="padding:4px 3px;color:var(--muted);font-size:8px;font-weight:bold;">UPAGRAHAS · calculated from Saturn day/night segment</td>';
+    tbl.appendChild(row);
+    if (up) for (const [name,pt] of [['Gulika',up.Gulika],['Maandi',up.Mandi]]) {
+      const r=document.createElement('tr');
+      r.innerHTML=`<td><span class="ph-dot" style="background:${name==='Gulika'?'#FFB347':'#C084FC'}"></span></td><td style="color:${name==='Gulika'?'#FFB347':'#C084FC'};font-weight:700;">${name}</td><td>${pt.sign} ${fmtDeg(Number(pt.deg))}</td><td colspan="5" style="color:var(--muted);font-size:8px;">Ascendant at ${name==='Gulika'?'start':'midpoint'} of Saturn's ${up.segment.isDay?'day':'night'} portion</td><td><span class="ph-badge">H${pt.house}</span></td><td colspan="3"></td>`;
+      tbl.appendChild(r);
+    } else {
+      const r=document.createElement('tr'); r.innerHTML='<td colspan="13" style="color:var(--muted);font-size:8px;">Unavailable: birth date, time or location is incomplete.</td>'; tbl.appendChild(r);
+    }
   }
 }
 
@@ -5301,6 +5378,9 @@ function updateDchartTitle() {
   document.getElementById('dchartTitle').textContent = dt.name + ' — ' + dt.full;
   document.getElementById('dchartSub').textContent = dt.desc + ' · ' + (BIRTH_ASC?.sign || '?') + ' Ascendant';
 }
+
+// Optional chart overlays
+['chkShowAL','chkShowUL','chkShowUpagrahas'].forEach(id => document.getElementById(id)?.addEventListener('change', () => { drawDChart('dchartCanvas'); updatePlanetTable(); }));
 
 // Planet toggles
 const ptEl = document.getElementById('planetToggles');
@@ -7854,9 +7934,53 @@ var UPAGRAHA_EFFECTS = {
   Yamaghantaka: { biz: 'Business risks, partnership disputes.', mar: 'Fear of commitment; sudden breakdowns.' }
 };
 
+function computeArudhaPada(houseNo, ascSign, planets) {
+  const houseSign = (ascSign + houseNo - 1) % 12;
+  const lord = LORDS[houseSign];
+  const lordData = planets && planets[lord];
+  if (!lordData || !Number.isFinite(Number(lordData.sn))) return null;
+  const lordSign = Number(lordData.sn);
+  const distance = (lordSign - houseSign + 12) % 12;
+  let padaSign = (lordSign + distance) % 12;
+  // Classical exception: if the pada falls in the source house or its 7th, move it 10th from there.
+  if (padaSign === houseSign || (padaSign - houseSign + 12) % 12 === 6) padaSign = (padaSign + 9) % 12;
+  return { house: houseNo, lord, sign: padaSign, signName: SIGNS[padaSign], chartHouse: (padaSign - ascSign + 12) % 12 + 1 };
+}
+function calculateArudhaMarkers(asc, planets) {
+  if (!asc || !planets) return null;
+  return { AL: computeArudhaPada(1, asc.sn, planets), UL: computeArudhaPada(12, asc.sn, planets), A7: computeArudhaPada(7, asc.sn, planets) };
+}
 function calculateUpagrahas() {
-  const dayIdx = BIRTH.date.getDay();
-  return { Gulika: { sn: (dayIdx * 2) % 12 }, Mandi: { sn: (dayIdx * 2 + 1) % 12 } };
+  // BPHS day/night eight-part method; Gulika is Saturn's portion start,
+  // Maandi is the midpoint convention used by Jagannatha Hora.
+  if (!BIRTH?.date || !Number.isFinite(BIRTH.lat) || !Number.isFinite(BIRTH.lon) || !BIRTH_ASC) return null;
+  const d = BIRTH.date, off = Number(BIRTH.utcOff) || 0;
+  const localMidnight = jd(d.getFullYear(), d.getMonth()+1, d.getDate(), -off);
+  const today = calcSunriseSunset(localMidnight, BIRTH.lat, BIRTH.lon, off);
+  const prev = calcSunriseSunset(localMidnight-1, BIRTH.lat, BIRTH.lon, off);
+  const next = calcSunriseSunset(localMidnight+1, BIRTH.lat, BIRTH.lon, off);
+  const birthFrac = (d.getHours()*60+d.getMinutes()+d.getSeconds()/60)/1440;
+  const sr=today.sunrise, ss=today.sunset;
+  let startFrac, endFrac, vedicDow;
+  if (birthFrac < sr) { startFrac=prev.sunset-1; endFrac=sr; vedicDow=(d.getDay()+6)%7; }
+  else if (birthFrac >= ss) { startFrac=ss; endFrac=next.sunrise+1; vedicDow=d.getDay(); }
+  else { startFrac=sr; endFrac=ss; vedicDow=d.getDay(); }
+  const isDay = birthFrac >= sr && birthFrac < ss;
+  const weekdayLords = ['Sun','Moon','Mars','Mercury','Jupiter','Venus','Saturn'];
+  const startLordIndex = isDay ? vedicDow : (vedicDow+4)%7;
+  const saturnIndex = weekdayLords.indexOf('Saturn');
+  const saturnPart = (saturnIndex-startLordIndex+7)%7;
+  const span=(endFrac-startFrac)/8;
+  const segmentStart=startFrac+saturnPart*span;
+  const segmentMid=segmentStart+span/2;
+  const ascAt=(frac)=>{
+    const jdAt=localMidnight+frac;
+    const a=computeAsc(jdAt,BIRTH.lat,BIRTH.lon,off,BIRTH.ayan,1);
+    const house=(a.sn-BIRTH_ASC.sn+12)%12+1;
+    return {sid:a.sid,sn:a.sn,sign:SIGNS[a.sn],deg:a.deg,house};
+  };
+  const gulika=ascAt(segmentStart), mandi=ascAt(segmentMid);
+  return { Gulika:gulika, Mandi:mandi, segment:{start:segmentStart,end:segmentStart+span,isDay,weekday:vedicDow} };
 }
 
 function calculateVivahaSaham() {

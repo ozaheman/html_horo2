@@ -16,27 +16,29 @@
     cursor:pointer;text-align:center;}
   .chakra-zoom-btn:hover{background:rgba(166,124,0,.35);}
 </style>
+<style>
+/* Device preview + responsive layout controls */
+.device-preview-shell{transition:width .18s ease,max-width .18s ease;min-height:100vh;margin:0 auto;}
+body.device-preview-mobile .device-preview-shell{width:390px;max-width:100%;box-shadow:0 0 0 8px #20242c,0 12px 40px #0008;overflow-x:hidden}
+body.device-preview-tablet .device-preview-shell{width:820px;max-width:100%;box-shadow:0 0 0 6px #20242c,0 12px 40px #0007;overflow-x:hidden}
+body.device-preview-desktop .device-preview-shell{width:100%;max-width:1600px}
+body.device-preview-mobile .top-bar,body.device-preview-tablet .top-bar{flex-wrap:wrap;max-width:100%;}
+body.device-preview-mobile .tb1,body.device-preview-mobile .tb2,body.device-preview-tablet .tb1,body.device-preview-tablet .tb2{flex-wrap:wrap;max-width:100%;}
+body.device-preview-mobile .app{min-width:0;width:100%;}
+.device-control-trigger{position:fixed;z-index:10050;right:12px;bottom:14px;display:none;border:1px solid var(--cyan,#3af0ff);border-radius:22px;padding:8px 12px;background:rgba(12,20,30,.94);color:#fff;font:11px 'Courier New',monospace;box-shadow:0 3px 14px #0008;cursor:pointer}
+.device-control-trigger.visible{display:block}
+.device-control-panel{position:fixed;z-index:10051;right:12px;bottom:58px;display:none;min-width:210px;padding:10px;background:var(--panel,#17212c);border:1px solid var(--cyan,#3af0ff);border-radius:7px;box-shadow:0 8px 28px #0009;color:var(--text,#fff);font:11px 'Courier New',monospace}
+.device-control-panel.open{display:grid;gap:8px}
+.device-control-panel strong{color:var(--cyan,#3af0ff);letter-spacing:.7px}
+.device-control-actions{display:flex;gap:5px;flex-wrap:wrap}
+.device-control-actions button{padding:6px 9px;border:1px solid var(--border2,#526);border-radius:4px;background:var(--panel2,#202b37);color:var(--text,#fff);cursor:pointer}
+.device-control-actions button[aria-pressed=true]{border-color:var(--cyan,#3af0ff);color:var(--cyan,#3af0ff);background:rgba(40,210,230,.12)}
+.device-control-panel small{color:var(--muted,#aaa);line-height:1.4}
+@media(max-width:760px){.app{min-width:0!important}.top-bar{overflow-x:auto}.device-control-trigger{right:8px;bottom:8px}.device-control-panel{right:8px;bottom:50px;max-width:calc(100vw - 16px)}}
+</style>
 </head>
 <body>
-<div id="devicePreviewBar" class="device-preview-bar" role="toolbar" aria-label="Device preview controls">
-  <div class="dp-brand"><span class="dp-icon">▣</span><strong>DEVICE PREVIEW</strong><span class="dp-current" id="dpCurrent">Desktop · 1440 px</span></div>
-  <div class="dp-presets" role="group" aria-label="Screen size">
-    <button type="button" class="dp-btn active" data-device="desktop" title="Desktop 1440 pixels">▰ Desktop</button>
-    <button type="button" class="dp-btn" data-device="laptop" title="Laptop 1280 pixels">▱ Laptop</button>
-    <button type="button" class="dp-btn" data-device="tablet" title="Tablet 768 pixels">▯ Tablet</button>
-    <button type="button" class="dp-btn" data-device="mobile" title="Mobile 390 pixels">▯ Mobile</button>
-    <button type="button" class="dp-btn" data-device="mobile-small" title="Small phone 360 pixels">▯ Small</button>
-  </div>
-  <div class="dp-tools">
-    <label class="dp-width-label" for="dpWidth">Width</label><input id="dpWidth" type="number" min="320" max="2560" step="10" value="1440" aria-label="Custom preview width in pixels"><span>px</span>
-    <button type="button" class="dp-btn" id="dpRotate" title="Rotate device orientation">↻ Rotate</button>
-    <button type="button" class="dp-btn" id="dpFit" title="Fit preview to available desktop space">Fit</button>
-    <button type="button" class="dp-btn" id="dpReset" title="Return to real browser width">↗ Actual</button>
-    <button type="button" class="dp-close" id="dpHide" title="Hide device preview toolbar">×</button>
-  </div>
-</div>
-<button type="button" id="dpShow" class="dp-show" hidden>▣ Device preview</button>
-<div class="app">
+<div class="device-preview-shell" id="devicePreviewShell"><div class="app">
 <!-- TOP BAR -->
 <div class="top-bar">
   <div class="tb1">
@@ -154,6 +156,9 @@
     <div class="chk-group">
       <label><input type="checkbox" id="chkNatal" checked> <span>Natal Overlay</span></label>
       <label><input type="checkbox" id="chkAspects"> <span>Aspects</span></label>
+      <label><input type="checkbox" id="chkShowAL"> <span>AL (A1)</span></label>
+      <label><input type="checkbox" id="chkShowUL"> <span>UL (A12)</span></label>
+      <label><input type="checkbox" id="chkShowUpagrahas"> <span>Gulika / Maandi</span></label>
       <label><input type="checkbox" id="chkRetro"> <span>Retrograde</span></label>
       <label><input type="checkbox" id="chkDegLabel"> <span>Degree Labels</span></label>
       <label><input type="checkbox" id="chkYAxisNak"> <span>Y-Axis: Nakshatra</span></label>
@@ -1348,30 +1353,19 @@
 <!-- Scripts moved -->
 <script src="./src/features/marriage/spouse_name_analysis.js"></script>
 <script src="./assets/js/main.js"></script>
-
+</div><!-- /device-preview-shell -->
+<button type="button" class="device-control-trigger" id="deviceControlTrigger" aria-expanded="false" aria-controls="deviceControlPanel" title="Preview different screen sizes">▣ DEVICE VIEW</button>
+<div class="device-control-panel" id="deviceControlPanel" role="group" aria-label="Device size preview">
+<strong>SCREEN SIZE PREVIEW</strong>
+<div class="device-control-actions">
+<button type="button" data-device="desktop" aria-pressed="true">Desktop</button>
+<button type="button" data-device="tablet" aria-pressed="false">Tablet</button>
+<button type="button" data-device="mobile" aria-pressed="false">Mobile</button>
+</div>
+<small>Preview changes the app width only. Use your browser zoom or developer tools for exact device emulation.</small>
+</div>
 <script>
-/* DEVICE_PREVIEW_INIT */
-(function(){
-  const bar=document.getElementById('devicePreviewBar'); if(!bar) return;
-  const app=document.querySelector('.app'), widthInput=document.getElementById('dpWidth'), current=document.getElementById('dpCurrent');
-  const presets={desktop:{w:1440,h:900,label:'Desktop'},laptop:{w:1280,h:800,label:'Laptop'},tablet:{w:768,h:1024,label:'Tablet'},mobile:{w:390,h:844,label:'Mobile'},'mobile-small':{w:360,h:780,label:'Small phone'}};
-  let active='desktop', rotated=false, fit=false;
-  function apply(w,label,key){
-    w=Math.max(320,Math.min(2560,Math.round(Number(w)||1440))); document.body.classList.add('device-preview-active');
-    document.body.dataset.device=key||'custom'; document.body.style.setProperty('--device-preview-width',w+'px');
-    widthInput.value=w; current.textContent=(label||'Custom')+' · '+w+' px';
-    document.querySelectorAll('.dp-btn[data-device]').forEach(b=>b.classList.toggle('active',b.dataset.device===(key||'')));
-    if(app) app.setAttribute('aria-label',(label||'Custom')+' responsive preview');
-  }
-  Object.entries(presets).forEach(([key,p])=>{const b=bar.querySelector('[data-device="'+key+'"]'); if(b)b.addEventListener('click',()=>{active=key;rotated=false;apply(p.w,p.label,key);});});
-  widthInput.addEventListener('change',()=>{active='custom';apply(widthInput.value,'Custom','custom');});
-  document.getElementById('dpRotate').addEventListener('click',()=>{rotated=!rotated;const p=presets[active]||{w:Number(widthInput.value),h:900,label:'Custom'};apply(rotated?(p.h||900):p.w, (p.label||'Custom')+(rotated?' landscape':' portrait'), 'custom');});
-  document.getElementById('dpFit').addEventListener('click',()=>{const w=Math.max(320,Math.min(2560,window.innerWidth-24));active='fit';apply(w,'Fit to window','custom');});
-  document.getElementById('dpReset').addEventListener('click',()=>{document.body.classList.remove('device-preview-active');delete document.body.dataset.device;document.body.style.removeProperty('--device-preview-width');current.textContent='Actual browser width';widthInput.value=Math.min(2560,window.innerWidth);document.querySelectorAll('.dp-btn[data-device]').forEach(b=>b.classList.remove('active'));});
-  document.getElementById('dpHide').addEventListener('click',()=>{bar.hidden=true;document.getElementById('dpShow').hidden=false;});
-  document.getElementById('dpShow').addEventListener('click',()=>{bar.hidden=false;document.getElementById('dpShow').hidden=true;});
-  apply(1440,'Desktop','desktop');
-})();
+(()=>{const trigger=document.getElementById('deviceControlTrigger'),panel=document.getElementById('deviceControlPanel');if(!trigger||!panel)return;let hideTimer=null,opened=false;const show=()=>{trigger.classList.add('visible');clearTimeout(hideTimer);hideTimer=setTimeout(()=>{if(!opened)trigger.classList.remove('visible');},1400)};const close=()=>{opened=false;panel.classList.remove('open');trigger.setAttribute('aria-expanded','false');show()};window.addEventListener('scroll',show,{passive:true});window.addEventListener('wheel',show,{passive:true});window.addEventListener('touchmove',show,{passive:true});trigger.addEventListener('click',()=>{opened=!opened;panel.classList.toggle('open',opened);trigger.setAttribute('aria-expanded',String(opened));if(opened){trigger.classList.add('visible');clearTimeout(hideTimer);}});panel.querySelectorAll('[data-device]').forEach(btn=>btn.addEventListener('click',()=>{const mode=btn.dataset.device;document.body.classList.remove('device-preview-desktop','device-preview-tablet','device-preview-mobile');document.body.classList.add('device-preview-'+mode);panel.querySelectorAll('[data-device]').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));close();}));document.addEventListener('pointerdown',e=>{if(opened&&!panel.contains(e.target)&&e.target!==trigger)close();});window.addEventListener('keydown',e=>{if(e.key==='Escape'&&opened)close();});})();
 </script>
 </body>
 </html>
