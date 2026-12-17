@@ -690,7 +690,33 @@ function showYogaDetailModal(yogaName, varga) {
  */
 function renderYogaDetailContent(yoga) {
     const traceHtml = (window.YOGA_TRACE && window.__yogaModalHit) ? window.YOGA_TRACE.render(yoga, window.__yogaModalHit) : '';
-    let html = traceHtml + `
+    const registryEntry = window.JYOTISH_RULE_REGISTRY ? window.JYOTISH_RULE_REGISTRY.get(yoga.name, 'yoga') : null;
+    const registryEscape = value => String(value == null ? '' : value).replace(/[&<>\"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[ch]));
+    const registryStatus = registryEntry ? ({calculated:'Calculated evaluator',partial:'Partial coverage',not_evaluated:'Not evaluated',unavailable:'Unavailable'}[registryEntry.implementationStatus] || registryEntry.implementationStatus) : 'Not registered';
+    const registryHtml = registryEntry ? `
+      <div class="remedy-section" style="background:rgba(0,137,123,0.06);border-left-color:#00897b;">
+        <div class="remedy-section-title" style="color:#00695c;">Rule Registry · v${registryEscape(window.JYOTISH_RULE_REGISTRY.version)}</div>
+        <div style="font-size:12px;line-height:1.7;color:#444;">
+          <b>Rule ID:</b> ${registryEscape(registryEntry.id)}<br>
+          <b>Implementation:</b> ${registryEscape(registryStatus)}<br>
+          <b>Source:</b> ${registryEscape(registryEntry.source || 'Not recorded — source verification required')}<br>
+          <b>Tradition / group:</b> ${registryEscape(registryEntry.sourceTradition)}<br>
+          <b>Formula:</b> ${registryEscape(registryEntry.formula || 'Not recorded')}<br>
+          <b>Dependencies:</b> ${registryEscape(registryEntry.dependencies.join(', ') || 'Not declared')}<br>
+          <b>Exceptions / cancellation:</b> ${registryEscape(registryEntry.exceptions || 'Not recorded')}<br>
+          <b>Supported charts:</b> ${registryEscape(registryEntry.supportedChartTypes.join(', ') || 'Not declared')}<br>
+          ${registryEntry.coverageNote ? '<b>Coverage note:</b> ' + registryEscape(registryEntry.coverageNote) : ''}
+          ${registryEntry.sourceVariants && registryEntry.sourceVariants.length ? '<br><b>Preserved source variants:</b><ul style="margin:4px 0 0 18px;">' + registryEntry.sourceVariants.map(v => '<li>' + registryEscape(v.name) + ' — ' + registryEscape(v.sourceTradition || 'Tradition not specified') + ': ' + registryEscape(v.method || 'Method not recorded') + '</li>').join('') + '</ul>' : ''}
+        </div>
+      </div>` : '';
+    const sourceVariantResultsHtml = Array.isArray(yoga.sourceVariantResults) && yoga.sourceVariantResults.length ? `
+      <div class="remedy-section" style="background:rgba(63,81,181,0.05);border-left-color:#3f51b5;">
+        <div class="remedy-section-title">Independent source-variant outcomes</div>
+        <div style="font-size:12px;line-height:1.65;color:#444;">
+          ${yoga.sourceVariantResults.map(v => `<div style="padding:5px 0;border-bottom:1px solid rgba(120,120,120,.15);"><b>${registryEscape(v.name)}</b> · ${registryEscape(v.status === 'not_evaluated' ? 'Not evaluated' : (v.result ? 'Present' : 'Not present'))}<br><span>${registryEscape(v.sourceTradition || 'Tradition not specified')}</span><br><span>${registryEscape(v.method || 'Method not recorded')}</span>${v.rationale ? `<br><i>${registryEscape(v.rationale)}</i>` : ''}</div>`).join('')}
+        </div>
+      </div>` : '';
+    let html = traceHtml + registryHtml + sourceVariantResultsHtml + `
         ${(!traceHtml && yoga.rationale) ? `
         <div class="remedy-section" style="background: rgba(0,188,212,0.05); border-left-color: #00bcd4;">
             <div class="remedy-section-title" style="color: #008ba3;">Logic / How it Occurred</div>

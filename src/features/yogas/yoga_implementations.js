@@ -19,7 +19,8 @@ window.YOGA_IMPLEMENTATIONS = window.YOGA_IMPLEMENTATIONS || {};
 // Helper function
 function getSignLord(signName) {
   const signIndex = window.ASTRO_CONSTANTS.SIGNS.indexOf(signName);
-  return window.ASTRO_CONSTANTS.SIGN_LORDS[signIndex] || 'Unknown';
+  const sharedLord = window.JYOTISH_SHARED_ENGINE?.lordOfSign?.(signIndex);
+  return sharedLord || window.ASTRO_CONSTANTS.SIGN_LORDS[signIndex] || 'Unknown';
 }
 
 /**
@@ -786,7 +787,7 @@ function enhanceYogaImplementations() {
       if (!sun || !mercury) return false;
       
       const orbDeg = Math.abs((sun.deg || 0) - (mercury.deg || 0));
-      const sameSn = (sun.sn || 0) === (mercury.sn || 0);
+      const sameSn = window.JYOTISH_SHARED_ENGINE?.sameSign ? window.JYOTISH_SHARED_ENGINE.sameSign(sun, mercury) : (sun.sn || 0) === (mercury.sn || 0);
       
       return sameSn && orbDeg <= 6 && (sun.status === 'Own' || mercury.status === 'Own');
     },
@@ -912,8 +913,9 @@ function enhanceYogaImplementations() {
   return true;
 }
 
-if (document.readyState === 'loading') {
+if (typeof document !== 'undefined' && document.readyState === 'loading') {
   document.addEventListener('DOMContentLoaded', enhanceYogaImplementations);
 } else {
+  // Web workers have no document; enhance the shared data immediately there.
   enhanceYogaImplementations();
 }

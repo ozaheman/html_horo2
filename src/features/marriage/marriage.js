@@ -1,7 +1,6 @@
-function calculateUpagrahas() {
-  const bDate = (window.BIRTH && window.BIRTH.date) ? (window.BIRTH.date instanceof Date ? window.BIRTH.date : new Date(window.BIRTH.date)) : new Date();
-  const dayIdx = bDate.getDay();
-  return { Gulika: { sn: (dayIdx * 2) % 12 }, Mandi: { sn: (dayIdx * 2 + 1) % 12 } };
+function getMarriageUpagrahas() {
+  // Reuse the canonical chart calculation; never synthesize signs from weekday.
+  return typeof window.calculateUpagrahas === 'function' ? window.calculateUpagrahas() : null;
 }
 
 function calculateVivahaSaham() {
@@ -935,7 +934,7 @@ function generateAdvancedReport(type, planets, asc) {
   const kData = planets[karaka];
   if (!kData) return `<div class="error">Karaka ${karaka} not found in chart.</div>`;
 
-  const upagrahas = calculateUpagrahas();
+  const upagrahas = getMarriageUpagrahas();
   const exchanges = findParivartana(planets);
   const circuit = getBNNConversations(karaka, planets);
   const circNames = [karaka, ...circuit.map(c => c.p)];
@@ -1425,8 +1424,8 @@ function calculateLateMarriageScore(planets, asc) {
     if (fixed.includes(asc.sn) && fixed.includes(planets[h7Lord].sn) && fixed.includes(planets.Venus.sn)) score += 10;
     
     // L5: Upagrahas (Gulika/Mandi) involvement
-    const upa = calculateUpagrahas();
-    if ([asc.sn, h7Sign, planets[h7Lord].sn].includes(upa.Gulika.sn) || [asc.sn, h7Sign, planets[h7Lord].sn].includes(upa.Mandi.sn)) score += 10;
+    const upa = getMarriageUpagrahas();
+    if (upa?.status === 'calculated' && ([asc.sn, h7Sign, planets[h7Lord].sn].includes(upa.Gulika.sn) || [asc.sn, h7Sign, planets[h7Lord].sn].includes(upa.Mandi.sn))) score += 10;
     
     return score;
 }

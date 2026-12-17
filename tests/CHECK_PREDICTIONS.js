@@ -43,10 +43,10 @@ console.log(`${BLUE}📋 PREDICTION MODULES${RESET}`);
 console.log(`${BLUE}${'─'.repeat(80)}${RESET}\n`);
 
 const modules = [
-  { name: 'analysis.js', path: 'src/predictions/analysis/analysis.js' },
-  { name: 'forecasting.js', path: 'src/predictions/timing/forecasting.js' },
-  { name: 'advanced_analysis.js', path: 'src/predictions/analysis/advanced_analysis.js' },
-  { name: 'phaladeepika.js', path: 'src/predictions/classical/phaladeepika.js' }
+  { name: 'analysis.js', path: 'src/predictions/analysis/analysis.js', exportName: 'PREDICTION_ANALYSIS' },
+  { name: 'forecasting.js', path: 'src/predictions/timing/forecasting.js', exportName: 'PREDICTION_FORECASTING' },
+  { name: 'advanced_analysis.js', path: 'src/predictions/analysis/advanced_analysis.js', exportName: 'PREDICTION_ADVANCED' },
+  { name: 'phaladeepika.js', path: 'src/predictions/classical/phaladeepika.js', exportName: 'PREDICTION_PHALADEEPIKA' }
 ];
 
 modules.forEach(mod => {
@@ -121,7 +121,7 @@ const functions = {
 };
 
 Object.keys(functions).forEach(file => {
-  const fullPath = path.join(baseDir, 'src/predictions', file);
+  const fullPath = path.join(baseDir, modules.find(m => m.name === file).path);
   try {
     const content = fs.readFileSync(fullPath, 'utf-8');
     
@@ -166,7 +166,7 @@ try {
   test('predictions_ui.js included in index.html', indexContent.includes('predictions_ui.js'));
   test('Predictions button in HTML', indexContent.includes('btnPredictions'));
   test('Predictions panel in HTML', indexContent.includes('predictionsPanel'));
-  test('Date input fields', indexContent.includes('predStartDate'));
+  test('Date input fields', indexContent.includes('id="pred-start"') && indexContent.includes('id="pred-end"'));
 } catch(e) {
   console.log(`Error reading index.html`);
 }
@@ -192,25 +192,14 @@ test('window.CURRENT_DIV (divisor)', true);
 console.log(`\n${BLUE}🌐 GLOBAL EXPORTS / NAMESPACES${RESET}`);
 console.log(`${BLUE}${'─'.repeat(80)}${RESET}\n`);
 
-const exportedNames = [
-  'window.PREDICTION_ANALYSIS',
-  'window.PREDICTION_FORECASTING',
-  'window.PREDICTION_ADVANCED',
-  'window.PREDICTION_PHALADEEPIKA'
-];
-
-exportedNames.forEach(exp => {
+modules.forEach(mod => {
+  const exp = `window.${mod.exportName}`;
   console.log(`${YELLOW}${exp}${RESET}`);
-  
-  const module = exp.split('_')[1];
-  const file = path.join(baseDir, 'src/predictions', module.toLowerCase() + '.js');
-  
   try {
-    const content = fs.readFileSync(file, 'utf-8');
-    const hasExport = content.includes(`window.${exp.split('.')[1]} =`);
-    test(`  Exports as global`, hasExport);
+    const content = fs.readFileSync(path.join(baseDir, mod.path), 'utf-8');
+    test('  Exports as global', content.includes(`${exp} =`));
   } catch(e) {
-    test(`  File found`, false);
+    test('  File found', false);
   }
 });
 

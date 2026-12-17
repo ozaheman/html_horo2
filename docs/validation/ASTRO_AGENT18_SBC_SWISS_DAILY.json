@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "kpSubMidpoints": 243,
+  "kpSubSubMidpoints": 2187,
+  "actualKpSubSubRoots": 28,
+  "angularRoots": 30,
+  "providerEvaluations": 306,
+  "toleranceMs": 1000,
+  "dailyObservations": 48,
+  "owners": [
+    {
+      "owner": "native",
+      "areas": 8,
+      "samples": 24
+    },
+    {
+      "owner": "partner",
+      "areas": 8,
+      "samples": 24
+    }
+  ],
+  "commodityHourlyObservations": 24,
+  "commodityMappingCount": 11,
+  "scope": "Swiss/WASM, app D1/Vimshottari/KP production calculations, traditional observations; not financial or event-forecast validation."
+}

@@ -1,0 +1,165 @@
+{
+  "status": "PASS",
+  "utc": "2026-12-17T18:00:00.000Z",
+  "nativeCuspDifference": 6.275513442233205e-11,
+  "partnerCuspDifference": 6.24140739091672e-11,
+  "swissNativeMaxCuspDifference": 0.0013000506673961354,
+  "swissPartnerMaxCuspDifference": 0.004454450161233581,
+  "kpEventRules": 14,
+  "angularBoundaries": 24,
+  "speedBoundaries": 0,
+  "dashaBoundaries": 8,
+  "providerEvaluations": 544,
+  "evidenceEvaluations": 264,
+  "oraclePoints": 577,
+  "oracleContacts": 25149,
+  "intervals": 80,
+  "toleranceMs": 1000,
+  "results": {
+    "native": {
+      "wealth": {
+        "csl": "Moon",
+        "promise": true,
+        "timing": "MD/AD rule not matched"
+      },
+      "job": {
+        "csl": "Venus",
+        "promise": false,
+        "timing": "stopped — cusp test not passed"
+      },
+      "business": {
+        "csl": "Venus",
+        "promise": false,
+        "timing": "stopped — cusp test not passed"
+      },
+      "promotion": {
+        "csl": "Venus",
+        "promise": false,
+        "timing": "stopped — cusp test not passed"
+      },
+      "marriage": {
+        "csl": "Moon",
+        "promise": true,
+        "timing": "MD/AD rule not matched"
+      },
+      "childbirth": {
+        "csl": "Mercury",
+        "promise": true,
+        "timing": "MD/AD rule not matched"
+      },
+      "basicEducation": {
+        "csl": "Venus",
+        "promise": false,
+        "timing": "stopped — cusp test not passed"
+      },
+      "higherEducation": {
+        "csl": "Rahu",
+        "promise": true,
+        "timing": "MD/AD rule not matched"
+      },
+      "property": {
+        "csl": "Venus",
+        "promise": true,
+        "timing": "MD/AD rule not matched"
+      },
+      "foreignTravel": {
+        "csl": "Saturn",
+        "promise": true,
+        "timing": "MD/AD rule not matched"
+      },
+      "loan": {
+        "csl": "Jupiter",
+        "promise": false,
+        "timing": "stopped — cusp test not passed"
+      },
+      "repayment": {
+        "csl": "Jupiter",
+        "promise": true,
+        "timing": "MD/AD rule not matched"
+      },
+      "suddenGain": {
+        "csl": "Mars",
+        "promise": true,
+        "timing": "MD/AD rule not matched"
+      },
+      "suddenLoss": {
+        "csl": "Mars",
+        "promise": true,
+        "timing": "MD/AD rule not matched"
+      }
+    },
+    "partner": {
+      "wealth": {
+        "csl": "Jupiter",
+        "promise": true,
+        "timing": "MD/AD rule not matched"
+      },
+      "job": {
+        "csl": "Rahu",
+        "promise": false,
+        "timing": "stopped — cusp test not passed"
+      },
+      "business": {
+        "csl": "Rahu",
+        "promise": false,
+        "timing": "stopped — cusp test not passed"
+      },
+      "promotion": {
+        "csl": "Rahu",
+        "promise": false,
+        "timing": "stopped — cusp test not passed"
+      },
+      "marriage": {
+        "csl": "Jupiter",
+        "promise": true,
+        "timing": "MD/AD rule not matched"
+      },
+      "childbirth": {
+        "csl": "Sun",
+        "promise": false,
+        "timing": "stopped — cusp test not passed"
+      },
+      "basicEducation": {
+        "csl": "Jupiter",
+        "promise": true,
+        "timing": "MD/AD rule matched"
+      },
+      "higherEducation": {
+        "csl": "Mercury",
+        "promise": true,
+        "timing": "MD/AD rule matched"
+      },
+      "property": {
+        "csl": "Jupiter",
+        "promise": true,
+        "timing": "MD/AD rule matched"
+      },
+      "foreignTravel": {
+        "csl": "Ketu",
+        "promise": true,
+        "timing": "MD/AD rule matched"
+      },
+      "loan": {
+        "csl": "Venus",
+        "promise": false,
+        "timing": "stopped — cusp test not passed"
+      },
+      "repayment": {
+        "csl": "Venus",
+        "promise": true,
+        "timing": "MD/AD rule not matched"
+      },
+      "suddenGain": {
+        "csl": "Jupiter",
+        "promise": true,
+        "timing": "MD/AD rule not matched"
+      },
+      "suddenLoss": {
+        "csl": "Jupiter",
+        "promise": false,
+        "timing": "stopped — cusp test not passed"
+      }
+    }
+  },
+  "scope": "Production Swiss calculation + app KP/Placidus, source-rule overlap and observed boundary brackets, not validated event forecasts or browser E2E."
+}

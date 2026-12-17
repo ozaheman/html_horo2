@@ -80,6 +80,7 @@ function initPredictionsUI() {
 
   const predictionMode = document.getElementById('predictionModeSel');
   predictionMode?.addEventListener('change', () => {
+    predictionsPanel.classList.toggle('sbc-expanded',predictionMode.value==='sbc');
     const c = document.getElementById('predictionsContent');
     if (c) c.innerHTML = '<div class="pred-empty-state">Method changed. Select <strong>Analyze</strong> to generate this report for the chosen dates.</div>';
   });
@@ -372,6 +373,17 @@ async function updatePredictionsDisplay() {
 
   try {
     const mode = document.getElementById('predictionModeSel')?.value || 'default';
+    document.getElementById('predictionsPanel')?.classList.toggle('sbc-expanded',mode==='sbc');
+    if (mode === 'sbc') {
+      clearProgress();
+      if (!window.SBC_UI) { content.textContent = 'SBC engine is not loaded.'; return; }
+      window.SBC_UI.mount(content, {
+        targetDate: PREDICTIONS_UI.currentStartDate || new Date(),
+        endDate: PREDICTIONS_UI.currentEndDate
+      });
+      return;
+    }
+
 
     // Ensure Natal Data is calculated with high precision
     if (!window.BIRTH_PLANETS || BIRTH.useComputed) {
@@ -387,7 +399,20 @@ async function updatePredictionsDisplay() {
 
     let gocharChartConfigsToRender = null;
 
-    if (mode === 'gochar') {
+    if (mode === 'lifeareas') {
+      if (!window.LIFE_AREA_ENGINE) {
+        html += '<div class="pred-item"><div class="pred-title">Life-Area Engine is not loaded.</div></div>';
+      } else if (!window.BIRTH_PLANETS || !window.BIRTH_ASC) {
+        html += '<div class="pred-item"><div class="pred-title">Natal chart unavailable. Calculate birth details first.</div></div>';
+      } else {
+        try {
+          html += window.LIFE_AREA_ENGINE.render({ planets: window.BIRTH_PLANETS, asc: window.BIRTH_ASC }, { targetDate });
+        } catch (lifeAreaError) {
+          console.error('Life-Area analysis failed:', lifeAreaError);
+          html += `<div class="pred-item"><div class="pred-title">Life-Area analysis error</div><div class="pred-detail">${String(lifeAreaError.message || lifeAreaError)}</div></div>`;
+        }
+      }
+    } else if (mode === 'gochar') {
       await showProgress('Computing Live Transit (Gochar) Analysis...');
       if (!window.GOCHAR) {
         html += `<div class="pred-item"><div class="pred-title">⚠️ gochar.js module not found</div></div>`;
@@ -1306,6 +1331,11 @@ async function updatePredictionsDisplay() {
       } else {
         html += renderSudarshanChakraInfoSection();
       }
+
+      // Agent 8: source-bounded Kalachakra and Sarvatobhadra reference panels.
+      if (window.KALACHAKRA_ENGINE && window.SARVATOBHADRA_REFERENCE && window.BIRTH_PLANETS?.Moon) {
+        html += renderAgent8TimingReferenceSection(window.BIRTH_PLANETS.Moon);
+      }
     }
 
     // Check Natal Sahams (Only if explicitly checked and NOT already rendered in Varshaphala above)
@@ -1770,6 +1800,40 @@ if (document.readyState === 'interactive' || document.readyState === 'complete')
   setTimeout(() => {
     initPredictionsUI();
   }, 500);
+}
+
+/**
+ * Render the source-bounded Agent 8 timing/reference panels.
+ * Full Sarvatobhadra Vedha geometry is deliberately labelled not evaluated.
+ */
+function renderAgent8TimingReferenceSection(moon) {
+  const moonLon = Number(moon?.sid);
+  if (!Number.isFinite(moonLon)) return '';
+  const k = window.KALACHAKRA_ENGINE.calculate(moonLon);
+  const names = window.SARVATOBHADRA_REFERENCE.nakshatras;
+  const rawNak = String(moon?.nak || (window.getNakshatra ? window.getNakshatra(moonLon)?.name : '') || '');
+  const normName = v => String(v).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z]/g,'');
+  const aliases = {aswini:'ashwini',ashwini:'ashwini',mrigashirsha:'mrigashira',mrigashira:'mrigashira',uttarashada:'uttarashada',uttaraphalguni:'uttaraphalguni',purvabhadrapada:'purvabhadrapada',uttarabhadrapada:'uttarabhadrapada',purvabhadra:'purvabhadrapada',uttarabhadra:'uttarabhadrapada',shatabhisha:'shatabhisha',shatabhishak:'shatabhisha',dhanishta:'dhanishta',ardra:'ardra'};
+  const key = aliases[normName(rawNak)] || normName(rawNak);
+  const nakIndex = names.findIndex(n => normName(n) === key);
+  const sb = nakIndex >= 0 ? window.SARVATOBHADRA_REFERENCE.build(nakIndex) : {status:'unavailable',reason:'The natal Moon nakshatra name could not be matched to the 28-star Sarvatobhadra sequence.'};
+  let html = `<div class="pred-item" style="margin-top:12px"><div class="pred-title">🕰️ Kalachakra Dasha & Sarvatobhadra Chakra — reference calculations</div>`;
+  html += `<details><summary style="cursor:pointer;font-weight:700;color:var(--gold2)">Kalachakra Dasha (BPHS Ch.46)</summary>`;
+  if (k.status === 'partial') {
+    html += `<div style="font-size:10px;color:var(--muted);margin:6px 0">${k.nakshatra} Pada ${k.nakshatraPada} · ${k.padaProgress.toFixed(3)} of pada elapsed · explicit anchor-pada reference</div>`;
+    html += `<div style="font-size:11px;margin:6px 0">Deha: <b>${k.dehaSign}</b> · Jeeva: <b>${k.jivaSign}</b></div>`;
+    html += `<div style="font-size:9px;color:var(--muted);margin:5px 0">BPHS reference-sign → dasha-lord sequence (not a dated timeline)</div>`;
+    html += `<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px">${k.lordSequence.map(p=>`<div style="padding:5px;border:1px solid var(--border);border-radius:5px;font-size:10px">${p.order}. ${p.referenceSign}<br><b>${p.years}y</b> · ${p.dashaLord}</div>`).join('')}</div>`;
+    if (k.textualCaution) html += `<div style="font-size:10px;color:var(--muted);margin-top:5px">Text note: ${k.textualCaution}</div>`;
+  } else html += `<div style="font-size:10px;color:var(--muted);margin:6px 0">${k.reason || 'Calculation unavailable.'}</div>`;
+  html += `<div style="font-size:9px;color:var(--muted);margin-top:6px">This release exposes four explicit anchor-pada reference tables only. The complete dasha start/balance sequence, calendar dates and other nakshatra mappings remain not evaluated; no predictions or longevity conclusions are generated.</div></details>`;
+  html += `<details style="margin-top:8px"><summary style="cursor:pointer;font-weight:700;color:var(--gold2)">Sarvatobhadra Chakra — named nakshatra reference points</summary>`;
+  if (sb.status === 'calculated') {
+    html += `<div style="font-size:10px;color:var(--muted);margin:6px 0">Janma Nakshatra: <b>${sb.janmaNakshatra}</b> · 28-star sequence including Abhijit</div>`;
+    html += `<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px">${sb.points.map(p=>`<div style="padding:5px;border:1px solid var(--border);border-radius:5px;font-size:10px">${p.name} (${p.countFromJanma})<br><b>${p.nakshatra}</b></div>`).join('')}</div>`;
+  } else html += `<div style="font-size:10px;color:var(--muted);margin:6px 0">${sb.reason}</div>`;
+  html += `<div style="font-size:9px;color:var(--muted);margin-top:6px">This legacy reference layer is unchanged. For the interactive grid and current transit contacts, select <b>SBC</b> in Analysis method.</div></details></div>`;
+  return html;
 }
 
 /**

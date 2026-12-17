@@ -1,0 +1,553 @@
+{
+  "status": "NOT_ACCEPTED_INCOMPLETE_SOURCE_CONVENTIONS",
+  "source": "ASTRORASA-1985-EXAMPLE",
+  "sourceMetadata": {
+    "ayanamsa": "Lahiri",
+    "ayanamsa_source_value": null,
+    "ephemeris": null,
+    "node_mode": null,
+    "house_system": null,
+    "zodiac": "Sidereal (Lahiri on report)",
+    "general_vendor_ephemeris": "Moira engine, JPL DE440 advertised on vendor site; not verified for this example report",
+    "general_vendor_node_modes": "Mean or true selectable; actual example choice not stated"
+  },
+  "birth": {
+    "date_local": "1985-06-15",
+    "time_local": "14:30:00",
+    "timezone": null,
+    "utc_offset": "+05:30",
+    "latitude": 28.6139,
+    "longitude": 77.209,
+    "place": "New Delhi, India"
+  },
+  "jd": 2446231.875,
+  "appAyanamsa": 23.653893704713283,
+  "internalPlacementsMatched": 15,
+  "internalPlacementCount": 27,
+  "sourceInternal": [
+    {
+      "division": 7,
+      "planet": "Sun",
+      "source": "Gemini",
+      "fromPrintedD1": "Gemini",
+      "match": true
+    },
+    {
+      "division": 7,
+      "planet": "Moon",
+      "source": "Gemini",
+      "fromPrintedD1": "Gemini",
+      "match": true
+    },
+    {
+      "division": 7,
+      "planet": "Mars",
+      "source": "Aries",
+      "fromPrintedD1": "Aries",
+      "match": true
+    },
+    {
+      "division": 7,
+      "planet": "Mercury",
+      "source": "Libra",
+      "fromPrintedD1": "Libra",
+      "match": true
+    },
+    {
+      "division": 7,
+      "planet": "Jupiter",
+      "source": "Sagittarius",
+      "fromPrintedD1": "Sagittarius",
+      "match": true
+    },
+    {
+      "division": 7,
+      "planet": "Venus",
+      "source": "Sagittarius",
+      "fromPrintedD1": "Sagittarius",
+      "match": true
+    },
+    {
+      "division": 7,
+      "planet": "Saturn",
+      "source": "Cancer",
+      "fromPrintedD1": "Cancer",
+      "match": true
+    },
+    {
+      "division": 7,
+      "planet": "Rahu",
+      "source": "Pisces",
+      "fromPrintedD1": "Pisces",
+      "match": true
+    },
+    {
+      "division": 7,
+      "planet": "Ketu",
+      "source": "Virgo",
+      "fromPrintedD1": "Virgo",
+      "match": true
+    },
+    {
+      "division": 9,
+      "planet": "Sun",
+      "source": "Libra",
+      "fromPrintedD1": "Libra",
+      "match": true
+    },
+    {
+      "division": 9,
+      "planet": "Moon",
+      "source": "Cancer",
+      "fromPrintedD1": "Leo",
+      "match": false
+    },
+    {
+      "division": 9,
+      "planet": "Mars",
+      "source": "Aries",
+      "fromPrintedD1": "Taurus",
+      "match": false
+    },
+    {
+      "division": 9,
+      "planet": "Mercury",
+      "source": "Pisces",
+      "fromPrintedD1": "Pisces",
+      "match": true
+    },
+    {
+      "division": 9,
+      "planet": "Jupiter",
+      "source": "Scorpio",
+      "fromPrintedD1": "Leo",
+      "match": false
+    },
+    {
+      "division": 9,
+      "planet": "Venus",
+      "source": "Virgo",
+      "fromPrintedD1": "Aquarius",
+      "match": false
+    },
+    {
+      "division": 9,
+      "planet": "Saturn",
+      "source": "Virgo",
+      "fromPrintedD1": "Virgo",
+      "match": true
+    },
+    {
+      "division": 9,
+      "planet": "Rahu",
+      "source": "Capricorn",
+      "fromPrintedD1": "Gemini",
+      "match": false
+    },
+    {
+      "division": 9,
+      "planet": "Ketu",
+      "source": "Cancer",
+      "fromPrintedD1": "Sagittarius",
+      "match": false
+    },
+    {
+      "division": 10,
+      "planet": "Sun",
+      "source": "Gemini",
+      "fromPrintedD1": "Gemini",
+      "match": true
+    },
+    {
+      "division": 10,
+      "planet": "Moon",
+      "source": "Leo",
+      "fromPrintedD1": "Virgo",
+      "match": false
+    },
+    {
+      "division": 10,
+      "planet": "Mars",
+      "source": "Taurus",
+      "fromPrintedD1": "Taurus",
+      "match": true
+    },
+    {
+      "division": 10,
+      "planet": "Mercury",
+      "source": "Sagittarius",
+      "fromPrintedD1": "Sagittarius",
+      "match": true
+    },
+    {
+      "division": 10,
+      "planet": "Jupiter",
+      "source": "Taurus",
+      "fromPrintedD1": "Gemini",
+      "match": false
+    },
+    {
+      "division": 10,
+      "planet": "Venus",
+      "source": "Aquarius",
+      "fromPrintedD1": "Pisces",
+      "match": false
+    },
+    {
+      "division": 10,
+      "planet": "Saturn",
+      "source": "Virgo",
+      "fromPrintedD1": "Libra",
+      "match": false
+    },
+    {
+      "division": 10,
+      "planet": "Rahu",
+      "source": "Gemini",
+      "fromPrintedD1": "Cancer",
+      "match": false
+    },
+    {
+      "division": 10,
+      "planet": "Ketu",
+      "source": "Sagittarius",
+      "fromPrintedD1": "Capricorn",
+      "match": false
+    }
+  ],
+  "appComparison": [
+    {
+      "mode": "mean",
+      "planet": "Sun",
+      "computed": {
+        "D1": "Gemini",
+        "D7": "Gemini",
+        "D9": "Libra",
+        "D10": "Gemini"
+      },
+      "reference": {
+        "D1": "Gemini",
+        "D7": "Gemini",
+        "D9": "Libra",
+        "D10": "Gemini"
+      },
+      "matches": [
+        "D1",
+        "D7",
+        "D9",
+        "D10"
+      ]
+    },
+    {
+      "mode": "mean",
+      "planet": "Moon",
+      "computed": {
+        "D1": "Aries",
+        "D7": "Virgo",
+        "D9": "Scorpio",
+        "D10": "Sagittarius"
+      },
+      "reference": {
+        "D1": "Scorpio",
+        "D7": "Gemini",
+        "D9": "Cancer",
+        "D10": "Leo"
+      },
+      "matches": []
+    },
+    {
+      "mode": "mean",
+      "planet": "Mars",
+      "computed": {
+        "D1": "Gemini",
+        "D7": "Leo",
+        "D9": "Capricorn",
+        "D10": "Virgo"
+      },
+      "reference": {
+        "D1": "Aries",
+        "D7": "Aries",
+        "D9": "Aries",
+        "D10": "Taurus"
+      },
+      "matches": []
+    },
+    {
+      "mode": "mean",
+      "planet": "Mercury",
+      "computed": {
+        "D1": "Gemini",
+        "D7": "Leo",
+        "D9": "Sagittarius",
+        "D10": "Virgo"
+      },
+      "reference": {
+        "D1": "Gemini",
+        "D7": "Libra",
+        "D9": "Pisces",
+        "D10": "Sagittarius"
+      },
+      "matches": [
+        "D1"
+      ]
+    },
+    {
+      "mode": "mean",
+      "planet": "Jupiter",
+      "computed": {
+        "D1": "Capricorn",
+        "D7": "Sagittarius",
+        "D9": "Cancer",
+        "D10": "Taurus"
+      },
+      "reference": {
+        "D1": "Capricorn",
+        "D7": "Sagittarius",
+        "D9": "Scorpio",
+        "D10": "Taurus"
+      },
+      "matches": [
+        "D1",
+        "D7",
+        "D10"
+      ]
+    },
+    {
+      "mode": "mean",
+      "planet": "Venus",
+      "computed": {
+        "D1": "Aries",
+        "D7": "Cancer",
+        "D9": "Leo",
+        "D10": "Leo"
+      },
+      "reference": {
+        "D1": "Taurus",
+        "D7": "Sagittarius",
+        "D9": "Virgo",
+        "D10": "Aquarius"
+      },
+      "matches": []
+    },
+    {
+      "mode": "mean",
+      "planet": "Saturn",
+      "computed": {
+        "D1": "Libra",
+        "D7": "Aries",
+        "D9": "Gemini",
+        "D10": "Cancer"
+      },
+      "reference": {
+        "D1": "Scorpio",
+        "D7": "Cancer",
+        "D9": "Virgo",
+        "D10": "Virgo"
+      },
+      "matches": []
+    },
+    {
+      "mode": "mean",
+      "planet": "Rahu",
+      "computed": {
+        "D1": "Aries",
+        "D7": "Virgo",
+        "D9": "Libra",
+        "D10": "Scorpio"
+      },
+      "reference": {
+        "D1": "Taurus",
+        "D7": "Pisces",
+        "D9": "Capricorn",
+        "D10": "Gemini"
+      },
+      "matches": []
+    },
+    {
+      "mode": "mean",
+      "planet": "Ketu",
+      "computed": {
+        "D1": "Libra",
+        "D7": "Pisces",
+        "D9": "Aries",
+        "D10": "Taurus"
+      },
+      "reference": {
+        "D1": "Scorpio",
+        "D7": "Virgo",
+        "D9": "Cancer",
+        "D10": "Sagittarius"
+      },
+      "matches": []
+    },
+    {
+      "mode": "true",
+      "planet": "Sun",
+      "computed": {
+        "D1": "Gemini",
+        "D7": "Gemini",
+        "D9": "Libra",
+        "D10": "Gemini"
+      },
+      "reference": {
+        "D1": "Gemini",
+        "D7": "Gemini",
+        "D9": "Libra",
+        "D10": "Gemini"
+      },
+      "matches": [
+        "D1",
+        "D7",
+        "D9",
+        "D10"
+      ]
+    },
+    {
+      "mode": "true",
+      "planet": "Moon",
+      "computed": {
+        "D1": "Aries",
+        "D7": "Virgo",
+        "D9": "Scorpio",
+        "D10": "Sagittarius"
+      },
+      "reference": {
+        "D1": "Scorpio",
+        "D7": "Gemini",
+        "D9": "Cancer",
+        "D10": "Leo"
+      },
+      "matches": []
+    },
+    {
+      "mode": "true",
+      "planet": "Mars",
+      "computed": {
+        "D1": "Gemini",
+        "D7": "Leo",
+        "D9": "Capricorn",
+        "D10": "Virgo"
+      },
+      "reference": {
+        "D1": "Aries",
+        "D7": "Aries",
+        "D9": "Aries",
+        "D10": "Taurus"
+      },
+      "matches": []
+    },
+    {
+      "mode": "true",
+      "planet": "Mercury",
+      "computed": {
+        "D1": "Gemini",
+        "D7": "Leo",
+        "D9": "Sagittarius",
+        "D10": "Virgo"
+      },
+      "reference": {
+        "D1": "Gemini",
+        "D7": "Libra",
+        "D9": "Pisces",
+        "D10": "Sagittarius"
+      },
+      "matches": [
+        "D1"
+      ]
+    },
+    {
+      "mode": "true",
+      "planet": "Jupiter",
+      "computed": {
+        "D1": "Capricorn",
+        "D7": "Sagittarius",
+        "D9": "Cancer",
+        "D10": "Taurus"
+      },
+      "reference": {
+        "D1": "Capricorn",
+        "D7": "Sagittarius",
+        "D9": "Scorpio",
+        "D10": "Taurus"
+      },
+      "matches": [
+        "D1",
+        "D7",
+        "D10"
+      ]
+    },
+    {
+      "mode": "true",
+      "planet": "Venus",
+      "computed": {
+        "D1": "Aries",
+        "D7": "Cancer",
+        "D9": "Leo",
+        "D10": "Leo"
+      },
+      "reference": {
+        "D1": "Taurus",
+        "D7": "Sagittarius",
+        "D9": "Virgo",
+        "D10": "Aquarius"
+      },
+      "matches": []
+    },
+    {
+      "mode": "true",
+      "planet": "Saturn",
+      "computed": {
+        "D1": "Libra",
+        "D7": "Aries",
+        "D9": "Gemini",
+        "D10": "Cancer"
+      },
+      "reference": {
+        "D1": "Scorpio",
+        "D7": "Cancer",
+        "D9": "Virgo",
+        "D10": "Virgo"
+      },
+      "matches": []
+    },
+    {
+      "mode": "true",
+      "planet": "Rahu",
+      "computed": {
+        "D1": "Aries",
+        "D7": "Virgo",
+        "D9": "Scorpio",
+        "D10": "Sagittarius"
+      },
+      "reference": {
+        "D1": "Taurus",
+        "D7": "Pisces",
+        "D9": "Capricorn",
+        "D10": "Gemini"
+      },
+      "matches": []
+    },
+    {
+      "mode": "true",
+      "planet": "Ketu",
+      "computed": {
+        "D1": "Libra",
+        "D7": "Pisces",
+        "D9": "Taurus",
+        "D10": "Gemini"
+      },
+      "reference": {
+        "D1": "Scorpio",
+        "D7": "Virgo",
+        "D9": "Cancer",
+        "D10": "Sagittarius"
+      },
+      "matches": []
+    }
+  ],
+  "appMatchCounts": {
+    "mean": 8,
+    "true": 8
+  },
+  "note": "Comparisons under explicitly assumed application Lahiri and both node variants are for diagnosis only; not independent agreement or acceptance. Public sample may be illustrative rather than astronomical."
+}

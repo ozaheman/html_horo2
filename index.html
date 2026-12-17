@@ -158,7 +158,10 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
       <label><input type="checkbox" id="chkAspects"> <span>Aspects</span></label>
       <label><input type="checkbox" id="chkShowAL"> <span>AL (A1)</span></label>
       <label><input type="checkbox" id="chkShowUL"> <span>UL (A12)</span></label>
-      <label><input type="checkbox" id="chkShowUpagrahas"> <span>Gulika / Maandi</span></label>
+      <label title="Show all twelve Arudha Padas A1–A12 on the active chart and in the planet table"><input type="checkbox" id="chkShowAllArudhas"> <span>All Arudhas (A1–A12)</span></label>
+      <label title="Show the Arudha Pada of each of the nine grahas"><input type="checkbox" id="chkShowGrahaArudhas"> <span>Graha Arudhas (9)</span></label>
+      <label><input type="checkbox" id="chkShowUpagrahas"> <span>Upagrahas (Dhuma–Upaketu, Gulika, Maandi)</span></label>
+      <label title="Highlight Argala and Virodhargala in the selected Rasi/divisional chart; tap a sign for details"><input type="checkbox" id="chkShowArgala"> <span style="color:#66e0a3;font-weight:bold;">Argala / Virodhargala</span></label>
       <label><input type="checkbox" id="chkRetro"> <span>Retrograde</span></label>
       <label><input type="checkbox" id="chkDegLabel"> <span>Degree Labels</span></label>
       <label><input type="checkbox" id="chkYAxisNak"> <span>Y-Axis: Nakshatra</span></label>
@@ -277,6 +280,7 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
       <div id="chakraContainer" style="display:none; width:300px; height:300px; overflow:hidden; border-radius:4px; background:white;"></div>
     </div>
 
+    <div id="argalaDetailPanel" style="display:none;margin:8px 0;padding:9px;border:1px solid var(--border3,#444);border-radius:6px;background:var(--panel2,#171717);font-size:11px;line-height:1.5;"></div>
     <div id="chakraDetailsPanel" style="display:none;"></div>
     <div id="chakraFloatAnchor" style="display:none;"></div>
     <div id="chakraFloatWin" style="display:none;position:fixed;top:70px;left:70px;width:560px;height:680px;max-width:96vw;max-height:92vh;background:var(--panel,#141414);border:1px solid var(--gold,#a67c00);border-radius:8px;box-shadow:0 10px 40px rgba(0,0,0,.6);z-index:9999;flex-direction:column;overflow:hidden;">
@@ -497,30 +501,35 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
     <button class="close-btn" id="closeBiz">✕</button>
   </div>
   <div style="padding:8px 12px;font-family:'Courier New',monospace;font-size:9px;color:var(--muted);background:rgba(200,168,75,.05);border-bottom:1px solid var(--border);">
-    BNN & Jaimini Method · D1 · D2 · D9 · D10
+    BNN & Jaimini Method · D1 · D2 · D9 · D10 · SBC
   </div>
+  <details id="bizSbcDetails" class="biz-sbc-details"><summary>SBC · Daily prediction · Commodity analysis</summary><div id="bizSbcHost"></div></details>
   <div id="bizContent" style="padding-bottom:20px;"></div>
 </div>
 
 <!-- HIT ASTROLOGY PANEL -->
-<div id="hitPanel" style="position:fixed;right:0;top:0;bottom:0;width:580px;max-width:100vw;background:rgba(4,4,18,.98);border-left:1px solid var(--border2);z-index:200;transform:translateX(100%);transition:transform .3s cubic-bezier(.25,.46,.45,.94);overflow-y:auto;backdrop-filter:blur(12px);">
+<div id="hitPanel" class="hit-panel">
   <div class="conj-hdr">
-    <h2 style="color:var(--amber)">🎯 HIT ASTROLOGY & VASTU DASHBOARD</h2>
-    <div style="display:flex;gap:10px;align-items:center;">
-       <button class="close-btn" id="closeHit">✕</button>
-    </div>
+    <h2 style="color:var(--amber)">HIT ASTROLOGY &amp; VASTU</h2>
+    <div class="hit-actions"><button class="close-btn" id="closeHit" type="button" aria-label="Close HIT Astrology">✕</button></div>
   </div>
-  <div style="padding:15px;background:rgba(255,155,58,0.05);border-bottom:1px solid var(--border);">
-    <div style="font-size:11px;color:var(--muted);margin-bottom:12px;line-height:1.5;">
-      Apply the full system to birth chart and current transit with quantitative predictions, Vastu mapping, and remedial actions.
+  <div class="hit-controls">
+    <p class="hit-muted">Traditional transit-to-natal D1 aspect analysis. Choose the moment or daily analysis.</p>
+    <div class="hit-fields">
+      <label>Civil transit date and time<input type="datetime-local" id="hitDateTime"></label>
+      <label>Fixed UTC offset (hours)<input type="number" id="hitUtcOffset" min="-14" max="14" step="0.25"></label>
+      <label>Prediction mode<select id="hitMode"><option value="snapshot">Selected instant</option><option value="daily">Daily · 24 hourly samples</option></select></label>
     </div>
-    <button class="btn primary" id="btnGenerateHitReport" style="width:100%; border-color:var(--amber); color:var(--amber); background:rgba(255,155,58,.1); padding:8px;">⟲ Generate Excel-Style Dashboard & Report</button>
-  </div>
-  <div id="hitContent" style="padding:15px;padding-bottom:100px;">
-    <div style="text-align:center;padding:40px 20px;color:var(--muted);font-family:Courier New,monospace;font-size:11px;">
-      Click 'Generate Dashboard' to apply the full system to confirm birth details and calculate numerical HIT scores.
+    <div class="hit-actions">
+      <button class="btn primary" type="button" id="btnGenerateHitReport">Generate prediction</button>
+      <button class="btn" type="button" id="hitNow">Now</button>
+      <button class="btn" type="button" id="hitChartDate">Chart date</button>
+      <button class="btn" type="button" id="hitCancel" disabled>Cancel</button>
+      <button class="btn" type="button" id="hitExport" disabled>Export JSON</button>
     </div>
+    <div id="hitStatus" class="hit-muted" role="status" aria-live="polite">Open to calculate the selected chart date.</div>
   </div>
+  <div id="hitContent" class="hit-content"></div>
 </div>
 
 <!-- MARRIAGE ANALYSIS PANEL -->
@@ -849,6 +858,66 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
       A comprehensive list of powerful planetary combinations (Yogas) and their effects.
     </div>
   </div>
+  <section id="ayurdayaReferencePanel" aria-labelledby="ayurdayaReferenceTitle" style="margin:12px 15px 0;padding:12px;border:1px solid var(--border);border-radius:10px;background:rgba(120,130,160,.06);">
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+      <strong id="ayurdayaReferenceTitle" style="font-size:13px;color:var(--gold);">📚 Ayurdaya — source reference inventory</strong>
+      <span style="font-size:10px;padding:3px 7px;border:1px solid var(--border);border-radius:999px;color:var(--muted);">Metadata only · not calculated</span>
+    </div>
+    <div id="ayurdayaReferenceSummary" style="font-size:11px;line-height:1.55;color:var(--text);margin-top:8px;">
+      Source profile: 20 checks declared; 8 evaluated and 12 not evaluated when required inputs are available. This is the external source's coverage, not this application's result.
+    </div>
+    <div style="font-size:10px;line-height:1.5;color:var(--muted);margin-top:6px;">
+      Groups: Baladrishta · Alpayu · Madhyayu. States: Present · Not Present · Not evaluated · Unavailable.
+    </div>
+    <details style="margin-top:8px;font-size:10px;color:var(--muted);">
+      <summary style="cursor:pointer;color:var(--gold);">Source boundary and missing definitions</summary>
+      <p style="line-height:1.55;">The readable source confirms the 20-check inventory and its coverage states, but does not publish the individual check names or formulas in the accessible page text. No unnamed rules are fabricated, no chart result is inferred, and no age, lifespan category, verdict, or counteraction is produced.</p>
+      <p>Method labels recorded by the source tool: BPHS-43 preliminary three-pair method; HPA-XIV strict positional checks.</p>
+      <a href="https://jagannathahora.com/longevity" target="_blank" rel="noopener noreferrer" style="color:var(--gold);">Open source reference</a>
+    </details>
+  </section>
+  <section id="ayurdayaMethodReferencePanel" aria-labelledby="ayurdayaMethodReferenceTitle" style="margin:10px 15px 0;padding:12px;border:1px solid var(--border);border-radius:10px;background:rgba(120,130,160,0.04);">
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+      <strong id="ayurdayaMethodReferenceTitle" style="font-size:13px;color:var(--gold);">📖 Pindayu · Nisargayu · Amsayu — classical method comparison</strong>
+      <span style="font-size:10px;color:var(--muted);border:1px solid var(--border);border-radius:999px;padding:3px 7px;">Research reference only · no calculation</span>
+    </div>
+    <p style="font-size:10px;line-height:1.55;color:var(--muted);margin:8px 0;">This section compares source formulations and preserves differences between editions and secondary explanations. It does not calculate years, select a method for a chart, assign a longevity class, or predict age/death.</p>
+    <details style="margin-top:8px;font-size:10px;color:var(--text);">
+      <summary style="cursor:pointer;color:var(--gold);">1. Pindayu — BPHS Chapter 43, verses 4–15</summary>
+      <p style="line-height:1.55;">Seven grahas (Sun through Saturn) have full reference shares at deep exaltation, half at deep debilitation, and proportional shares between. BPHS then describes separate deductions for combustion, enemy sign, grahas in the visible half, malefics in Lagna, and a separate Lagna contribution. The correction sequence contains conditions that require an edition-specific implementation specification.</p>
+    </details>
+    <details style="margin-top:8px;font-size:10px;color:var(--text);">
+      <summary style="cursor:pointer;color:var(--gold);">2. Nisargayu — fixed BPHS allotments vs secondary scaled variant</summary>
+      <p style="line-height:1.55;">BPHS 43.16–17 lists natural allotments in the order Moon 1, Mars 2, Mercury 9, Venus 20, Jupiter 18, Sun 20, Saturn 50. A secondary explanatory guide presents Nisargayu with dignity-scaled shares alongside Pindayu. These are shown as separate source variants; the secondary rule is not silently substituted for the BPHS verse wording.</p>
+    </details>
+    <details style="margin-top:8px;font-size:10px;color:var(--text);">
+      <summary style="cursor:pointer;color:var(--gold);">3. Amsayu — BPHS Chapter 43 vs Chapter 34 presentation</summary>
+      <p style="line-height:1.55;">BPHS 43.18–22 describes Navamsa counting, a longitude × 108 operation with complete multiples of 12 removed, Pindayu-style reductions, and optional additional dignity multipliers attributed to some scholars. The separately published Chapter 34 presentation describes adjusting by the traversed portion of the Navamsa. The two wordings remain separate until the chosen edition and arithmetic convention are validated.</p>
+    </details>
+    <details style="margin-top:8px;font-size:10px;color:var(--text);">
+      <summary style="cursor:pointer;color:var(--gold);">4. Planetary reference shares (not a chart result)</summary>
+      <div style="overflow-x:auto;margin-top:7px;">
+        <table style="width:100%;border-collapse:collapse;font-size:10px;min-width:330px;">
+          <thead><tr><th style="text-align:left;padding:5px;border-bottom:1px solid var(--border);">Graha</th><th style="text-align:right;padding:5px;border-bottom:1px solid var(--border);">Pindayu share</th><th style="text-align:right;padding:5px;border-bottom:1px solid var(--border);">Nisargayu share</th><th style="text-align:left;padding:5px;border-bottom:1px solid var(--border);">Deep exaltation</th></tr></thead>
+          <tbody>
+            <tr><td style="padding:5px;">Sun</td><td style="text-align:right;padding:5px;">19</td><td style="text-align:right;padding:5px;">20</td><td style="padding:5px;">10° Aries</td></tr>
+            <tr><td style="padding:5px;">Moon</td><td style="text-align:right;padding:5px;">25</td><td style="text-align:right;padding:5px;">1</td><td style="padding:5px;">3° Taurus</td></tr>
+            <tr><td style="padding:5px;">Mars</td><td style="text-align:right;padding:5px;">15</td><td style="text-align:right;padding:5px;">2</td><td style="padding:5px;">28° Capricorn</td></tr>
+            <tr><td style="padding:5px;">Mercury</td><td style="text-align:right;padding:5px;">12</td><td style="text-align:right;padding:5px;">9</td><td style="padding:5px;">15° Virgo</td></tr>
+            <tr><td style="padding:5px;">Jupiter</td><td style="text-align:right;padding:5px;">15</td><td style="text-align:right;padding:5px;">18</td><td style="padding:5px;">5° Cancer</td></tr>
+            <tr><td style="padding:5px;">Venus</td><td style="text-align:right;padding:5px;">21</td><td style="text-align:right;padding:5px;">20</td><td style="padding:5px;">27° Pisces</td></tr>
+            <tr><td style="padding:5px;">Saturn</td><td style="text-align:right;padding:5px;">20</td><td style="text-align:right;padding:5px;">50</td><td style="padding:5px;">20° Libra</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:9px;color:var(--muted);line-height:1.45;">Shares transcribed from the cited BPHS 43 passage and secondary comparison table. Nisargayu values are displayed in the BPHS order Sun-to-Saturn in this table; the verse itself enumerates Moon-to-Saturn.</p>
+    </details>
+    <details style="margin-top:8px;font-size:10px;color:var(--text);">
+      <summary style="cursor:pointer;color:var(--gold);">5. Method selection described by BPHS 43.30–32</summary>
+      <p style="line-height:1.55;">The text associates the strongest of Lagna, Sun and Moon with Amsayu, Pindayu and Nisargayu respectively, and describes averaging in equal-strength cases. This is recorded as textual reference only; the application does not compare strengths or select/average a method.</p>
+    </details>
+    <div style="font-size:9px;line-height:1.5;color:var(--muted);margin-top:8px;">Sources: <a href="https://vedic-astro.s3.amazonaws.com/books/bhrihat_parasara_hora_shastra.pdf#page=64" target="_blank" rel="noopener noreferrer" style="color:var(--gold);">BPHS Chapter 43</a> · <a href="https://learning.astro-fusion.com/en/books/brihat-parashara-hora-shastra/chapter/34" target="_blank" rel="noopener noreferrer" style="color:var(--gold);">BPHS Chapter 34 presentation</a> · <a href="https://learning.astro-fusion.com/en/pages/longevity" target="_blank" rel="noopener noreferrer" style="color:var(--gold);">AstroFusion secondary guide</a> · <a href="https://jyotishagent.com/ayurdaya-calculator" target="_blank" rel="noopener noreferrer" style="color:var(--gold);">Jyotish Agent secondary notes</a>.</div>
+  </section>
   <div id="yogasContent" style="padding:15px;padding-bottom:50px;">
     <!-- Yogas list will be injected here -->
   </div>
@@ -867,6 +936,8 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
         <option value="kp" selected>KP · Significators, Dasha and event timing</option>
         <option value="ai">BNN + Jaimini + Arudha · AI interpretation</option>
         <option value="gochar">Gochar · Live transits</option>
+        <option value="sbc">SBC · Sarvatobhadra Chakra &amp; current transit</option>
+        <option value="lifeareas">Unified Life-Area Evidence</option>
         <option value="step2step">Step-by-Step · Panchang & rotated chart</option>
         <option value="hora">Hora · D2/D9/D3/D12</option>
         <option value="default">Forecast dashboard · Dasha and chart analysis</option>
@@ -1207,6 +1278,8 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
 
 <!-- Core ASTRO Constants -->
 <script src="./src/core/constant.js"></script>
+<script src="./src/core/jyotish_shared_engine.js"></script>
+<script src="./src/predictions/analysis/life_area_engine.js"></script>
 <script src="./src/predictions/divisional/navamsa88.js"></script>
 <!-- Yoga Analysis Files -->
 <script src="./src/features/marriage/marriage.js"></script>
@@ -1215,6 +1288,10 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
 <script src="./src/features/yogas/yoga_engine.js"></script>
 <script src="./src/features/yogas/yoga_display.js"></script>
 <script src="./src/features/yogas/yoga_implementations.js"></script>
+<script src="./src/features/yogas/jh_reference_yogas.js"></script>
+<script src="./src/core/jyotish_rule_registry.js"></script>
+<script src="./src/core/ayurdaya_reference_inventory.js"></script>
+<script src="./src/core/ayurdaya_method_reference.js"></script>
 <script src="./src/features/yogas/yoga_divisional_analysis.js"></script>
 <script src="./src/features/yogas/yoga_formation_trace.js"></script>
 <script src="./src/data/celebrities_data.js"></script>
@@ -1352,6 +1429,17 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
 
 <!-- Scripts moved -->
 <script src="./src/features/marriage/spouse_name_analysis.js"></script>
+<script src="./src/core/upagraha_engine.js"></script>
+<script src="./src/core/kalachakra_engine.js"></script>
+<script src="./src/core/sarvatobhadra_reference.js"></script>
+<script src="./src/core/sarvatobhadra_engine.js"></script>
+<script src="./src/core/sarvatobhadra_refinement.js"></script>
+<script src="./src/core/sarvatobhadra_boundaries.js"></script>
+<script src="./src/core/sarvatobhadra_kp_bridge.js"></script>
+<script src="./src/core/sarvatobhadra_daily_market.js"></script>
+<script src="./src/predictions/ui/sarvatobhadra_daily_ui.js"></script>
+<script src="./src/predictions/ui/sarvatobhadra_ui.js"></script>
+<script src="./src/predictions/ui/hit_astrology_ui.js"></script>
 <script src="./assets/js/main.js"></script>
 </div><!-- /device-preview-shell -->
 <button type="button" class="device-control-trigger" id="deviceControlTrigger" aria-expanded="false" aria-controls="deviceControlPanel" title="Preview different screen sizes">▣ DEVICE VIEW</button>

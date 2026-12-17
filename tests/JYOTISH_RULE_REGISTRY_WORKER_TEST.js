@@ -1,0 +1,21 @@
+const fs = require('fs');
+const path = require('path');
+const vm = require('vm');
+const root = path.join(__dirname, '..');
+const messages = [];
+const context = { console, Math, Number, String, Array, Object, Set, Map, RegExp, Date, JSON };
+context.self = context; context.window = context; context.globalThis = context;
+context.postMessage = msg => messages.push(msg);
+context.importScripts = (...files) => files.forEach(file => {
+  const resolved = path.resolve(root, 'src/predictions/ui', file);
+  vm.runInContext(fs.readFileSync(resolved, 'utf8'), context, {filename:file});
+});
+vm.createContext(context);
+vm.runInContext(fs.readFileSync(path.join(root, 'src/predictions/ui/panel_worker.js'), 'utf8'), context);
+context.onmessage({data:{action:'yogas_analysis',payload:{vargas:{d1:{asc:{sn:0},planets:{}}}}}});
+const result = messages.find(x => x.action === 'yogas_analysis_done');
+if (!result) throw new Error(messages[0]?.error || 'Worker did not return yoga analysis.');
+if (!result.html.includes('Source / coverage') || !result.html.includes('Not recorded')) throw new Error('Worker report did not include provenance/coverage columns.');
+if (!result.html.includes('Dosha Analysis (8 checks')) throw new Error('Worker report did not include all eight Dosha checks.');
+if (!result.html.includes('Ganda Moola Dosha')) throw new Error('Worker report omitted the source-defined Dosha inventory.');
+console.log('PASS: Yoga/Dosha worker report renders source and implementation coverage metadata.');

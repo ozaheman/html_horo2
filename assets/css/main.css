@@ -680,3 +680,102 @@ div[id$="Panel"] > * {
 .muhurta-active-chip{padding:4px 6px;border-radius:3px;font:9px 'Courier New',monospace;}
 .muhurta-tara-line{padding-top:5px;border-top:1px solid var(--border);color:var(--cyan);line-height:1.5;}
 .muhurta-day-night-note{margin-top:5px;color:var(--muted);font:8px 'Courier New',monospace;}
+
+/* Agent 15 · Sarvatobhadra Chakra. Scoped to SBC only. */
+#predictionsPanel.sbc-expanded{width:min(920px,100vw);max-width:100vw}
+.sbc-panel{color:var(--text);font:13px/1.5 system-ui,sans-serif}
+.sbc-panel h3,.sbc-panel h4{margin:0;color:var(--gold2);font-weight:650;letter-spacing:.01em}
+.sbc-panel h3{font-size:22px}.sbc-panel h4{font-size:15px;margin:18px 0 8px}
+.sbc-heading p,.sbc-muted{color:var(--muted);margin:6px 0 12px;font-size:12px}
+.sbc-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}
+.sbc-panel label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--text);min-width:0}
+.sbc-panel select,.sbc-panel input:not([type=checkbox]){box-sizing:border-box;max-width:100%;min-width:0;background:var(--bg3);color:var(--text);border:1px solid var(--border2);border-radius:5px;padding:8px;font:12px system-ui,sans-serif;color-scheme:dark}
+.sbc-controls select,.sbc-controls input{width:100%}
+.sbc-panel input[type=checkbox]{accent-color:#38c7aa;margin:0}
+.sbc-actions,.sbc-toggle,.sbc-legend{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:8px 0 12px}
+.sbc-toggle label,.sbc-section-head label{flex-direction:row;align-items:center}
+.sbc-panel .btn{min-height:34px;font-size:12px}
+.sbc-meta{padding:11px 12px;background:var(--bg3);border:1px solid var(--border);border-radius:6px;font-size:12px;overflow-wrap:anywhere}
+.sbc-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0}
+.sbc-stats div{padding:10px;background:var(--bg2);border:1px solid var(--border);border-radius:6px;display:flex;flex-direction:column}
+.sbc-stats span{font-size:11px;color:var(--muted)}.sbc-stats strong{font-size:22px;color:var(--text)}
+.sbc-section-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.sbc-legend{font-size:11px}.sbc-legend span{padding:3px 7px;border-radius:4px}
+.sbc-anchor-mark{background:#665117;color:#fff3b4}.sbc-sensitive-mark{background:#184a4c;color:#b3f9ee}.sbc-hit-mark{border:1px solid #e89960;color:#ffd0a8}
+.sbc-grid-scroll{overflow-x:auto;max-width:100%;padding:3px;border:1px solid var(--border2);border-radius:6px;background:#121925}
+.sbc-grid-caption{min-width:590px;text-align:center;color:#c8d4e0;font-size:10px;padding:6px;letter-spacing:.04em}
+.sbc-grid{position:relative;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));grid-template-rows:repeat(9,minmax(60px,1fr));gap:1px;background:#526177;min-width:590px;border:1px solid #526177}
+.sbc-cell{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1px;text-align:center;min-width:0;min-height:60px;padding:2px;background:#1d2838;color:#e4eaf3;border:0;font:11px/1.2 system-ui,sans-serif;cursor:pointer;overflow-wrap:anywhere}
+.sbc-cell.sbc-nakshatra{background:#243448;color:#f2f5ff;font-weight:650}
+.sbc-cell.sbc-rashi{background:#263a48;color:#d0ebff}.sbc-cell.sbc-tithi{background:#283a2f;color:#d3f3c8}.sbc-cell.sbc-swara{background:#332b40;color:#e7d4ff}.sbc-cell small{font-size:8px;color:#b3c4d0}.sbc-cell.is-sensitive{background:#185051}.sbc-cell.is-anchor{background:#665117;color:#fff1af}.sbc-cell.is-hit{box-shadow:inset 0 0 0 2px #e89960}.sbc-cell.is-selected,.sbc-cell:focus-visible{outline:2px solid #fff;outline-offset:-4px;z-index:2}
+.sbc-natal,.sbc-transit{font-size:9px;line-height:1.1;font-weight:700;min-height:0}.sbc-natal{color:#9ec6ff}.sbc-transit{color:#ffae67}
+.sbc-rays{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.sbc-cell-detail{padding:10px;border:1px solid var(--border);border-radius:5px;margin-top:8px;overflow-wrap:anywhere;font-size:12px}
+.sbc-table-wrap{width:100%;overflow-x:auto;border:1px solid var(--border);border-radius:5px;margin:6px 0 12px}
+.sbc-table{width:100%;border-collapse:collapse;font-size:11px;text-align:left}.sbc-table th,.sbc-table td{padding:7px 8px;border-bottom:1px solid var(--border);vertical-align:top;white-space:normal;min-width:65px}
+.sbc-table th{color:var(--gold2);background:var(--bg3);font-weight:600}.sbc-table td{color:var(--text)}.sbc-table tr:last-child td{border:0}
+.sbc-themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.sbc-themes article,.sbc-evidence{padding:11px;border:1px solid var(--border);border-radius:6px;background:var(--bg2)}
+.sbc-themes p,.sbc-evidence p{margin:4px 0;font-size:12px}.sbc-themes small,.sbc-evidence small{font-size:11px;color:var(--muted)}
+.sbc-evidence{margin:6px 0}.sbc-evidence-top{display:flex;justify-content:space-between;gap:6px;align-items:center;margin-bottom:4px}.sbc-dasha{color:#c7d5e7;font-size:11px;border:1px solid var(--border);padding:2px 6px;border-radius:4px}.sbc-dasha.active{color:#9cf3d6;border-color:#419881}
+.sbc-filter-label{max-width:310px}.sbc-details{padding:9px 10px;border:1px solid var(--border);border-radius:5px;margin:8px 0}.sbc-details summary,.sbc-evidence summary{cursor:pointer;color:var(--gold2);font-size:12px}.sbc-details li{margin:5px 0}.sbc-details a{color:#8edfd4}
+@media(max-width:600px){.sbc-controls{grid-template-columns:1fr}.sbc-themes{grid-template-columns:1fr}.sbc-panel h3{font-size:19px}.sbc-stats strong{font-size:18px}.sbc-stats div{padding:7px}.sbc-section-head{align-items:flex-start}.sbc-grid-scroll{overscroll-behavior-x:contain}#predictionsPanel.sbc-expanded{width:100vw}}
+/* Agent 16: source-aware name anchors and separate partner overlay. */
+.sbc-name-action{grid-column:1/-1;align-items:flex-start;margin:0;gap:8px}
+.sbc-name-action .sbc-muted{flex:1;min-width:130px;margin:0;overflow-wrap:anywhere}
+.sbc-partner-natal,.sbc-partner-transit{font-size:9px;line-height:1.1;font-weight:700;min-height:0}
+.sbc-partner-natal{color:#8defcb}.sbc-partner-transit{color:#d9b5ff}
+.sbc-cell.is-partner-anchor{border:2px dashed #8defcb}
+.sbc-cell.is-anchor.is-partner-anchor{border:2px dashed #8defcb;background:#665117}
+.sbc-panel [hidden]{display:none!important}
+.sbc-cell.is-partner-hit{outline:1px dashed #d9b5ff;outline-offset:-3px}
+.sbc-cell.is-selected{outline:2px solid white;outline-offset:-4px}
+.sbc-timeline-chart{border:1px solid var(--border);border-radius:6px;padding:8px;margin:10px 0;overflow-x:auto}
+.sbc-timeline-axis{display:flex;justify-content:space-between;gap:8px;margin-bottom:6px;color:var(--muted);font-size:10px}
+.sbc-timeline-row{display:grid;grid-template-columns:minmax(110px,36%) minmax(100px,1fr);gap:8px;align-items:center;min-height:23px}
+.sbc-timeline-row span{font-size:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sbc-timeline-track{position:relative;background:var(--bg3);border-radius:3px;height:11px}
+.sbc-timeline-track i{position:absolute;height:100%;min-width:1px;background:#6e92a7;border-radius:2px;opacity:.55}
+.sbc-timeline-track i.active{background:#58dcbf;opacity:1}
+.sbc-timeline-track i.partner{background:#9257c8}
+.sbc-timeline-track i.partner.active{background:#d9b5ff;opacity:1}
+
+/* Agent 17 — SBC / KP compact independent profile panels. */
+.sbc-panel .sbc-kp-profile { margin: 12px 0; padding: 10px; border: 1px solid var(--border, #566375); border-radius: 8px; min-width: 0; }
+.sbc-panel .sbc-kp-profile h5 { font-size: 13px; margin: 0 0 8px; }
+.sbc-panel #sbcKPEvent { max-width: 100%; }
+.sbc-panel #sbcExportTimeline { margin: 8px 0; white-space: normal; }
+
+/* Agent 18 — semantic palette independent of planet/owner/direction identities. */
+#bizPanel { max-width:100vw; }
+#bizPanel.sbc-business-expanded { width:min(920px,100vw); }
+.biz-sbc-details { margin:8px 12px; border:1px solid var(--border2); border-radius:8px; padding:10px; min-width:0; }
+.biz-sbc-details > summary { font:600 13px/1.5 system-ui,sans-serif; color:var(--gold2); cursor:pointer; }
+#bizSbcHost { min-width:0; margin-top:10px; }
+.sbc-tone-supportive { --tone-fg:#86efac;--tone-bg:#164e36;--tone-ray:#52d987; }
+.sbc-tone-challenging { --tone-fg:#fecaca;--tone-bg:#6b2634;--tone-ray:#f87171; }
+.sbc-tone-neutral { --tone-fg:#e2e8f0;--tone-bg:#39475b;--tone-ray:#a7b4c7; }
+.sbc-tone-mixed { --tone-fg:#fde68a;--tone-bg:#684b1c;--tone-ray:#eab946; }
+.sbc-tone-conditional { --tone-fg:#ddd6fe;--tone-bg:#49376b;--tone-ray:#bca6fa; }
+.sbc-tone-undetermined { --tone-fg:#cbd5e1;--tone-bg:#374151;--tone-ray:#79899e; }
+.sbc-panel .sbc-tone { display:inline-block; font-weight:650; font-size:10px; line-height:1.35; color:var(--tone-fg,#e2e8f0); background:var(--tone-bg,#39475b); border:1px solid var(--tone-ray,#a7b4c7); padding:2px 6px; border-radius:4px; vertical-align:middle; white-space:normal; }
+.sbc-panel .sbc-tone-border { border-left:4px solid var(--tone-ray,#79899e); }
+.sbc-panel .sbc-cell-contact-row { display:flex; flex-wrap:wrap; justify-content:center; gap:2px; }
+.sbc-panel .sbc-cell-contact,.sbc-panel .sbc-transit .sbc-tone,.sbc-panel .sbc-partner-transit .sbc-tone { font-size:8px; padding:1px 3px; line-height:1.15; }
+.sbc-panel .sbc-grid { grid-template-rows:repeat(9,minmax(76px,1fr)); }
+.sbc-panel .sbc-timeline-track i[class*="sbc-tone-"] { background:var(--tone-ray,#79899e); }
+.sbc-panel .sbc-timeline-track i.partner { border:1px dashed currentColor; box-sizing:border-box; }
+.sbc-panel .sbc-evidence-top { flex-wrap:wrap; }
+.sbc-panel [id$="sbcKPEvent"] { max-width:100%; }
+.sbc-panel [id$="sbcExportTimeline"] { margin:8px 0; white-space:normal; }
+.sbc-market-direction { display:inline-block; font-size:11px; font-weight:700; border-radius:4px; padding:2px 5px; white-space:nowrap; }
+.sbc-market-rising { color:#86efac; background:#164e36; }.sbc-market-falling { color:#fecaca; background:#6b2634; }.sbc-market-flat { color:#e2e8f0; background:#39475b; }
+.sbc-panel .sbc-market-section .sbc-table { min-width:840px; }
+.sbc-panel .sbc-market-section .sbc-table td a { overflow-wrap:anywhere; }
+.sbc-panel [data-sbc18="marketImport"] { font-size:11px; max-width:220px; padding:4px; }
+.sbc-panel [data-sbc18="dailyResult"] .sbc-table { min-width:420px; }
+.sbc-panel [data-sbc18="dailyResult"] h4 { margin-top:14px; }
+.sbc-panel .sbc-natal .sbc-tone,.sbc-panel .sbc-partner-natal .sbc-tone { font-size:8px; padding:1px 3px; line-height:1.15; }
+
+/* Agent 19 — HIT panel (same accessible palette as SBC) */
+.hit-panel{position:fixed;right:0;top:0;bottom:0;width:850px;max-width:100vw;background:var(--bg,#10121e);border-left:1px solid var(--border2);z-index:200;transform:translateX(100%);transition:transform .3s cubic-bezier(.25,.46,.45,.94);overflow-y:auto;overscroll-behavior:contain;color:var(--text,#e9edf5)}
+.hit-controls,.hit-content{padding:14px 16px}.hit-controls{border-bottom:1px solid var(--border);background:rgba(255,155,58,.05)}.hit-content{padding-bottom:60px}.hit-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}.hit-fields label{display:flex;flex-direction:column;gap:5px;font-size:11px;color:var(--text)}.hit-fields input,.hit-fields select{min-width:0;padding:7px;border:1px solid var(--border2);border-radius:4px;background:#1b2332;color:#e9edf5;color-scheme:dark;font:inherit}.hit-actions{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:9px 0}.hit-muted{color:var(--muted,#a6b1c3);font-size:11px;line-height:1.5;margin:6px 0}.hit-report{display:grid;gap:8px;line-height:1.5;font-size:12px}.hit-report h3{color:var(--amber);font-size:14px;margin:10px 0 2px}.hit-report details{border:1px solid var(--border);padding:9px;border-radius:5px;min-width:0}.hit-report summary{cursor:pointer;font-weight:600;color:var(--text)}.hit-table-wrap{max-width:100%;overflow:auto;border:1px solid var(--border);border-radius:5px}.hit-table{width:100%;border-collapse:collapse;font-size:11px}.hit-table th,.hit-table td{text-align:left;vertical-align:top;padding:7px;border-bottom:1px solid var(--border);min-width:48px}.hit-table th{background:#242c3a;color:#e9edf5;white-space:nowrap}.hit-table tbody tr:nth-child(even){background:rgba(128,145,170,.04)}.hit-badge{display:inline-block;color:var(--tone-fg,#e2e8f0);background:var(--tone-bg,#39475b);border:1px solid var(--tone-ray,#a7b4c7);border-radius:4px;padding:2px 6px;font-size:10px;font-weight:650;white-space:nowrap}.hit-no-contact{color:var(--muted)}.hit-overview{display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding:10px;border:1px solid var(--border);border-radius:5px}.hit-overview strong{font-size:24px}.hit-overview span:last-child{font-size:11px}.hit-report + .hit-report{margin-top:20px}@media(max-width:480px){.hit-controls,.hit-content{padding:10px}.hit-fields{grid-template-columns:1fr}.hit-panel h2{font-size:13px}}

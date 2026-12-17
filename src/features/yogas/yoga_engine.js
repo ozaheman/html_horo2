@@ -12,9 +12,8 @@
  */
 function detectAllYogasInChart(birthChart, vargaName = 'D1') {
     if (!window.YOGAS_DATA || !Array.isArray(window.YOGAS_DATA)) return [];
-    
     const allYogas = [];
-    const detectedYogaNames = new Set();
+    const seen = new Set();
     const requestedVarga = Number(String(vargaName).replace(/\D/g, '')) || 1;
     const supportsVarga = yoga => {
         const applicable = Array.isArray(yoga.applicableVargas)
@@ -22,73 +21,136 @@ function detectAllYogasInChart(birthChart, vargaName = 'D1') {
             : [Number.isInteger(yoga.varga) ? yoga.varga : 1];
         return applicable.includes(requestedVarga);
     };
+    const slug = value => String(value || '').toLowerCase().normalize('NFKD')
+        .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    const registry = window.JYOTISH_RULE_REGISTRY;
+    const variants = registry?.getAll?.({family:'yoga_variant'}) || [];
 
-    const rationales = new Map();
-    
-    // First pass: detect yogas that evaluate to true
     window.YOGAS_DATA.forEach(yogaTemplate => {
+        if (!yogaTemplate || !supportsVarga(yogaTemplate)) return;
+        const key = slug(yogaTemplate.name);
+        if (!key || seen.has(key)) return;
+        seen.add(key);
+
+        let evaluation = {status:'not_evaluated', result:false, rationale:'No evaluator is available.'};
+        let registryEntry = registry?.get?.(yogaTemplate.name, 'yoga');
         try {
-            if (yogaTemplate && typeof yogaTemplate.evaluate === 'function') {
-                if (!supportsVarga(yogaTemplate)) return;
-                const evalResult = yogaTemplate.evaluate(birthChart);
-                if (typeof evalResult === 'object') {
-                   if (evalResult.result) {
-                       detectedYogaNames.add(yogaTemplate.name);
-                       rationales.set(yogaTemplate.name, evalResult.rationale);
-                   }
-                } else if (evalResult === true) {
-                    detectedYogaNames.add(yogaTemplate.name);
-                }
-            }
-        } catch(e) {
-            console.warn(`Error detecting yoga ${yogaTemplate?.name}:`, e);
+            evaluation = registry?.evaluate
+                ? registry.evaluate(yogaTemplate.name, birthChart, 'yoga')
+                : (typeof yogaTemplate.evaluate === 'function'
+                    ? (window.JYOTISH_SHARED_ENGINE?.normalizeEvaluation
+                        ? window.JYOTISH_SHARED_ENGINE.normalizeEvaluation(yogaTemplate.evaluate(birthChart), 'calculated')
+                        : yogaTemplate.evaluate(birthChart))
+                    : evaluation);
+        } catch (error) {
+            evaluation = {status:'not_evaluated', result:false, rationale:`Evaluation failed: ${error.message}`};
         }
-    });
-    
-    // Helper to extract exact positions natively
-    const extractTriggeringPlanets = (rationale, description) => {
+        if (!evaluation || typeof evaluation.result !== 'boolean') {
+            evaluation = {status:'not_evaluated', result:false, rationale:'Evaluator returned an unsupported result.'};
+        }
+
+        const sourceVariantResults = variants
+            .filter(v => v.canonicalRuleId === key)
+            .map(v => {
+                const result = registry.evaluate(v.variantName || v.name, birthChart, 'yoga_variant');
+                return {
+                    id:v.id, name:v.variantName || v.name, source:v.source,
+                    sourceTradition:v.sourceTradition, method:v.formula,
+                    implementationStatus:v.implementationStatus,
+                    result:!!result.result, status:result.status,
+                    coverageStatus:result.coverageStatus || (result.status === 'not_evaluated' ? 'not_evaluated' : v.implementationStatus),
+                    rationale:result.rationale || ''
+                };
+            });
+
+        const isDetected = evaluation.result === true;
+        const rationaleText = isDetected ? (evaluation.rationale || '') : '';
         const planetNames = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn', 'Rahu', 'Ketu'];
-        const found = [];
-        const combinedText = ((rationale || '') + ' ' + (description || '')).replace(/Lord of H\d+/g, '');
-        planetNames.forEach(p => {
-            if (combinedText.includes(p)) {
-                const planetData = birthChart?.planets?.[p];
-                if (planetData) {
+        const combinedText = (rationaleText + ' ' + (yogaTemplate.description || '')).replace(/Lord of H\d+/g, '');
+        const triggeringPlanets = [];
+        if (isDetected) {
+            planetNames.forEach(name => {
+                if (combinedText.includes(name) && birthChart?.planets?.[name]) {
+                    const planetData = birthChart.planets[name];
                     const houseStr = planetData.house ? `H${planetData.house}` : '';
-                    found.push(`${p}: ${planetData.sign} ${parseFloat(planetData.deg||0).toFixed(1)}° ${houseStr}`);
+                    triggeringPlanets.push(`${name}: ${planetData.sign || ''} ${parseFloat(planetData.deg||0).toFixed(1)}° ${houseStr}`.trim());
                 }
-            }
-        });
-        return found;
-    };
-
-    // Second pass: add all yogas to output (detected or reference)
-    window.YOGAS_DATA.forEach(yogaTemplate => {
-        try {
-            if (!yogaTemplate) return;
-            if (!supportsVarga(yogaTemplate)) return;
-            
-            const isDetected = detectedYogaNames.has(yogaTemplate.name);
-            const rationaleText = isDetected ? (rationales.get(yogaTemplate.name) || '') : '';
-            
-            const yogaAnalysis = {
-                ...yogaTemplate,
-                detected: isDetected,
-                rationale: rationaleText,
-                triggeringPlanets: isDetected ? extractTriggeringPlanets(rationaleText, yogaTemplate.description) : [],
-                varga: vargaName,
-                isReference: !isDetected,  // Mark non-detected yogas as reference
-                strength: isDetected ? calculateYogaStrengthLevel(yogaTemplate, birthChart) : yogaTemplate.strength,
-                supportingFactors: isDetected ? findSupportingFactors(yogaTemplate, birthChart) : [],
-                remedyPlan: generateRemedyPlan(yogaTemplate)
-            };
-            allYogas.push(yogaAnalysis);
-        } catch(e) {
-            console.warn(`Error processing yoga ${yogaTemplate?.name}:`, e);
+            });
         }
+
+        const implementationStatus = registryEntry?.implementationStatus ||
+            (typeof yogaTemplate.evaluate === 'function' ? 'calculated' : 'unavailable');
+        const coverageStatus = evaluation.status === 'not_evaluated'
+            ? 'not_evaluated'
+            : (evaluation.coverageStatus || implementationStatus);
+        allYogas.push({
+            ...yogaTemplate,
+            ruleId:registryEntry?.ruleId || key,
+            source:registryEntry?.source || yogaTemplate.source || null,
+            sourceTradition:registryEntry?.sourceTradition || yogaTemplate.sourceTradition || null,
+            formula:registryEntry?.formula || yogaTemplate.methodOfCalculation || yogaTemplate.description || null,
+            coverageNote:registryEntry?.coverageNote || null,
+            implementationStatus,
+            coverageStatus,
+            detected:isDetected,
+            rationale:rationaleText,
+            triggeringPlanets,
+            varga:vargaName,
+            isReference:!isDetected,
+            evaluationStatus:isDetected?'present':(evaluation.status==='not_evaluated'?'not_evaluated':'not_present'),
+            strength:isDetected?calculateYogaStrengthLevel(yogaTemplate,birthChart):yogaTemplate.strength,
+            supportingFactors:isDetected?findSupportingFactors(yogaTemplate,birthChart):[],
+            remedyPlan:generateRemedyPlan(yogaTemplate),
+            sourceVariantResults
+        });
     });
-    
     return allYogas;
+}
+
+/**
+ * Evaluate the source-defined Dosha inventory independently from Yoga rows.
+ * Variants are not merged into a single truth value: each rule retains its
+ * own source, method, coverage status, and rationale.
+ */
+function detectAllDoshasInChart(birthChart) {
+    const registry = window.JYOTISH_RULE_REGISTRY;
+    const rules = registry?.getAll?.({family:'dosha'}) ||
+        (Array.isArray(window.JH_REFERENCE_DOSHAS) ? window.JH_REFERENCE_DOSHAS : []);
+    const seen = new Set();
+    return rules.filter(rule => {
+        const key = String(rule.name || '').toLowerCase();
+        if (!key || seen.has(key)) return false;
+        seen.add(key);
+        return true;
+    }).map(rule => {
+        const result = registry?.evaluate
+            ? registry.evaluate(rule.name, birthChart, 'dosha')
+            : (typeof rule.evaluate === 'function' ? rule.evaluate(birthChart) :
+                {status:'not_evaluated',result:false,rationale:'Evaluator unavailable.'});
+        const unknown = result?.status === 'not_evaluated';
+        const entry = registry?.get?.(rule.name, 'dosha');
+        return {
+            ...rule,
+            ruleId:entry?.ruleId || String(rule.name).toLowerCase().replace(/[^a-z0-9]+/g,'-'),
+            source:entry?.source || rule.source || null,
+            sourceTradition:entry?.sourceTradition || rule.sourceTradition || null,
+            formula:entry?.formula || rule.method || null,
+            implementationStatus:entry?.implementationStatus || (typeof rule.evaluate==='function'?'calculated':'unavailable'),
+            coverageStatus:unknown?'not_evaluated':(result?.coverageStatus || entry?.implementationStatus || 'unavailable'),
+            detected:!!result?.result,
+            result:!!result?.result,
+            rationale:result?.rationale || '',
+            evaluationStatus:result?.result?'present':(unknown?'not_evaluated':'not_present'),
+            coverageNote:entry?.coverageNote || null
+        };
+    });
+}
+
+function detectAllJyotishRules(birthChart, vargaName='D1') {
+    return {
+        yogas:detectAllYogasInChart(birthChart,vargaName),
+        doshas:detectAllDoshasInChart(birthChart)
+    };
 }
 
 /**
@@ -647,3 +709,5 @@ function buildThemedYogaSection(chart, opts) {
     return html;
 }
 if (typeof window !== 'undefined') { window.buildThemedYogaSection = buildThemedYogaSection; }
+window.detectAllDoshasInChart = detectAllDoshasInChart;
+window.detectAllJyotishRules = detectAllJyotishRules;

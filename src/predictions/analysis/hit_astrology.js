@@ -1,7 +1,7 @@
-"use strict";
-
-window.HitAstrologyEngine = (function() {
-  
+/* Agent 19 — self-contained HIT traditional aspect scoring, reusable in workers and UI.
+ * Retains the legacy relationship and aspect weights; no empirical event probabilities. */
+(function(root){
+'use strict';
   // Vastu Mappings
   const VASTU_MAPPING = {
     Sun: { dir: "East", zone: "Main Entrance, Verandah", color: "Orange/Gold", element: "Fire (Light)" },
@@ -39,213 +39,116 @@ window.HitAstrologyEngine = (function() {
     Ketu: { Sun: 0, Moon: -1, Mars: 1, Mercury: 0, Jupiter: 1, Venus: 0, Saturn: 0, Rahu: -1, Ketu: 0 },
   };
 
-  const HIT_ASPECTS = [0, 90, 120, 180]; // Major hits: Conj, Square, Trine, Opp
 
-  function getDignityScore(planet, signNum, degree) {
-    let score = "Neutral";
-    let scoreVal = 0;
-    const d = DIGNITY[planet];
-    if (d) {
-      const sid = signNum * 30 + degree;
-      if (Math.abs(sid - d.ex) < 15) { score = "Exalted"; scoreVal = 5; }
-      else if (Math.abs(sid - d.de) < 15) { score = "Debilitated"; scoreVal = -5; }
-      else if (d.own.includes(signNum)) { score = "Own Sign"; scoreVal = 3; }
-    }
-    return { label: score, val: scoreVal };
-  }
-
-  function getRelationshipStr(p1, p2) {
-    if (p1 === p2) return { label: "Same", val: 2 };
-    const r = NAT_REL[p1][p2];
-    if (r > 0) return { label: "Ati-Mitra/Friend", val: 2 };
-    if (r < 0) return { label: "Enemy", val: -2 };
-    return { label: "Neutral", val: 0 };
-  }
-
-  function detectHits(natal, transit) {
-    const hits = [];
-    const planets = Object.keys(natal);
-    
-    planets.forEach(tP => {
-      const tPos = transit[tP];
-      const tSign = tPos.sn;
-      
-      planets.forEach(nP => {
-        const nPos = natal[nP];
-        const diff = Math.abs(tPos.sid - nPos.sid);
-        const dist = Math.min(diff, 360 - diff);
-        
-        let hitType = null;
-        if (dist <= 8) hitType = "Conjunction";
-        else if (Math.abs(dist - 90) <= 8) hitType = "Square (90°)";
-        else if (Math.abs(dist - 120) <= 8) hitType = "Trine (120°)";
-        else if (Math.abs(dist - 180) <= 8) hitType = "Opposition (180°)";
-
-        if (hitType) {
-          const rel = getRelationshipStr(tP, nP);
-          let score = rel.val;
-          if (hitType === "Trine (120°)") score += 2;
-          if (hitType === "Opposition (180°)" && rel.val < 0) score -= 3;
-          if (hitType === "Square (90°)") score -= 1;
-          
-          hits.push({
-            transitPlanet: tP,
-            natalPlanet: nP,
-            hitType: hitType,
-            score: score,
-            relLabel: rel.label,
-            houseHit: nPos.house
-          });
-        }
-      });
-    });
-    return hits;
-  }
-
-  function generateDashboardHTML(natal, transit, hits) {
-    // Generate Matrix
-    const planets = (window.ASTRO_CONSTANTS && window.ASTRO_CONSTANTS.PLANETS) || [];
-    let matrixHTML = `<div style="overflow-x:auto;"><table style="width:100%; border-collapse:collapse; font-size:10px; font-family:'Courier New',monospace; border:1px solid var(--border);">`;
-    
-    // Header
-    matrixHTML += `<thead><tr style="background:var(--panel2);"><th style="padding:4px; border:1px solid var(--border);">Transit \\ Natal</th>`;
-    planets.forEach(p => matrixHTML += `<th style="padding:4px; border:1px solid var(--border);">${p.substring(0,3)}</th>`);
-    matrixHTML += `</tr></thead><tbody>`;
-
-    let totalScore = 0;
-
-    // Body
-    planets.forEach(tP => {
-      matrixHTML += `<tr><td style="padding:4px; border:1px solid var(--border); font-weight:bold; background:var(--panel2);">${tP.substring(0,3)}</td>`;
-      planets.forEach(nP => {
-        const matchingHits = hits.filter(h => h.transitPlanet === tP && h.natalPlanet === nP);
-        if (matchingHits.length > 0) {
-          const topHit = matchingHits[0];
-          totalScore += topHit.score;
-          const bg = topHit.score > 0 ? "rgba(0,255,136,0.15)" : topHit.score < 0 ? "rgba(255,51,68,0.15)" : "rgba(255,215,0,0.15)";
-          const color = topHit.score > 0 ? "var(--green)" : topHit.score < 0 ? "var(--rose)" : "var(--gold)";
-          matrixHTML += `<td style="padding:4px; border:1px solid var(--border); text-align:center; background:${bg}; color:${color};" title="${topHit.hitType} | ${topHit.relLabel}">${topHit.score > 0 ? '+'+topHit.score : topHit.score}</td>`;
-        } else {
-          matrixHTML += `<td style="padding:4px; border:1px solid var(--border); text-align:center; color:var(--muted);">-</td>`;
-        }
-      });
-      matrixHTML += `</tr>`;
-    });
-    
-    matrixHTML += `</tbody></table></div>`;
-    
-    const overallVerdict = totalScore > 10 ? "EXCELLENT HARMONY" : totalScore > 0 ? "AVERAGE / MIXED" : "CHALLENGING PHASE";
-    const verdictColor = totalScore > 10 ? "var(--green)" : totalScore > 0 ? "var(--gold)" : "var(--rose)";
-
-    return `
-      <div style="margin-bottom:15px;">
-        <h3 style="color:var(--amber); margin-bottom:8px; font-size:12px;">📊 Numerical HIT Scoring Matrix</h3>
-        ${matrixHTML}
-        <div style="margin-top:10px; padding:10px; background:rgba(255,255,255,0.05); border:1px solid var(--border); border-radius:4px; text-align:center;">
-          <div style="font-size:10px; color:var(--muted); text-transform:uppercase;">Overall Transit Score</div>
-          <div style="font-size:24px; font-weight:bold; font-family:Palatino,serif; color:${verdictColor}; margin:5px 0;">${totalScore > 0 ? '+'+totalScore : totalScore}</div>
-          <div style="font-size:12px; font-weight:bold; color:${verdictColor};">${overallVerdict}</div>
-        </div>
-      </div>
-    `;
-  }
-
-  function getVastuAdjustments(hits) {
-    const criticalHits = hits.filter(h => h.score <= -1 || h.score >= 3);
-    const affectedDirs = new Set();
-    
-    let html = `<h3 style="color:var(--amber); margin-bottom:8px; font-size:12px;">🏠 Practical Vastu & Layout Remedies</h3>`;
-    html += `<div style="font-size:10px; color:var(--muted); margin-bottom:10px;">Applied to Warehouses, Villas, and Offices based on currently active planetary hits.</div>`;
-    
-    html += `<div style="display:grid; gap:10px;">`;
-    criticalHits.forEach(h => {
-      const v = VASTU_MAPPING[h.transitPlanet];
-      if (!v || affectedDirs.has(v.dir)) return;
-      affectedDirs.add(v.dir);
-
-      const isNegative = h.score < 0;
-      const borderCol = isNegative ? 'var(--rose)' : 'var(--green)';
-      
-      html += `
-        <div style="padding:10px; background:rgba(255,255,255,0.03); border-left:3px solid ${borderCol}; border-radius:4px;">
-          <div style="font-size:11px; font-weight:bold; color:${borderCol}; margin-bottom:4px;">${v.dir} Axis (${h.transitPlanet})</div>
-          <div style="font-size:10px; color:var(--text); line-height:1.4;">
-            <strong>Type:</strong> ${isNegative ? 'Negative Hit / Blockage' : 'Positive Hit / Expansion'}<br>
-            <strong>Villa/Office Zone:</strong> ${v.zone}<br>
-            <strong>Warehouse Application:</strong> ${isNegative ? `Ensure ${v.dir} is strictly clutter-free. Move dead stock away from here. Do not place water/fire conflicting items.` : `Activate ${v.dir} with active inventory, bright lighting (${v.color}), and keep this area ventilated for maximizing profits.`}<br>
-            <strong>Remedy/Action:</strong> ${isNegative ? `Place a ${v.element} element balancer. Avoid renovations in this zone during this transit.` : `Utilize this zone for primary business operations or resting.`}
-          </div>
-        </div>
-      `;
-    });
-    html += `</div>`;
-    
-    if(criticalHits.length === 0) {
-      html += `<div style="font-size:10.5px; color:var(--text);">No critical Vastu adjustments required at this exact transit moment. Maintain general Brahmasthan (center) openness.</div>`;
-    }
-
-    return html;
-  }
-
-  function getPlanetDetailedReport(natal, transit, hits) {
-    let html = `<h3 style="color:var(--amber); margin-bottom:8px; font-size:12px; margin-top:20px;">🪐 Detailed Planet Effects & Remedies</h3>`;
-    html += `<div style="display:grid; gap:10px;">`;
-
-    const planets = (window.ASTRO_CONSTANTS && window.ASTRO_CONSTANTS.PLANETS) || [];
-    
-    planets.forEach(p => {
-      const tPos = transit[p];
-      const dig = getDignityScore(p, tPos.sn, parseFloat(tPos.deg));
-      const pColor = dig.val > 0 ? 'var(--green)' : dig.val < 0 ? 'var(--rose)' : 'var(--cyan)';
-      const pHits = hits.filter(h => h.transitPlanet === p);
-
-      let hitsStr = "";
-      if (pHits.length > 0) {
-        hitsStr = `<div style="margin-top:6px; padding:6px; background:rgba(0,0,0,0.2); border-radius:4px;">`;
-        pHits.forEach(h => {
-          const htColor = h.score > 0 ? "var(--green)" : h.score < 0 ? "var(--rose)" : "var(--gold)";
-          hitsStr += `<div style="font-size:9px; color:var(--text); margin-bottom:2px;">
-            HITTING Natal <strong style="color:var(--gold)">${h.natalPlanet}</strong> via ${h.hitType} (${h.relLabel}): 
-            <span style="color:${htColor}; font-weight:bold;">${h.score > 0 ? '+'+h.score : h.score}</span>
-          </div>`;
-        });
-        hitsStr += `</div>`;
-      } else {
-        hitsStr = `<div style="margin-top:6px; font-size:9px; color:var(--muted);">No major exact hits on natal planets currently.</div>`;
-      }
-
-      html += `
-        <div style="padding:10px; border:1px solid var(--border); border-radius:4px; background:rgba(10,10,25,0.5);">
-          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
-            <div style="font-size:11px; font-weight:bold; color:var(--gold2);">${p} in House ${tPos.house}</div>
-            <div style="font-size:9px; font-family:'Courier New',monospace; padding:2px 6px; background:${pColor}22; color:${pColor}; border-radius:3px;">${dig.label}</div>
-          </div>
-          <div style="font-size:10px; color:var(--text); line-height:1.4;">
-            <strong>Cause:</strong> Transit in ${tPos.sign} acting upon Natal House ${tPos.house}.<br>
-            <strong>Effect:</strong> ${dig.val < 0 ? 'Creates friction, delays, or misunderstandings.' : 'Promotes flow, success, and clear communication in this domain.'}
-            ${hitsStr}
-          </div>
-        </div>
-      `;
-    });
-
-    html += `</div>`;
-    return html;
-  }
-
-  return {
-    generateReport: function(natalPlanets, ascendant, transitPlanets, currentDate) {
-      if (!natalPlanets || !transitPlanets) return "<div style='color:red'>Data missing.</div>";
-      
-      const hits = detectHits(natalPlanets, transitPlanets);
-      let reportHtml = "";
-      
-      reportHtml += generateDashboardHTML(natalPlanets, transitPlanets, hits);
-      reportHtml += getVastuAdjustments(hits);
-      reportHtml += getPlanetDetailedReport(natalPlanets, transitPlanets, hits);
-
-      return reportHtml;
-    }
-  };
-
-})();
+const PLANETS=Object.freeze(['Sun','Moon','Mars','Mercury','Jupiter','Venus','Saturn','Rahu','Ketu']);
+const SIGNS=['Aries','Taurus','Gemini','Cancer','Leo','Virgo','Libra','Scorpio','Sagittarius','Capricorn','Aquarius','Pisces'];
+const ASPECTS=[[0,'Conjunction'],[90,'Square'],[120,'Trine'],[180,'Opposition']];
+const HOUSE_THEMES=['Self & wellbeing','Money & family','Communication & initiative','Home & property','Learning & creativity','Work & service','Partnerships & clients','Shared obligations & change','Mentors & learning','Career & business','Gains & networks','Rest & expenses'];
+const AREAS=[['Career & business',[6,10,11]],['Income & savings',[2,11]],['Clients & partnerships',[7,10]],['Staff & operations',[3,6,10]],['Property & office',[4,10]],['Mentors & development',[5,9]],['Family & relationships',[2,4,7]],['Expenses & obligations',[8,12]]];
+const LABEL={supportive:'Good / supportive',challenging:'Bad / challenging',neutral:'Neutral',mixed:'Mixed',conditional:'Conditional',undetermined:'Not evaluated'};
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=v=>((v%360)+360)%360;
+const dist=(a,b)=>Math.abs(((a-b+540)%360)-180);
+const num=v=>typeof v==='number'&&Number.isFinite(v);
+const signed=v=>v>0?'+'+v:String(v);
+const badge=g=>'<span class="hit-badge sbc-tone-'+g+'">'+LABEL[g]+'</span>';
+function point(v,asc){
+ if(!num(v?.sid))return null;
+ const sid=norm(v.sid),sn=Math.floor(sid/30);
+ return {sid,sn,sign:SIGNS[sn],degree:sid%30,house:(sn-asc+12)%12+1,retro:typeof v.retro==='boolean'?v.retro:null};
+}
+function getDignityScore(p,pos){
+ if(!pos)return {label:'Unavailable',grade:'undetermined',val:null};
+ // Existing traditional reference placements, but ordinary sign dignity is not
+ // an aspect score. Nodes have disputed dignity conventions.
+ if(p==='Rahu'||p==='Ketu')return {label:'Node dignity disputed',grade:'conditional',val:null};
+ const d=DIGNITY[p];
+ if(pos.sn===Math.floor(d.ex/30))return {label:'Exalted sign',grade:'supportive',val:5};
+ if(pos.sn===Math.floor(d.de/30))return {label:'Debilitated sign',grade:'challenging',val:-5};
+ if(d.own.includes(pos.sn))return {label:'Own sign',grade:'supportive',val:3};
+ return {label:'Other sign',grade:'neutral',val:0};
+}
+function getRelationshipStr(a,b){
+ if(a===b)return {label:'Same planet',val:2};
+ const r=NAT_REL[a][b];
+ return {label:r>0?'Friend':r<0?'Enemy':'Neutral',val:r*2};
+}
+function classify(hits,complete=true){
+ const supportive=hits.filter(h=>h.score>0).length,challenging=hits.filter(h=>h.score<0).length,
+ neutral=hits.length-supportive-challenging,score=hits.reduce((s,h)=>s+h.score,0);
+ return {grade:!complete?'undetermined':supportive&&challenging?'mixed':supportive?'supportive':challenging?'challenging':'neutral',supportive,challenging,neutral,score,count:hits.length};
+}
+function analyze(natal,ascendant,transit,currentDate,options={}){
+ const at=new Date(currentDate).getTime();
+ if(!Number.isFinite(at))throw Error('Invalid transit date/time.');
+ const ascSid=ascendant?.sid,asc=num(ascSid)?Math.floor(norm(ascSid)/30):null;
+ if(asc===null)throw Error('Natal D1 ascendant longitude is required.');
+ const n={},t={},hits=[],missing=[];
+ for(const p of PLANETS){
+  n[p]=point(natal?.[p],asc);t[p]=point(transit?.[p],asc);
+  if(!n[p])missing.push('Natal '+p);if(!t[p])missing.push('Transit '+p);
+ }
+ const dasha=Array.isArray(options.dasha)?options.dasha.filter(x=>['MD','AD','PD','SD','Prana'].includes(x?.level)&&PLANETS.includes(x?.lord)).map(x=>({level:x.level,lord:x.lord})):[];
+ for(const a of PLANETS)for(const b of PLANETS){
+  if(!t[a]||!n[b])continue;
+  const separation=dist(t[a].sid,n[b].sid),match=ASPECTS.find(([angle])=>Math.abs(separation-angle)<=8);
+  if(!match)continue;
+  const [angle,type]=match,rel=getRelationshipStr(a,b);
+  let score=rel.val+(angle===120?2:angle===90?-1:angle===180&&rel.val<0?-3:0);
+  hits.push({transitPlanet:a,natalPlanet:b,hitType:type,angle,separation,orb:Math.abs(separation-angle),score,relLabel:rel.label,houseHit:n[b].house,transitHouse:t[a].house,dasha:dasha.filter(x=>x.lord===a||x.lord===b).map(x=>x.level+' '+x.lord)});
+ }
+ const complete=missing.length===0;
+ const houses=HOUSE_THEMES.map((theme,i)=>({house:i+1,theme,...classify(hits.filter(h=>h.houseHit===i+1),complete),occupants:PLANETS.filter(p=>t[p]?.house===i+1)}));
+ const areas=AREAS.map(([area,hs])=>({area,houses:hs,...classify(hits.filter(h=>hs.includes(h.houseHit)),complete)}));
+ const planets=PLANETS.map(p=>({planet:p,natal:n[p],transit:t[p],dignity:getDignityScore(p,t[p]),...classify(hits.filter(h=>h.transitPlanet===p),complete)}));
+ const vastu=PLANETS.map(p=>({planet:p,...VASTU_MAPPING[p],...classify(hits.filter(h=>h.transitPlanet===p&&(h.score<0||h.score>=3)),complete)})).filter(x=>x.count);
+ return {at,ascSign:SIGNS[asc],ascSignIndex:asc,complete,missing,overall:classify(hits,complete),hits,houses,areas,planets,vastu,dasha,profile:String(options.profile||''),ephemeris:String(options.ephemeris||''),ayanamsa:String(options.ayanamsa||''),nodeMode:String(options.nodeMode||''),natalSource:String(options.natalSource||'D1 longitude input')};
+}
+const table=(headers,rows)=>'<div class="hit-table-wrap"><table class="hit-table"><thead><tr>'+headers.map(h=>'<th scope="col">'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(cell=>'<td>'+cell+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+const counts=x=>x.supportive+' positive / '+x.challenging+' negative / '+x.neutral+' zero';
+function description(x){
+ if(x.grade==='undetermined')return 'Required inputs are missing; no conclusion.';
+ if(x.grade==='mixed')return 'Both supportive and challenging contacts; review the individual triggers.';
+ if(x.grade==='supportive')return 'Supportive contacts within the stated HIT model.';
+ if(x.grade==='challenging')return 'Challenging contacts within the stated HIT model.';
+ return x.count?'Only zero-weight contacts; no directional classification.':'No qualifying contact at this sample; not a prediction of absence.';
+}
+function matrix(report){
+ const byPair=new Map(report.hits.map(h=>[h.transitPlanet+'|'+h.natalPlanet,h]));
+ return table(['Transit / Natal',...PLANETS.map(p=>p.slice(0,3))],PLANETS.map(a=>[esc(a),...PLANETS.map(b=>{
+  const p=report.planets.find(x=>x.planet===a),q=report.planets.find(x=>x.planet===b),h=byPair.get(a+'|'+b);
+  if(!p.transit||!q.natal)return '<span title="Missing longitude">?</span>';
+  if(!h)return '<span class="hit-no-contact">—</span>';
+  const g=h.score>0?'supportive':h.score<0?'challenging':'neutral';
+  return '<span class="hit-badge sbc-tone-'+g+'" title="'+esc(h.hitType+' · orb '+h.orb.toFixed(2)+'° · '+h.relLabel)+'">'+signed(h.score)+'</span>';
+ })]));
+}
+function render(report){
+ const x=report,fmt=p=>p?esc(p.sign+' '+p.degree.toFixed(3)+'° · H'+p.house+(p.retro?' R':'')):'Unavailable';
+ return '<section class="hit-report"><h3>HIT prediction · '+esc(x.profile||'Selected birth profile')+'</h3>'+
+ '<p class="hit-muted">'+esc(new Date(x.at).toISOString())+' UTC · D1 Lagna '+esc(x.ascSign)+' · '+esc(x.natalSource)+' · '+esc(x.ephemeris)+' · '+esc(x.ayanamsa)+' · '+esc(x.nodeMode)+'</p>'+
+ '<div class="hit-overview">'+badge(x.overall.grade)+' <strong>'+signed(x.overall.score)+'</strong><span>Raw legacy contact weight · '+counts(x.overall)+'</span></div>'+
+ (x.complete?'':'<p role="alert" class="hit-muted">Incomplete: '+esc(x.missing.join(', '))+'; scores are partial and grades not evaluated.</p>')+
+ '<p>'+esc(description(x.overall))+'</p><p class="hit-muted">Traditional, unvalidated rule weights; not event probabilities. ±8° orb, 0°/90°/120°/180° separation. Positive and negative contacts do not cancel into a neutral label. Dignity and Dasha are separate context, not additional score.</p>'+
+ '<p><b>Vimshottari:</b> '+esc(x.dasha.length?x.dasha.map(d=>d.level+' '+d.lord).join(' / '):'Unavailable or outside calculated period')+'</p>'+
+ '<h3>Life-area predictions</h3>'+table(['Area / houses','Grade','Raw weight','Contacts','Interpretation'],x.areas.map(a=>[esc(a.area+' · H'+a.houses.join(', H')),badge(a.grade),signed(a.score),counts(a),esc(description(a))]))+
+ '<details open><summary>12 natal houses · hits and transit occupancy</summary>'+table(['House / theme','Grade','Weight','Transit occupants','Contacts'],x.houses.map(h=>[esc('H'+h.house+' · '+h.theme),badge(h.grade),signed(h.score),esc(h.occupants.join(', ')||'—'),counts(h)]))+'</details>'+
+ '<details open><summary>Numerical HIT matrix · 9 × 9</summary><p class="hit-muted">— No contact · ? Missing input · 0 Zero-weight contact</p>'+matrix(x)+'</details>'+
+ '<details open><summary>Exact contact evidence ('+x.hits.length+')</summary>'+table(['Transit → natal','Aspect / orb','Natal / transit house','Relationship','Weight','Dasha overlap'],x.hits.slice().sort((a,b)=>a.orb-b.orb).map(h=>[esc(h.transitPlanet+' → '+h.natalPlanet),esc(h.hitType+' '+h.angle+'° · '+h.orb.toFixed(3)+'°'),esc('H'+h.houseHit+' / H'+h.transitHouse),esc(h.relLabel),'<span class="hit-badge sbc-tone-'+(h.score>0?'supportive':h.score<0?'challenging':'neutral')+'">'+signed(h.score)+'</span>',esc(h.dasha.join(', ')||'—')]))+'</details>'+
+ '<details><summary>Planet details · natal and transit</summary>'+table(['Planet','Natal D1','Transit / natal house','Dignity','Contact grade','Weight'],x.planets.map(p=>[esc(p.planet),fmt(p.natal),fmt(p.transit),esc(p.dignity.label),badge(p.grade),signed(p.score)]))+'</details>'+
+ '<details><summary>Vastu correspondence · traditional reference</summary><p class="hit-muted">Directional associations only. They do not diagnose a building defect, justify structural changes or guarantee profits. Verify actual orientation, use and applicable building requirements independently.</p>'+table(['Planet / direction','Traditional zone','Contact grade','Weight'],x.vastu.map(v=>[esc(v.planet+' · '+v.dir),esc(v.zone),badge(v.grade),signed(v.score)]))+'</details></section>';
+}
+function summarizeSamples(samples){
+ if(!Array.isArray(samples)||!samples.length)throw Error('No HIT samples.');
+ const grouped=key=>{const grades=samples.map(s=>key(s));let g=grades.includes('undetermined')?'undetermined':grades.includes('mixed')||grades.includes('supportive')&&grades.includes('challenging')?'mixed':grades.includes('supportive')?'supportive':grades.includes('challenging')?'challenging':'neutral';return {grade:g,counts:Object.fromEntries(Object.keys(LABEL).map(k=>[k,grades.filter(v=>v===k).length]))};};
+ return {overall:grouped(s=>s.overall.grade),areas:AREAS.map(([area])=>({area,...grouped(s=>s.areas.find(a=>a.area===area).grade)}))};
+}
+function renderSeries(samples,offset){
+ const summary=summarizeSamples(samples),local=at=>new Date(at+offset*3600000).toISOString().slice(0,16).replace('T',' ');
+ return '<section class="hit-report"><h3>Daily HIT prediction · 24 hourly samples</h3><p class="hit-muted">Fixed UTC '+esc(signed(offset))+' · samples are not continuous windows. No price or event guarantee.</p>'+badge(summary.overall.grade)+
+ table(['Area','Daily grade','Hourly classifications'],summary.areas.map(a=>[esc(a.area),badge(a.grade),esc(Object.entries(a.counts).filter(([,n])=>n).map(([k,n])=>LABEL[k]+' '+n).join(' · '))]))+
+ table(['Local time','Overall','Weight','Career / business','Income','MD / AD / PD','Contacts'],samples.map(s=>[esc(local(s.at)),badge(s.overall.grade),signed(s.overall.score),badge(s.areas[0].grade),badge(s.areas[1].grade),esc(s.dasha.slice(0,3).map(d=>d.level+' '+d.lord).join(' / ')||'Unavailable'),String(s.hits.length)]))+'</section>';
+}
+root.HitAstrologyEngine=Object.freeze({PLANETS,analyze,render,summarizeSamples,renderSeries,generateReport:(n,a,t,d,o)=>render(analyze(n,a,t,d,o))});
+if(typeof module!=='undefined'&&module.exports)module.exports=root.HitAstrologyEngine;
+})(typeof window!=='undefined'?window:globalThis);

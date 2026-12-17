@@ -1,0 +1,70 @@
+[
+  {
+    "profile": "KP-MUM-1977",
+    "transitUTC": "2026-12-17T18:00:00.000Z",
+    "moon": "Ashlesha",
+    "pada": 1,
+    "dasha": [
+      {
+        "level": "MD",
+        "lord": "Moon"
+      },
+      {
+        "level": "AD",
+        "lord": "Moon"
+      },
+      {
+        "level": "PD",
+        "lord": "Rahu"
+      },
+      {
+        "level": "SD",
+        "lord": "Mercury"
+      },
+      {
+        "level": "Prana",
+        "lord": "Saturn"
+      }
+    ],
+    "contactCount": 23,
+    "activeContacts": 12,
+    "windows": 23,
+    "pointCount": 9,
+    "ephemeris": "Swiss Ephemeris (shared provider)",
+    "coverage": "partial"
+  },
+  {
+    "profile": "KP-MUM-1981",
+    "transitUTC": "2026-12-17T18:00:00.000Z",
+    "moon": "Bharani",
+    "pada": 3,
+    "dasha": [
+      {
+        "level": "MD",
+        "lord": "Rahu"
+      },
+      {
+        "level": "AD",
+        "lord": "Venus"
+      },
+      {
+        "level": "PD",
+        "lord": "Mercury"
+      },
+      {
+        "level": "SD",
+        "lord": "Venus"
+      },
+      {
+        "level": "Prana",
+        "lord": "Moon"
+      }
+    ],
+    "contactCount": 21,
+    "activeContacts": 10,
+    "windows": 21,
+    "pointCount": 9,
+    "ephemeris": "Swiss Ephemeris (shared provider)",
+    "coverage": "partial"
+  }
+]

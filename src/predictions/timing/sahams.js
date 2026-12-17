@@ -26,30 +26,14 @@ function getSignNumber(deg) {
   return Math.floor(deg / 30) + 1;
 }
 
-/**
- * Checks if Point A is on the SHORTER ARC between B and C.
- */
-function isBetweenShortArc(b, c, a) {
-  let start = b;
-  let end = c;
-  
-  start = norm360(start);
-  end = norm360(end);
-  const valA = norm360(a);
-
-  let diff = end - start;
-  while (diff < -180) diff += 360;
-  while (diff > 180) diff -= 360;
-
-  const min = Math.min(start, end);
-  const max = Math.max(start, end);
-  const angDist = max - min;
-  
-  if (angDist <= 180) {
-    return valA >= min && valA <= max;
-  } else {
-    return valA >= max || valA <= min;
-  }
+/** Tajika sign-arc check: is C's sign met while moving zodiacally from B to A? */
+function isAnchorSignOnForwardArc(b, a, c) {
+  const bs = Math.floor(norm360(b) / 30);
+  const as = Math.floor(norm360(a) / 30);
+  const cs = Math.floor(norm360(c) / 30);
+  const span = (as - bs + 12) % 12;
+  const offset = (cs - bs + 12) % 12;
+  return offset <= span;
 }
 
 /**
@@ -61,17 +45,13 @@ function calculateBasicSaham(a, b, c, nameA, nameB, nameC, isDayBirth) {
   let valC = norm360(c);
   
   let saham = norm360(valC - valB + valA);
-  const conditionMet = isBetweenShortArc(valB, valC, valA);
+  // Formula is valC − valB + valA; therefore the arc runs valB→valC and valA is the anchor.
+  const conditionMet = isAnchorSignOnForwardArc(valB, valC, valA);
   
   let extra = "";
   if (!conditionMet) {
-    if (isDayBirth) {
-       saham = norm360(saham + 30);
-       extra = " + 30°";
-    } else {
-       saham = norm360(saham - 30);
-       extra = " - 30°";
-    }
+    saham = norm360(saham + 30);
+    extra = " + 30°";
   }
   
   const baseFormula = `${nameC} - ${nameB} + ${nameA}`;
@@ -81,6 +61,7 @@ function calculateBasicSaham(a, b, c, nameA, nameB, nameC, isDayBirth) {
     value: saham,
     formula: formulaWithExtra,
     wasBetween: conditionMet,
+    correctionConvention: 'Tajika Neelakanthi sign-level forward-arc +30° when anchor sign is not met',
     calcDetails: `${valC.toFixed(1)} - ${valB.toFixed(1)} + ${valA.toFixed(1)}${extra}`
   };
 }

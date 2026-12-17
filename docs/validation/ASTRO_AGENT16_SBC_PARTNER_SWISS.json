@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "utc": "2026-12-17T18:00:00.000Z",
+  "native": {
+    "moon": "Ashlesha",
+    "dasha": [
+      {
+        "level": "MD",
+        "lord": "Moon"
+      },
+      {
+        "level": "AD",
+        "lord": "Moon"
+      },
+      {
+        "level": "PD",
+        "lord": "Rahu"
+      },
+      {
+        "level": "SD",
+        "lord": "Mercury"
+      },
+      {
+        "level": "Prana",
+        "lord": "Saturn"
+      }
+    ],
+    "contacts": 23
+  },
+  "partner": {
+    "moon": "Bharani",
+    "dasha": [
+      {
+        "level": "MD",
+        "lord": "Rahu"
+      },
+      {
+        "level": "AD",
+        "lord": "Venus"
+      },
+      {
+        "level": "PD",
+        "lord": "Mercury"
+      },
+      {
+        "level": "SD",
+        "lord": "Venus"
+      },
+      {
+        "level": "Prana",
+        "lord": "Moon"
+      }
+    ],
+    "contacts": 22
+  },
+  "sampleCount": 103,
+  "coarseCount": 49,
+  "intervalCount": 80,
+  "refinedIntervals": 58,
+  "elapsedMs": 368,
+  "toleranceMs": 60000,
+  "scope": "Production Swiss/WASM + main.js calculation functions. Declared 48-hour sampling; not browser E2E or event prediction validity."
+}

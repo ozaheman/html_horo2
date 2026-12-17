@@ -1871,6 +1871,10 @@ function recalcBirth() {
   // Expose to window for prediction modules
   window.BIRTH_PLANETS = BIRTH_PLANETS;
   window.BIRTH_ASC = BIRTH_ASC;
+  if (typeof ARGALA_SELECTED_SIGN !== 'undefined') {
+    ARGALA_SELECTED_SIGN = BIRTH_ASC?.sn ?? 0;
+    if (document.getElementById('chkShowArgala')?.checked) renderArgalaDetail(ARGALA_SELECTED_SIGN, BIRTH_PLANETS, BIRTH_ASC);
+  }
   // KP needs PLACIDUS cusps (cuspal sub lords). Derived from the Ascendant actually displayed + latitude,
   // so the cusps always agree with BIRTH_ASC. Only for the D1 chart; null -> engine falls back to equal-house.
   try {
@@ -2723,6 +2727,81 @@ function setupAutoCanvas(cv, h) {
   const w = cv.parentElement.clientWidth;
   return { ctx: setupCanvas(cv, w, h), w, h };
 }
+// ── Jaimini / Parashari Argala and Virodhargala ───────────────────────────
+// Sign-based calculation: 2nd, 4th, 5th and 11th cause Argala; 12th, 10th,
+// 9th and 3rd respectively obstruct it. Nine classical grahas only.
+let ARGALA_SELECTED_SIGN = null;
+let ARGALA_ACTIVE_PLANETS = null;
+let ARGALA_ACTIVE_ASC = null;
+const ARGALA_GRAHAS = ['Sun','Moon','Mars','Mercury','Jupiter','Venus','Saturn','Rahu','Ketu'];
+const ARGALA_PAIRS = [
+  { house:2, obstruction:12, label:'Sustenance', sourceOffset:1, blockOffset:11 },
+  { house:4, obstruction:10, label:'Drive / progress', sourceOffset:3, blockOffset:9 },
+  { house:5, obstruction:9, label:'Secondary support', sourceOffset:4, blockOffset:8 },
+  { house:11, obstruction:3, label:'Gains / catalyst', sourceOffset:10, blockOffset:2 }
+];
+function computeArgalaForSign(targetSign, planets) {
+  if (window.JYOTISH_SHARED_ENGINE?.argalaForSign) {
+    const result = window.JYOTISH_SHARED_ENGINE.argalaForSign(targetSign, planets);
+    return result?.status === 'calculated' ? result : null;
+  }
+  return null;
+}
+function renderArgalaDetail(signIndex, planets, asc) {
+  const panel = document.getElementById('argalaDetailPanel');
+  if (!panel) return;
+  const result = computeArgalaForSign(signIndex, planets);
+  if (!result) { panel.style.display = 'none'; return; }
+  const signLabel = `${SIGNSYM[signIndex]} ${SIGNS[signIndex]}`;
+  const chips = list => list.length ? list.map(x => `${x.planet} (${x.degree.toFixed(1)}°)`).join(', ') : '—';
+  const signPicker = SIGNS.map((name,i)=>`<button type="button" data-argala-sign="${i}" style="padding:3px 6px;border:1px solid ${i===signIndex?'#66e0a3':'var(--border3,#444)'};border-radius:4px;background:${i===signIndex?'rgba(102,224,163,.16)':'transparent'};color:${i===signIndex?'#66e0a3':'var(--text)'};font-size:9px;cursor:pointer;">${SIGNSYM[i]} ${name.slice(0,3)}</button>`).join('');
+  const activeChart = DCHART_TYPES.find(x=>String(x.d)===String(CURRENT_DIV))?.name || 'D1';
+  panel.innerHTML = `<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:7px;"><b style="color:#66e0a3;font-size:12px;">Argala on ${signLabel}</b><span style="color:var(--muted,#999);">${activeChart} · Select any sign or tap its chart cell.</span></div>`+
+    `<div style="display:flex;gap:4px;flex-wrap:wrap;margin:0 0 8px;">${signPicker}</div>`+
+    `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:6px;">` + result.groups.map(g =>
+      `<div style="padding:6px;border:1px solid var(--border3,#444);border-radius:4px;">`+
+      `<b>${g.house}th Argala</b> <span style="color:var(--muted,#999);">(${g.label})</span><br>`+
+      `<span style="color:#66e0a3;">${SIGNS[(signIndex+g.sourceOffset)%12]}:</span> ${chips(g.argala)}<br>`+
+      `<b>${g.obstruction}th Virodhargala</b><br><span style="color:#ff9a9a;">${SIGNS[(signIndex+g.blockOffset)%12]}:</span> ${chips(g.virodha)}<br>`+
+      `<span style="color:var(--gold,#ffd700);">${g.status}</span>`+
+      `${g.quarterChecks?.length?`<div style="margin-top:4px;font-size:9px;color:var(--muted);">Quarter check: ${g.quarterChecks.map(q=>`${q.planet} Q${q.quarter} → ${q.quarterBlocked?'blocked by '+q.blockedBy.join(', '):'no matching-quarter obstruction'}`).join('; ')}</div>`:''}</div>`).join('') + `</div>`+
+    `${result.vipareetaArgala?.present?`<div style="margin-top:7px;color:#ffcc80;font-size:10px;"><b>Vipareeta Argala:</b> three or more malefics in the 3rd — ${result.vipareetaArgala.planets.join(', ')}. Reported separately from ordinary Virodhargala.</div>`:''}`+
+    `<div style="margin-top:7px;color:var(--muted,#999);font-size:10px;">Counts are compared first. Quarter matching is shown as a refinement aid; planetary strength still needs to be considered. Argala is distinct from graha/rasi drishti.</div>`;
+  panel.querySelectorAll('[data-argala-sign]').forEach(btn=>btn.addEventListener('click',()=>{
+    const next=Number(btn.dataset.argalaSign);if(!Number.isInteger(next)||next<0||next>11)return;
+    ARGALA_SELECTED_SIGN=next;
+    renderArgalaDetail(next,ARGALA_ACTIVE_PLANETS||planets,ARGALA_ACTIVE_ASC||asc);
+    drawDChart('dchartCanvas');
+  }));
+  panel.style.display = 'block';
+}
+function installArgalaChartInteraction() {
+  const canvas = document.getElementById('dchartCanvas');
+  if (!canvas || canvas.dataset.argalaBound === '1') return;
+  canvas.dataset.argalaBound = '1';
+  canvas.addEventListener('click', ev => {
+    if (!document.getElementById('chkShowArgala')?.checked) return;
+    const rect = canvas.getBoundingClientRect();
+    const S = Math.min((parseFloat(canvas.getAttribute('width')) || 300) - 8, 318);
+    const M=10, L=S-2*M, U=L/4, P=(c,r)=>({x:M+c*U,y:M+r*U});
+    const p00=P(0,0),p20=P(2,0),p40=P(4,0),p02=P(0,2),p11=P(1,1),p31=P(3,1),p22=P(2,2),p13=P(1,3),p33=P(3,3),p42=P(4,2),p04=P(0,4),p24=P(2,4),p44=P(4,4);
+    const avg3=(a,b,c)=>({x:(a.x+b.x+c.x)/3,y:(a.y+b.y+c.y)/3});
+    const avg4=(a,b,c,d)=>({x:(a.x+b.x+c.x+d.x)/4,y:(a.y+b.y+c.y+d.y)/4});
+    const centers={1:avg4(p20,p11,p22,p31),2:avg3(p00,p20,p11),3:avg3(p00,p02,p11),4:avg4(p02,p11,p22,p13),5:avg3(p04,p02,p13),6:avg3(p04,p24,p13),7:avg4(p24,p13,p22,p33),8:avg3(p44,p24,p33),9:avg3(p44,p42,p33),10:avg4(p42,p31,p22,p33),11:avg3(p40,p42,p31),12:avg3(p40,p20,p31)};
+    const x=(ev.clientX-rect.left)*S/rect.width, y=(ev.clientY-rect.top)*S/rect.height;
+    let best=null, dist=Infinity;
+    Object.entries(centers).forEach(([h,c])=>{const d=Math.hypot(x-c.x,y-c.y);if(d<dist){dist=d;best=Number(h);}});
+    if (best && dist < S*0.16) {
+      const activeAsc = ARGALA_ACTIVE_ASC || BIRTH_ASC;
+      const activePlanets = ARGALA_ACTIVE_PLANETS || BIRTH_PLANETS;
+      const ascSn = activeAsc?.sn ?? 0;
+      ARGALA_SELECTED_SIGN = (ascSn + best - 1) % 12;
+      renderArgalaDetail(ARGALA_SELECTED_SIGN, activePlanets, activeAsc);
+      drawDChart('dchartCanvas');
+    }
+  });
+}
+
 function drawDChart(cvId, customData) {
   const cv = document.getElementById(cvId || 'dchartCanvas');
   if (!cv) return; // Prevent TypeError if canvas is not found
@@ -2755,6 +2834,7 @@ function drawDChart(cvId, customData) {
 
   const planetsData = customData ? customData.planets : BIRTH_PLANETS;
   const ascData = customData ? customData.asc : BIRTH_ASC;
+  if (!customData?.comparison && !customData?.overlay) { ARGALA_ACTIVE_PLANETS = planetsData; ARGALA_ACTIVE_ASC = ascData; }
 
   const ascSn = ascData?.sn ?? 0;
   if (customData?.overlay) {
@@ -2922,7 +3002,7 @@ function drawDChart(cvId, customData) {
   }
 
   // Optional Arudha markers on the Rasi chart (AL=A1, UL=A12).
-  if (!customData && (document.getElementById('chkShowAL')?.checked || document.getElementById('chkShowUL')?.checked)) {
+  if (!customData && (document.getElementById('chkShowAL')?.checked || document.getElementById('chkShowUL')?.checked || document.getElementById('chkShowAllArudhas')?.checked || document.getElementById('chkShowGrahaArudhas')?.checked)) {
     const ar = calculateArudhaMarkers(ascData, planetsData);
     if (ar) {
       const drawPada=(key,label,color)=>{
@@ -2934,14 +3014,42 @@ function drawDChart(cvId, customData) {
       };
       if(document.getElementById('chkShowAL')?.checked) drawPada('AL','AL','#42D9FF');
       if(document.getElementById('chkShowUL')?.checked) drawPada('UL','UL','#FF8BCB');
+      if(document.getElementById('chkShowAllArudhas')?.checked) {
+        const palette=['#42D9FF','#F7C66A','#A6E3A1','#CBA6F7','#F38BA8','#89B4FA','#FAB387','#94E2D5','#F9E2AF','#B4BEFE','#F5C2E7','#CDD6F4'];
+        for(let i=1;i<=12;i++) drawPada('A'+i,'A'+i,palette[i-1]);
+      }
+      if(document.getElementById('chkShowGrahaArudhas')?.checked) {
+        const short={Sun:'SuA',Moon:'MoA',Mars:'MaA',Mercury:'MeA',Jupiter:'JuA',Venus:'VeA',Saturn:'SaA',Rahu:'RaA',Ketu:'KeA'};
+        const palette=['#F7C66A','#89B4FA','#F38BA8','#A6E3A1','#CBA6F7','#FAB387','#94E2D5','#F9E2AF','#B4BEFE'];
+        (ar.graha||[]).forEach((item,i)=>{if(item.status==='calculated'){const c=CE[item.chartHouse];if(!c)return;ctx.save();ctx.textAlign='center';ctx.font='bold 7px Courier New';ctx.fillStyle=palette[i%palette.length];ctx.fillText(`${short[item.planet]}:${SIGNSYM[item.sign]||item.signName.slice(0,2)}`,c.x,c.y+48);ctx.restore();}});
+      }
     }
   }
   if (!customData && document.getElementById('chkShowUpagrahas')?.checked) {
     const up=calculateUpagrahas();
-    if(up) for(const [name,pt,color] of [['Gulika',up.Gulika,'#FFB347'],['Maandi',up.Mandi,'#C084FC']]) {
-      const c=CE[pt.house]; if(!c) continue;
-      ctx.save(); ctx.textAlign='center'; ctx.font='bold 7px Courier New'; ctx.fillStyle=color;
-      ctx.fillText(`${name==='Gulika'?'Gu':'Ma'}:${pt.sign.substring(0,3)}`,c.x,c.y+38); ctx.restore();
+    if(up?.status==='calculated') {
+      const palette={Gulika:'#FFB347',Mandi:'#C084FC',MandiPhaladeepika:'#DDB6F2',Kaal:'#F38BA8',Mrityu:'#EBA0AC',Yamaghantaka:'#89B4FA',Ardhaprahara:'#A6E3A1',Dhuma:'#F9E2AF',Vyatipata:'#FAB387',Parivesha:'#94E2D5',Indrachapa:'#CBA6F7',Upaketu:'#B4BEFE'};
+      Object.entries({Gulika:up.Gulika,Mandi:up.Mandi,MandiPhaladeepika:up.MandiPhaladeepika,Kaal:up.Kaal,Mrityu:up.Mrityu,Yamaghantaka:up.Yamaghantaka,Ardhaprahara:up.Ardhaprahara,Dhuma:up.Dhuma,Vyatipata:up.Vyatipata,Parivesha:up.Parivesha,Indrachapa:up.Indrachapa,Upaketu:up.Upaketu}).forEach(([name,pt])=>{
+        if(!pt)return; const c=CE[pt.house]; if(!c)return;
+        ctx.save();ctx.textAlign='center';ctx.font='bold 6px Courier New';ctx.fillStyle=palette[name];
+        ctx.fillText(`${name==='Gulika'?'Gu':name==='Mandi'?'Ma':name==='MandiPhaladeepika'?'MP':name.slice(0,2)}:${pt.sign.substring(0,3)}`,c.x,c.y+38+(Object.keys(palette).indexOf(name)*6));ctx.restore();
+      });
+    }
+  }
+
+  // Argala overlay: selected sign is outlined; source and obstruction signs are tagged.
+  if (!customData && document.getElementById('chkShowArgala')?.checked && planetsData) {
+    const target = Number.isInteger(ARGALA_SELECTED_SIGN) ? ARGALA_SELECTED_SIGN : (ascSn % 12);
+    if (!Number.isInteger(ARGALA_SELECTED_SIGN)) ARGALA_SELECTED_SIGN = target;
+    const ar = computeArgalaForSign(target, planetsData);
+    if (ar) {
+      const houseForSign = sn => ((sn - ascSn + 12) % 12) + 1;
+      const targetHouse = houseForSign(target);
+      ctx.save();
+      const mark=(sn,color,label)=>{const h=houseForSign(sn),c=CE[h];if(!c)return;ctx.beginPath();ctx.arc(c.x,c.y,18,0,Math.PI*2);ctx.strokeStyle=color;ctx.lineWidth=2;ctx.stroke();ctx.font='bold 7px Courier New';ctx.textAlign='center';ctx.fillStyle=color;ctx.fillText(label,c.x,c.y-21);};
+      mark(target,'#66e0a3','TARGET');
+      ar.groups.forEach(g=>{mark((target+g.sourceOffset)%12,'#66e0a3',`A${g.house}`);mark((target+g.blockOffset)%12,'#ff8d8d',`V${g.obstruction}`);});
+      ctx.restore();
     }
   }
 
@@ -4051,23 +4159,30 @@ function updatePlanetTable() {
   if (ar) {
     const showAL = document.getElementById('chkShowAL')?.checked;
     const showUL = document.getElementById('chkShowUL')?.checked;
-    if (showAL || showUL) {
+    const showAll = document.getElementById('chkShowAllArudhas')?.checked;
+    if (showAL || showUL || showAll) {
       const row=document.createElement('tr'); row.style.cssText='border-top:1px solid var(--border3);';
-      row.innerHTML=`<td colspan="13" style="padding:5px 3px;color:var(--muted);font-size:8px;">ARUDHA PADA · ${showAL?`<b style="color:#42D9FF">AL / A1: ${ar.AL?.signName||'Unavailable'}</b>`:''} ${showUL?`<b style="color:#FF8BCB;margin-left:8px">UL / A12: ${ar.UL?.signName||'Unavailable'}</b>`:''} · A7: ${ar.A7?.signName||'Unavailable'} (Darapada)</td>`;
+      row.innerHTML=`<td colspan="13" style="padding:5px 3px;color:var(--muted);font-size:8px;line-height:1.8;"><b>ARUDHA PADA</b> · ${showAll ? `<div>${ar.all.map((p,i)=>`<span title="${p?.coLordChoice?.reason||'House Arudha'}" style="display:inline-block;margin-right:7px;color:var(--text);">A${i+1}: ${p?.status==='calculated'?p.signName+(p?.coLordChoice?.status==='resolved'?'*':''):'N/A'}</span>`).join('')}</div><div><b>Surya Arudhas:</b> ${(Array.isArray(ar.surya)?ar.surya:[]).map((p,i)=>`A${i+1}:${p?.status==='calculated'?p.signName:'N/A'}`).join(' · ')}</div><div><b>Chandra Arudhas:</b> ${(Array.isArray(ar.chandra)?ar.chandra:[]).map((p,i)=>`A${i+1}:${p?.status==='calculated'?p.signName:'N/A'}`).join(' · ')}</div><div>* Scorpio/Aquarius co-lords use the selected strength hierarchy; unresolved ties or missing positions are marked N/A.</div>` : `${showAL?`<b style="color:#42D9FF">AL / A1: ${ar.AL?.signName||'Unavailable'}</b>`:''} ${showUL?`<b style="color:#FF8BCB;margin-left:8px">UL / A12: ${ar.UL?.signName||'Unavailable'}</b>`:''} · A7: ${ar.A7?.signName||'Unavailable'} (Darapada)`}</td>`;
+      tbl.appendChild(row);
+    }
+    if (document.getElementById('chkShowGrahaArudhas')?.checked) {
+      const row=document.createElement('tr');row.style.cssText='border-top:1px solid var(--border3);';
+      row.innerHTML=`<td colspan="13" style="padding:5px 3px;color:var(--muted);font-size:8px;line-height:1.8;"><b>GRAHA ARUDHAS</b> · ${(ar.graha||[]).map(g=>`${g.planet}: ${g.status==='calculated'?g.signName:'Not evaluated'}`).join(' · ')}<div>Owned-sign selection uses the documented occupancy, Rasi Drishti, exaltation, odd/even, modality and longitude hierarchy. Ties remain Not evaluated.</div></td>`;
       tbl.appendChild(row);
     }
   }
   if (document.getElementById('chkShowUpagrahas')?.checked) {
     const up=calculateUpagrahas();
     const row=document.createElement('tr'); row.style.cssText='border-top:1px solid var(--border3);';
-    row.innerHTML='<td colspan="13" style="padding:4px 3px;color:var(--muted);font-size:8px;font-weight:bold;">UPAGRAHAS · calculated from Saturn day/night segment</td>';
+    row.innerHTML='<td colspan="13" style="padding:4px 3px;color:var(--muted);font-size:8px;font-weight:bold;">UPAGRAHAS · Sun-derived points + Saturn day/night segment</td>';
     tbl.appendChild(row);
-    if (up) for (const [name,pt] of [['Gulika',up.Gulika],['Maandi',up.Mandi]]) {
+    if (up?.status==='calculated') for (const [name,pt] of [['Dhuma',up.Dhuma],['Vyatipata',up.Vyatipata],['Parivesha',up.Parivesha],['Indrachapa',up.Indrachapa],['Upaketu',up.Upaketu],['Kaal',up.Kaal],['Mrityu',up.Mrityu],['Yamaghantaka',up.Yamaghantaka],['Ardhaprahara',up.Ardhaprahara],['Gulika',up.Gulika],['Mandi midpoint',up.Mandi],['Mandi (Phaladeepika)',up.MandiPhaladeepika]]) {
+      if(!pt) continue;
       const r=document.createElement('tr');
-      r.innerHTML=`<td><span class="ph-dot" style="background:${name==='Gulika'?'#FFB347':'#C084FC'}"></span></td><td style="color:${name==='Gulika'?'#FFB347':'#C084FC'};font-weight:700;">${name}</td><td>${pt.sign} ${fmtDeg(Number(pt.deg))}</td><td colspan="5" style="color:var(--muted);font-size:8px;">Ascendant at ${name==='Gulika'?'start':'midpoint'} of Saturn's ${up.segment.isDay?'day':'night'} portion</td><td><span class="ph-badge">H${pt.house}</span></td><td colspan="3"></td>`;
+      r.innerHTML=`<td><span class="ph-dot" style="background:${name==='Gulika'?'#FFB347':'#C084FC'}"></span></td><td style="color:${name==='Gulika'?'#FFB347':'#C084FC'};font-weight:700;">${name}</td><td>${pt.sign} ${fmtDeg(Number(pt.deg))}</td><td colspan="5" style="color:var(--muted);font-size:8px;">${['Dhuma','Vyatipata','Parivesha','Indrachapa','Upaketu'].includes(name)?'BPHS 3.61–64 Sun-longitude formula':name==='Mandi midpoint'?'Midpoint of Saturn portion (software convention)':name==='Mandi (Phaladeepika)'?up.segment.mandiPhaladeepikaConvention:`Ascendant at start of ${name==='Gulika'?'Saturn':name==='Kaal'?'Sun':name==='Mrityu'?'Mars':name==='Yamaghantaka'?'Jupiter':'Mercury'}-ruled ${up.segment.isDay?'day':'night'} eighth`}</td><td><span class="ph-badge">H${pt.house}</span></td><td colspan="3"></td>`;
       tbl.appendChild(r);
     } else {
-      const r=document.createElement('tr'); r.innerHTML='<td colspan="13" style="color:var(--muted);font-size:8px;">Unavailable: birth date, time or location is incomplete.</td>'; tbl.appendChild(r);
+      const r=document.createElement('tr'); r.innerHTML=`<td colspan="13" style="color:var(--muted);font-size:8px;">${up?.reason||'Unavailable: birth date, time, location or sunrise/sunset data is incomplete.'}</td>`; tbl.appendChild(r);
     }
   }
 }
@@ -5380,7 +5495,14 @@ function updateDchartTitle() {
 }
 
 // Optional chart overlays
-['chkShowAL','chkShowUL','chkShowUpagrahas'].forEach(id => document.getElementById(id)?.addEventListener('change', () => { drawDChart('dchartCanvas'); updatePlanetTable(); }));
+['chkShowAL','chkShowUL','chkShowAllArudhas','chkShowGrahaArudhas','chkShowUpagrahas'].forEach(id => document.getElementById(id)?.addEventListener('change', () => { drawDChart('dchartCanvas'); updatePlanetTable(); }));
+document.getElementById('chkShowArgala')?.addEventListener('change', ev => {
+  installArgalaChartInteraction();
+  if (ev.target.checked) { const a=ARGALA_ACTIVE_ASC||BIRTH_ASC,p=ARGALA_ACTIVE_PLANETS||BIRTH_PLANETS; ARGALA_SELECTED_SIGN = a?.sn ?? 0; renderArgalaDetail(ARGALA_SELECTED_SIGN, p, a); }
+  else { const panel=document.getElementById('argalaDetailPanel'); if(panel) panel.style.display='none'; }
+  drawDChart('dchartCanvas');
+});
+installArgalaChartInteraction();
 
 // Planet toggles
 const ptEl = document.getElementById('planetToggles');
@@ -5751,7 +5873,7 @@ mainCV.addEventListener('wheel', e => { e.preventDefault(); winDays = Math.max(3
 document.addEventListener('keydown', e => {
   if (e.key === 'ArrowLeft') document.getElementById('prevBtn').click();
   else if (e.key === 'ArrowRight') document.getElementById('nextBtn').click();
-  else if (e.key === 'Escape') { document.getElementById('conjPanel').classList.remove('open'); document.getElementById('birthModal').classList.remove('open'); document.getElementById('bizPanel').classList.remove('open'); }
+  else if (e.key === 'Escape') { window.HIT_PANEL?.close(); document.getElementById('conjPanel').classList.remove('open'); document.getElementById('birthModal').classList.remove('open'); document.getElementById('bizPanel').classList.remove('open'); document.getElementById('bizSbcHost')?.replaceChildren(); }
 });
 
 // Resize
@@ -7142,6 +7264,7 @@ function updateRange() {
 }
 
 function renderAll() {
+  window.HIT_PANEL?.invalidateIfChanged();
   if (showVarshaphala && window.VARSHAPHALA && (!VARSHA_CHART || VARSHA_CHART.year !== centerDate.getFullYear())) {
     VARSHA_CHART = window.VARSHAPHALA.castAnnualChart(centerDate.getFullYear());
     window.VARSHA_CHART = VARSHA_CHART;
@@ -7935,30 +8058,34 @@ var UPAGRAHA_EFFECTS = {
 };
 
 function computeArudhaPada(houseNo, ascSign, planets) {
-  const houseSign = (ascSign + houseNo - 1) % 12;
-  const lord = LORDS[houseSign];
-  const lordData = planets && planets[lord];
-  if (!lordData || !Number.isFinite(Number(lordData.sn))) return null;
-  const lordSign = Number(lordData.sn);
-  const distance = (lordSign - houseSign + 12) % 12;
-  let padaSign = (lordSign + distance) % 12;
-  // Classical exception: if the pada falls in the source house or its 7th, move it 10th from there.
-  if (padaSign === houseSign || (padaSign - houseSign + 12) % 12 === 6) padaSign = (padaSign + 9) % 12;
-  return { house: houseNo, lord, sign: padaSign, signName: SIGNS[padaSign], chartHouse: (padaSign - ascSign + 12) % 12 + 1 };
+  return window.JYOTISH_SHARED_ENGINE?.arudhaPada
+    ? window.JYOTISH_SHARED_ENGINE.arudhaPada(houseNo, ascSign, planets)
+    : null;
 }
 function calculateArudhaMarkers(asc, planets) {
-  if (!asc || !planets) return null;
-  return { AL: computeArudhaPada(1, asc.sn, planets), UL: computeArudhaPada(12, asc.sn, planets), A7: computeArudhaPada(7, asc.sn, planets) };
+  if (!asc || !planets || !window.JYOTISH_SHARED_ENGINE?.allArudhaPadas) return null;
+  const all = window.JYOTISH_SHARED_ENGINE.allArudhaPadas(asc.sn, planets);
+  const out = { all, surya: window.JYOTISH_SHARED_ENGINE.suryaArudhas(planets), chandra: window.JYOTISH_SHARED_ENGINE.chandraArudhas(planets), graha: window.JYOTISH_SHARED_ENGINE.allGrahaArudhas?.(planets, asc.sn) || [] };
+  all.forEach((item, i) => { if (item.status === 'calculated') out['A'+(i+1)] = item; });
+  out.AL = out.A1 || null;
+  out.UL = out.A12 || null;
+  out.A7 = out.A7 || null;
+  return out;
 }
 function calculateUpagrahas() {
-  // BPHS day/night eight-part method; Gulika is Saturn's portion start,
-  // Maandi is the midpoint convention used by Jagannatha Hora.
+  // BPHS day/night eight-part method for Gulika/Maandi plus the BPHS Sun-longitude Dhoomadi chain.
+  // Gulika uses Saturn's portion start; Maandi is shown separately at its
+  // midpoint as a named software convention, not as an identical point.
   if (!BIRTH?.date || !Number.isFinite(BIRTH.lat) || !Number.isFinite(BIRTH.lon) || !BIRTH_ASC) return null;
   const d = BIRTH.date, off = Number(BIRTH.utcOff) || 0;
   const localMidnight = jd(d.getFullYear(), d.getMonth()+1, d.getDate(), -off);
   const today = calcSunriseSunset(localMidnight, BIRTH.lat, BIRTH.lon, off);
   const prev = calcSunriseSunset(localMidnight-1, BIRTH.lat, BIRTH.lon, off);
   const next = calcSunriseSunset(localMidnight+1, BIRTH.lat, BIRTH.lon, off);
+  if (!today || !Number.isFinite(today.sunrise) || !Number.isFinite(today.sunset) ||
+      !prev || !Number.isFinite(prev.sunset) || !next || !Number.isFinite(next.sunrise)) {
+    return {status:'unavailable',reason:'Sunrise/sunset unavailable at this latitude/date; time-based Gulika and Maandi are not calculated.'};
+  }
   const birthFrac = (d.getHours()*60+d.getMinutes()+d.getSeconds()/60)/1440;
   const sr=today.sunrise, ss=today.sunset;
   let startFrac, endFrac, vedicDow;
@@ -7968,20 +8095,42 @@ function calculateUpagrahas() {
   const isDay = birthFrac >= sr && birthFrac < ss;
   const weekdayLords = ['Sun','Moon','Mars','Mercury','Jupiter','Venus','Saturn'];
   const startLordIndex = isDay ? vedicDow : (vedicDow+4)%7;
-  const saturnIndex = weekdayLords.indexOf('Saturn');
-  const saturnPart = (saturnIndex-startLordIndex+7)%7;
+  const partFor = lord => (weekdayLords.indexOf(lord)-startLordIndex+7)%7;
+  const saturnPart = partFor('Saturn');
   const span=(endFrac-startFrac)/8;
+  if (!(span>0) || !Number.isFinite(span)) return {status:'unavailable',reason:'Invalid day/night interval.'};
   const segmentStart=startFrac+saturnPart*span;
   const segmentMid=segmentStart+span/2;
   const ascAt=(frac)=>{
     const jdAt=localMidnight+frac;
     const a=computeAsc(jdAt,BIRTH.lat,BIRTH.lon,off,BIRTH.ayan,1);
+    if (!a || !Number.isFinite(a.sid) || !Number.isInteger(a.sn)) return null;
     const house=(a.sn-BIRTH_ASC.sn+12)%12+1;
-    return {sid:a.sid,sn:a.sn,sign:SIGNS[a.sn],deg:a.deg,house};
+    return {sid:a.sid,sn:a.sn,sign:SIGNS[a.sn],deg:a.deg,house,longitude:a.sid};
   };
   const gulika=ascAt(segmentStart), mandi=ascAt(segmentMid);
-  return { Gulika:gulika, Mandi:mandi, segment:{start:segmentStart,end:segmentStart+span,isDay,weekday:vedicDow} };
+  const kaal=ascAt(startFrac+partFor('Sun')*span);
+  const mrityu=ascAt(startFrac+partFor('Mars')*span);
+  const ardhaprahara=ascAt(startFrac+partFor('Mercury')*span);
+  const yamaghantaka=ascAt(startFrac+partFor('Jupiter')*span);
+  // Phaladeepika 25.2-4: Mandi's separate ghati table, scaled to actual
+  // day/night length (30 ghatis = the selected full daylight/night interval).
+  const mandiGhati=window.UPAGRAHA_ENGINE?.phaladeepikaMandiGhati(vedicDow,isDay);
+  const mandiPhaladeepika=Number.isFinite(mandiGhati)?ascAt(startFrac+(mandiGhati/30)*(endFrac-startFrac)):null;
+  if (![gulika,mandi,kaal,mrityu,ardhaprahara,yamaghantaka,mandiPhaladeepika].every(Boolean)) return {status:'unavailable',reason:'Ascendant could not be calculated at one or more planetary time portions.'};
+  const sunChain = window.UPAGRAHA_ENGINE?.fromSunLongitude(BIRTH_PLANETS?.Sun?.sid);
+  const points = sunChain?.status==='calculated' ? sunChain.points : {};
+  Object.entries(points).forEach(([name,p])=>{p.sign=SIGNS[p.signIndex];p.house=(p.signIndex-BIRTH_ASC.sn+12)%12+1;});
+  return {status:'calculated',Gulika:gulika,Mandi:mandi,MandiPhaladeepika:mandiPhaladeepika,Kaal:kaal,Mrityu:mrityu,
+    Ardhaprahara:ardhaprahara,Yamaghantaka:yamaghantaka,...points,points,source:sunChain?.source||null,
+    segment:{start:segmentStart,end:segmentStart+span,isDay,weekday:vedicDow,part:saturnPart+1,
+      gulikaConvention:'Ascendant at start of Saturn-ruled eighth (BPHS 3.70)',
+      otherKaalVelaConvention:'Ascendant at start of the corresponding planetary eighth (BPHS 3.69)',
+      mandiConvention:'Ascendant at midpoint of Saturn-ruled eighth (retained software convention; distinct from Gulika)',
+      mandiPhaladeepikaConvention:`Ascendant at the end of ${mandiGhati} scaled ghatikas from ${isDay?'sunrise':'sunset'} (Phaladeepika 25.2-4)`},
+    sunChainStatus:sunChain?.status||'not_evaluated',sunChainReason:sunChain?.reason||null};
 }
+window.calculateUpagrahas = calculateUpagrahas;
 
 function calculateVivahaSaham() {
   if (!BIRTH_ASC || !BIRTH_PLANETS || !BIRTH_PLANETS.Venus) return null;
@@ -8519,11 +8668,25 @@ function runBNNAnalysis(type) {
     }
   }
 }
+// Agent 18: keep the interactive SBC host outside bizContent, which the
+// legacy business renderer recreates through innerHTML concatenation.
+function refreshBusinessSBC() {
+  const details=document.getElementById('bizSbcDetails'), host=document.getElementById('bizSbcHost'), panel=document.getElementById('bizPanel');
+  if(!details||!host||!panel)return;
+  panel.classList.toggle('sbc-business-expanded',details.open);
+  if(!details.open){host.replaceChildren();return;}
+  try {
+    if(!window.SBC_UI?.mount)throw new Error('SBC provider not loaded.');
+    window.SBC_UI.mount(host,{scope:'biz-',mode:'business',targetDate:new Date()});
+  } catch(e){host.textContent='SBC unavailable: '+e.message;}
+}
+document.getElementById('bizSbcDetails')?.addEventListener('toggle',refreshBusinessSBC);
 function runBusinessAnalysis() {
   console.log("STARTING BUSINESS ANALYSIS...");
   var el = document.getElementById('bizContent');
   if (!el) { console.error("bizContent element not found"); return; }
   el.innerHTML = '';
+  refreshBusinessSBC();
 
   // KP 249-division book: 10th cusp profession, 4th spouse profession, Lagna nature.
   if (window.KP_PREDICTION_11?.renderForBusinessPanel) {
@@ -9451,7 +9614,7 @@ window.addEventListener('i18nchange', function () {
   try { if (document.getElementById('bizPanel')?.classList.contains('open')) runBusinessAnalysis(); } catch (e) { console.warn(e); }
   try { if (typeof renderDashaPanel === 'function') renderDashaPanel(); } catch (e) { console.warn(e); }
 });
-document.getElementById('closeBiz').addEventListener('click', function () { document.getElementById('bizPanel').classList.remove('open'); });
+document.getElementById('closeBiz').addEventListener('click', function () { document.getElementById('bizPanel').classList.remove('open'); document.getElementById('bizSbcHost')?.replaceChildren(); });
 document.getElementById('btnMarriageAnalysis')?.addEventListener('click', () => {
   if (typeof runMarriageAnalysis === 'function') runMarriageAnalysis();
   else console.error('runMarriageAnalysis is not defined — src/features/marriage/marriage.js failed to load (check the file exists at that path and the browser console/network tab for a 404).');
@@ -9716,15 +9879,7 @@ async function showYogasPanel() {
 
 function setupPanelWorkerMessages() {
   window.panelWorker.onmessage = function (e) {
-    if (e.data.action === 'hit_astrology_done') {
-      document.getElementById('hitContent').innerHTML = e.data.html;
-      const btn = document.getElementById('btnGenerateHitReport');
-      if (btn) btn.textContent = '⟲ Refresh Dashboard & Report';
-    } else if (e.data.action === 'hit_astrology_error') {
-      document.getElementById('hitContent').innerHTML = `<div style="color:var(--rose)">Worker Error: ${e.data.error}</div>`;
-      const btn = document.getElementById('btnGenerateHitReport');
-      if (btn) btn.textContent = '⟲ Refresh Dashboard & Report';
-    } else if (e.data.action === 'yogas_analysis_done') {
+    if (e.data.action === 'yogas_analysis_done') {
       document.getElementById('yogasContent').innerHTML = e.data.html;
     } else if (e.data.action === 'yogas_analysis_error') {
       document.getElementById('yogasContent').innerHTML = `<div style="color:var(--rose);font-size:11px;">Worker Error: ${e.data.error}</div>`;
@@ -9732,31 +9887,28 @@ function setupPanelWorkerMessages() {
   };
 }
 
-// HIT ASTROLOGY PANEL LOGIC
-document.getElementById('btnHitAstrology')?.addEventListener('click', () => {
-  document.getElementById('hitPanel').style.transform = 'translateX(0)';
-});
-document.getElementById('closeHit')?.addEventListener('click', () => {
-  document.getElementById('hitPanel').style.transform = 'translateX(100%)';
-});
-document.getElementById('btnGenerateHitReport')?.addEventListener('click', () => {
-  if (!window.panelWorker) {
-    window.panelWorker = new Worker('./src/predictions/ui/panel_worker.js');
-    setupPanelWorkerMessages();
+// HIT ASTROLOGY PANEL LOGIC — always use natal D1, never the displayed divisional/Moon-focus chart.
+function hitBirthKey() {
+  const b = window.BIRTH;
+  return [b?.name, b?.date?.getTime(), b?.lat, b?.lon, b?.utcOff, b?.ayan, b?.ephem, b?.useComputed, window.NODE_MODE, !!window.sweLoaded].join('|');
+}
+function hitNatalContext() {
+  const ctx = window.SBC_UI.natalContext(), b = ctx.birth;
+  if (!b.useComputed) {
+    ctx.natal = buildPdfPlanets();
+    ctx.asc = buildPdfAsc();
   }
-  const btn = document.getElementById('btnGenerateHitReport');
-  btn.textContent = 'Generating... (Worker)';
-  document.getElementById('hitContent').innerHTML = '<div style="padding:40px;text-align:center;color:var(--amber);font-size:12px;">Loading Hit Astrology Analysis via Background Worker...</div>';
-
-  window.panelWorker.postMessage({
-    action: 'hit_astrology',
-    payload: {
-      natalPlanets: BIRTH_PLANETS,
-      ascendant: BIRTH_ASC,
-      transitPlanets: getPos(centerDate),
-      currentDate: centerDate
-    }
-  });
+  const moon = getMoonNakLord(ctx.natal.Moon.sid);
+  ctx.tree = buildVimsh(b.date, moon.lord, moon.elapsed, VYRS[moon.lord]);
+  ctx.meta = {profile:b.name, ephemeris:ctx.ephemeris, ayanamsa:b.ayan, nodeMode:ctx.nodeMode,
+    natalSource:b.useComputed?'Computed natal D1':'Selected reference PDF natal D1'};
+  return ctx;
+}
+window.HIT_PANEL = window.HIT_PANEL_UI.mount({
+  getContext:hitNatalContext, getKey:hitBirthKey,
+  getTransit:(at,ctx)=>computeAll(window.SBC_UI.dateJD(at),ctx.birth.ayan,1,ctx.birth.ephem),
+  getDasha:(at,ctx)=>window.SBC_UI.getDasha(at,ctx.birth,ctx.tree),
+  getChartDate:()=>new Date(centerDate)
 });
 
 // Toggle Right Charts

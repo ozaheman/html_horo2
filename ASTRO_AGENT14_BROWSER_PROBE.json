@@ -1,0 +1,12 @@
+{
+  "probe": "ASTRO_AGENT14_BROWSER_PROBE",
+  "url": "http://127.0.0.1:8877/index.html",
+  "navigation": "BLOCKED",
+  "http_server": "STARTED",
+  "browser": "LAUNCHED",
+  "console_errors": [],
+  "page_errors": [],
+  "failed_requests": [],
+  "navigation_error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8877/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:8877/index.html\", waiting until \"domcontentloaded\"\n",
+  "elapsed_seconds": 0.008
+}

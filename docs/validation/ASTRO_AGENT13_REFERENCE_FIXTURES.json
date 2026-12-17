@@ -1,0 +1,244 @@
+{
+  "schema_version": "1.0.0",
+  "purpose": "Evidence-controlled intake for independent Varga and KP reference-chart verification.",
+  "policy": {
+    "unknown_values": null,
+    "never_infer_missing_birth_metadata": true,
+    "external_varga_placements_required_for_independent_varga_validation": true,
+    "allowed_statuses": [
+      "reference_only",
+      "partial_metadata",
+      "ready_for_planetary_comparison",
+      "ready_for_house_comparison",
+      "ready_for_varga_comparison",
+      "not_evaluated"
+    ]
+  },
+  "fixtures": [
+    {
+      "id": "KP-MUM-1981",
+      "provenance": {
+        "source_files": [
+          "docs/kp/README_KP13.txt",
+          "docs/kp/KP13_validation_report.md"
+        ],
+        "source_kind": "project_documented_birth_profile",
+        "independent_source_chart_image": null,
+        "source_chart_placements": null
+      },
+      "birth": {
+        "date_local": "1981-09-18",
+        "time_local": "01:20:00",
+        "timezone": "Asia/Kolkata",
+        "utc_offset": "+05:30",
+        "latitude": 19.076,
+        "longitude": 72.8777,
+        "place": "Mumbai, India"
+      },
+      "calculation": {
+        "ayanamsa": "Krishnamurti (application implementation used in Agent 12 cusp comparison)",
+        "ayanamsa_source_value": null,
+        "ephemeris": "Bundled Swiss Ephemeris for independent Placidus comparison; original birth-profile ephemeris not documented",
+        "node_mode": null,
+        "house_system": "Placidus for KP cusp comparison",
+        "zodiac": "Sidereal for application output; Swiss tropical cusps converted using the same application ayanamsa in Agent 12"
+      },
+      "available_evidence": {
+        "birth_metadata": true,
+        "planetary_source_longitudes": false,
+        "ascendant_source_longitude": false,
+        "house_cusps_source": false,
+        "kp_cusp_comparison": true,
+        "d7_source_placements": false,
+        "d9_source_placements": false,
+        "d10_source_placements": false
+      },
+      "status": "reference_only",
+      "not_evaluated_reason": "Birth metadata supports repeating the documented KP Placidus solver comparison, but no independently sourced planet, Ascendant, D7, D9 or D10 placements are recorded."
+    },
+    {
+      "id": "KP-MUM-1977",
+      "provenance": {
+        "source_files": [
+          "docs/kp/README_KP13.txt",
+          "docs/kp/KP13_validation_report.md"
+        ],
+        "source_kind": "project_documented_birth_profile",
+        "independent_source_chart_image": null,
+        "source_chart_placements": null
+      },
+      "birth": {
+        "date_local": "1977-10-07",
+        "time_local": "23:45:00",
+        "timezone": "Asia/Kolkata",
+        "utc_offset": "+05:30",
+        "latitude": 19.076,
+        "longitude": 72.8777,
+        "place": "Mumbai, India"
+      },
+      "calculation": {
+        "ayanamsa": "Krishnamurti (application implementation used in Agent 12 cusp comparison)",
+        "ayanamsa_source_value": null,
+        "ephemeris": "Bundled Swiss Ephemeris for independent Placidus comparison; original birth-profile ephemeris not documented",
+        "node_mode": null,
+        "house_system": "Placidus for KP cusp comparison",
+        "zodiac": "Sidereal for application output; Swiss tropical cusps converted using the same application ayanamsa in Agent 12"
+      },
+      "available_evidence": {
+        "birth_metadata": true,
+        "planetary_source_longitudes": false,
+        "ascendant_source_longitude": false,
+        "house_cusps_source": false,
+        "kp_cusp_comparison": true,
+        "d7_source_placements": false,
+        "d9_source_placements": false,
+        "d10_source_placements": false
+      },
+      "status": "reference_only",
+      "not_evaluated_reason": "Birth metadata supports repeating the documented KP Placidus solver comparison, but no independently sourced planet, Ascendant, D7, D9 or D10 placements are recorded."
+    },
+    {
+      "id": "PL-1977-EMBEDDED",
+      "provenance": {
+        "source_files": [
+          "assets/js/main.js",
+          "tests/ASTRO_AGENT11_SWISSEPH_REFERENCE_TEST.js"
+        ],
+        "source_kind": "embedded_chart_data_labelled_Parashara_Light_7.0.1",
+        "independent_source_chart_image": null,
+        "source_chart_placements": "D1 planetary longitudes embedded in application source"
+      },
+      "birth": {
+        "date_local": "1977-10-07",
+        "time_local": "23:45:00",
+        "timezone": "Asia/Kolkata",
+        "utc_offset": "+05:30",
+        "latitude": null,
+        "longitude": null,
+        "place": null
+      },
+      "calculation": {
+        "ayanamsa": null,
+        "ayanamsa_source_value": null,
+        "ephemeris": "Parashara Light 7.0.1 source label; original ephemeris settings not recorded",
+        "node_mode": null,
+        "house_system": null,
+        "zodiac": "Sidereal assumed for Agent 11 longitude cross-check; source setting not documented"
+      },
+      "available_evidence": {
+        "birth_metadata": false,
+        "planetary_source_longitudes": true,
+        "ascendant_source_longitude": false,
+        "house_cusps_source": false,
+        "kp_cusp_comparison": false,
+        "d7_source_placements": false,
+        "d9_source_placements": false,
+        "d10_source_placements": false
+      },
+      "status": "partial_metadata",
+      "not_evaluated_reason": "The existing 9-planet comparison uses a Lahiri assumption, not a documented source ayanamsa. Missing birthplace and calculation settings prevent independent Ascendant, house, KP cusp and varga verification."
+    },
+    {
+      "id": "ASTRORASA-1985-EXAMPLE",
+      "provenance": {
+        "source_files": [
+          "https://www.astrorasa.com/assets/samples/report-education.pdf#page=1",
+          "https://www.astrorasa.com/assets/samples/report-education.pdf#page=2",
+          "https://www.astrorasa.com/"
+        ],
+        "source_kind": "independent_public_example_report",
+        "independent_source_chart_image": null,
+        "source_chart_placements": "Report p.2 sign/house table; p.1 longitudes. Example report, not a certified natal record.",
+        "source_report_generated": "2026-11-18"
+      },
+      "birth": {
+        "date_local": "1985-06-15",
+        "time_local": "14:30:00",
+        "timezone": null,
+        "utc_offset": "+05:30",
+        "latitude": 28.6139,
+        "longitude": 77.209,
+        "place": "New Delhi, India"
+      },
+      "calculation": {
+        "ayanamsa": "Lahiri",
+        "ayanamsa_source_value": null,
+        "ephemeris": null,
+        "node_mode": null,
+        "house_system": null,
+        "zodiac": "Sidereal (Lahiri on report)",
+        "general_vendor_ephemeris": "Moira engine, JPL DE440 advertised on vendor site; not verified for this example report",
+        "general_vendor_node_modes": "Mean or true selectable; actual example choice not stated"
+      },
+      "available_evidence": {
+        "birth_metadata": false,
+        "planetary_source_longitudes": true,
+        "ascendant_source_longitude": false,
+        "house_cusps_source": false,
+        "kp_cusp_comparison": false,
+        "d7_source_placements": true,
+        "d9_source_placements": true,
+        "d10_source_placements": true
+      },
+      "placements": {
+        "D1": {
+          "Sun": "Gemini",
+          "Moon": "Scorpio",
+          "Mars": "Aries",
+          "Mercury": "Gemini",
+          "Jupiter": "Capricorn",
+          "Venus": "Taurus",
+          "Saturn": "Scorpio",
+          "Rahu": "Taurus",
+          "Ketu": "Scorpio"
+        },
+        "D7": {
+          "Sun": "Gemini",
+          "Moon": "Gemini",
+          "Mars": "Aries",
+          "Mercury": "Libra",
+          "Jupiter": "Sagittarius",
+          "Venus": "Sagittarius",
+          "Saturn": "Cancer",
+          "Rahu": "Pisces",
+          "Ketu": "Virgo"
+        },
+        "D9": {
+          "Sun": "Libra",
+          "Moon": "Cancer",
+          "Mars": "Aries",
+          "Mercury": "Pisces",
+          "Jupiter": "Scorpio",
+          "Venus": "Virgo",
+          "Saturn": "Virgo",
+          "Rahu": "Capricorn",
+          "Ketu": "Cancer"
+        },
+        "D10": {
+          "Sun": "Gemini",
+          "Moon": "Leo",
+          "Mars": "Taurus",
+          "Mercury": "Sagittarius",
+          "Jupiter": "Taurus",
+          "Venus": "Aquarius",
+          "Saturn": "Virgo",
+          "Rahu": "Gemini",
+          "Ketu": "Sagittarius"
+        }
+      },
+      "d1_longitudes": {
+        "Sun": 60.52,
+        "Moon": 215.1,
+        "Mars": 3.4,
+        "Mercury": 78.2,
+        "Jupiter": 295.65,
+        "Venus": 35.15,
+        "Saturn": 218.8,
+        "Rahu": 47.35,
+        "Ketu": 227.35
+      },
+      "status": "partial_metadata",
+      "not_evaluated_reason": "External sign placements obtained for all requested vargas; named timezone, exact example ephemeris, node mode and house/varga conventions remain undocumented. Internal and Swiss comparison diagnostic is not an acceptance pass."
+    }
+  ]
+}

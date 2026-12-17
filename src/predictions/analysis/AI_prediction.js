@@ -2310,11 +2310,10 @@ const AI_PREDICTION = (function() {
     }
 
     function calculateUpagrahas(birthDate) {
-        const dayIdx = new Date(birthDate).getDay();
-        return { 
-            Gulika: { sn: (dayIdx * 2) % 12 }, 
-            Mandi: { sn: (dayIdx * 2 + 1) % 12 } 
-        };
+        // The birthDate argument is retained for API compatibility. The shared
+        // calculator uses the complete BIRTH date/time/location and ephemeris.
+        const result = typeof window.calculateUpagrahas === 'function' ? window.calculateUpagrahas() : null;
+        return result?.status === 'calculated' ? result : null;
     }
 
     function calculateVivahaSaham(planets, asc) {
@@ -2464,8 +2463,8 @@ const AI_PREDICTION = (function() {
                 <span>Direction: <strong>${dir}</strong> Sign</span>
                 <span style="color:var(--green)">Aligned</span>
             </div>`;
-        const gSn = upagrahas.Gulika.sn;
-        const distG = (gSn - kData.signIndex + 12) % 12;
+        const gSn = upagrahas?.Gulika?.sn;
+        const distG = Number.isInteger(gSn) ? (gSn - kData.signIndex + 12) % 12 : null;
         if (distG === 0 || distG === 6) {
             html += `<div style="margin-top:10px;font-size:11px;color:var(--rose);">⚠ <strong>Gulika Influence:</strong> Karmic burden on ${karaka}. Remedies essential.</div>`;
         }

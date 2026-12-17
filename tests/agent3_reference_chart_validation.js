@@ -83,6 +83,40 @@ assert(/id="fDate" value="1950-09-17"/.test(index), 'Visible form default date d
 assert(/id="fTime" value="11:00"/.test(index), 'Visible form default time differs from expected 11:00');
 assert(/id="fUtc"[^>]*value="5\.5"/.test(index), 'Visible form default UTC offset differs from expected +05:30');
 
-console.log('PASS: embedded Parashara Light D1 fixture → D3/D9-derived 22nd Drekkana and 64th Navamsa; all-body 64th Navamsa checks; startup date/time/UTC form consistency.');
+// Agent 10: run the same embedded D1 fixture through the shared Jyotish
+// evidence helpers. This extends coverage without claiming independent
+// validation of the source chart's ephemeris or birth data.
+global.ASTRO_CONSTANTS = { SIGNS: signs, SIGN_LORDS: Object.fromEntries(lords.map((lord, i) => [i, lord])) };
+global.JYOTISH_SHARED_ENGINE = require('../src/core/jyotish_shared_engine.js');
+const shared = global.JYOTISH_SHARED_ENGINE;
+assert((shared.signIndex(asc)) === (ascSign), 'Shared engine ascendant normalization mismatch');
+assert(shared.allArudhaPadas(asc, planets).length === 12, 'Expected 12 Arudha reference outputs');
+const argala = shared.argalaForSign(ascSign, planets);
+assert((argala.status) === ('calculated'), 'Reference fixture should support sign-based Argala calculation');
+assert((argala.groups.length) === (4), 'Expected four standard Argala/Virodhargala pairs');
+const lifeArea = require('../src/predictions/analysis/life_area_engine.js');
+const lifeReport = lifeArea.analyze({ asc, planets });
+assert(lifeReport.status === 'partial');
+assert(lifeReport.domains.length === 6);
+assert(lifeReport.domains.every(domain => domain.evidence.length > 0));
+const methodReport = lifeArea.collectMethodEvidence({ asc, planets }, {
+  getChartPlanetsForDiv: () => null,
+  kpModule: null,
+  ashtakavarga: null,
+  dashaInfo: null
+});
+assert(methodReport.vargas.every(v => v.status === 'unavailable'));
+assert(methodReport.kp.status === 'not_evaluated');
+assert(methodReport.ashtakavarga.status === 'not_evaluated');
+assert(methodReport.dasha.status === 'not_evaluated');
+
+// Static integration contract for the browser-only Prediction mode.
+const ui = fs.readFileSync(path.join(root, 'src/predictions/ui/predictions_ui.js'), 'utf8');
+assert(/option value="lifeareas"/.test(index), 'Life-Area Prediction selector option missing');
+assert(/if \(mode === 'lifeareas'\)/.test(ui), 'Life-Area UI branch missing');
+assert(/window\.LIFE_AREA_ENGINE\.render/.test(ui), 'Life-Area UI render call missing');
+assert(index.indexOf('src/core/jyotish_shared_engine.js') < index.indexOf('src/predictions/analysis/life_area_engine.js'), 'Shared engine must load before life-area engine');
+
+console.log('PASS: embedded Parashara Light D1 fixture → D3/D9-derived 22nd Drekkana and 64th Navamsa; shared Arudha/Argala; six life-area evidence domains; optional-engine unavailable states; Prediction UI wiring; startup date/time/UTC form consistency.');
 console.log(`Reference fixture: 7 Oct 1977 23:45 IST (as labelled in source); planets=${Object.keys(planets).length}; Khar64 Moon=${result.Khar64Lord}; Khar64 Asc=${result.Khar64Lord_Asc}; Khar22=${result.Khar22Lord}.`);
-console.log('LIMIT: source D1 longitudes and chart metadata are embedded project data; independent ephemeris/timezone/ayanamsa verification remains outstanding.');
+console.log('LIMIT: source D1 longitudes and chart metadata are embedded project data; independent ephemeris/timezone/ayanamsa verification remains outstanding. No browser automation is installed; UI wiring is statically checked only.');

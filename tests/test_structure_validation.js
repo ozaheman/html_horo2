@@ -54,7 +54,7 @@ function checkFileContains(filePath, pattern, description) {
 function countPattern(filePath, pattern) {
   try {
     const content = fs.readFileSync(filePath, 'utf-8');
-    const regex = new RegExp(pattern, 'g');
+    const regex = new RegExp(pattern, 'gm');
     const matches = content.match(regex);
     return matches ? matches.length : 0;
   } catch {
@@ -109,14 +109,16 @@ checkFileExists(path.join(baseDir, 'src/data/yogas_data.js'),
 checkFileExists(path.join(baseDir, 'src/features/yogas/yoga_engine.js'), 
   'yoga_engine.js exists');
 
-// Count yoga implementations
-const yogaImplCount = countPattern(path.join(baseDir, 'src/features/yogas/yoga_implementations.js'), '"[^"]+Yoga"\\s*:\\s*\\{');
-test('yoga_implementations.js has 30+ yoga implementations', yogaImplCount >= 30);
-log(YELLOW, `  ℹ️  Found ${yogaImplCount} yoga implementations`);
+// Count the current modular Yoga architecture rather than the retired
+// inline-object layout: evaluator registrations are named map entries, while
+// the catalogue is an array of records carrying an explicit `name` field.
+const yogaImplCount = countPattern(path.join(baseDir, 'src/features/yogas/yoga_implementations.js'), '^\\s{4}"[^"]+Yoga"\\s*:');
+test('yoga_implementations.js has 30+ named Yoga evaluator registrations', yogaImplCount >= 30);
+log(YELLOW, `  ℹ️  Found ${yogaImplCount} named Yoga evaluator registrations in the implementation map`);
 
-const yogaDataCount = countPattern(path.join(baseDir, 'src/data/yogas_data.js'), '"[^"]+Yoga"\\s*:\\s*{');
-test('yogas_data.js has 90+ yoga definitions', yogaDataCount >= 90);
-log(YELLOW, `  ℹ️  Found ${yogaDataCount} yoga definitions in yogas_data.js`);
+const yogaDataCount = countPattern(path.join(baseDir, 'src/data/yogas_data.js'), '\\bname\\s*:');
+test('yogas_data.js has 90+ named Yoga catalogue records', yogaDataCount >= 90);
+log(YELLOW, `  ℹ️  Found ${yogaDataCount} named Yoga records in yogas_data.js`);
 
 // ┌─────────────────────────────────────────┐
 // │ 3. UI INTEGRATION                       │
