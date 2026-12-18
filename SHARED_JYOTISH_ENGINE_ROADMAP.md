@@ -265,3 +265,9 @@ The accessible Jagannatha Hora longevity page states that its profile has 20 che
 - Fixed empty worker matrix, unsupported outer-planet pairs and stale display-house references. HIT now independently calculates a 9×9 matrix from natal D1, selected instant transits and a same-Moon Vimshottari tree.
 - Auto-open snapshot, date/time and UTC offset, 24-hour daily prediction, eight life areas, 12 houses, explicit mixed/neutral/missing grades, exact contact evidence, Vastu reference, cancel and export.
 - 53/53 Node programs passed; 142/142 HTTP assets. Actual Swiss test verifies 216 planetary samples and 288 house rows. Browser execution remains blocked by missing Chromium. See ASTRO_AGENT19_HIT_VERIFICATION_REPORT.md.
+
+## Agent 20 — Performance optimization (2026-12-18)
+- Deferred ten offline transcript libraries; initial local external script payload 37.35 MB → 7.40 MB. All data retained; on-demand, deduplicated, retryable, explicit loading state.
+- Bounded raw exact-time ephemeris cache, 16 vargas from 20 rather than 320 Swiss calls; provider/node/focus-aware cache invalidation. Lazy memoized Vimshottari branches, full original tree byte-identical when expanded. Removed duplicate recalc.
+- Removed idle per-frame aspects redraw, coalesced wheel/resize, eliminated redundant yoga and Muhurta work, guarded stale prediction requests. No calculation resolution reduction.
+- 55/55 tests, 143/143 HTTP assets. Node + actual Swiss microbenchmarks recorded; full browser performance not measured due missing Chromium. See ASTRO_AGENT20_PERFORMANCE_REPORT.md.

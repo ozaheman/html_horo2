@@ -1263,8 +1263,6 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
     if (typeof BIRTH !== 'undefined' && BIRTH.ephem === 'swiss') {
        if (typeof clearCache === 'function') clearCache();
        if (typeof recalcBirth === 'function') recalcBirth();
-       if (typeof rebuildDashas === 'function') rebuildDashas();
-       if (typeof buildYoginiDasha === 'function') YOGINI=buildYoginiDasha();
        if (typeof renderAll === 'function') renderAll();
     } else if (typeof renderPartnerComparison === 'function') {
        renderPartnerComparison();
@@ -1310,20 +1308,11 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
 <script src="./src/predictions/analysis/advanced_analysis.js"></script>
 <script src="./src/predictions/classical/phaladeepika.js"></script>
 <script src="./src/predictions/classical/classical_sources.js"></script>
-<script src="./src/predictions/db/Tushar_roy_db.js"></script>
-<script src="./src/predictions/db/Saral_jyotish_db.js"></script>
-<script src="./src/predictions/db/Astro_pathshala_db.js"></script>
-<script src="./src/predictions/db/arun_pandit_db.js"></script>
-<script src="./src/predictions/db/ASTROLOGY_MADE_EASY_db.js"></script>
 <script src="./src/predictions/db/bnn_db.js"></script>
 
-<script src="./src/predictions/db/kaalpurush_astrology_db.js"></script>
-<script src="./src/predictions/db/TATHASTU_Anubhav_db.js"></script>
-<script src="./src/predictions/db/the_professor_db.js"></script>
-<script src="./src/predictions/db/Tusharr_roy___Videos_db.js"></script>
-<script src="./src/predictions/db/vedang_jyotis_by_shiv_sharma_db.js"></script>
 <script src="./src/predictions/db/custom_db_en.js"></script>
 <script src="./src/predictions/db/custom_db_hi.js"></script>
+<script src="./src/predictions/db/knowledge_loader.js"></script>
 <script src="./src/predictions/analysis/generic_analyzer.js"></script>
 <script src="./src/predictions/classical/astrology_knowledge.js"></script>
 <script src="./src/predictions/classical/saravali_conjunctions.js"></script>

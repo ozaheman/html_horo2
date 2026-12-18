@@ -61,6 +61,8 @@ function initPredictionsUI() {
 
   closePredictions.addEventListener('click', () => {
     predictionsPanel.classList.remove('open');
+    PREDICTIONS_UI.requestId = (PREDICTIONS_UI.requestId || 0) + 1;
+    clearProgress();
   });
 
   btnUpdatePredictions.addEventListener('click', () => {
@@ -80,6 +82,8 @@ function initPredictionsUI() {
 
   const predictionMode = document.getElementById('predictionModeSel');
   predictionMode?.addEventListener('change', () => {
+    PREDICTIONS_UI.requestId = (PREDICTIONS_UI.requestId || 0) + 1;
+    clearProgress();
     predictionsPanel.classList.toggle('sbc-expanded',predictionMode.value==='sbc');
     const c = document.getElementById('predictionsContent');
     if (c) c.innerHTML = '<div class="pred-empty-state">Method changed. Select <strong>Analyze</strong> to generate this report for the chosen dates.</div>';
@@ -248,8 +252,11 @@ async function showProgress(message) {
     progress.style.display = 'block';
     progress.textContent = '> ' + message;
   }
-  // Brief delay to allow UI refresh
-  await new Promise(resolve => setTimeout(resolve, 50));
+  // Yield one paint rather than imposing 50ms on every progress stage.
+  await new Promise(resolve => {
+    if (document.visibilityState === 'visible' && typeof requestAnimationFrame === 'function') requestAnimationFrame(() => setTimeout(resolve, 0));
+    else setTimeout(resolve, 0);
+  });
 }
 
 /**
@@ -370,6 +377,8 @@ async function updatePredictionsDisplay() {
 
   const content = document.getElementById('predictionsContent');
   let html = '';
+  const requestId = PREDICTIONS_UI.requestId = (PREDICTIONS_UI.requestId || 0) + 1;
+  const current = () => PREDICTIONS_UI.requestId === requestId;
 
   try {
     const mode = document.getElementById('predictionModeSel')?.value || 'default';
@@ -385,9 +394,19 @@ async function updatePredictionsDisplay() {
     }
 
 
+    // Transcript data is needed only for knowledge-base methods. Fail visibly
+    // instead of returning an empty "prediction" if a local script is missing.
+    if (window.KNOWLEDGE_LOADER?.requiredForMode(mode).length) {
+      await showProgress('Loading selected local knowledge base…');
+      if (!current()) return;
+      await window.KNOWLEDGE_LOADER.ensureForMode(mode);
+      if (!current()) return;
+    }
+
     // Ensure Natal Data is calculated with high precision
     if (!window.BIRTH_PLANETS || BIRTH.useComputed) {
       await showProgress('Recalculating Natal Chart (Swiss Ephemeris)...');
+      if (!current()) return;
       if (window.recalcBirth) window.recalcBirth();
     }
 
@@ -414,6 +433,7 @@ async function updatePredictionsDisplay() {
       }
     } else if (mode === 'gochar') {
       await showProgress('Computing Live Transit (Gochar) Analysis...');
+      if (!current()) return;
       if (!window.GOCHAR) {
         html += `<div class="pred-item"><div class="pred-title">⚠️ gochar.js module not found</div></div>`;
       } else if (!window.BIRTH_PLANETS || !window.BIRTH_ASC) {
@@ -468,6 +488,7 @@ async function updatePredictionsDisplay() {
       }
     } else if (mode === 'kp') {
       await showProgress('Computing KP (Krishnamurti Paddhati) Analysis...');
+      if (!current()) return;
       if (!window.KP_PREDICTION) {
         html += `<div class="pred-item"><div class="pred-title">⚠️ KP_prediction.js module not found</div></div>`;
       } else if (!window.BIRTH_PLANETS || !window.BIRTH_ASC) {
@@ -812,6 +833,7 @@ async function updatePredictionsDisplay() {
 
     } else if (mode === 'tushar' && window.TUSHAR_ROY) {
       await showProgress('Analyzing Natal Horoscope (Tushar Roy)...');
+      if (!current()) return;
       const d1 = window.CURRENT_PLANETARY_POSITIONS || {};
       const d9 = window.CURRENT_NAVAMSHA_POSITIONS || null;
       const asc = window.CURRENT_ASCENDANT || 0;
@@ -822,9 +844,11 @@ async function updatePredictionsDisplay() {
 
       if (window.VARSHAPHALA) {
         await showProgress(`Calculating Solar Return for Year ${solarYear}...`);
+      if (!current()) return;
         const vChart = window.VARSHAPHALA.castAnnualChart(solarYear);
         if (vChart) {
           await showProgress('Analyzing Varshaphala Predictions...');
+      if (!current()) return;
           html += `<h3 style="color:var(--gold);margin-top:20px;border-bottom:1px solid var(--gold);padding-bottom:5px;">2. Tushar Roy Predictions (Varshaphala ${solarYear})</h3>`;
 
           // Add Varshaphala chart and details
@@ -847,6 +871,7 @@ async function updatePredictionsDisplay() {
       }
     } else if (mode === 'ai') {
       await showProgress('Synthesizing 19-Factor AI Prediction...');
+      if (!current()) return;
       const d1 = window.BIRTH_PLANETS || {};
       const asc = window.BIRTH_ASC; // natal D1, not currently selected Moon/transit chart
       if (!asc || !Number.isFinite(Number(asc.sid ?? asc.longitude)))
@@ -921,8 +946,8 @@ async function updatePredictionsDisplay() {
 
       const dbMap = {
         "Tushar Roy": { data: window.TUSHAR_DB || [], color: '#FFAAEE' },
-        "Saral Jyotish": { data: window.SARAL_DB || [], color: 'var(--amber)' },
-        "Astro Pathshala": { data: window.ASTRO_DB || [], color: 'var(--cyan)' },
+        "Saral Jyotish": { data: window.SARAL_JYOTISH_DB || [], color: 'var(--amber)' },
+        "Astro Pathshala": { data: window.ASTRO_PATHSHALA_DB || [], color: 'var(--cyan)' },
         "Arun Pandit": { data: window.ARUN_PANDIT_DB || [], color: '#FF9933' },
         "Astrology Made Easy": { data: window.ASTROLOGY_MADE_EASY_DB || [], color: '#44FF88' },
         "BNN": { data: window.BNN_DB || [], color: 'var(--rose)' },
@@ -998,6 +1023,7 @@ async function updatePredictionsDisplay() {
       // Sanchay wealth variants, Surya-Chandra court, Kaal Hora at birth,
       // Mathematical Hora Lagna (D1/D3/D9/D12), and Dasha-Hora interpretation.
       await showProgress('Computing Hora System Analysis...');
+      if (!current()) return;
       if (window.HORA_ANALYSIS && typeof window.HORA_ANALYSIS.getFullReport === 'function') {
         try {
           const horaReport = window.HORA_ANALYSIS.getFullReport();
@@ -1010,6 +1036,7 @@ async function updatePredictionsDisplay() {
       }
     } else if (mode.startsWith('classical_')) {
       await showProgress('Generating classical source predictions...');
+      if (!current()) return;
       if (!window.CLASSICAL_SOURCES) {
         html += `<div class="pred-item"><div class="pred-title">⚠️ Classical source module not found</div><div class="pred-detail">Make sure src/predictions/logic/classical_sources.js is included in index.html.</div></div>`;
       } else {
@@ -1029,6 +1056,7 @@ async function updatePredictionsDisplay() {
       }
     } else {
       await showProgress('Loading forecasting modules...');
+      if (!current()) return;
       html += renderDailyCombinationsSection(targetDate);
 
       // 1. CURRENT DASHA INFO
@@ -1062,6 +1090,7 @@ async function updatePredictionsDisplay() {
       }
 
       await showProgress('Projecting Dasha Timeline...');
+      if (!current()) return;
       // 2. UPCOMING DASHA CHANGES
       const dashaTimeline = PREDICTION_FORECASTING.projectDashaTimeline(
         PREDICTIONS_UI.currentStartDate,
@@ -1070,26 +1099,31 @@ async function updatePredictionsDisplay() {
       html += renderDashaTimelineSection(dashaTimeline);
 
       await showProgress('Calculating Optimal Dates...');
+      if (!current()) return;
       // 3. SUGGESTED OPTIMAL DATES
       const optimalDates = PREDICTION_FORECASTING.suggestOptimalDates('remedy', 90);
       html += renderOptimalDatesSection(optimalDates);
 
       await showProgress('Analyzing House Placements...');
+      if (!current()) return;
       // 4. MULTI-CHART ANALYSIS
       const analysis = PREDICTION_ANALYSIS.getPlanetsInHouses();
       html += renderMultiChartAnalysisSection(analysis);
 
       // 4.1 DETAILED PLANETARY KNOWLEDGE
       await showProgress('Fetching Detailed Planetary Insights...');
+      if (!current()) return;
       html += renderAstrologyKnowledgeSection();
 
       // 4.5 NATAL DEGREES & DIVISIONAL DATA
       await showProgress('Calculating Natal Degrees & Varga Data...');
+      if (!current()) return;
       html += renderNatalDegreesSection();
 
       // 5. VARSHAPHALA (ANNUAL)
       if (window.VARSHAPHALA) {
         await showProgress(`Calculating Varshaphala (Solar Return ${solarYear})...`);
+      if (!current()) return;
         const vChart = window.VARSHAPHALA.castAnnualChart(solarYear);
         if (vChart) {
           html += renderVarshaphalaSection(vChart);
@@ -1097,6 +1131,7 @@ async function updatePredictionsDisplay() {
           const chkSahams = document.getElementById('chkCalculateSahams');
           if (chkSahams && chkSahams.checked && window.CALCULATE_SAHAMS) {
             await showProgress('Calculating Tajaka Sahams (Annual)...');
+      if (!current()) return;
             const vPlanets = {};
             Object.entries(vChart.planets).forEach(([k, v]) => { if (v && v.sid !== undefined) vPlanets[k] = v.sid; });
             const vAsc = vChart.asc.sid;
@@ -1300,6 +1335,7 @@ async function updatePredictionsDisplay() {
       // 6. SPECIALIZED KARRA ANALYSIS (Career & Marriage)
       if (window.KARRA_ANALYSIS) {
         await showProgress('Performing Specialized Predictions...');
+      if (!current()) return;
         const d1 = window.CURRENT_PLANETARY_POSITIONS || {};
         const asc = window.CURRENT_ASCENDANT || 0;
         const nakshatras = {};
@@ -1347,6 +1383,7 @@ async function updatePredictionsDisplay() {
     }
 
     await showProgress('Rendering Prediction Dashboard...');
+    if (!current()) return;
     content.innerHTML = window.I18N ? window.I18N.t(html) : html;
     clearProgress();
     // Step-by-Step charts are rendered only AFTER their HTML is committed.
@@ -1420,6 +1457,7 @@ async function updatePredictionsDisplay() {
     }
     console.log('✅ Predictions display updated');
   } catch (err) {
+    if (!current()) return;
     clearProgress();
     console.error('❌ Error updating predictions:', err);
     content.innerHTML = `<div class="pred-item"><div class="pred-title">⚠️ Error</div><div class="pred-detail">${err.message}</div></div>`;

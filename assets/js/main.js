@@ -1660,23 +1660,44 @@ function computeAllVargas(jday, ayan, lat, lon, utcOff) {
 
 
 function computeAll(jday, ayan, div, ephem = BIRTH.ephem) {
-  const r = {};
-  for (const [p, fn] of Object.entries(PFNS)) {
-    let trop;
-    if (ephem === 'swiss' && window.sweLoaded && SWE_PDB[p] !== undefined) {
-      const pid = (p === 'Rahu' || p === 'Ketu') ? (window.NODE_MODE === 'true' ? 11 : 10) : SWE_PDB[p];   // 10 = mean node, 11 = true node
-      const pos = window.swe.calc_ut(jday, pid, window.swe.SEFLG_SWIEPH);
-      trop = p === 'Ketu' ? norm360(pos[0] + 180) : pos[0];
-    } else {
-      trop = fn(jday);
+  // Raw ecliptic positions are independent of ayanamsa and divisional chart.
+  // Cache exact instants only, keeping all existing provider flags and math.
+  const providerIdentity = window.sweLoaded ? window.swe : null;
+  const provider = ephem === 'swiss' ? providerIdentity : null;
+  let cache = computeAll._rawCache;
+  if (!cache || cache.provider !== providerIdentity) {
+    cache = computeAll._rawCache = {provider:providerIdentity, entries:new Map()};
+  }
+  const key = jday + '|' + ephem + '|' + window.NODE_MODE;
+  let raw = cache.entries.get(key);
+  if (raw) {
+    cache.entries.delete(key); cache.entries.set(key, raw);
+  } else {
+    raw = {};
+    for (const [p, fn] of Object.entries(PFNS)) {
+      let trop;
+      if (provider && SWE_PDB[p] !== undefined) {
+        const pid = (p === 'Rahu' || p === 'Ketu') ? (window.NODE_MODE === 'true' ? 11 : 10) : SWE_PDB[p];
+        const pos = provider.calc_ut(jday, pid, provider.SEFLG_SWIEPH);
+        trop = p === 'Ketu' ? norm360(pos[0] + 180) : pos[0];
+      } else {
+        trop = fn(jday);
+      }
+      raw[p] = {trop, retro:isRetrograde(p, jday, ephem)};
     }
+    // Skip failed or nonfinite provider results.
+    if (Object.values(raw).every(p=>Number.isFinite(p.trop))) {
+      cache.entries.set(key, raw);
+      if (cache.entries.size > 4096) cache.entries.delete(cache.entries.keys().next().value);
+    }
+  }
+  const r = {};
+  for (const [p, position] of Object.entries(raw)) {
+    const trop = position.trop;
     const sid = toSid(trop, jday, ayan);
     const dlon = div > 1 ? divLon(sid, div) : sid;
     const sn = Math.floor(dlon / 30);
-    r[p] = {
-      trop, sid, dlon, sn, sign: SIGNS[sn], deg: (dlon % 30).toFixed(2),
-      retro: isRetrograde(p, jday, ephem)
-    };
+    r[p] = {trop, sid, dlon, sn, sign:SIGNS[sn], deg:(dlon % 30).toFixed(2), retro:position.retro};
   }
   return r;
 }
@@ -2441,46 +2462,50 @@ window.VORD = VORD;
 window.VYRS = VYRS;
 window.VCOL = VCOL;
 function buildVimsh(birthDate, moonNakLord, elapsedInLord, totalYrsOfLord) {
-  const dashas = [];
+  const dashas = [], birthMs = birthDate.getTime();
   let idx = VORD.indexOf(moonNakLord);
   let cur = new Date(birthDate);
   const rem = totalYrsOfLord - elapsedInLord;
   let end = new Date(cur.getTime() + rem * 365.25 * 86400000);
 
-  const addSubs = (start, end, lord, level) => {
-    const list = [], duration = end - start;
-    let s = new Date(start), lIdx = VORD.indexOf(lord);
+  // Enumerable, memoized subs retain the original public tree structure, with
+  // exact same millisecond arithmetic. Unvisited branches allocate nothing.
+  const lazySubs = (item, startMs, endMs, lord, level, clip) => {
+    Object.defineProperty(item, 'subs', { enumerable:true, configurable:true,
+      get() {
+        const list = addSubs(startMs, endMs, lord, level, clip);
+        Object.defineProperty(item, 'subs', {value:list, writable:true, enumerable:true, configurable:true});
+        return list;
+      },
+      set(list) { Object.defineProperty(item, 'subs', {value:list, writable:true, enumerable:true, configurable:true}); }
+    });
+  };
+  const addSubs = (startMs, endMs, lord, level, clip) => {
+    const list = [], duration = endMs - startMs;
+    let s = new Date(startMs), lIdx = VORD.indexOf(lord);
     for (let i = 0; i < 9; i++) {
       const subLord = VORD[(lIdx + i) % 9], subYrs = VYRS[subLord];
       const subDur = (duration * subYrs) / 120;
       const e = new Date(s.getTime() + subDur);
-      const item = { lord: subLord, start: new Date(s), end: new Date(e) };
-      // Increase level to 5 to get Pratyantar, Sukshma, and Prana dashas
-      if (level < 5) item.subs = addSubs(s, e, subLord, level + 1);
-      list.push(item);
+      if (!clip || e.getTime() > birthMs) {
+        const item = {lord:subLord, start:new Date(clip ? Math.max(s.getTime(),birthMs) : s.getTime()), end:new Date(e)};
+        if (level < 5) lazySubs(item, s.getTime(), e.getTime(), subLord, level + 1, clip);
+        list.push(item);
+      }
       s = e;
     }
     return list;
   };
-
-  const initialMD = { lord: moonNakLord, start: new Date(cur), end, years: rem, partial: true };
-  // Crucial: the 1st MD is already partly elapsed at birth. Its nested AD/PD
-  // must be laid out from the full *historical MD start*, not from birth.
+  const initialMD = {lord:moonNakLord, start:new Date(cur), end, years:rem, partial:true};
   const fullMDStart = new Date(cur.getTime() - elapsedInLord * 365.25 * 86400000);
-  const clipToBirth = items => (items || []).filter(item => item.end > birthDate).map(item => {
-    const sub = {...item, start: new Date(Math.max(item.start.getTime(), birthDate.getTime()))};
-    if (item.subs) sub.subs = clipToBirth(item.subs);
-    return sub;
-  });
-  initialMD.subs = clipToBirth(addSubs(fullMDStart, end, moonNakLord, 2));
+  lazySubs(initialMD, fullMDStart.getTime(), end.getTime(), moonNakLord, 2, true);
   dashas.push(initialMD);
-
   cur = end; idx = (idx + 1) % 9;
   for (let i = 0; i < 26; i++) {
     const lord = VORD[idx], yrs = VYRS[lord];
     end = new Date(cur.getTime() + yrs * 365.25 * 86400000);
-    const md = { lord, start: new Date(cur), end, years: yrs };
-    md.subs = addSubs(cur, end, lord, 2);
+    const md = {lord, start:new Date(cur), end, years:yrs};
+    lazySubs(md, cur.getTime(), end.getTime(), lord, 2, false);
     dashas.push(md);
     cur = end; idx = (idx + 1) % 9;
     if (cur.getFullYear() > 2085) break;
@@ -2551,7 +2576,7 @@ function dhaiyya(satSn) { const m = getMoonSignNum(); for (const o of [3, 7]) if
 // ═══════════════════════════════════════════════════════════
 const posCache = new Map();
 function getPos(date) {
-  const k = `${date.getFullYear()}-${date.getMonth()}-${date.getDate()}-${BIRTH.ayan}-${BIRTH.ephem}-${window.NODE_MODE}-${chartFocus}`;
+  const k = `${date.getFullYear()}-${date.getMonth()}-${date.getDate()}-${BIRTH.ayan}-${BIRTH.ephem}-${window.NODE_MODE}-${chartFocus}-${BIRTH_ASC?.sn}-${BIRTH_PLANETS?.Moon?.sn}-${!!window.sweLoaded}`;
   if (!posCache.has(k)) {
     // Use noon UT for transit positions
     const j2 = jd(date.getFullYear(), date.getMonth() + 1, date.getDate(), 12.0);
@@ -2563,6 +2588,7 @@ function getPos(date) {
       r[p] = { ...d, house, nak: nakInfo.name, pada: nakInfo.pada, nl: nakInfo.lord, sl: getSubLord(d.sid, nakInfo.lord) };
     }
     posCache.set(k, r);
+    if (posCache.size > 8192) posCache.delete(posCache.keys().next().value);
   }
   return posCache.get(k);
 }
@@ -2583,7 +2609,7 @@ function getSubLord(sidLon, nakLord) {
   }
   return '';
 }
-function clearCache() { posCache.clear(); }
+function clearCache() { posCache.clear(); if (computeAll._rawCache) computeAll._rawCache.entries.clear(); }
 
 function buildSeries(sd, ed) {
   const totalD = (ed - sd) / 864e5;
@@ -5253,7 +5279,7 @@ document.getElementById('calcBirth').addEventListener('click', () => {
   const [hh, mm] = (timeStr + ':00').split(':').map(Number);
   window.BIRTH = { name, date: new Date(y, mo - 1, d, hh, mm, 0), lat, lon, utcOff, city, gender, ayan, ephem, houseSystem: hSys, chartStyle: style, useComputed: true };
 
-  clearCache(); recalcBirth(); rebuildDashas(); window.YOGINI = buildYoginiDasha();
+  clearCache(); recalcBirth();
 
   // Show result
   const ascInfo = BIRTH_ASC;
@@ -5748,10 +5774,6 @@ if (!window.__liveAstroClockTimer) {
     TODAY = new Date();
     if (document.visibilityState === 'visible') {
       try { renderAll(); } catch (error) { console.warn('Live timeline refresh skipped:', error); }
-      const row = document.getElementById('muhurtaTimingRow');
-      if (row && row.style.display !== 'none') {
-        try { renderDailyMuhurtaTiming(); } catch (error) { console.warn('Live Muhurta refresh skipped:', error); }
-      }
     }
   }, 60000);
 }
@@ -5853,7 +5875,7 @@ document.getElementById('closeActivated').addEventListener('click', () => {
 document.getElementById('btnSearchActivated').addEventListener('click', searchActivatedCombined);
 
 // Ayanamsa / Ephem selectors
-document.getElementById('ayanamsaSel').addEventListener('change', e => { BIRTH.ayan = e.target.value; clearCache(); recalcBirth(); rebuildDashas(); YOGINI = buildYoginiDasha(); renderAll(); });
+document.getElementById('ayanamsaSel').addEventListener('change', e => { BIRTH.ayan = e.target.value; clearCache(); recalcBirth(); renderAll(); });
 (function () {
   const ns = document.getElementById('nodeSel');
   if (!ns) return;
@@ -5861,13 +5883,13 @@ document.getElementById('ayanamsaSel').addEventListener('change', e => { BIRTH.a
   ns.addEventListener('change', e => {
     window.NODE_MODE = e.target.value;
     try { localStorage.setItem('nodeMode', e.target.value); } catch (x) { }
-    clearCache(); recalcBirth(); rebuildDashas(); YOGINI = buildYoginiDasha(); renderAll();
+    clearCache(); recalcBirth(); renderAll();
   });
 })();
-document.getElementById('ephemSel').addEventListener('change', e => { BIRTH.ephem = e.target.value; clearCache(); recalcBirth(); rebuildDashas(); YOGINI = buildYoginiDasha(); renderAll(); });
+document.getElementById('ephemSel').addEventListener('change', e => { BIRTH.ephem = e.target.value; clearCache(); recalcBirth(); renderAll(); });
 
 // Wheel zoom
-mainCV.addEventListener('wheel', e => { e.preventDefault(); winDays = Math.max(3, Math.min(21185, Math.round(winDays * (e.deltaY > 0 ? 1.2 : .83)))); renderAll(); }, { passive: false });
+mainCV.addEventListener('wheel', e => { e.preventDefault(); winDays = Math.max(3, Math.min(21185, Math.round(winDays * (e.deltaY > 0 ? 1.2 : .83)))); queueChartRender(); }, { passive: false });
 
 // Keys
 document.addEventListener('keydown', e => {
@@ -5877,10 +5899,25 @@ document.addEventListener('keydown', e => {
 });
 
 // Resize
-window.addEventListener('resize', () => { clearTimeout(window._rt); window._rt = setTimeout(renderAll, 120); });
-const panelObserver = new ResizeObserver(() => {
-  clearTimeout(window._rt);
-  window._rt = setTimeout(renderAll, 60);
+let pendingChartRender = null;
+function queueChartRender() {
+  if (pendingChartRender !== null) return;
+  pendingChartRender = requestAnimationFrame(() => { pendingChartRender = null; renderAll(); });
+}
+let resizeRequest = null;
+function requestChartResize() {
+  clearTimeout(resizeRequest);
+  resizeRequest = setTimeout(queueChartRender, 120);
+}
+window.addEventListener('resize', requestChartResize);
+const observedSizes = new WeakMap();
+const panelObserver = new ResizeObserver(entries => {
+  let changed = false;
+  entries.forEach(e=> {
+    const size = e.contentRect.width + '|' + e.contentRect.height;
+    if (observedSizes.get(e.target) !== size) { observedSizes.set(e.target,size); changed=true; }
+  });
+  if (changed) requestChartResize();
 });
 document.querySelectorAll('.left-col, .right-col, .center-col').forEach(el => panelObserver.observe(el));
 
@@ -7263,7 +7300,9 @@ function updateRange() {
   document.getElementById('rangeLabel').textContent = fmtFull(s) + ' – ' + fmtFull(e);
 }
 
+let lastRenderedYogaKey = null;
 function renderAll() {
+  if (pendingChartRender !== null) { cancelAnimationFrame(pendingChartRender); pendingChartRender = null; }
   window.HIT_PANEL?.invalidateIfChanged();
   if (showVarshaphala && window.VARSHAPHALA && (!VARSHA_CHART || VARSHA_CHART.year !== centerDate.getFullYear())) {
     VARSHA_CHART = window.VARSHAPHALA.castAnnualChart(centerDate.getFullYear());
@@ -7298,7 +7337,8 @@ function renderAll() {
 
   // ═══ YOGA ANALYSIS ═══
   // Calculate and display all yogas in the birth chart (D1)
-  if (typeof detectAllYogasInChart === 'function' && BIRTH_PLANETS && BIRTH_ASC) {
+  const yogaKey = BIRTH_PLANETS && BIRTH_ASC ? JSON.stringify([BIRTH_PLANETS,BIRTH_ASC,window.CURRENT_HOUSES,CURRENT_DIV,BIRTH.ayan,BIRTH.ephem,window.NODE_MODE,!!window.sweLoaded]) : null;
+  if (yogaKey && yogaKey !== lastRenderedYogaKey && typeof detectAllYogasInChart === 'function') {
     try {
       const birthChart = {
         planets: BIRTH_PLANETS,
@@ -7345,7 +7385,7 @@ function renderAll() {
         ...yogasD9.filter(y => y.detected)
       ];
 
-      const yogaReport = generateComprehensiveYogaReport(birthChart); // Summary still based on D1 for now
+      const yogaReport = generateComprehensiveYogaReport(birthChart, yogasD1); // Summary still based on D1 for now
 
       if (typeof renderYogasDashboard === 'function') {
         const outputYogas = combinedDetected.length > 0 ? combinedDetected : yogasD1;
@@ -7357,12 +7397,14 @@ function renderAll() {
       if (yogaPanel && yogaPanel.classList.contains('open') && typeof showYogasPanel === 'function') {
         showYogasPanel();
       }
+      lastRenderedYogaKey = yogaKey;
     } catch (e) {
       console.warn('Error rendering yogas:', e);
     }
   }
 
   renderPartnerComparison();
+  refreshPanchangMiniCharts();
 
   if (showVimsh) {
     drawDashaBar('vimshBar', VIMSH, VCOL);
@@ -7460,7 +7502,7 @@ document.getElementById('chkPartner64Navamsha')?.addEventListener('change', redr
 document.getElementById('actPlanetChecks').addEventListener('change', renderPartnerComparison);
 
 function getComparisonNatal(birth) {
-  const key = JSON.stringify([birth, window.sweLoaded]);
+  const key = JSON.stringify([birth, window.sweLoaded, window.NODE_MODE]);
   if (comparisonNatalCache.has(key)) return comparisonNatalCache.get(key);
   const date = birth.date;
   const julian = jd(date.getFullYear(), date.getMonth() + 1, date.getDate(),
@@ -7985,8 +8027,6 @@ function renderPartnerDetailTables(people, instant) {
 
 const loadedDefaultProfile = loadDefaultProfile();
 recalcBirth();
-rebuildDashas();
-YOGINI = buildYoginiDasha();
 updateDchartTitle();
 const birthDate = BIRTH.date.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
 document.getElementById('appSub').textContent = `${BIRTH.name} \u00B7 ${BIRTH.city} \u00B7 ${birthDate} ${BIRTH.date.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })} \u00B7 ${BIRTH.ayan} \u00B7 ${BIRTH_ASC?.sign || '?'} Lagna${loadedDefaultProfile ? ' \u00B7 Default' : ''}`;
@@ -9923,35 +9963,21 @@ document.getElementById('toggleRightCharts')?.addEventListener('click', function
   }
 });
 
-// Ticker for Animations
-function tick() {
-  if (document.getElementById('chkAspects')?.checked) {
-    // Redraw transit canvases for animation
-    try {
-      const tPos = getPos(centerDate);
-      const j2 = jd(centerDate.getFullYear(), centerDate.getMonth() + 1, centerDate.getDate(), 12.0);
-      const tAsc = computeAsc(j2, BIRTH.lat, BIRTH.lon, BIRTH.utcOff, BIRTH.ayan, 1);
-
-      // Right col canvases
-      drawDChart('rTransitCanvas', { planets: tPos, asc: tAsc });
-      drawDChart('rLagnaTransitCanvas', { planets: tPos, asc: BIRTH_ASC });
-      drawDChart('rMoonTransitCanvas', { planets: tPos, asc: { sn: BIRTH_PLANETS?.Moon?.sn ?? 0 } });
-
-      // Panchang canvases if open
-      if (document.getElementById('conjPanel')?.classList.contains('open')) {
-        drawDChart('pTransitCanvas', { planets: tPos, asc: tAsc });
-        drawDChart('pLagnaTransitCanvas', { planets: tPos, asc: BIRTH_ASC });
-        drawDChart('pMoonTransitCanvas', { planets: tPos, asc: { sn: BIRTH_PLANETS?.Moon?.sn ?? 0 } });
-      }
-
-      // Natal chart if it also shows aspects
-      drawDChart('dchartCanvas');
-
-    } catch (e) { }
-  }
-  requestAnimationFrame(tick);
+// Static aspects are rendered on chart state changes, not every display frame.
+function refreshPanchangMiniCharts() {
+  if (!document.getElementById('chkAspects')?.checked ||
+      !document.getElementById('conjPanel')?.classList.contains('open') ||
+      !document.getElementById('pTransitCanvas')) return;
+  try {
+    const d = centerDate;
+    const tPos = getPos(d);
+    const j2 = jd(d.getFullYear(), d.getMonth() + 1, d.getDate(), 12.0);
+    const tAsc = computeAsc(j2, BIRTH.lat, BIRTH.lon, BIRTH.utcOff, BIRTH.ayan, 1);
+    drawDChart('pTransitCanvas', {planets:tPos, asc:tAsc});
+    drawDChart('pLagnaTransitCanvas', {planets:tPos, asc:BIRTH_ASC});
+    drawDChart('pMoonTransitCanvas', {planets:tPos, asc:{sn:BIRTH_PLANETS?.Moon?.sn ?? 0}});
+  } catch(e) { console.warn('Panchang mini-chart refresh skipped:',e); }
 }
-requestAnimationFrame(tick);
 
 // Add Nakshatra Y-axis event listener
 const chkYAxis = document.getElementById('chkYAxisNak');
@@ -10124,14 +10150,7 @@ function toggleTransitFullScreen() {
   }, 150);
 }
 
-// Debounced resize handler
-let resizeTimer;
-window.addEventListener('resize', () => {
-  clearTimeout(resizeTimer);
-  resizeTimer = setTimeout(() => {
-    if (typeof renderAll === 'function') renderAll();
-  }, 250);
-});
+// Resize requests use the shared scheduler above.
 
 // Panel Drag and Drop Logic
 const workspaceCols = document.querySelectorAll('.left-col, .center-col, .right-col');

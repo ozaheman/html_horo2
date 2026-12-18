@@ -428,8 +428,8 @@ function recommendedDaysAndTimings(yoga) {
  * @param {Object} birthChart - Birth chart with planets and houses
  * @returns {Object} Complete yoga analysis with categories
  */
-function generateComprehensiveYogaReport(birthChart) {
-    const allDetectedYogas = detectAllYogasInChart(birthChart);
+function generateComprehensiveYogaReport(birthChart, precomputed) {
+    const allDetectedYogas = Array.isArray(precomputed) ? precomputed : detectAllYogasInChart(birthChart);
     
     if (!allDetectedYogas || !Array.isArray(allDetectedYogas)) {
         return { positive: [], negative: [], special: [], summary: {} };

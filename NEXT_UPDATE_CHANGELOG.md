@@ -180,3 +180,9 @@ No live browser session with a real birth chart was completed. Automated tests a
 - Added native D1 instant and hourly daily reports with eight life areas, twelve houses, Dasha context, explicit contact grades, date/time, cancellation and JSON.
 - Corrected dignity labels and ambiguous zero/negative/mixed reporting. Vastu kept as a traditional reference, not guaranteed outcomes.
 - Verified 53/53 Node programs, 142/142 HTTP assets, and 24 real Swiss hourly observations. Browser E2E BLOCKED by unavailable Chromium.
+
+## Agent 20
+- Faster startup: deferred transcript sources, local retryable loading, correct comprehensive database aliases.
+- Exact raw ephemeris cache across vargas; lazy Dasha tree; removed redundant Dasha and static aspect redraws; coalesced resize/wheel; cached invariant yoga work.
+- 80.2% reduction in initial local script bytes; 16× reduction in Swiss calls for 16-var­ga calculation. Fully expanded Dasha tree and tested position outputs match Agent 19.
+- 55/55 Node regression tests and 143/143 asset HTTP checks; browser performance probe blocked by missing Chromium.

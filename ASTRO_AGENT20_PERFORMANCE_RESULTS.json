@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "scope": "Node + bundled real Swiss WASM; median wall time, not browser UI latency.",
+  "initialScripts": {
+    "before": 141,
+    "after": 132,
+    "beforeBytes": 37350393,
+    "afterBytes": 7397922
+  },
+  "varga16": {
+    "beforeMs": 3.922,
+    "afterMs": 0.303,
+    "beforeCalls": 320,
+    "afterCalls": 20,
+    "exactEqual": true
+  },
+  "dashaTree": {
+    "beforeMs": 41.854,
+    "afterMs": 0.073,
+    "fullyMaterializedExact": true,
+    "serializedBytes": 5674903,
+    "activePathYears": 108
+  }
+}
