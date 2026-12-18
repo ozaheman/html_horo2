@@ -10357,14 +10357,21 @@ function populateMundaneChartOptions() {
   if (!MA || !countrySel || !chartSel) return;
   const country = MA.COUNTRIES[countrySel.value];
   if (!country) return;
+  const prev=chartSel.value;
   chartSel.innerHTML = Object.entries(country.charts)
     .map(([key, c]) => `<option value="${key}">${c.label}</option>`).join('');
+  if (Object.hasOwn(country.charts,prev))chartSel.value=prev;
 }
 
 document.getElementById('btnMundane')?.addEventListener('click', () => {
   document.getElementById('mundanePanel').style.transform = 'translateX(0)';
   populateMundaneSelects();
+  const input=document.getElementById('mundaneDateTime');
+  if(input&&!input.value){const now=new Date();input.value=new Date(+now-now.getTimezoneOffset()*60000).toISOString().slice(0,16);}
 });
+for(const id of ['mundaneCountrySel','mundaneChartSel','mundaneEventSel','mundaneModeSel','mundaneDateTime']){
+  document.getElementById(id)?.addEventListener('change',()=>{const el=document.getElementById('mundaneContent');if(el)el.textContent='Selection changed. Generate a new report.';});
+}
 document.getElementById('closeMundane')?.addEventListener('click', () => {
   document.getElementById('mundanePanel').style.transform = 'translateX(100%)';
 });
@@ -10379,7 +10386,12 @@ document.getElementById('btnGenerateMundane')?.addEventListener('click', () => {
   const eventKey = document.getElementById('mundaneEventSel').value;
   contentEl.innerHTML = '<div style="text-align:center;padding:40px 20px;color:var(--muted);font-family:Courier New,monospace;font-size:11px;">Calculating…</div>';
   try {
-    contentEl.innerHTML = window.MUNDANE_ASTROLOGY.generateReport(countryKey, chartKey, eventKey);
+    const dt=document.getElementById('mundaneDateTime'),when=new Date(dt?.value);
+    if(!Number.isFinite(+when))throw new Error('Choose a valid transit date and time.');
+    if(document.getElementById('mundaneModeSel')?.value==='sbc'){
+      if(!window.SBC_EXTENDED_UI)throw new Error('National SBC module not loaded.');
+      window.SBC_EXTENDED_UI.mountMundane(contentEl,{countryKey,chartKey,eventKey,at:+when});
+    }else contentEl.innerHTML = window.MUNDANE_ASTROLOGY.generateReport(countryKey, chartKey, eventKey, when);
   } catch (err) {
     contentEl.innerHTML = `<div style="text-align:center;padding:40px 20px;color:var(--rose);font-family:Courier New,monospace;font-size:11px;">Error: ${err.message}</div>`;
   }

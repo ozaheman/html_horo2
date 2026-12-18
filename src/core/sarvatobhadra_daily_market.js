@@ -86,18 +86,20 @@ const COMMODITIES=Object.freeze({
  SOY:{label:'Soybeans',stars:[],scope:'No exact soybean mapping verified'}
 });
 const MAP_SOURCE='https://www.scribd.com/document/523639794/Toaz-info-Sarvatobhadra-Chakra-and-Astrological-Predictions-Chi-Ff-Pr-1a0fe16d85abbf39b29bf742bd563775';
+const RAU_COMMODITY={GOLD:['Punarvasu','Pushya','Chitra','Dhanishta'],SILVER:['Punarvasu','Pushya','Purva Phalguni','Dhanishta'],COPPER:[],WHEAT:['Ashlesha','Vishakha'],COTTON:['Punarvasu','Mula'],RICE:['Krittika','Pushya','Ashlesha','Uttara Phalguni','Vishakha','Anuradha','Purva Ashadha','Uttara Bhadrapada','Ashwini']};
 function commodityContacts(transits,{motion='measured',abhijit=true,metalProxy=false}={}){
  const ready=PLANETS.every(p=>Number.isFinite(transits?.[p]?.sid)&&Number.isFinite(transits?.[p]?.speed));
  const rays=[];
  if(ready)for(const planet of PLANETS){
-  const pos=transits[planet],n=E.nak(pos.sid,abhijit),m=E.motion(planet,pos,transits.Sun,motion),nature=E.naturalNature(planet,transits);
+  const pos=transits[planet],n=E.nak(pos.sid,abhijit),m=E.motion(planet,pos,transits.Sun,motion),nature=motion==='rau'?E.rauNature(planet,transits):E.naturalNature(planet,transits);
+  if(motion==='rau')rays.push({planet,nature,direction:'Occupancy',source:n.gridStar,target:n.gridStar});
   for(const dir of m.dirs)for(const c of E.rays(n.gridCell,dir))if(c.type==='nakshatra')rays.push({planet,nature,direction:dir,source:n.gridStar,target:c.label});
  }
  return Object.entries(COMMODITIES).map(([symbol,spec])=>{
-  const proxy=!!(metalProxy&&spec.proxy),stars=proxy?spec.proxy:spec.stars;
+  const proxy=!!(metalProxy&&spec.proxy),stars=motion==='rau'?(proxy?['Krittika','Purva Bhadrapada']:RAU_COMMODITY[symbol]||spec.stars):(proxy?spec.proxy:spec.stars);
   const contacts=rays.filter(r=>stars.includes(r.target));
   // One planet/target/path evidence row; don't turn duplicated contact counts into a probability.
-  return {symbol,label:spec.label,stars:[...stars],scope:spec.scope,proxy,contacts,moonContacts:contacts.filter(x=>x.planet==='Moon'),...summarize(contacts,ready&&stars.length>0),mappingSource:MAP_SOURCE};
+  return {symbol,label:spec.label,stars:[...stars],scope:motion==='rau'&&stars.length?(proxy?'Generic metals only; not copper-specific · Rau p.25':'Explicit commodity association · Rau p.25'):spec.scope,proxy,contacts,moonContacts:contacts.filter(x=>x.planet==='Moon'),...summarize(contacts,ready&&stars.length>0),mappingSource:motion==='rau'?'Rau & Choudhary, supplied PDF, printed p.25':MAP_SOURCE};
  });
 }
 async function commodityDaily({date,offsetHours,motion='measured',abhijit=true,metalProxy=false,evaluateSnapshot,cancel=()=>false,onProgress=()=>{}}){
@@ -112,7 +114,7 @@ async function commodityDaily({date,offsetHours,motion='measured',abhijit=true,m
  }
  return {date,offsetHours,start,end:start+DAY,samples,summary:Object.keys(COMMODITIES).map(symbol=>{
   const rows=samples.map(s=>s.commodities.find(c=>c.symbol===symbol));
-  return {symbol,...aggregateGrades(rows.map(c=>c.grade)),moonContactSamples:rows.filter(c=>c.moonContacts.length).length,scope:COMMODITIES[symbol].scope};
+  return {symbol,...aggregateGrades(rows.map(c=>c.grade)),moonContactSamples:rows.filter(c=>c.moonContacts.length).length,scope:rows[0]?.scope||COMMODITIES[symbol].scope};
  }),limitations:'Hourly symbolic commodity-star observations only; no future price, price direction, return or trading action is predicted.'};
 }
 const SOURCES={

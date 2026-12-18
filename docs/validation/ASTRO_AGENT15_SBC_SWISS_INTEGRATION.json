@@ -60,9 +60,9 @@
         "lord": "Moon"
       }
     ],
-    "contactCount": 21,
-    "activeContacts": 10,
-    "windows": 21,
+    "contactCount": 22,
+    "activeContacts": 11,
+    "windows": 22,
     "pointCount": 9,
     "ephemeris": "Swiss Ephemeris (shared provider)",
     "coverage": "partial"

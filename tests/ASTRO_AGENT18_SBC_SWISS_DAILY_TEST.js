@@ -74,6 +74,33 @@ const names=['Sun','Moon','Mars','Mercury','Jupiter','Venus','Saturn','Rahu','Ke
  assert.equal(commodity.samples.length,24);assert.equal(commodity.summary.find(c=>c.symbol==='WTI').grade,'undetermined');
  assert.ok(commodity.samples.every(s=>s.moon&&s.commodities.length===11));
  assert.strictEqual(global.BIRTH,primary);assert.strictEqual(global.VIMSH,primaryTree);
- const output={status:'PASS',kpSubMidpoints:243,kpSubSubMidpoints:2187,actualKpSubSubRoots:kpRoots.length,angularRoots:solve.angularCount,providerEvaluations:solve.sampleCount,toleranceMs:solve.toleranceMs,dailyObservations:daily.evaluated,owners:daily.rows[0].owners.map(o=>({owner:o.owner,areas:o.areas.length,samples:o.samples.length})),commodityHourlyObservations:commodity.samples.length,commodityMappingCount:commodity.summary.length,scope:'Swiss/WASM, app D1/Vimshottari/KP production calculations, traditional observations; not financial or event-forecast validation.'};
+ const rau={motion:'rau',nature:'rau',anchorBasis:'birth',abhijit:true};
+ const rn=UI.evaluateAt(now,native,rau),rp=UI.evaluatePartnerAt(now,pc,rau);
+ assert.equal(rn.anchors.filter(a=>a.cell).length,5);assert.equal(rp.anchors.filter(a=>a.cell).length,5);
+ assert.ok(rn.points.every(p=>p.strength));assert.ok(rp.points.every(p=>p.strength));
+ const newDay=await M.dailySeries({date:'2026-12-18',offsetHours:4,days:1,owners:['native','partner'],evaluate:(at,id)=>id==='native'?UI.evaluateAt(new Date(at),native,rau):UI.evaluatePartnerAt(new Date(at),pc,rau),interpretKP:(r,id)=>K.crossReference(r,kp[id],'business')});
+ assert.equal(newDay.evaluated,48);assert.ok(newDay.rows[0].owners.every(o=>o.samples.every(x=>x.complete&&x.kp)));
+ const newCommodity=await M.commodityDaily({date:'2026-12-18',offsetHours:4,motion:'rau',evaluateSnapshot:at=>UI.transitAt(new Date(at),native)});
+ assert.equal(newCommodity.samples.length,24);assert.ok(newCommodity.samples.every(x=>x.commodities.find(c=>c.symbol==='GOLD').stars.includes('Dhanishta')));
+ // Agent 22 national & supplemental integration using actual bundled Swiss WASM.
+ require('../src/core/sarvatobhadra_extended.js');require('../src/predictions/ui/sarvatobhadra_extended_ui.js');
+ global.SIGNS=signs;global.LORDS=['Mars','Venus','Mercury','Moon','Sun','Mercury','Venus','Mars','Jupiter','Saturn','Saturn','Jupiter'];
+ require('../src/predictions/analysis/mundane_astrology.js');
+ const EX=global.SBC_EXTENDED,EU=global.SBC_EXTENDED_UI,MA=global.MUNDANE_ASTROLOGY;
+ const uae=MA.buildNationalChart('uae','founding'),india=MA.buildNationalChart('india','independence');
+ assert.equal(uae.instant.toISOString(),'1971-12-02T08:00:00.000Z');
+ assert.equal(india.instant.toISOString(),'1947-08-14T18:30:00.000Z');
+ assert.equal(uae.jday,UI.dateJD(uae.instant));assert.equal(+uae.vimsh[0].start,+uae.instant);
+ const nc=EU.nationalContext(uae),nr=EU.nationalAt(uae,nc,+now),ic=EU.nationalContext(india),ir=EU.nationalAt(india,ic,+now);
+ assert.ok(EX.complete(nr)&&EX.complete(ir));assert.equal( EX.geography(nr,'uae').signs.length,0);
+ assert.notEqual(nr.moon.sid,ir.moon.sid);assert.equal(nr.points.find(p=>p.planet==='Moon').sid,rn.points.find(p=>p.planet==='Moon').sid);
+ assert.deepEqual(nr.dasha,UI.getDasha(now,nc.birth,nc.tree,'utc'));assert.ok(nr.dasha.length>=3);
+ let nationalSamples=0;for(let i=0;i<24;i++){const r=EU.nationalAt(uae,nc,+now+i*3600000);assert.ok(EX.complete(r));assert.ok(EU.selectedEvent(r,MA.EVENTS.infrastructure).total>=0);nationalSamples++;}
+ assert.throws(()=>EU.nationalAt(uae,nc,+uae.instant-1),/precedes/);
+ const personal=EX.taraReport(rn,Math.round((native.birthJD-2440587.5)*86400000),native.birth.utcOff,+now);
+ assert.equal(personal.rows.length,9);assert.ok(personal.years.find(y=>y.active));
+ assert.equal(EX.punyaSaham(native.natal,native.asc,rn).phase,'night');assert.ok(EX.muhurta(rn).ready);
+ assert.strictEqual(global.BIRTH,primary);assert.strictEqual(global.VIMSH,primaryTree);
+ const output={nationalSamples,nationalProfiles:2,rauDailyObservations:newDay.evaluated,rauCommodityObservations:newCommodity.samples.length,status:'PASS',kpSubMidpoints:243,kpSubSubMidpoints:2187,actualKpSubSubRoots:kpRoots.length,angularRoots:solve.angularCount,providerEvaluations:solve.sampleCount,toleranceMs:solve.toleranceMs,dailyObservations:daily.evaluated,owners:daily.rows[0].owners.map(o=>({owner:o.owner,areas:o.areas.length,samples:o.samples.length})),commodityHourlyObservations:commodity.samples.length,commodityMappingCount:commodity.summary.length,scope:'Swiss/WASM, app D1/Vimshottari/KP production calculations, traditional observations; not financial or event-forecast validation.'};
  fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT18_SBC_SWISS_DAILY.json'),JSON.stringify(output,null,2)+'\n');console.log('AGENT 18 SWISS DAILY PASS:',JSON.stringify(output));
 })().catch(e=>{console.error(e);process.exitCode=1;});

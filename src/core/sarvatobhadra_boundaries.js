@@ -46,10 +46,10 @@ function makeSpecs(options={}){
    derivative:x=>x[p].speed,levels:options.abhijit===false?PADA:[...PADA,...ABH].sort((a,b)=>a-b)});
   if([2,3].includes(options.kpDepth))specs.push({key:p+(options.kpDepth===3?':KP-sub-sub':':KP-sub'),planet:p,kind:'angular',value:x=>x[p].sid,derivative:x=>x[p].speed,levels:kpLevels(options.kpDepth)});
   // Stations split longitude intervals even for the four planets that cast all rays.
-  const levels=[0];if(options.motion!=='front'&&options.motion!=='lecture'&&MEAN[p])levels.push(MEAN[p]);
+  const levels=[0];if(options.motion!=='front'&&options.motion!=='lecture'&&MEAN[p])levels.push(options.motion==='rau'?E.constants.RAU_SPEED[p]:MEAN[p]);
   specs.push({key:p+':speed',planet:p,kind:'scalar',value:x=>x[p].speed,levels});
  }
- specs.push({key:'Moon-Sun:phase',kind:'angular',value:x=>norm(x.Moon.sid-x.Sun.sid), derivative:x=>x.Moon.speed-x.Sun.speed,levels:[0,180]});
+ specs.push({key:'Moon-Sun:phase',kind:'angular',value:x=>norm(x.Moon.sid-x.Sun.sid), derivative:x=>x.Moon.speed-x.Sun.speed,levels:options.nature==='rau'?Array.from({length:30},(_,i)=>i*12):[0,180]});
  if(options.motion==='lecture')for(const p of Object.keys(MEAN)){
   specs.push({key:p+'-Sun:elongation',kind:'angular',value:x=>norm(x[p].sid-x.Sun.sid),derivative:x=>x[p].speed-x.Sun.speed,levels:[60,300]});
  }

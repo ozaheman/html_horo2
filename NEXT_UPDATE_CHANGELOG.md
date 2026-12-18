@@ -186,3 +186,6 @@ No live browser session with a real birth chart was completed. Automated tests a
 - Exact raw ephemeris cache across vargas; lazy Dasha tree; removed redundant Dasha and static aspect redraws; coalesced resize/wheel; cached invariant yoga work.
 - 80.2% reduction in initial local script bytes; 16× reduction in Swiss calls for 16-var­ga calculation. Fully expanded Dasha tree and tested position outputs match Agent 19.
 - 55/55 Node regression tests and 143/143 asset HTTP checks; browser performance probe blocked by missing Chromium.
+
+## Agent 23 — reference-style SBC chart and Navamsa
+- Four external D1/D9/pada/sound bands, reference lord/Tara/contact palettes, Tara matrix, bilingual chart, transcript comparisons, shared personal/business/mundane chart and standalone preview. See ASTRO_AGENT23_SBC_REFERENCE_CHART_NAVAMSA.md.

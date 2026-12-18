@@ -148,7 +148,7 @@ window.MUNDANE_ASTROLOGY = (function () {
   }
   function getVimshFrom(vimshArr, d) {
     for (const v of vimshArr) if (d >= v.start && d < v.end) return v;
-    return vimshArr[vimshArr.length - 1] || { lord: '?', end: new Date() };
+    return null; // Outside the calculated tree: no fabricated active Dasha.
   }
 
   /**
@@ -161,11 +161,12 @@ window.MUNDANE_ASTROLOGY = (function () {
     if (!chart) return null;
 
     const d = chart.date;
-    const utHour = d.getHours() + d.getMinutes() / 60 - chart.utcOff;
-    const jday = window.jd(d.getFullYear(), d.getMonth() + 1, d.getDate(), utHour);
+    const instant = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate(), d.getHours(), d.getMinutes(), d.getSeconds()) - chart.utcOff * 3600000);
+    const jday = instant.getTime() / 86400000 + 2440587.5;
+    const ephem = window.BIRTH?.ephem || 'swiss';
 
     const asc = window.computeAsc(jday, chart.lat, chart.lon, chart.utcOff, 'lahiri', 1);
-    const raw = window.computeAll(jday, 'lahiri', 1);
+    const raw = window.computeAll(jday, 'lahiri', 1, ephem);
 
     const planets = {};
     PLANET_LIST.forEach(p => {
@@ -185,9 +186,9 @@ window.MUNDANE_ASTROLOGY = (function () {
 
     // Vimshottari dasha from Moon's nakshatra at founding moment
     const nakInfo = window.getMoonNakLord(planets.Moon.sid);
-    const vimsh = window.buildVimsh(d, nakInfo.lord, nakInfo.elapsed, window.VYRS[nakInfo.lord]);
+    const vimsh = window.buildVimsh(instant, nakInfo.lord, nakInfo.elapsed, window.VYRS[nakInfo.lord]);
 
-    return { countryKey, chartKey, countryName: country.name, chartLabel: chart.label, jday, asc, planets, houses, vimsh, meta: chart };
+    return { countryKey, chartKey, countryName: country.name, chartLabel: chart.label, jday, asc, planets, houses, vimsh, meta: chart, instant, ephem };
   }
 
   /**
@@ -195,11 +196,10 @@ window.MUNDANE_ASTROLOGY = (function () {
    * difference to sign-level transit placement), mapped onto the houses
    * of the given natal ascendant.
    */
-  function getTransits(natalAscSignNum, refDate) {
+  function getTransits(natalAscSignNum, refDate, ephem = window.BIRTH?.ephem || 'swiss') {
     const now = refDate || new Date();
-    const jNow = window.jd(now.getUTCFullYear(), now.getUTCMonth() + 1, now.getUTCDate(),
-      now.getUTCHours() + now.getUTCMinutes() / 60);
-    const raw = window.computeAll(jNow, 'lahiri', 1);
+    const jNow = now.getTime() / 86400000 + 2440587.5;
+    const raw = window.computeAll(jNow, 'lahiri', 1, ephem);
     const transits = {};
     PLANET_LIST.forEach(p => {
       const rp = raw[p];
@@ -216,11 +216,11 @@ window.MUNDANE_ASTROLOGY = (function () {
     const ev = EVENTS[eventKey];
     if (!ev || !chart) return null;
 
-    const transits = getTransits(chart.asc.sn, refDate);
+    const transits = getTransits(chart.asc.sn, refDate, chart.ephem);
     const now = transits.date;
 
     const md = getVimshFrom(chart.vimsh, now);
-    const ad = (md.subs || []).find(s => now >= s.start && now < s.end) || null;
+    const ad = (md?.subs || []).find(s => now >= s.start && now < s.end) || null;
     const pd = ad ? (ad.subs || []).find(s => now >= s.start && now < s.end) : null;
 
     const findings = [];
@@ -233,8 +233,8 @@ window.MUNDANE_ASTROLOGY = (function () {
     if (ad && ev.planets.includes(ad.lord)) add(3, `Antardasha lord ${ad.lord} is a direct significator of this event`);
 
     // Dasha lord ruling event houses
-    if (md && ev.houses.includes(houseRuledBy(chart, md.lord))) add(2, `Mahadasha lord ${md.lord} rules house ${houseRuledBy(chart, md.lord)}, an event house`);
-    if (ad && ev.houses.includes(houseRuledBy(chart, ad.lord))) add(2, `Antardasha lord ${ad.lord} rules house ${houseRuledBy(chart, ad.lord)}, an event house`);
+    if (md) { const hs=chart.houses.filter(h=>h.lord===md.lord&&ev.houses.includes(h.num)).map(h=>h.num); if(hs.length)add(2, `Mahadasha lord ${md.lord} rules event house(s) ${hs.join(', ')}`); }
+    if (ad) { const hs=chart.houses.filter(h=>h.lord===ad.lord&&ev.houses.includes(h.num)).map(h=>h.num); if(hs.length)add(2, `Antardasha lord ${ad.lord} rules event house(s) ${hs.join(', ')}`); }
 
     // Slow-planet transits into event houses
     ['Saturn', 'Jupiter'].forEach(p => {
@@ -322,7 +322,7 @@ window.MUNDANE_ASTROLOGY = (function () {
     </div>`;
 
     // Dasha
-    html += `<div class="sec-title" style="color:var(--gold,#a67c00);font-size:11px;margin:14px 0 6px;">CURRENT DASHA (as of ${fmtD(new Date())})</div>
+    html += `<div class="sec-title" style="color:var(--gold,#a67c00);font-size:11px;margin:14px 0 6px;">CURRENT DASHA (as of ${fmtD(result.transits.date)})</div>
       <div style="font-size:11px;color:var(--text);line-height:1.7;">
         MD: <strong>${result.md ? result.md.lord : '—'}</strong> (${fmtD(result.md?.start)} – ${fmtD(result.md?.end)})<br>
         AD: <strong>${result.ad ? result.ad.lord : '—'}</strong> (${fmtD(result.ad?.start)} – ${fmtD(result.ad?.end)})<br>

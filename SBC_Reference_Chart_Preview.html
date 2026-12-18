@@ -1,0 +1,1686 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sarvatobhadra Chakra · reference preview</title><style>:root{
+  --bg:#02020C;--bg2:#05050F;--bg3:#080818;--panel:#0A0A1A;--panel2:#0D0D20;
+  --border:#14143A;--border2:#1E1E4A;--border3:#282860;
+  --gold:#C8A84B;--gold2:#E8C97A;--amber:#FF9B3A;
+  --cyan:#3AF0FF;--violet:#9B6FFF;--green:#3DFF9B;
+  --rose:#FF4477;--teal:#2AFFCC;--sky:#44AAFF;
+  --text:#D0D0EE;--muted:#50508A;--dim:#1A1A40;
+  --glass:rgba(10,10,30,0.85); --glass-border:rgba(255,255,255,0.08);
+}
+:root.readable{
+  --bg:#FFFFFF;--bg2:#F8F9FA;--bg3:#E9ECEF;--panel:#F1F3F5;--panel2:#E9ECEF;
+  --border:#DEE2E6;--border2:#CED4DA;--border3:#ADB5BD;
+  --gold:#A67C00;--gold2:#8B6914;--amber:#D97706;
+  --cyan:#0891B2;--violet:#7C3AED;--green:#059669;
+  --rose:#E11D48;--teal:#0D9488;--sky:#0284C7;
+  --text:#1F2937;--muted:#6B7280;--dim:#E5E7EB;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+.kp-event-positive{color:var(--green);font-weight:700;}
+.kp-event-negative{color:var(--rose);font-weight:700;}
+html{font-size:13px;}
+body{background:var(--bg);color:var(--text);font-family:'Trebuchet MS',Tahoma,Geneva,sans-serif;min-height:100vh;overflow-x:hidden;}
+::-webkit-scrollbar{width:5px;height:5px;}
+::-webkit-scrollbar-track{background:var(--bg);}
+::-webkit-scrollbar-thumb{background:var(--border3);border-radius:3px;}
+
+/* ── LAYOUT ── */
+.app{display:flex;flex-direction:column;height:100vh;overflow:hidden;}
+/* .top-bar definition merged below */
+.workspace{display:flex;flex:1;overflow:hidden;}
+.drag-handle{background:var(--bg3);color:var(--muted);text-align:center;cursor:grab;font-size:9px;padding:2px;letter-spacing:2px;user-select:none;border-bottom:1px solid var(--border);}
+.drag-handle:active{cursor:grabbing;}
+.col-dragging{opacity:0.6;background:var(--panel2);}
+
+/* ── TOP BAR ── */
+.top-bar{background:var(--bg2);border-bottom:1px solid var(--border2);z-index:50;flex-shrink:0;resize:vertical;overflow:hidden;max-height:50vh;min-height:30px; display:flex; flex-direction:column;}
+.tb1, .tb2, .tb3 {
+  display:flex; align-items:center; gap:6px; flex-wrap:nowrap;
+  border-bottom:1px solid var(--border); overflow-x:auto; scrollbar-width:thin;
+  width:100%; padding:2px 0 2px 8px;
+}
+.tb1::after, .tb2::after, .tb3::after {
+  content: "";
+  flex: 0 0 45vw;
+}
+.tb1::-webkit-scrollbar, .tb2::-webkit-scrollbar, .tb3::-webkit-scrollbar { height: 4px; }
+.tool-group-label{flex:none;white-space:nowrap;margin-left:8px;padding:3px 6px;border-left:2px solid var(--gold);color:var(--text);font-size:10px;font-weight:700;letter-spacing:.3px;}
+
+.app-title{font-family:Palatino,'Book Antiqua',serif;font-size:18px;font-weight:900;letter-spacing:2px;
+  background:linear-gradient(120deg,var(--gold),var(--gold2),var(--amber));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.app-sub{font-family:'Courier New',monospace;font-size:10px;color:var(--cyan);letter-spacing:.8px;font-weight:700;text-shadow:0 0 6px rgba(58,240,255,.35);}
+
+.btn{padding:4px 10px;background:transparent;border:1px solid var(--dim);color:var(--muted);
+  font-family:'Trebuchet MS',sans-serif;font-size:11px;font-weight:600;letter-spacing:.6px;
+  cursor:pointer;border-radius:2px;transition:all .15s;white-space:nowrap;}
+.btn:hover{border-color:var(--gold);color:var(--gold);}
+.btn.active{background:rgba(200,168,75,.15);border-color:var(--gold);color:var(--gold2);box-shadow:0 0 8px rgba(200,168,75,.2);}
+.btn.cyan{border-color:rgba(58,240,255,.3);color:rgba(58,240,255,.5);}
+.btn.cyan:hover,.btn.cyan.active{background:rgba(58,240,255,.1);border-color:var(--cyan);color:var(--cyan);box-shadow:0 0 8px rgba(58,240,255,.2);}
+.btn.rose{border-color:rgba(255,68,119,.3);color:rgba(255,68,119,.5);}
+.btn.rose:hover,.btn.rose.active{background:rgba(255,68,119,.1);border-color:var(--rose);color:var(--rose);box-shadow:0 0 8px rgba(255,68,119,.2);}
+.btn.violet{border-color:rgba(155,111,255,.3);color:rgba(155,111,255,.5);}
+.btn.violet:hover,.btn.violet.active{background:rgba(155,111,255,.1);border-color:var(--violet);color:var(--violet);}
+.btn.green{border-color:rgba(61,255,155,.3);color:rgba(61,255,155,.5);}
+.btn.green:hover,.btn.green.active{background:rgba(61,255,155,.1);border-color:var(--green);color:var(--green);}
+.btn.sky{border-color:rgba(68,170,255,.3);color:rgba(68,170,255,.5);}
+.btn.sky:hover,.btn.sky.active{background:rgba(68,170,255,.1);border-color:var(--sky);color:var(--sky);}
+
+.sep{width:1px;height:22px;background:var(--dim);}
+.lbl{font-family:'Courier New',monospace;font-size:9px;color:var(--muted);letter-spacing:1.5px;white-space:nowrap;}
+
+/* ── CHECKBOX GROUP ── */
+.chk-group{display:flex;align-items:center;gap:5px; white-space:nowrap;}
+.chk-group label{display:flex;align-items:center;gap:4px;cursor:pointer;font-size:11px;font-weight:600;color:var(--muted);transition:color .15s; white-space:nowrap;}
+.chk-group label:hover{color:var(--text);}
+.chk-group input[type=checkbox]{width:12px;height:12px;accent-color:var(--cyan);cursor:pointer;}
+.chk-group label.active{color:var(--cyan);}
+
+/* ── RANGE DISPLAY ── */
+.range-pill{font-family:'Courier New',monospace;font-size:10px;color:var(--cyan);
+  padding:3px 10px;background:rgba(58,240,255,.05);border:1px solid rgba(58,240,255,.2);border-radius:2px;min-width:180px;text-align:center;}
+
+/* ── LEFT: D-CHART PANEL ── */
+.left-col{border-right:1px solid var(--border2);overflow:auto;resize:horizontal;background:var(--bg2);display:flex;flex-direction:column;width:260px;min-width:200px;max-width:90vw;padding-bottom:10px;}
+.left-col canvas{display:block;}
+.chart-header{padding:8px 12px 4px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;}
+.chart-title{font-family:Palatino,'Book Antiqua',serif;font-size:12px;font-weight:700;color:var(--gold);letter-spacing:1.5px;}
+.chart-sub{font-family:'Courier New',monospace;font-size:9px;color:var(--muted);}
+
+/* ── CENTER: TRANSIT CHART ── */
+.center-col{overflow:hidden;display:flex;flex-direction:column;background:var(--panel);flex:1;min-width:300px;}
+.chart-wrap{position:relative;flex:1;overflow:hidden;}
+.chart-wrap canvas{display:block;width:100%;height:100%;}
+.dasha-wrap{background:var(--panel2);border-top:1px solid var(--border);padding:6px 0 4px;flex-shrink:0;}
+.dasha-row{display:flex;align-items:center;gap:6px;padding:0 22px 3px 2px;}
+.dasha-lbl{font-family:'Courier New',monospace;font-size:9px;color:var(--muted);letter-spacing:1px;width:52px;flex-shrink:0;text-align:right;}
+
+/* ── RIGHT: INFO COL ── */
+.right-col{border-left:1px solid var(--border2);background:var(--bg2);overflow:auto;resize:horizontal;direction:rtl;display:flex;flex-direction:column;width:310px;min-width:250px;max-width:90vw;padding-bottom:10px;}
+.right-col > * {direction:ltr;}
+.sec{border-bottom:1px solid var(--border);padding:8px 12px;}
+.sec:last-child{border-bottom:none;}
+.sec-title{font-family:Palatino,'Book Antiqua',serif;font-size:9px;font-weight:700;color:var(--gold);letter-spacing:2px;text-transform:uppercase;margin-bottom:6px;padding-bottom:4px;border-bottom:1px solid rgba(200,168,75,.12);}
+
+/* ── PLANET TABLE ── */
+.ptbl{width:100%;}
+.ptbl tr{border-bottom:1px solid rgba(20,20,58,.6);}
+.ptbl tr:last-child{border-bottom:none;}
+.ptbl td{padding:3px 2px;font-size:10.5px;vertical-align:middle;}
+.ph-dot{width:8px;height:8px;border-radius:50%;display:inline-block;vertical-align:middle;margin-right:4px;}
+.ph-badge{font-family:'Courier New',monospace;font-size:9px;padding:1px 5px;border-radius:2px;background:rgba(20,20,58,.8);color:var(--cyan);}
+.ph-sign{font-family:'Courier New',monospace;font-size:9px;color:var(--muted);}
+.ph-deg{font-family:'Courier New',monospace;font-size:9px;color:var(--muted);}
+/* ── KAAL PURUSH TRANSIT PANEL ── */
+.kp-panel{padding:4px 2px;border-top:1px solid rgba(200,168,75,.15);margin-top:4px;}
+.kp-title{font-family:'Courier New',monospace;font-size:7.5px;color:var(--gold);letter-spacing:2px;padding:3px 4px 4px;text-transform:uppercase;cursor:pointer;display:flex;justify-content:space-between;align-items:center;}
+.kp-row{display:flex;align-items:flex-start;gap:4px;padding:2px 3px;border-radius:2px;border-bottom:1px solid rgba(30,30,70,.4);}
+.kp-row.has-transit{background:rgba(155,111,255,.05);}
+.kp-row.kp-khar{background:rgba(255,68,119,.1);border-left:2px solid rgba(255,68,119,.7);}
+.kp-house{font-family:'Courier New',monospace;font-size:8px;color:var(--gold);width:20px;flex-shrink:0;padding-top:2px;font-weight:700;}
+.kp-content{flex:1;min-width:0;}
+.kp-sig{font-size:8px;color:var(--muted);line-height:1.3;}
+.kp-karakas{font-size:7px;color:rgba(68,200,255,.6);font-family:'Courier New',monospace;margin-top:1px;}
+.kp-transiting{display:flex;flex-wrap:wrap;gap:2px;margin-top:2px;}
+.kp-planet-tag{font-size:7.5px;font-weight:700;padding:1px 4px;border-radius:2px;white-space:nowrap;border:1px solid;font-family:'Courier New',monospace;}
+.kp-planet-tag.khar64{border-color:rgba(255,68,119,.9)!important;background:rgba(255,68,119,.18)!important;}
+.kp-planet-tag.khar64.krura-combo{animation:kharPulse 1.4s ease-in-out infinite;}
+@keyframes kharPulse{0%,100%{box-shadow:0 0 0 0 rgba(255,68,119,.25);}50%{box-shadow:0 0 5px 2px rgba(255,68,119,.5);}}
+.kp-planet-tag.krura{background:rgba(255,80,30,.1);}
+.kp-planet-tag.soumya{background:rgba(68,255,136,.08);}
+.kp-khar-label{font-size:7px;color:var(--rose);font-weight:700;display:inline-flex;align-items:center;gap:2px;margin-top:1px;}
+.kp-combo-badge{font-size:6.5px;background:rgba(255,68,119,.25);color:var(--rose);border:1px solid rgba(255,68,119,.5);border-radius:2px;padding:0 3px;vertical-align:middle;margin-left:2px;}
+.kp-empty-row{opacity:.35;}
+/* ── ALERTS ── */
+.alert{padding:6px 9px;border-radius:2px;border-left:3px solid;font-size:10.5px;line-height:1.5;margin-bottom:5px;}
+.alert:last-child{margin-bottom:0;}
+.alt{font-weight:700;font-size:9.5px;letter-spacing:.4px;font-family:'Courier New',monospace;margin-bottom:2px;}
+.al-sati{border-color:#FF4444;background:rgba(255,60,60,.07);}
+.al-jup{border-color:var(--gold);background:rgba(200,168,75,.07);}
+.al-dasha{border-color:var(--violet);background:rgba(155,111,255,.07);}
+.al-dhaiyya{border-color:var(--amber);background:rgba(255,155,58,.07);}
+.al-yogini{border-color:var(--teal);background:rgba(42,255,204,.05);}
+
+/* ── DASHA PANEL ── */
+#dashaPanel{position:fixed;right:0;top:0;bottom:0;width:420px;background:rgba(4,4,18,.98);
+  border-left:1px solid var(--border2);z-index:200;transform:translateX(100%);
+  transition:transform .3s cubic-bezier(.25,.46,.45,.94);overflow-y:auto;backdrop-filter:blur(12px);}
+#dashaPanel.open{transform:translateX(0);}
+
+/* ── ALL SIDE PANELS (RESIZABLE) ── */
+div[id$="Panel"] {
+    resize: horizontal;
+    direction: rtl;
+    min-width: 300px;
+    max-width: 90vw;
+}
+div[id$="Panel"] > * {
+    direction: ltr;
+}
+
+/* Dasha tree */
+.dasha-tree{padding:6px 10px;}
+.dt-md{margin-bottom:4px;border-radius:3px;overflow:hidden;}
+.dt-md-hdr{display:flex;align-items:center;gap:6px;padding:5px 8px;cursor:pointer;
+  border-left:3px solid;transition:background .15s;font-size:11px;font-weight:700;}
+.dt-md-hdr:hover{filter:brightness(1.2);}
+.dt-md-hdr.active{background:rgba(155,111,255,.12);}
+.dt-md-dates{font-family:'Courier New',monospace;font-size:8.5px;color:var(--muted);margin-left:auto;white-space:nowrap;}
+.dt-md-body{display:none;padding-left:10px;border-left:1px solid rgba(80,80,140,.3);margin-left:10px;}
+.dt-md-body.open{display:block;}
+.dt-ad{margin:2px 0;}
+.dt-ad-hdr{display:flex;align-items:center;gap:5px;padding:3px 6px;cursor:pointer;border-radius:2px;font-size:10.5px;}
+.dt-ad-hdr:hover{background:rgba(255,255,255,.04);}
+.dt-ad-hdr.active{background:rgba(155,111,255,.1);font-weight:700;}
+.dt-ad-body{display:none;padding-left:8px;border-left:1px solid rgba(60,60,120,.3);margin-left:8px;}
+.dt-ad-body.open{display:block;}
+.dt-pd{display:flex;align-items:center;gap:4px;padding:2px 5px;font-size:10px;cursor:pointer;border-radius:2px;}
+.dt-pd:hover{background:rgba(255,255,255,.03);}
+.dt-pd.active{background:rgba(58,240,255,.08);font-weight:700;}
+.dt-pd-body{display:none;padding-left:8px;border-left:1px solid rgba(40,40,100,.3);margin-left:8px;}
+.dt-pd-body.open{display:block;}
+.dt-sd{display:flex;align-items:center;gap:4px;padding:2px 5px;font-size:9.5px;cursor:pointer;border-radius:2px;}
+.dt-sd:hover{background:rgba(255,255,255,.03);}
+.dt-sd.active{background:rgba(200,168,75,.08);font-weight:700;}
+.dt-sd-body{display:none;padding-left:8px;border-left:1px solid rgba(40,40,80,.3);margin-left:8px;}
+.dt-sd-body.open{display:block;}
+.dt-prana{display:flex;align-items:center;gap:4px;padding:1px 5px;font-size:9px;}
+.dt-prana.active{color:var(--gold);font-weight:700;}
+.dt-dates{font-family:'Courier New',monospace;font-size:7.5px;color:var(--muted);margin-left:auto;white-space:nowrap;}
+.dt-dur{font-family:'Courier New',monospace;font-size:7px;color:rgba(80,80,140,.9);margin-left:4px;}
+.dt-section{padding:8px 10px 4px;font-family:'Courier New',monospace;font-size:8px;color:var(--gold);
+  letter-spacing:2px;border-bottom:1px solid rgba(200,168,75,.12);margin-bottom:4px;}
+.dt-yogini{display:flex;align-items:center;gap:6px;padding:4px 8px;border-radius:2px;cursor:pointer;font-size:10.5px;}
+.dt-yogini:hover{background:rgba(42,255,204,.05);}
+.dt-yogini.active{background:rgba(42,255,204,.08);font-weight:700;}
+.dt-yogini-body{display:none;padding-left:10px;border-left:1px solid rgba(42,255,204,.2);margin-left:8px;}
+.dt-yogini-body.open{display:block;}
+.dt-ysub{display:flex;align-items:center;gap:4px;padding:2px 5px;font-size:9.5px;border-radius:2px;}
+.dt-ysub.active{font-weight:700;color:var(--teal);}
+
+/* Active dasha compact display */
+.ad-block{padding:5px 8px;border-radius:3px;border-left:3px solid;margin-bottom:4px;}
+.ad-level{font-family:'Courier New',monospace;font-size:7.5px;color:var(--muted);letter-spacing:1px;margin-bottom:1px;}
+.ad-lord{font-size:12px;font-weight:900;}
+.ad-dates{font-family:'Courier New',monospace;font-size:8px;color:var(--muted);}
+.ad-bar{height:3px;border-radius:2px;margin-top:4px;background:rgba(80,80,140,.3);overflow:hidden;}
+.ad-bar-fill{height:100%;border-radius:2px;transition:width .4s;}
+
+
+/* ── FULL SCREEN ── */
+.app.fs { grid-template-rows: auto 1fr; }
+.workspace.fs { grid-template-columns: 1fr; height: calc(100vh - 40px); }
+.left-col.fs, .right-col.fs { display: none !important; }
+.center-col.fs { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: 1000; background: var(--bg); }
+.tb1.fs, .tb2.fs, .tb3.fs { display: none !important; }
+.fs-exit { position: fixed; top: 10px; right: 10px; z-index: 1001; background: var(--panel2); color: var(--gold); border: 1px solid var(--gold); padding: 5px 10px; cursor: pointer; border-radius: 4px; font-weight: bold; }
+
+
+/* ── CONJ PANEL ── */
+#conjPanel{position:fixed;right:0;top:0;bottom:0;width:380px;background:rgba(4,4,18,.98);
+  border-left:1px solid var(--border2);z-index:200;transform:translateX(100%);
+  transition:transform .3s cubic-bezier(.25,.46,.45,.94);overflow-y:auto;backdrop-filter:blur(12px);}
+#conjPanel.open{transform:translateX(0);}
+#activatedPanel{position:fixed;right:0;top:0;bottom:0;width:380px;background:rgba(4,4,18,.98);
+  border-left:1px solid var(--border2);z-index:200;transform:translateX(100%);
+  transition:transform .3s cubic-bezier(.25,.46,.45,.94);overflow-y:auto;backdrop-filter:blur(12px);}
+#activatedPanel.open{transform:translateX(0);}
+#predictionsPanel{position:fixed;right:0;top:0;bottom:0;width:380px;background:rgba(4,4,18,.98);
+  border-left:1px solid var(--border2);z-index:200;transform:translateX(100%);
+  transition:transform .3s cubic-bezier(.25,.46,.45,.94);overflow-y:auto;backdrop-filter:blur(12px);}
+#predictionsPanel.open{transform:translateX(0);}
+.conj-hdr{padding:12px 14px 8px;border-bottom:1px solid var(--border2);
+  display:flex;align-items:center;justify-content:space-between;
+  position:sticky;top:0;background:rgba(4,4,18,.99);z-index:5;}
+.panel-refresh{flex-shrink:0;margin:0 6px;padding:4px 7px;font-size:10px;white-space:nowrap;}
+.conj-hdr h2{font-family:Palatino,serif;font-size:11px;font-weight:700;color:var(--rose);letter-spacing:1.5px;}
+.close-btn{background:none;border:1px solid var(--dim);color:var(--muted);width:22px;height:22px;
+  border-radius:2px;cursor:pointer;font-size:13px;display:flex;align-items:center;justify-content:center;transition:all .15s;}
+.close-btn:hover{border-color:var(--rose);color:var(--rose);}
+
+/* ── PRINT ── */
+@media print {
+  .top-bar, #birthModal, .btn, .sep, .lbl, select, .chk-group { display: none !important; }
+  #conjPanel { display: block !important; position: static !important; width: 100% !important; background: white !important; color: black !important; box-shadow: none !important; margin-top: 20px; }
+  .app { display: block; height: auto; overflow: visible; }
+  .workspace { display: block; height: auto; overflow: visible; grid-template-columns: 1fr; }
+  .center-col, .left-col, .right-col { display: block; height: auto; overflow: visible; background: white !important; border: none !important; }
+  .chart-wrap { height: 500px; page-break-after: always; }
+  .dasha-wrap { display: block !important; margin-top: 20px; }
+  canvas { filter: brightness(0) invert(1); background: white !important; }
+  .readable canvas { filter: none; }
+  body { background: white !important; color: black !important; }
+  .sec-title { color: black !important; border-bottom: 2px solid black !important; }
+  .ptbl tr { border-bottom: 1px solid #ddd !important; }
+  .sec { page-break-inside: avoid; border-bottom: 1px solid #777 !important; }
+}
+
+.conj-item{margin:8px 12px;padding:9px 11px;background:rgba(8,8,22,.8);
+  border:1px solid var(--border);border-radius:3px;border-left:3px solid var(--rose);animation:sIn .2s ease;}
+@keyframes sIn{from{opacity:0;transform:translateX(8px)}to{opacity:1;transform:translateX(0)}}
+.pred-item{margin:8px 12px;padding:10px 11px;background:rgba(8,8,22,.8);
+  border:1px solid var(--border);border-radius:3px;border-left:3px solid var(--violet);animation:sIn .2s ease;}
+.pred-title{font-weight:700;font-size:11px;color:var(--violet);margin-bottom:5px;}
+.pred-dasha{font-family:'Courier New',monospace;font-size:9px;color:var(--cyan);margin-bottom:3px;}
+.pred-detail{font-size:10px;color:var(--text);line-height:1.4;margin-bottom:4px;}
+.pred-date{font-family:'Courier New',monospace;font-size:8.5px;color:var(--muted);}
+.pred-score{display:inline-block;padding:2px 6px;background:rgba(155,111,255,.15);border:1px solid rgba(155,111,255,.3);border-radius:2px;font-size:9px;font-weight:700;color:var(--violet);margin-top:4px;font-family:'Courier New',monospace;}
+.conj-planets{display:flex;align-items:center;gap:6px;margin-bottom:4px;flex-wrap:wrap;}
+.ctag{padding:2px 7px;border-radius:2px;font-weight:700;font-size:10.5px;border:1px solid;}
+.cop{font-size:12px;color:var(--muted);}
+.chouse{font-family:'Courier New',monospace;font-size:9px;color:var(--cyan);padding:1px 5px;
+  background:rgba(58,240,255,.08);border:1px solid rgba(58,240,255,.2);border-radius:2px;margin-left:auto;}
+.score-badge{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:10px;
+  font-size:10px;font-weight:700;font-family:'Courier New',monospace;border:1px solid;margin-bottom:4px;}
+.sbar-wrap{display:flex;align-items:center;gap:5px;margin:3px 0 5px;}
+.sbar-bg{flex:1;height:5px;background:rgba(255,255,255,.07);border-radius:3px;overflow:hidden;}
+.sbar-fill{height:100%;border-radius:3px;}
+.sfactors{display:flex;gap:3px;flex-wrap:wrap;margin-bottom:4px;}
+.sfchip{padding:1px 5px;border-radius:2px;font-size:9px;font-family:'Courier New',monospace;border:1px solid;}
+.cdate{font-family:'Courier New',monospace;font-size:9px;color:var(--muted);margin-bottom:3px;}
+.cfx{font-size:10.5px;color:var(--text);line-height:1.5;}
+
+/* ── BIRTH FORM MODAL ── */
+#birthModal{position:fixed;inset:0;background:rgba(2,2,12,.92);z-index:500;
+  display:none;align-items:center;justify-content:center;backdrop-filter:blur(8px);}
+#birthModal.open{display:flex;}
+.modal-box{background:var(--bg2);border:1px solid var(--border2);border-radius:6px;
+  padding:24px;width:520px;max-width:96vw;max-height:90vh;overflow-y:auto;box-shadow:0 20px 80px rgba(0,0,0,.8);}
+.modal-box.modal-box-wide{width:800px;}
+.modal-columns{display:grid;grid-template-columns:1fr 200px;gap:20px;align-items:start;}
+.modal-col-left{min-width:0;}
+.modal-col-right{position:sticky;top:0;}
+.modal-title{font-family:Palatino,serif;font-size:16px;font-weight:700;color:var(--gold2);letter-spacing:2px;margin-bottom:16px;}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.form-grid.wide{grid-template-columns:1fr;}
+.fg{display:flex;flex-direction:column;gap:4px;}
+.fg label{font-family:'Courier New',monospace;font-size:9px;color:var(--muted);letter-spacing:1px;text-transform:uppercase;}
+.fg input,.fg select{background:rgba(10,10,28,.9);border:1px solid var(--border2);color:var(--text);
+  padding:6px 10px;border-radius:3px;font-family:'Courier New',monospace;font-size:11px;
+  outline:none;transition:border-color .15s;}
+.fg input:focus,.fg select:focus{border-color:var(--cyan);}
+.fg select option{background:var(--bg2);}
+.modal-btns{display:flex;gap:8px;margin-top:16px;justify-content:flex-end;}
+.modal-btn{padding:7px 20px;border-radius:3px;cursor:pointer;font-family:'Trebuchet MS',sans-serif;font-size:12px;font-weight:700;border:1px solid;transition:all .2s;}
+.modal-btn.primary{background:rgba(200,168,75,.2);border-color:var(--gold);color:var(--gold2);}
+.modal-btn.primary:hover{background:rgba(200,168,75,.35);}
+.modal-btn.cancel{background:transparent;border-color:var(--dim);color:var(--muted);}
+.modal-btn.cancel:hover{border-color:var(--rose);color:var(--rose);}
+
+/* ── TOOLTIP ── */
+#tooltip{position:fixed;pointer-events:none;background:rgba(4,4,18,.97);
+  border:1px solid var(--border2);border-radius:4px;padding:9px 12px;font-size:10.5px;
+  z-index:1000;display:none;max-width:240px;box-shadow:0 6px 30px rgba(0,0,0,.7);}
+.tt-d{font-family:'Courier New',monospace;font-size:10px;color:var(--cyan);margin-bottom:5px;letter-spacing:.8px;}
+.tt-r{display:flex;justify-content:space-between;gap:10px;padding:1.5px 0;font-size:10.5px;}
+.tt-dasha{font-size:9.5px;color:var(--violet);margin-bottom:2px;}
+.tt-yogini{font-size:9.5px;color:var(--teal);margin-bottom:4px;}
+.tt-conj{margin-top:5px;padding-top:4px;border-top:1px solid var(--dim);font-size:10px;}
+
+/* ── KNOT LEGEND ── */
+.kleg{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:5px 16px;
+  background:var(--bg3);border-top:1px solid var(--border);font-size:10px;flex-shrink:0;}
+.kli{display:flex;align-items:center;gap:4px;}
+.kld{width:10px;height:10px;border-radius:50%;border:2px solid;}
+.kll{font-family:'Courier New',monospace;font-size:8.5px;}
+
+/* ── D-CHART WHEEL ── */
+.dwheel-wrap{padding:8px;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.dwheel-canvas{border-radius:4px;background:var(--panel2);}
+#chakraFsWrap:fullscreen{width:100vw;height:100vh;background:#0b0b0e;display:flex;align-items:center;justify-content:center;}
+#chakraFsWrap:-webkit-full-screen{width:100vw;height:100vh;background:#0b0b0e;display:flex;align-items:center;justify-content:center;}
+#chakraFsWrap:fullscreen #chakraContainer{width:min(92vh,92vw);height:min(92vh,92vw);}
+#chakraFsWrap:-webkit-full-screen #chakraContainer{width:min(92vh,92vw);height:min(92vh,92vw);}
+#chakraDetailsPanel{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:4px;margin-top:6px;font-size:9.5px;}
+#chakraDetailsPanel .cd-row{background:var(--panel2,#161616);border:1px solid var(--border3,#333);border-radius:4px;padding:4px 6px;line-height:1.5;}
+#chakraDetailsPanel .cd-row b{color:var(--gold);}
+#chakraDetailsPanel .cd-transit{border-left:3px solid #22ccff;}
+#chakraDetailsPanel .cd-natal{border-left:3px solid var(--gold);}
+#chakraFloatWin.chakra-maximized{top:0!important;left:0!important;width:100vw!important;height:100vh!important;max-width:100vw!important;max-height:100vh!important;border-radius:0;}
+#chakraFloatWin:fullscreen{width:100vw;height:100vh;top:0;left:0;border-radius:0;}
+#chakraFloatWin:-webkit-full-screen{width:100vw;height:100vh;top:0;left:0;border-radius:0;}
+#chakraFloatWin:fullscreen #chakraFloatBody, #chakraFloatWin:-webkit-full-screen #chakraFloatBody{padding:20px;}
+#chakraFloatBody #chakraContainer, #chakraFloatBody #chakraFsWrap{width:100%!important;height:100%!important;}
+/* ── ASPECTS legend ── */
+.asp-legend{display:flex;flex-wrap:wrap;gap:6px;padding:5px 12px;border-top:1px solid var(--border);font-size:9.5px;}
+.aspli{display:flex;align-items:center;gap:4px;}
+.aspld{width:20px;height:2px;border-radius:1px;}
+
+/* ── BUSINESS, MARRIAGE, PRASHNA & MATCHING PANELS ── */
+#bizPanel, #marriagePanel, #prashnaPanel, #matchingPanel{position:fixed;right:0;top:0;bottom:0;width:480px;background:rgba(4,4,18,.98);
+  border-left:1px solid var(--border2);z-index:200;transform:translateX(100%);
+  transition:transform .3s cubic-bezier(.25,.46,.45,.94);overflow-y:auto;backdrop-filter:blur(12px);}
+#bizPanel.open, #marriagePanel.open, #prashnaPanel.open, #matchingPanel.open{transform:translateX(0);}
+.readable #bizPanel, .readable #marriagePanel, .readable #prashnaPanel, .readable #matchingPanel{background:rgba(248,249,250,.98);}
+.biz-card{margin:8px 12px;padding:12px;background:rgba(8,8,22,.7);border:1px solid var(--border);
+  border-radius:4px;border-left:3px solid var(--gold);animation:sIn .25s ease;}
+.readable .biz-card{background:rgba(241,243,245,.9);}
+.biz-card-title{font-family:Palatino,'Book Antiqua',serif;font-size:12px;font-weight:700;color:var(--gold2);
+  margin-bottom:6px;display:flex;align-items:center;gap:6px;}
+.biz-chart-lbl{font-family:'Courier New',monospace;font-size:9px;padding:2px 6px;border-radius:2px;
+  background:rgba(58,240,255,.08);border:1px solid rgba(58,240,255,.2);color:var(--cyan);}
+.biz-planet-tag{display:inline-flex;align-items:center;gap:4px;padding:3px 8px;border-radius:3px;
+  font-weight:700;font-size:11px;border:1px solid;margin-bottom:6px;}
+.biz-fields{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0;}
+.biz-field{padding:3px 8px;border-radius:12px;font-size:10px;font-family:'Courier New',monospace;
+  background:rgba(200,168,75,.1);border:1px solid rgba(200,168,75,.25);color:var(--gold2);}
+.biz-desc{font-size:10.5px;color:var(--text);line-height:1.6;margin-top:6px;}
+.biz-desc strong{color:var(--gold);}
+.biz-house-badge{display:inline-flex;align-items:center;gap:3px;padding:2px 6px;border-radius:2px;
+  font-family:'Courier New',monospace;font-size:9px;font-weight:700;
+  background:rgba(155,111,255,.1);border:1px solid rgba(155,111,255,.25);color:var(--violet);margin:2px;}
+.biz-sign-badge{display:inline-flex;align-items:center;gap:3px;padding:2px 6px;border-radius:2px;
+  font-family:'Courier New',monospace;font-size:9px;font-weight:700;
+  background:rgba(61,255,155,.08);border:1px solid rgba(61,255,155,.2);color:var(--green);margin:2px;}
+.biz-summary{margin:8px 12px;padding:12px;background:var(--glass);border:1px solid var(--glass-border);
+  border-radius:6px;backdrop-filter:blur(10px);box-shadow:0 4px 20px rgba(0,0,0,0.4);}
+.biz-summary h3{font-family:Palatino,serif;font-size:11px;font-weight:700;color:var(--gold);margin-bottom:8px;text-transform:uppercase;letter-spacing:1px;}
+.biz-summary ul{list-style:none;padding-left:0;}
+.biz-summary li{font-size:10.5px;color:var(--text);margin-bottom:5px;display:flex;align-items:flex-start;gap:6px;}
+.biz-summary li::before{content:'\2726';color:var(--gold);font-size:8px;margin-top:2px;}
+.biz-remedy{margin:10px 12px;padding:12px;background:rgba(58,240,255,0.05);border:1px solid rgba(58,240,255,0.15);
+  border-radius:4px;border-left:4px solid var(--cyan);animation:pulse-glow 3s infinite;}
+.biz-remedy-title{font-weight:900;font-size:9px;color:var(--cyan);margin-bottom:4px;text-transform:uppercase;letter-spacing:1px;}
+.biz-remedy p{font-size:10.5px;line-height:1.5;color:var(--text);}
+.sav-grid{display:grid;grid-template-columns:30px 1fr 30px;gap:10px;align-items:center;}
+.sav-lbl{font-family:'Courier New',monospace;font-size:9px;color:var(--muted);}
+.sav-bar-bg{height:4px;background:rgba(255,255,255,0.05);border-radius:2px;overflow:hidden;}
+.sav-bar-fill{height:100%;border-radius:2px;}
+.sav-val{font-size:10px;font-family:'Courier New',monospace;}
+
+.shimmer{background:linear-gradient(90deg, rgba(200,168,75,0.05), rgba(200,168,75,0.2), rgba(200,168,75,0.05));
+  background-size:200% 100%;animation:shimmer 2s infinite linear;}
+@keyframes shimmer{0%{background-position:-200% 0;}100%{background-position:200% 0;}}
+@keyframes pulse-glow{0%{box-shadow:0 0 5px rgba(58,240,255,0.1);}50%{box-shadow:0 0 15px rgba(58,240,255,0.25);}100%{box-shadow:0 0 5px rgba(58,240,255,0.1);}}
+
+
+/* ── PRASHNA SPECIFIC ── */
+.prashna-rule-card{padding:12px;background:rgba(155,111,255,0.05);border-left:3px solid var(--violet);margin-bottom:10px;font-size:11px;}
+.prashna-rule-title{font-weight:bold;color:var(--violet);margin-bottom:4px;text-transform:uppercase;font-size:10px;}
+.verdict-badge{padding:4px 10px;border-radius:4px;font-weight:900;font-size:14px;text-align:center;margin:10px 0;}
+.indicator-row{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(255,255,255,0.05);font-size:11px;}
+.indicator-val{font-weight:bold;color:var(--text);}
+#prashnaRulesModal{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);width:90%;max-width:500px;background:var(--panel2);border:1px solid var(--violet);z-index:1000;display:none;padding:20px;border-radius:8px;box-shadow:0 0 50px rgba(0,0,0,0.8);max-height:80vh;overflow-y:auto;}
+#prashnaRulesModal.open{display:block;}
+.modal-overlay{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.7);z-index:999;display:none;}
+.modal-overlay.open{display:block;}
+.biz-summary{margin:10px 12px;padding:14px;background:linear-gradient(135deg,rgba(200,168,75,.08),rgba(155,111,255,.06));
+  border:1px solid rgba(200,168,75,.2);border-radius:5px;}
+.biz-summary h3{font-family:Palatino,serif;font-size:13px;color:var(--gold);margin-bottom:8px;}
+.biz-summary ul{list-style:none;padding:0;}
+.biz-summary li{padding:3px 0;font-size:10.5px;color:var(--text);}
+.biz-summary li::before{content:'\25B8 ';color:var(--gold);font-weight:bold;}
+.biz-remedy{margin:8px 12px;padding:10px;background:rgba(42,255,204,.05);border:1px solid rgba(42,255,204,.15);
+  border-radius:4px;border-left:3px solid var(--teal);}
+.biz-remedy-title{font-family:'Courier New',monospace;font-size:9px;color:var(--teal);
+  letter-spacing:1px;margin-bottom:4px;text-transform:uppercase;}
+.biz-remedy p{font-size:10.5px;color:var(--text);line-height:1.5;margin:2px 0;}
+
+/* ── ASHTAKAVARGA SAV BARS ── */
+.sav-grid{display:grid;grid-template-columns:40px 1fr 36px;gap:2px;align-items:center;margin:4px 0;}
+.sav-lbl{font-family:'Courier New',monospace;font-size:9px;color:var(--muted);text-align:right;padding-right:4px;}
+.sav-bar-bg{height:14px;background:rgba(255,255,255,.04);border-radius:2px;overflow:hidden;position:relative;}
+.sav-bar-fill{height:100%;border-radius:2px;transition:width .4s ease;position:relative;}
+.sav-bar-fill::after{content:'';position:absolute;top:0;left:0;right:0;bottom:0;
+  background:linear-gradient(90deg,transparent 0%,rgba(255,255,255,.15) 50%,transparent 100%);}
+.sav-val{font-family:'Courier New',monospace;font-size:10px;font-weight:700;text-align:center;}
+.sav-team{display:flex;gap:12px;justify-content:center;align-items:flex-end;margin:10px 0 6px;}
+.sav-team-box{text-align:center;padding:10px 18px;border-radius:4px;border:1px solid;min-width:100px;}
+.sav-team-val{font-size:22px;font-weight:900;font-family:Palatino,serif;}
+.sav-team-lbl{font-family:'Courier New',monospace;font-size:9px;letter-spacing:1px;margin-top:2px;}
+.sav-verdict{text-align:center;font-size:15px;font-weight:900;font-family:Palatino,serif;
+  padding:8px;margin:8px 0;border-radius:4px;}
+  
+/* ── MOBILE RESPONSIVENESS ── */
+@media (max-width: 768px) {
+  .app { height: auto; overflow: visible; }
+  .workspace { 
+    grid-template-columns: 1fr; 
+    height: auto; 
+    overflow: visible; 
+  }
+  .left-col, .right-col { height: auto; border: none; }
+  .center-col { 
+    order: -1; 
+    height: 60vh; 
+    border-bottom: 1px solid var(--border2);
+  }
+  .top-bar { height: auto; position: sticky; top: 0; }
+  .tb1, .tb2, .tb3 { 
+    padding: 10px 8px; 
+    gap: 8px; 
+    justify-content: center; 
+  }
+  .btn { 
+    padding: 6px 12px; 
+    font-size: 10.5px;
+  }
+  .sep { display: none; } /* Hide separators to save space on mobile */
+  .lbl { display: none; } /* Hide labels (PLANETS:, SHOW:, etc) to save space */
+  
+  .range-pill { min-width: 140px; }
+  
+#conjPanel, #activatedPanel, #predictionsPanel, #bizPanel, #marriagePanel, #prashnaPanel, #dashaPanel {
+    width: 100% !important;
+  }
+  
+  .conj-hdr h2 { font-size: 10px; }
+  .modal-box { width: 96vw; padding: 15px; }
+  .modal-box.modal-box-wide { width: 96vw; }
+  .modal-columns { grid-template-columns: 1fr; }
+  .modal-col-right { position: static; }
+  .form-grid { grid-template-columns: 1fr; }
+  
+  /* Make graph full screen on mobile when requested or focused */
+  .center-col.mobile-focus { height: 80vh; }
+}
+
+/* ── MOBILE LANDSCAPE ── */
+@media screen and (orientation: landscape) and (max-height: 500px) {
+  .app { height: 100vh; overflow: hidden; }
+  .workspace { 
+    grid-template-columns: 300px 1fr; 
+    height: calc(100vh - 40px); 
+    overflow: hidden; 
+  }
+  .top-bar { height: 40px; overflow: hidden; display: flex; align-items: center; }
+  .tb1 { padding: 4px 10px; border: none; }
+  .tb2, .tb3 { display: none; } /* Hide extra bars in landscape to save height */
+  .left-col { height: 100%; border-right: 1px solid var(--border2); }
+  .center-col { height: 100%; }
+  .right-col { display: none; } /* Focus on charts in landscape */
+  
+  .dwheel-wrap { padding: 2px; }
+  #dchartCanvas { width: 220px !important; height: 220px !important; }
+}
+
+/* KP15 Predictions dashboard: staged workflow, compact controls */
+#predictionsPanel { width:min(610px,100vw); max-width:100vw; }
+#predictionsContent { padding:12px 15px 55px !important; }
+.pred-control-shell { padding:12px 15px; border-bottom:1px solid var(--border); background:var(--bg2); }
+.pred-label { display:block; font:600 10px 'Courier New',monospace; color:var(--muted); margin:0 0 5px; letter-spacing:.06em; text-transform:uppercase; }
+.pred-mode-select { width:100%; color:var(--text);background:var(--bg3);border:1px solid var(--border2);border-radius:5px;padding:9px 10px;font-size:12px; margin-bottom:10px; }
+.pred-forecast-dates {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:10px;}
+.pred-forecast-dates input {width:100%;min-width:0;box-sizing:border-box;background:var(--bg3);border:1px solid var(--border2);border-radius:4px;color:var(--text);padding:7px 8px;font:11px 'Courier New',monospace;}
+.pred-control-details {border:1px solid var(--border);border-radius:5px;margin-bottom:10px;padding:5px 8px;}
+.pred-control-details summary {cursor:pointer;font-size:11px;color:var(--muted);padding:4px 2px;}
+.pred-date-step {display:flex;flex-wrap:wrap;gap:5px;padding:10px 0;align-items:center;}
+.pred-date-step span {flex-basis:100%;font-size:10px;color:var(--muted);}
+.pred-date-step button {border:1px solid var(--border2);background:var(--bg3);color:var(--text);border-radius:4px;padding:5px 6px;font-size:10px;cursor:pointer;}
+.pred-date-step button:hover {border-color:var(--violet);}
+.pred-chart-options {display:grid;gap:7px;padding:8px 2px;}
+.pred-chart-options label {font-size:11px;color:var(--text);}
+.pred-analyze {width:100%;padding:9px;border:1px solid var(--violet);color:var(--violet);background:rgba(155,111,255,.10);border-radius:5px;}
+.pred-progress {padding:8px;margin:8px 0;color:var(--cyan);font:10px 'Courier New',monospace;}
+.pred-empty-state {color:var(--muted);padding:25px 15px;font:12px 'Courier New',monospace;line-height:1.6;text-align:center;}
+.kp-workflow-hub {scroll-margin-top:52px;}
+.kp-workflow-intro {display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:5px 2px 12px;color:var(--text);font-size:12px;}
+.kp-workflow-intro span {font-size:10px;color:var(--muted);}
+.kp-workflow-tabs {display:flex;gap:4px;overflow:auto;padding:0 0 10px;scrollbar-width:thin;}
+.kp-workflow-tab {flex:0 0 auto;white-space:nowrap;border:1px solid var(--border2);background:var(--bg3);color:var(--muted);border-radius:5px;padding:8px 9px;cursor:pointer;font-size:10px;}
+.kp-workflow-tab.active,.kp-workflow-tab[aria-selected=true] {color:var(--cyan);border-color:var(--cyan);background:rgba(58,240,255,.08);}
+.kp-workflow-pane[hidden] {display:none !important;}
+.kp-workflow-pane {padding:1px 0 15px;}
+.kp-workflow-desc {line-height:1.6;color:var(--muted);font-size:11px;padding:3px 2px 6px;margin:0;}
+.kp-workflow-block {margin:8px 0;border:1px solid var(--border2);border-radius:7px;overflow:hidden;background:rgba(255,255,255,.015);}
+.kp-workflow-block>summary {cursor:pointer;list-style-position:inside;color:var(--text);padding:11px;font-size:11px;font-weight:600;line-height:1.4;}
+.kp-workflow-block[open]>summary {border-bottom:1px solid var(--border);color:var(--cyan);background:rgba(58,240,255,.035);}
+.kp-workflow-block-body {padding:8px 3px 16px;overflow-wrap:anywhere;}
+@media(max-width:480px){#predictionsPanel{width:100vw;}#predictionsContent{padding:8px!important}.kp-workflow-tab{padding:7px 6px;font-size:9px;}}
+
+#partnerPanel {
+  position: fixed;
+  inset: 0 0 0 auto;
+  z-index: 201;
+  width: min(100%, 560px);
+  overflow: auto;
+  background: var(--bg2);
+  color: var(--text);
+  border-left: 1px solid var(--border2);
+  box-shadow: -12px 0 34px #0005;
+  font-size: 12px;
+}
+.partner-panel-header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border2);
+  background: var(--bg2);
+}
+.partner-panel-header h2 { margin: 0; color: var(--gold); font-size: 16px; }
+.partner-panel-body { padding: 12px; }
+#partnerProfile {
+  display: block;
+  width: 100%;
+  margin: 6px 0;
+  padding: 7px;
+  border: 1px solid var(--border2);
+  background: var(--panel);
+  color: var(--text);
+}
+#partnerProfileHint, #partnerComparisonDate { margin: 8px 0; line-height: 1.4; color: var(--muted); }
+#partnerChartGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.partner-chart-cell {
+  min-width: 0;
+  padding: 7px;
+  border: 1px solid var(--border2);
+  border-radius: 4px;
+  background: var(--panel);
+  overflow-wrap: anywhere;
+}
+.partner-chart-cell h3 { margin: 0 0 5px; font-size: 11px; }
+.partner-chart-cell.partner-dasha-cell { width:100%; min-width:0; box-sizing:border-box; }
+.partner-dasha-cell p { margin:3px 0; font-size:10px; line-height:1.35; overflow-wrap:anywhere; }
+.partner-dasha-cell .partner-dasha-period { display:flex; justify-content:space-between; gap:6px; border-bottom:1px solid var(--border); padding:3px 0; }
+.partner-dasha-cell .partner-dasha-period span:last-child { color:var(--muted); text-align:right; }
+.muhurta-timing-row { align-items:flex-start; width:100%; box-sizing:border-box; }
+.muhurta-timing-panel { flex:1 1 0; width:calc(100% - 58px); min-width:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; box-sizing:border-box; }
+.muhurta-timing-group { min-width:0; padding:6px 8px; border:1px solid var(--border); border-radius:4px; background:var(--panel2); font-size:9px; line-height:1.45; }
+.muhurta-timing-group strong { display:block; margin-bottom:3px; }
+.muhurta-timing-group.good strong { color:#00DD99; }
+.muhurta-timing-group.bad strong { color:#FF6688; }
+.muhurta-timing-group .muhurta-window-row { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; padding:2px 0; border-top:1px solid var(--border); }
+.muhurta-timing-group .muhurta-no-windows { color:var(--muted); padding:3px 0; }
+.muhurta-timing-group span:last-child { color:var(--muted); text-align:right; white-space:nowrap; }
+.muhurta-timing-empty { grid-column:1/-1; color:var(--muted); font-size:9px; }
+@media(max-width:640px) { .muhurta-timing-panel { grid-template-columns:1fr; width:100%; } .muhurta-timing-row { flex-wrap:wrap; } .muhurta-timing-row .dasha-lbl { width:100%; text-align:left; } }
+
+.partner-chart-cell canvas { display: block; margin: auto; }
+.partner-chart-cell p { margin: 4px 0; line-height: 1.4; }
+.partner-chart-cell details { padding: 3px 0; }
+.partner-chart-cell summary { cursor: pointer; }
+.partner-chart-cell ul { margin: 4px 0; padding-inline-start: 18px; }
+.partner-current { color: var(--cyan); }
+.partner-selected { color: var(--violet); }
+.partner-legend { margin: 4px 0 8px; font-size: 10px; line-height: 1.4; text-align: center; }
+
+.partner-data {
+  margin: 8px 0;
+  padding: 8px;
+  border: 1px solid var(--border2);
+  border-radius: 4px;
+  background: var(--panel);
+  line-height: 1.4;
+}
+.partner-data > summary { color: var(--gold); cursor: pointer; font-weight: 600; }
+.partner-data h3 { margin: 12px 0 4px; font-size: 12px; }
+.partner-data p { margin: 5px 0; }
+.partner-data-scroll { overflow-x: auto; }
+.partner-data table { width: 100%; border-collapse: collapse; font-size: 11px; }
+.partner-data caption { text-align: left; font-weight: 600; padding: 7px 0 3px; }
+.partner-data th, .partner-data td {
+  padding: 4px 6px;
+  text-align: left;
+  border-bottom: 1px solid var(--border2);
+}
+.partner-data thead th { color: var(--gold); }
+
+
+/* Partner comparison: selectable transit-analysis layers for mini charts */
+.partner-mini-analysis-controls {
+  display:flex; flex-direction:column; gap:5px; margin:8px 0; padding:8px;
+  border:1px solid var(--border); border-radius:5px; background:var(--panel2);
+  font-size:10px;
+}
+.partner-mini-analysis-controls strong { color:var(--text); font-size:10px; }
+.partner-mini-analysis-controls label { display:flex; align-items:center; gap:5px; }
+.partner-mini-analysis-controls small { color:var(--muted); line-height:1.4; }
+#partnerMiniAnalysisSummary { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:6px; margin:6px 0 10px; }
+.partner-mini-analysis-card { padding:7px; border:1px solid var(--border); border-radius:4px; font-size:9px; line-height:1.45; background:var(--panel2); }
+.partner-mini-analysis-card strong { display:block; margin-bottom:3px; color:var(--text); }
+/* ── MUHURTA 24-hour heatmap ── */
+.muhurta-timing-panel{display:flex;flex-direction:column;gap:7px;min-width:0;width:calc(100% - 58px);box-sizing:border-box;}
+.muhurta-heatmap-wrap{min-width:0;padding:7px 9px;border:1px solid var(--border);border-radius:4px;background:var(--panel2);}
+.muhurta-heatmap-head{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:7px;font:9px 'Courier New',monospace;color:var(--muted);}
+.muhurta-heatmap-head strong{color:var(--gold);letter-spacing:1px;}
+.muhurta-heatmap{position:relative;height:104px;margin:0 3px 19px;background:rgba(0,0,0,.22);border-radius:3px;overflow:visible;}
+.muhurta-heatmap-track{position:absolute;left:0;right:0;height:16px;overflow:hidden;border-radius:2px;}
+.choghadiya-day-track{top:0}.choghadiya-night-track{top:18px}.hora-track{top:36px}.caution-track{top:54px}.good-track{top:72px;}
+.mh-segment{position:absolute;top:0;height:100%;min-width:1px;box-sizing:border-box;overflow:hidden;white-space:nowrap;text-align:center;font:8px 'Courier New',monospace;color:#fff;border-right:1px solid rgba(0,0,0,.4);}
+.mh-chog-good{background:rgba(0,174,110,.65)}.mh-chog-bad{background:rgba(190,35,60,.72)}.mh-chog-neutral{background:rgba(120,120,145,.55)}
+.mh-hora-segment{background:rgba(95,105,190,.7);border:1px solid rgba(180,190,255,.22);}
+.mh-bad-segment{background:rgba(255,45,65,.8);border:1px solid #ff6878;box-shadow:0 0 4px rgba(255,45,65,.35);}
+.mh-good-segment{background:rgba(0,220,125,.8);border:1px solid #54ffc0;box-shadow:0 0 4px rgba(0,220,125,.3);}
+.muhurta-heatmap-axis{position:absolute;left:0;right:0;top:106px;height:15px;border-top:1px solid var(--border);}
+.muhurta-heatmap-axis span{position:absolute;transform:translateX(-50%);font:8px 'Courier New',monospace;color:var(--muted);white-space:nowrap;}
+.muhurta-heatmap-axis span:first-child{transform:none}.muhurta-heatmap-axis span:last-child{transform:translateX(-100%)}
+.muhurta-heatmap-legend{display:flex;flex-wrap:wrap;gap:12px;font:8px 'Courier New',monospace;color:var(--muted);}
+.muhurta-heatmap-legend span{display:flex;align-items:center;gap:4px}.muhurta-heatmap-legend i{width:10px;height:7px;display:inline-block;border-radius:1px}.mh-good{background:#00dc7d}.mh-bad{background:#ff455f}.mh-hora{background:#6875c8}.mh-neutral{background:#85859a}
+.muhurta-detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;min-width:0;}
+.muhurta-detail-grid .muhurta-timing-group{min-width:0;max-height:190px;overflow:auto;}
+.muhurta-detail-grid .hora-list{grid-column:1/-1;max-height:150px;}
+.muhurta-detail-grid .hora-list .muhurta-window-row{display:inline-flex;width:calc(25% - 8px);box-sizing:border-box;margin-right:5px;}
+.muhurta-detail-grid .panchang-factors{grid-column:1/-1;}
+.muhurta-caution-note{margin-top:5px;color:#ff8494;font-size:9px;}
+.muhurta-festival-strip,.muhurta-special-yoga{padding:7px 9px;border:1px solid rgba(255,215,0,.3);border-left:3px solid var(--gold);border-radius:3px;background:rgba(255,215,0,.06);font-size:9px;}
+.muhurta-festival-strip>strong{display:block;color:var(--gold);margin-bottom:5px;}
+.muhurta-festival-item{display:grid;grid-template-columns:auto 1fr;gap:3px 8px;margin:4px 0;}.muhurta-festival-item b{color:var(--gold2)}.muhurta-festival-item span{color:var(--muted)}.muhurta-festival-item small{grid-column:1/-1;color:var(--muted)}
+.muhurta-vrat-item{color:var(--cyan);padding:2px 0}.muhurta-special-yoga{color:var(--gold2)}
+@media(max-width:760px){.muhurta-timing-panel{width:100%;}.muhurta-detail-grid{grid-template-columns:1fr}.muhurta-detail-grid .hora-list,.muhurta-detail-grid .panchang-factors{grid-column:auto}.muhurta-detail-grid .hora-list .muhurta-window-row{width:calc(50% - 8px)}.muhurta-heatmap-head{flex-direction:column;align-items:flex-start}}
+
+/* Live local-time marker and current Nakshatra strip on Muhurta heatmap */
+.muhurta-current-strip{display:flex;flex-wrap:wrap;justify-content:space-between;gap:5px 12px;padding:7px 9px;border:1px solid var(--cyan);border-radius:4px;background:rgba(40,210,230,.07);font:10px 'Courier New',monospace;color:var(--text);}
+.muhurta-current-strip strong{color:var(--cyan);letter-spacing:.5px}
+.muhurta-now-line{position:absolute;z-index:5;top:-3px;bottom:-3px;width:2px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.45),0 0 7px rgba(255,255,255,.85);pointer-events:none}
+.muhurta-now-line span{position:absolute;top:-14px;left:50%;transform:translateX(-50%);padding:1px 3px;border-radius:2px;background:#fff;color:#111;font:8px 'Courier New',monospace;font-weight:bold}
+
+/* Active Muhurta and current transit Tara Chakra */
+.muhurta-active-now{display:flex;flex-direction:column;gap:6px;padding:8px 10px;border:1px solid var(--border);border-left:3px solid var(--cyan);border-radius:4px;background:var(--panel2);font-size:9px;}
+.muhurta-active-now>strong{color:var(--gold);font:10px 'Courier New',monospace;letter-spacing:.8px;}
+.muhurta-active-status{align-self:flex-start;padding:3px 7px;border-radius:3px;font-weight:700;letter-spacing:.4px;}
+.muhurta-active-status.good,.muhurta-active-chip.good{color:#baffdc;background:rgba(0,190,110,.18);border:1px solid rgba(0,220,125,.55);}
+.muhurta-active-status.bad,.muhurta-active-chip.bad{color:#ffd0d6;background:rgba(230,40,65,.18);border:1px solid rgba(255,65,85,.6);}
+.muhurta-active-status.neutral,.muhurta-active-chip.neutral{color:var(--text);background:rgba(130,130,150,.14);border:1px solid var(--border);}
+.muhurta-active-list{display:flex;flex-wrap:wrap;gap:5px;}
+.muhurta-active-chip{padding:4px 6px;border-radius:3px;font:9px 'Courier New',monospace;}
+.muhurta-tara-line{padding-top:5px;border-top:1px solid var(--border);color:var(--cyan);line-height:1.5;}
+.muhurta-day-night-note{margin-top:5px;color:var(--muted);font:8px 'Courier New',monospace;}
+
+/* Agent 15 · Sarvatobhadra Chakra. Scoped to SBC only. */
+#predictionsPanel.sbc-expanded{width:min(920px,100vw);max-width:100vw}
+.sbc-panel{color:var(--text);font:13px/1.5 system-ui,sans-serif}
+.sbc-panel h3,.sbc-panel h4{margin:0;color:var(--gold2);font-weight:650;letter-spacing:.01em}
+.sbc-panel h3{font-size:22px}.sbc-panel h4{font-size:15px;margin:18px 0 8px}
+.sbc-heading p,.sbc-muted{color:var(--muted);margin:6px 0 12px;font-size:12px}
+.sbc-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}
+.sbc-panel label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--text);min-width:0}
+.sbc-panel select,.sbc-panel input:not([type=checkbox]){box-sizing:border-box;max-width:100%;min-width:0;background:var(--bg3);color:var(--text);border:1px solid var(--border2);border-radius:5px;padding:8px;font:12px system-ui,sans-serif;color-scheme:dark}
+.sbc-controls select,.sbc-controls input{width:100%}
+.sbc-panel input[type=checkbox]{accent-color:#38c7aa;margin:0}
+.sbc-actions,.sbc-toggle,.sbc-legend{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:8px 0 12px}
+.sbc-toggle label,.sbc-section-head label{flex-direction:row;align-items:center}
+.sbc-panel .btn{min-height:34px;font-size:12px}
+.sbc-meta{padding:11px 12px;background:var(--bg3);border:1px solid var(--border);border-radius:6px;font-size:12px;overflow-wrap:anywhere}
+.sbc-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0}
+.sbc-stats div{padding:10px;background:var(--bg2);border:1px solid var(--border);border-radius:6px;display:flex;flex-direction:column}
+.sbc-stats span{font-size:11px;color:var(--muted)}.sbc-stats strong{font-size:22px;color:var(--text)}
+.sbc-section-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.sbc-legend{font-size:11px}.sbc-legend span{padding:3px 7px;border-radius:4px}
+.sbc-anchor-mark{background:#665117;color:#fff3b4}.sbc-sensitive-mark{background:#184a4c;color:#b3f9ee}.sbc-hit-mark{border:1px solid #e89960;color:#ffd0a8}
+.sbc-grid-scroll{overflow-x:auto;max-width:100%;padding:3px;border:1px solid var(--border2);border-radius:6px;background:#121925}
+.sbc-grid-caption{min-width:590px;text-align:center;color:#c8d4e0;font-size:10px;padding:6px;letter-spacing:.04em}
+.sbc-grid{position:relative;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));grid-template-rows:repeat(9,minmax(60px,1fr));gap:1px;background:#526177;min-width:590px;border:1px solid #526177}
+.sbc-cell{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1px;text-align:center;min-width:0;min-height:60px;padding:2px;background:#1d2838;color:#e4eaf3;border:0;font:11px/1.2 system-ui,sans-serif;cursor:pointer;overflow-wrap:anywhere}
+.sbc-cell.sbc-nakshatra{background:#243448;color:#f2f5ff;font-weight:650}
+.sbc-cell.sbc-rashi{background:#263a48;color:#d0ebff}.sbc-cell.sbc-tithi{background:#283a2f;color:#d3f3c8}.sbc-cell.sbc-swara{background:#332b40;color:#e7d4ff}.sbc-cell small{font-size:8px;color:#b3c4d0}.sbc-cell.is-sensitive{background:#185051}.sbc-cell.is-anchor{background:#665117;color:#fff1af}.sbc-cell.is-hit{box-shadow:inset 0 0 0 2px #e89960}.sbc-cell.is-selected,.sbc-cell:focus-visible{outline:2px solid #fff;outline-offset:-4px;z-index:2}
+.sbc-natal,.sbc-transit{font-size:9px;line-height:1.1;font-weight:700;min-height:0}.sbc-natal{color:#9ec6ff}.sbc-transit{color:#ffae67}
+.sbc-rays{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.sbc-cell-detail{padding:10px;border:1px solid var(--border);border-radius:5px;margin-top:8px;overflow-wrap:anywhere;font-size:12px}
+.sbc-table-wrap{width:100%;overflow-x:auto;border:1px solid var(--border);border-radius:5px;margin:6px 0 12px}
+.sbc-table{width:100%;border-collapse:collapse;font-size:11px;text-align:left}.sbc-table th,.sbc-table td{padding:7px 8px;border-bottom:1px solid var(--border);vertical-align:top;white-space:normal;min-width:65px}
+.sbc-table th{color:var(--gold2);background:var(--bg3);font-weight:600}.sbc-table td{color:var(--text)}.sbc-table tr:last-child td{border:0}
+.sbc-themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.sbc-themes article,.sbc-evidence{padding:11px;border:1px solid var(--border);border-radius:6px;background:var(--bg2)}
+.sbc-themes p,.sbc-evidence p{margin:4px 0;font-size:12px}.sbc-themes small,.sbc-evidence small{font-size:11px;color:var(--muted)}
+.sbc-evidence{margin:6px 0}.sbc-evidence-top{display:flex;justify-content:space-between;gap:6px;align-items:center;margin-bottom:4px}.sbc-dasha{color:#c7d5e7;font-size:11px;border:1px solid var(--border);padding:2px 6px;border-radius:4px}.sbc-dasha.active{color:#9cf3d6;border-color:#419881}
+.sbc-filter-label{max-width:310px}.sbc-details{padding:9px 10px;border:1px solid var(--border);border-radius:5px;margin:8px 0}.sbc-details summary,.sbc-evidence summary{cursor:pointer;color:var(--gold2);font-size:12px}.sbc-details li{margin:5px 0}.sbc-details a{color:#8edfd4}
+@media(max-width:600px){.sbc-controls{grid-template-columns:1fr}.sbc-themes{grid-template-columns:1fr}.sbc-panel h3{font-size:19px}.sbc-stats strong{font-size:18px}.sbc-stats div{padding:7px}.sbc-section-head{align-items:flex-start}.sbc-grid-scroll{overscroll-behavior-x:contain}#predictionsPanel.sbc-expanded{width:100vw}}
+/* Agent 16: source-aware name anchors and separate partner overlay. */
+.sbc-name-action{grid-column:1/-1;align-items:flex-start;margin:0;gap:8px}
+.sbc-name-action .sbc-muted{flex:1;min-width:130px;margin:0;overflow-wrap:anywhere}
+.sbc-partner-natal,.sbc-partner-transit{font-size:9px;line-height:1.1;font-weight:700;min-height:0}
+.sbc-partner-natal{color:#8defcb}.sbc-partner-transit{color:#d9b5ff}
+.sbc-cell.is-partner-anchor{border:2px dashed #8defcb}
+.sbc-cell.is-anchor.is-partner-anchor{border:2px dashed #8defcb;background:#665117}
+.sbc-panel [hidden]{display:none!important}
+.sbc-cell.is-partner-hit{outline:1px dashed #d9b5ff;outline-offset:-3px}
+.sbc-cell.is-selected{outline:2px solid white;outline-offset:-4px}
+.sbc-timeline-chart{border:1px solid var(--border);border-radius:6px;padding:8px;margin:10px 0;overflow-x:auto}
+.sbc-timeline-axis{display:flex;justify-content:space-between;gap:8px;margin-bottom:6px;color:var(--muted);font-size:10px}
+.sbc-timeline-row{display:grid;grid-template-columns:minmax(110px,36%) minmax(100px,1fr);gap:8px;align-items:center;min-height:23px}
+.sbc-timeline-row span{font-size:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sbc-timeline-track{position:relative;background:var(--bg3);border-radius:3px;height:11px}
+.sbc-timeline-track i{position:absolute;height:100%;min-width:1px;background:#6e92a7;border-radius:2px;opacity:.55}
+.sbc-timeline-track i.active{background:#58dcbf;opacity:1}
+.sbc-timeline-track i.partner{background:#9257c8}
+.sbc-timeline-track i.partner.active{background:#d9b5ff;opacity:1}
+
+/* Agent 17 — SBC / KP compact independent profile panels. */
+.sbc-panel .sbc-kp-profile { margin: 12px 0; padding: 10px; border: 1px solid var(--border, #566375); border-radius: 8px; min-width: 0; }
+.sbc-panel .sbc-kp-profile h5 { font-size: 13px; margin: 0 0 8px; }
+.sbc-panel #sbcKPEvent { max-width: 100%; }
+.sbc-panel #sbcExportTimeline { margin: 8px 0; white-space: normal; }
+
+/* Agent 18 — semantic palette independent of planet/owner/direction identities. */
+#bizPanel { max-width:100vw; }
+#bizPanel.sbc-business-expanded { width:min(920px,100vw); }
+.biz-sbc-details { margin:8px 12px; border:1px solid var(--border2); border-radius:8px; padding:10px; min-width:0; }
+.biz-sbc-details > summary { font:600 13px/1.5 system-ui,sans-serif; color:var(--gold2); cursor:pointer; }
+#bizSbcHost { min-width:0; margin-top:10px; }
+.sbc-tone-supportive { --tone-fg:#86efac;--tone-bg:#164e36;--tone-ray:#52d987; }
+.sbc-tone-challenging { --tone-fg:#fecaca;--tone-bg:#6b2634;--tone-ray:#f87171; }
+.sbc-tone-neutral { --tone-fg:#e2e8f0;--tone-bg:#39475b;--tone-ray:#a7b4c7; }
+.sbc-tone-mixed { --tone-fg:#fde68a;--tone-bg:#684b1c;--tone-ray:#eab946; }
+.sbc-tone-conditional { --tone-fg:#ddd6fe;--tone-bg:#49376b;--tone-ray:#bca6fa; }
+.sbc-tone-undetermined { --tone-fg:#cbd5e1;--tone-bg:#374151;--tone-ray:#79899e; }
+.sbc-panel .sbc-tone { display:inline-block; font-weight:650; font-size:10px; line-height:1.35; color:var(--tone-fg,#e2e8f0); background:var(--tone-bg,#39475b); border:1px solid var(--tone-ray,#a7b4c7); padding:2px 6px; border-radius:4px; vertical-align:middle; white-space:normal; }
+.sbc-panel .sbc-tone-border { border-left:4px solid var(--tone-ray,#79899e); }
+.sbc-panel .sbc-cell-contact-row { display:flex; flex-wrap:wrap; justify-content:center; gap:2px; }
+.sbc-panel .sbc-cell-contact,.sbc-panel .sbc-transit .sbc-tone,.sbc-panel .sbc-partner-transit .sbc-tone { font-size:8px; padding:1px 3px; line-height:1.15; }
+.sbc-panel .sbc-grid { grid-template-rows:repeat(9,minmax(76px,1fr)); }
+.sbc-panel .sbc-timeline-track i[class*="sbc-tone-"] { background:var(--tone-ray,#79899e); }
+.sbc-panel .sbc-timeline-track i.partner { border:1px dashed currentColor; box-sizing:border-box; }
+.sbc-panel .sbc-evidence-top { flex-wrap:wrap; }
+.sbc-panel [id$="sbcKPEvent"] { max-width:100%; }
+.sbc-panel [id$="sbcExportTimeline"] { margin:8px 0; white-space:normal; }
+.sbc-market-direction { display:inline-block; font-size:11px; font-weight:700; border-radius:4px; padding:2px 5px; white-space:nowrap; }
+.sbc-market-rising { color:#86efac; background:#164e36; }.sbc-market-falling { color:#fecaca; background:#6b2634; }.sbc-market-flat { color:#e2e8f0; background:#39475b; }
+.sbc-panel .sbc-market-section .sbc-table { min-width:840px; }
+.sbc-panel .sbc-market-section .sbc-table td a { overflow-wrap:anywhere; }
+.sbc-panel [data-sbc18="marketImport"] { font-size:11px; max-width:220px; padding:4px; }
+.sbc-panel [data-sbc18="dailyResult"] .sbc-table { min-width:420px; }
+.sbc-panel [data-sbc18="dailyResult"] h4 { margin-top:14px; }
+.sbc-panel .sbc-natal .sbc-tone,.sbc-panel .sbc-partner-natal .sbc-tone { font-size:8px; padding:1px 3px; line-height:1.15; }
+
+/* Agent 19 — HIT panel (same accessible palette as SBC) */
+.hit-panel{position:fixed;right:0;top:0;bottom:0;width:850px;max-width:100vw;background:var(--bg,#10121e);border-left:1px solid var(--border2);z-index:200;transform:translateX(100%);transition:transform .3s cubic-bezier(.25,.46,.45,.94);overflow-y:auto;overscroll-behavior:contain;color:var(--text,#e9edf5)}
+.hit-controls,.hit-content{padding:14px 16px}.hit-controls{border-bottom:1px solid var(--border);background:rgba(255,155,58,.05)}.hit-content{padding-bottom:60px}.hit-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}.hit-fields label{display:flex;flex-direction:column;gap:5px;font-size:11px;color:var(--text)}.hit-fields input,.hit-fields select{min-width:0;padding:7px;border:1px solid var(--border2);border-radius:4px;background:#1b2332;color:#e9edf5;color-scheme:dark;font:inherit}.hit-actions{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:9px 0}.hit-muted{color:var(--muted,#a6b1c3);font-size:11px;line-height:1.5;margin:6px 0}.hit-report{display:grid;gap:8px;line-height:1.5;font-size:12px}.hit-report h3{color:var(--amber);font-size:14px;margin:10px 0 2px}.hit-report details{border:1px solid var(--border);padding:9px;border-radius:5px;min-width:0}.hit-report summary{cursor:pointer;font-weight:600;color:var(--text)}.hit-table-wrap{max-width:100%;overflow:auto;border:1px solid var(--border);border-radius:5px}.hit-table{width:100%;border-collapse:collapse;font-size:11px}.hit-table th,.hit-table td{text-align:left;vertical-align:top;padding:7px;border-bottom:1px solid var(--border);min-width:48px}.hit-table th{background:#242c3a;color:#e9edf5;white-space:nowrap}.hit-table tbody tr:nth-child(even){background:rgba(128,145,170,.04)}.hit-badge{display:inline-block;color:var(--tone-fg,#e2e8f0);background:var(--tone-bg,#39475b);border:1px solid var(--tone-ray,#a7b4c7);border-radius:4px;padding:2px 6px;font-size:10px;font-weight:650;white-space:nowrap}.hit-no-contact{color:var(--muted)}.hit-overview{display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding:10px;border:1px solid var(--border);border-radius:5px}.hit-overview strong{font-size:24px}.hit-overview span:last-child{font-size:11px}.hit-report + .hit-report{margin-top:20px}@media(max-width:480px){.hit-controls,.hit-content{padding:10px}.hit-fields{grid-template-columns:1fr}.hit-panel h2{font-size:13px}}
+
+/* Agent 21 — reference chart: even 81-cell geometry, spiral numbering and
+   two-tier quarter ruler, named directions, contact colours independent of anchors. */
+.sbc-panel .sbc-compass-layout{display:grid;grid-template-columns:24px minmax(800px,1fr) 24px;align-items:stretch;min-width:848px}
+.sbc-panel .sbc-compass-side{writing-mode:vertical-rl;display:flex;align-items:center;justify-content:center;letter-spacing:.12em;font-size:10px;font-weight:700;color:#d5deef}
+.sbc-panel .sbc-compass-side:first-child{transform:rotate(180deg)}
+.sbc-panel .sbc-grid-caption{min-width:848px;font-weight:700}
+.sbc-panel .sbc-grid{min-width:800px;aspect-ratio:1/1;grid-template-rows:repeat(9,minmax(0,1fr));gap:1px}
+.sbc-panel .sbc-cell{padding:10px 3px 3px;min-height:0;gap:2px;overflow:auto;scrollbar-width:thin}
+.sbc-panel .sbc-cell-label{font-size:11px;font-weight:650;line-height:1.12}
+.sbc-panel .sbc-cell-number{position:absolute;top:2px;left:3px;font-size:8px;color:#c5cfdd;font-variant-numeric:tabular-nums}
+.sbc-panel .sbc-quarter-ruler{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;border:1px solid #536378;border-radius:3px;line-height:1}
+.sbc-panel .sbc-quarter-ruler>span{display:flex;flex-direction:column;border-right:1px solid #536378;font-size:9px;padding:1px}
+.sbc-panel .sbc-quarter-ruler>span:last-child{border:0}.sbc-panel .sbc-quarter-ruler small{font-size:8px}
+.sbc-panel .sbc-contact-supportive{box-shadow:inset 0 -3px #52d987}
+.sbc-panel .sbc-contact-challenging{box-shadow:inset 0 -3px #f87171}
+.sbc-panel .sbc-contact-mixed{box-shadow:inset 0 -3px #eab946}
+.sbc-panel .sbc-contact-conditional{box-shadow:inset 0 -3px #bca6fa}
+.sbc-panel .sbc-contact-neutral,.sbc-panel .sbc-contact-undetermined{box-shadow:inset 0 -3px #a7b4c7}
+.sbc-panel .sbc-sensitive-label{display:block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#b5f2e9;font-size:8px;flex-shrink:0}
+.sbc-symbolic-grid{min-width:650px;display:grid;grid-template-columns:repeat(9,1fr);grid-template-rows:repeat(9,1fr);aspect-ratio:1;background:#536378;gap:1px}
+.sbc-symbolic-cell{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;background:#1d2838;color:#dbe6f3;font-size:10px;text-align:center;padding:8px 2px 2px;overflow-wrap:anywhere}
+.sbc-symbolic-cell.sbc-symbolic-star{background:#243448}.sbc-symbolic-cell small{position:absolute;top:2px;left:3px;color:#b3c4d0;font-size:8px}.sbc-symbolic-cell strong{color:#e9c77c;font-size:12px}
+
+/* Agent 22: NATIONAL SBC, extended report controls. */
+#mundanePanel .mundane-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}
+#mundanePanel .mundane-controls label{font-size:11px;color:var(--muted);display:flex;flex-direction:column;gap:4px}
+#mundanePanel .mundane-controls select,#mundanePanel .mundane-controls input{min-width:0;padding:6px;background:var(--panel);color:var(--text);border:1px solid var(--border2);border-radius:4px;font-size:12px}
+.sbc-mundane-grid{min-width:720px;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));grid-template-rows:repeat(9,minmax(0,1fr));aspect-ratio:1;background:#536378;gap:1px}
+.sbc-mundane-cell{position:relative;min-width:0;min-height:0;overflow:auto;background:#1c293b;color:#e1eafa;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border:0;padding:9px 2px 3px;font-size:9px;text-align:center;overflow-wrap:anywhere;box-shadow:inset 0 -3px var(--tone-ray,#78899b);cursor:pointer}
+.sbc-mundane-cell strong{font-weight:650;font-size:10px;line-height:1.1}
+.sbc-mundane-cell>small{position:absolute;top:2px;left:3px;color:#bbc8d6;font-size:8px}
+.sbc-mundane-cell.is-foundation{background:#544621}
+.sbc-mundane-cell.is-geo{outline:2px solid #62d5ff;outline-offset:-3px}
+.sbc-mundane-cell:focus-visible{outline:2px solid white;outline-offset:-3px}
+.sbc-mundane-cell .sbc-tone{font-size:7px;padding:1px 3px;line-height:1.1}
+.sbc-panel [data-ext="body"] h5{margin:12px 0 5px;color:var(--gold,#e9c77c)}
+
+/* Agent 23: Reference-style SBC with four external, aligned quarter bands.
+   Chart background, natal anchoring, Tara and observed Vedha are independent. */
+.sbc-reference-frame{display:grid;grid-template-columns:124px minmax(882px,1fr) 124px;grid-template-rows:102px auto 102px;min-width:1130px;background:#72844b;border:1px solid #35452a;gap:0;align-items:stretch}
+.sbc-reference-frame.sbc-frame-no-bands{grid-template-columns:minmax(882px,1fr);grid-template-rows:auto;min-width:882px}
+.sbc-reference-core{grid-row:2;grid-column:2;min-width:0}
+.sbc-frame-no-bands .sbc-reference-core{grid-row:1;grid-column:1}
+.sbc-reference-frame .sbc-grid,.sbc-reference-frame .sbc-mundane-grid{width:100%;min-width:0;aspect-ratio:1/1;grid-template-columns:repeat(9,minmax(0,1fr));grid-template-rows:repeat(9,minmax(0,1fr));gap:0;border:0;background:#26362a}
+.sbc-reference-frame .sbc-cell,.sbc-reference-frame .sbc-mundane-cell{border:1px solid #50604d;min-width:0;min-height:0;padding:11px 2px 3px;overflow:auto;scrollbar-width:thin}
+.sbc-reference-frame .sbc-ref-colors .sbc-cell,.sbc-reference-frame .sbc-ref-colors .sbc-mundane-cell{background:var(--sbc-ref-bg,#fff);color:#17251d;box-shadow:none}
+.sbc-reference-frame .sbc-ref-colors .sbc-cell small,.sbc-reference-frame .sbc-ref-colors .sbc-mundane-cell>small{color:#37423a}
+.sbc-reference-frame .sbc-ref-colors .sbc-cell.is-anchor,.sbc-reference-frame .sbc-ref-colors .sbc-mundane-cell.is-foundation{box-shadow:inset 0 0 0 4px #e0ac13}
+.sbc-reference-frame .sbc-ref-colors .sbc-cell.is-sensitive:not(.is-anchor){border:2px solid #487d78}
+.sbc-reference-frame .sbc-ref-colors .sbc-cell.is-hit:not(.is-anchor){box-shadow:inset 0 -3px #e1772d}
+.sbc-reference-frame .sbc-ref-colors .sbc-cell.is-partner-anchor{border:3px dashed #4a9971}
+.sbc-reference-frame .sbc-ref-colors .sbc-cell.is-selected,.sbc-reference-frame .sbc-ref-colors .sbc-cell:focus-visible{outline:3px solid #264979;outline-offset:-4px}
+.sbc-reference-frame .sbc-ref-colors .sbc-cell.is-partner-hit{outline-color:#7652a8}
+.sbc-reference-frame .sbc-ref-colors .sbc-sensitive-label{font-weight:550;color:#294c43!important;white-space:normal;line-height:1.05}
+.sbc-reference-frame .sbc-ref-colors .sbc-natal{color:#174a83}
+.sbc-reference-frame .sbc-ref-colors .sbc-transit{color:#97420e}
+.sbc-reference-frame .sbc-ref-colors .sbc-partner-natal{color:#116441}
+.sbc-reference-frame .sbc-ref-colors .sbc-partner-transit{color:#58348c}
+.sbc-ref-star,.sbc-ref-hindi,.sbc-ref-full,.sbc-ref-zodiac{display:block}
+.sbc-ref-star{font-size:13px;font-weight:750;line-height:1}
+.sbc-ref-hindi{font-size:14px;font-weight:650;line-height:1.2}
+.sbc-ref-full{font-size:10px;line-height:1.1;font-weight:550}
+.sbc-ref-zodiac{font-size:22px;line-height:1}
+.sbc-tara-chip{display:inline-block;border:1px solid currentColor;border-radius:3px;font-size:9px;font-weight:650;padding:1px 3px;line-height:1.15;white-space:normal}
+.sbc-tara-supportive{background:#d3f2d2;color:#174d2d!important}
+.sbc-tara-challenging{background:#ffd9d5;color:#8b2526!important}
+.sbc-tara-neutral{background:#e3e9ef;color:#344658!important}
+.sbc-tara-matrix td[class*=sbc-tara-]{font-weight:600}
+.sbc-tara-matrix td b{font-variant-numeric:tabular-nums;display:inline-block;min-width:20px}
+.sbc-ref-band{display:grid;min-width:0;min-height:0;color:#142219;text-align:center;font:9px/1.08 system-ui,sans-serif}
+.sbc-band-east{grid-row:1;grid-column:2;grid-template-columns:repeat(9,minmax(0,1fr))}
+.sbc-band-west{grid-row:3;grid-column:2;grid-template-columns:repeat(9,minmax(0,1fr))}
+.sbc-band-north{grid-row:2;grid-column:1;grid-template-rows:repeat(9,minmax(0,1fr))}
+.sbc-band-south{grid-row:2;grid-column:3;grid-template-rows:repeat(9,minmax(0,1fr))}
+.sbc-band-key{display:grid;place-items:center;color:#fcfff1;font-size:10px;font-weight:700;padding:3px}
+.sbc-band-star{display:grid;min-width:0;min-height:0;border:1px solid #40523d;background:#e3e8d0}
+.sbc-band-east .sbc-band-star,.sbc-band-west .sbc-band-star{grid-template-columns:repeat(4,minmax(0,1fr))}
+.sbc-band-north .sbc-band-star,.sbc-band-south .sbc-band-star{grid-template-rows:repeat(4,minmax(0,1fr))}
+.sbc-band-quarter{min-width:0;min-height:0;display:grid;align-items:stretch;border-right:1px solid #59654d;background:#f6f7e9;overflow:hidden}
+.sbc-band-east .sbc-band-quarter,.sbc-band-west .sbc-band-quarter{grid-template-rows:17px 17px 17px 16px minmax(0,1fr);grid-template-columns:minmax(0,1fr)}
+.sbc-band-north .sbc-band-quarter,.sbc-band-south .sbc-band-quarter{grid-template-columns:18px 18px 14px 23px minmax(0,1fr);grid-template-rows:minmax(0,1fr);border-bottom:1px solid #59654d}
+.sbc-band-quarter>span,.sbc-band-quarter>b{display:flex;justify-content:center;align-items:center;border-bottom:1px solid #8b9983;min-width:0;min-height:0;overflow:hidden}
+.sbc-band-pada{background:#fcfcf2;color:#182b1a}
+.sbc-band-sound{font-weight:650;background:#e4ebd2;overflow-wrap:anywhere}
+.sbc-band-quarter>.sbc-quarter-markers{display:flex;flex-wrap:wrap;align-content:flex-start;align-items:flex-start;justify-content:center;gap:1px;overflow:auto;scrollbar-width:thin;background:#fffdf6}
+.sbc-quarter-marker{font-size:7px;font-weight:700;color:#29467e;white-space:nowrap}
+.sbc-band-star.sbc-band-abhijit{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;background:#e3c2ad;font-size:9px;gap:2px;overflow:hidden}
+.sbc-band-north .sbc-band-quarter>span,.sbc-band-south .sbc-band-quarter>span{border-right:1px solid #8b9983}
+.sbc-panel .sbc-grid-scroll{overscroll-behavior-x:contain}
+/* Full reference chart fits modern desktop panels; smaller screens scroll. */
+#predictionsPanel.sbc-expanded{width:min(1240px,100vw);max-width:100vw}
+.sbc-reference-frame .sbc-cell,.sbc-reference-frame .sbc-mundane-cell{justify-content:safe center}
+.sbc-reference-frame .sbc-cell-label{flex-shrink:0}
+.sbc-reference-frame .sbc-ref-colors .sbc-cell.is-hit:not(.is-anchor).sbc-contact-supportive{box-shadow:inset 0 -3px #298f50}
+.sbc-reference-frame .sbc-ref-colors .sbc-cell.is-hit:not(.is-anchor).sbc-contact-challenging{box-shadow:inset 0 -3px #ca4145}
+.sbc-reference-frame .sbc-ref-colors .sbc-cell.is-hit:not(.is-anchor).sbc-contact-mixed{box-shadow:inset 0 -3px #c89127}
+.sbc-ref-legend{display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:10px;margin:4px 0}
+.sbc-ref-legend strong{margin-right:4px}
+.sbc-ref-legend span{padding:2px 6px;border-radius:3px;color:#17251d;border:1px solid #70806b;font-weight:650}
+
+body.preview{font-family:system-ui,sans-serif;background:#141c24;color:#e4eef8;display:block;padding:16px;overflow:auto;height:auto;min-height:100vh;margin:0;box-sizing:border-box}
+.preview-wrap{max-width:1350px;margin:auto;padding:0 0 30px}
+.preview h1{font-size:25px;margin:5px 0 10px}.preview h2{font-size:17px;margin:16px 0 7px}.preview p{font-size:13px;line-height:1.5}
+.preview input,.preview select{font-family:inherit}.preview .sbc-grid-scroll{max-height:none}.preview .sbc-controls{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.preview .sbc-controls label{min-width:175px}.preview .sbc-reference-core .sbc-grid{min-width:0}
+.preview .sbc-mundane-cell{font:inherit}.preview .sbc-cell-label{font-size:14px}
+.preview .sbc-ref-hindi{font-family:"Noto Sans Devanagari","Mangal",system-ui,sans-serif}
+.preview .sbc-reference-core .sbc-grid .sbc-cell{padding:12px 2px 4px;overflow:auto}
+.preview .sbc-reference-frame .sbc-ref-colors .sbc-cell.is-anchor{box-shadow:inset 0 0 0 4px #e0ac13}
+.preview .sbc-meta{color:#d9e7ef}.preview .sbc-table{color:#e2e8f0}
+.preview .sbc-cell-detail{position:relative;color:#e2e8f0}.preview .preview-scroll{overflow-x:auto}
+</style></head><body class="preview"><main class="preview-wrap sbc-panel"><h1>Sarvatobhadra Chakra</h1><p>Agent 23 reference chart preview. Choose a birth Nakshatra to see its complete Navatara classification. This preview does not calculate or invent natal or transit planetary positions; open the full application for live ephemeris, Dasha and Vedha.</p><div class="sbc-controls"><label>Birth Nakshatra<select id="birthStar"></select></label><label>Quarter bands<select id="bands"><option value="show">Show D1 / D9 / pada / sound</option><option value="hide">Hide outer bands</option></select></label><div id="opts" style="display:contents"></div></div><div id="legend"></div><div class="sbc-grid-scroll"><div class="sbc-grid-caption">EAST ↑ · NORTH left · SOUTH right · WEST bottom</div><div id="frame"></div></div><div id="details" class="sbc-cell-detail" role="status">Select a chart cell to inspect its quarter details.</div><h2>Navatara · three series</h2><div id="matrix"></div><p class="sbc-muted">The image-style lord colours, Tara grades, and current Vedha contact grades are independent. Traditional symbolism is not an empirical forecast. In this preview contact colours show the unscored baseline because no planet positions are present.</p></main><script>/* Agent 15: SBC grid + current transit evidence.
+ * Sources: supplied SK Anil guide §§2–5 and screenshot (grid literal labels);
+ * https://ayurastro.com/assets/sarvatobhadra-chakra-guide.pdf (Abhijit bounds);
+ * https://www.panchang.now/guides/sarvatobhadra-chakra (tithi/vara grouping).
+ * Astrological traditions, not empirically validated predictions.
+ */
+(function(root){
+'use strict';
+const MOD=(n,m)=>((n%m)+m)%m, valid=x=>typeof x==='number'&&Number.isFinite(x);
+const SIGNS=['Aries','Taurus','Gemini','Cancer','Leo','Virgo','Libra','Scorpio','Sagittarius','Capricorn','Aquarius','Pisces'];
+const LORDS=['Mars','Venus','Mercury','Moon','Sun','Mercury','Venus','Mars','Jupiter','Saturn','Saturn','Jupiter'];
+const PLANETS=['Sun','Moon','Mars','Mercury','Jupiter','Venus','Saturn','Rahu','Ketu'];
+const N27=['Ashwini','Bharani','Krittika','Rohini','Mrigashira','Ardra','Punarvasu','Pushya','Ashlesha','Magha','Purva Phalguni','Uttara Phalguni','Hasta','Chitra','Swati','Vishakha','Anuradha','Jyeshtha','Mula','Purva Ashadha','Uttara Ashadha','Shravana','Dhanishta','Shatabhisha','Purva Bhadrapada','Uttara Bhadrapada','Revati'];
+const N28=[...N27.slice(0,21),'Abhijit',...N27.slice(21)];
+const TITHI=[['Nanda','Sun, Tue',[1,6,11]],['Bhadra','Mon, Wed',[2,7,12]],['Jaya','Thu',[3,8,13]],['Rikta','Fri',[4,9,14]],['Purna','Sat',[5,10,15,30]]];
+const GRID=[
+['A','Krittika','Rohini','Mrigashira','Ardra','Punarvasu','Pushya','Ashlesha','AA'],
+['Bharani','oo','A','Va/Ba','Ka','Ha','Da','oo','Magha'],
+['Ashwini','La','Lri','Taurus','Gemini','Cancer','Lree','Ma','Purva Phalguni'],
+['Revati','Cha','Aries','O','Nanda','OU','Leo','Ta','Uttara Phalguni'],
+['Uttara Bhadrapada','Dha','Pisces','Rikta','Purna','Bhadra','Virgo','Pa/Sha/Na','Hasta'],
+['Purva Bhadrapada','Sa','Aquarius','Aha','Jaya','Am','Libra','Ra','Chitra'],
+['Shatabhisha','Ga','Aei','Capricorn','Sagittarius','Scorpio','Ae','Ta','Swati'],
+['Dhanishta','Ree','Kha','Ja','Bh','Ya','Na','Ree','Vishakha'],
+['EE','Shravana','Abhijit','Uttara Ashadha','Purva Ashadha','Mula','Jyeshtha','Anuradha','E']
+];
+const VOWELS=new Set(['0:0','0:8','8:0','8:8','1:1','1:7','7:1','7:7','2:2','2:6','6:2','6:6','3:3','3:5','5:3','5:5']);
+// Spiral cell numbering, table in Rau & Choudhary p.6 (printed pages).
+const NUMBER_GRID=Array.from({length:9},()=>Array(9));let sn=1;
+for(let k=0;k<5;k++){const end=8-k;for(let c=k;c<=end;c++)NUMBER_GRID[k][c]=sn++;for(let r=k+1;r<=end;r++)NUMBER_GRID[r][end]=sn++;for(let c=end-1;c>=k;c--)NUMBER_GRID[end][c]=sn++;for(let r=end-1;r>k;r--)NUMBER_GRID[r][k]=sn++;}
+const REFERENCE_LABELS={'0:0':'a (अ)','0:8':'ā (आ)','8:8':'i (इ)','8:0':'ī (ई)','1:1':'u (उ)','1:7':'ū (ऊ)','7:7':'ṛ (ऋ)','7:1':'ṝ (ॠ)','2:2':'ḷ (ऌ)','2:6':'ḹ (ॡ)','6:6':'e (ए)','6:2':'ai (ऐ)','3:3':'o (ओ)','3:5':'au (औ)','5:5':'aṃ (अं)','5:3':'aḥ (अः)','1:2':'A / अ','1:3':'V / B','1:6':'Ḍ / D','3:7':'Ṭ / T','4:7':'P / Ś / N','6:7':'TH / t','7:6':'N','7:4':'BH','5:1':'S / SH','4:1':'DHA / D','7:2':'KH / GH'};
+const CELLS=Object.freeze(GRID.flatMap((row,r)=>row.map((label,c)=>{
+ const id=r+':'+c, side=r===0?'East':c===8?'South':r===8?'West':c===0?'North':null;
+ const type=N28.includes(label)?'nakshatra':SIGNS.includes(label)?'rashi':TITHI.some(t=>t[0]===label)?'tithi':VOWELS.has(id)?'swara':'akshara';
+ return Object.freeze({id,r,c,label,type,number:NUMBER_GRID[r][c],referenceLabel:REFERENCE_LABELS[id]||label,side:type==='nakshatra'?side:null});
+})));
+const cell=id=>CELLS.find(x=>x.id===id), byLabel=(label,type)=>CELLS.find(x=>x.label===label&&(!type||type===x.type));
+const LATTA={Venus:5,Mercury:7,Rahu:9,Ketu:9,Sun:17,Saturn:21,Moon:22,Jupiter:23,Mars:26};
+const SENSITIVE={1:'Janma',10:'Karma',16:'Sanghatika',18:'Samudayika',19:'Adhana',23:'Vinasa',25:'Organization / family',26:'Jati',27:'Desa'};
+const UPA={5:'Vidyumukha',8:'Shula',14:'Sannipata',18:'Ketu (Upagraha)',21:'Ulka',22:'Kampa',23:'Vajra',24:'Nirghata'};
+const SMT={Sun:[['Rahu',9],['Ketu',9],['Ketu',15]],Moon:[['Mars',7],['Sun',12]],Mars:[['Mercury',4],['Moon',12]],Mercury:[['Jupiter',5],['Saturn',17]],Jupiter:[['Venus',6],['Rahu',12]],Venus:[['Saturn',8],['Mercury',18]],Saturn:[['Sun',9],['Jupiter',12]],Rahu:[['Moon',9],['Mars',13]],Ketu:[['Moon',9],['Mars',13]]};
+const MEAN={Mars:0.524,Mercury:0.986,Jupiter:0.0831,Venus:0.986,Saturn:0.0335};
+const EXALT={Sun:0,Moon:1,Mars:9,Mercury:5,Jupiter:3,Venus:11,Saturn:6};
+const AREAS={1:['Wellbeing'],2:['Finance & wealth','Family'],3:['Travel & relocation','Career & business'],4:['Property & vehicles','Family','Education'],5:['Education','Family'],6:['Career & business','Wellbeing'],7:['Marriage & relationships','Career & business'],8:['Finance & wealth','Wellbeing'],9:['Education','Travel & relocation'],10:['Career & business'],11:['Finance & wealth','Career & business'],12:['Travel & relocation','Finance & wealth']};
+function nak(lon,abhijit=true){
+ if(!valid(lon))return null;
+ const sid=MOD(lon,360), arc=360/27, index=Math.min(26,Math.floor(sid/arc)), pada=Math.min(4,Math.floor((sid-index*arc)/(360/108))+1);
+ const gridStar=abhijit&&sid>=276+2/3&&sid<280+53/60+20/3600?'Abhijit':N27[index];
+ return {sid,index,name:N27[index],pada,gridStar,gridCell:byLabel(gridStar,'nakshatra').id,sign:Math.floor(sid/30)};
+}
+const offset=(index,count)=>Number.isInteger(index)&&index>=0&&index<27&&Number.isInteger(count)&&count>=1?MOD(index+count-1,27):null;
+function padaNavamsas(star){
+ const i=N27.indexOf(star);if(i<0)return [];
+ return Array.from({length:4},(_,p)=>({pada:p+1,navamsa:MOD(i*4+p,12)+1,sign:Math.floor((i*4+p)/9)+1}));
+}
+function pada88(n){if(!n)return null;const p=MOD(n.index*4+n.pada-1+87,108);return {index:Math.floor(p/4),name:N27[Math.floor(p/4)],pada:p%4+1};}
+function rays(from,dir){
+ const x=typeof from==='string'?cell(from):from;if(!x||x.type!=='nakshatra')return [];
+ // Clockwise from this edge: front = inward; forward = clockwise tangent.
+ const inward={East:[1,0],South:[0,-1],West:[-1,0],North:[0,1]}[x.side];
+ const tang={East:[0,1],South:[1,0],West:[0,-1],North:[-1,0]}[x.side];
+ if(!inward||!['Front','Vama','Dakshina'].includes(dir))return [];
+ const k=dir==='Vama'?1:dir==='Dakshina'?-1:0, dr=inward[0]+k*tang[0], dc=inward[1]+k*tang[1];
+ const path=[];for(let r=x.r+dr,c=x.c+dc;r>=0&&r<9&&c>=0&&c<9;r+=dr,c+=dc)path.push(cell(r+':'+c));
+ // Guide §3: Front only hits opposite nakshatra; diagonals hit all traversed cells.
+ return dir==='Front'?path.filter(t=>t.type==='nakshatra'):path;
+}
+// M.K. Agarwal, Mystics of Sarvatobhadra Chakra, Navamsa Vedha p.35:
+// opposite star's mirrored quarter (1→4, 2→3). Do not extrapolate
+// four equal Abhijit padas into the ordinary 27-star longitude system.
+function frontPada(n,abhijit=true){
+ if(!n||!Number.isInteger(n.pada)||n.pada<1||n.pada>4||n.gridStar!==n.name)return {status:'unavailable',reason:'Source is not an ordinary grid-star quarter.'};
+ const z=rays(n.gridCell,'Front')[0];if(!z||z.label==='Abhijit')return {status:'unavailable',reason:'Opposite grid cell is Abhijit or missing; four ordinary padas are undefined.'};
+ const i=N27.indexOf(z.label),p=5-n.pada;if(i<0)return {status:'unavailable',reason:'Target ordinary star unavailable.'};
+ const start=(i*4+p-1)*360/108,end=start+360/108;
+ if(abhijit&&start<280+53/60+20/3600&&end>276+2/3)return {status:'unavailable',reason:'Target quarter overlaps the separate Abhijit grid span.'};
+ return {status:'calculated',targetIndex:i,targetStar:z.label,targetPada:p,cellId:z.id,sourcePada:n.pada,targetSign:Math.floor((start+end)/2/30),navamsa:MOD(i*4+p-1,12)+1,rule:'Agarwal p.35 opposite quarter mirror (P1↔P4, P2↔P3); ordinary 27-star padas only'};
+}
+
+// Rau & Choudhary, printed pp.8–11, 19, 31–32. Keep the previous
+// guide's results available; never mix offset bases silently.
+const RAU_SPEED=Object.freeze({Mars:46/60+11/3600,Mercury:113/60+32/3600,Jupiter:14/60+4/3600,Venus:75/60+42/3600,Saturn:7/60+45/3600});
+const RAU_LATTA=Object.freeze({Sun:12,Mars:3,Jupiter:6,Saturn:8,Moon:-22,Mercury:-7,Venus:-5,Rahu:-9,Ketu:-9});
+const RAU_SENSITIVE={1:'Janma',10:'Karma',16:'Sanghatika',18:'Samudayika',19:'Adhana',23:'Vinasa',24:'Desa',25:'Manas',26:'Jati',5:'Abhisheka'};
+const RAU_FRIENDS={Sun:['Moon','Mars','Jupiter'],Moon:['Sun','Mercury'],Mars:['Sun','Moon','Jupiter'],Mercury:['Sun','Venus'],Jupiter:['Sun','Moon','Mars'],Venus:['Mercury','Saturn'],Saturn:['Mercury','Venus'],Rahu:['Ketu'],Ketu:['Rahu']};
+const RAU_ENEMIES={Sun:['Venus','Saturn'],Moon:[],Mars:['Mercury'],Mercury:['Moon'],Jupiter:['Mercury','Venus'],Venus:['Sun','Moon'],Saturn:['Sun','Moon','Mars'],Rahu:PLANETS.filter(x=>!['Rahu','Ketu'].includes(x)),Ketu:PLANETS.filter(x=>!['Rahu','Ketu'].includes(x))};
+// Phonetic transcription of Appendix A's 27 ordinary stars. Nonstandard
+// clusters kept marked unresolved rather than guessed; ordinary padas only.
+const SYLLABLES=['chu che cho lā','lī lu le lo','ā ī u a','o vā vī vu','ve vo kā kī','ku kam nka cha','ke ko hā hī','hu he ho ḍā','ḍī ḍu ḍe ḍo','mā mī mu me','mo ṭā ṭi ṭu','ṭe ṭo pā pī','pu śā nā dhā','pe po rā ri','ru re ro thā','thī thu the tho','nā nī nu ne','no yā ye yu','ye yo bā bī','bu thā bhā dhā','be bo jā jī','śī śu śe śo','gā gī gu ge','go sā sī su','se so thā thī','thu sma gna thā','the tho chā chī'].map(x=>x.split(' '));
+const SV={'a':'0:0','ā':'0:8','i':'8:8','ī':'8:0','u':'1:1','ū':'1:7','e':'6:6','ai':'6:2','o':'3:3','au':'3:5','am':'5:5'};
+const LETTER={'a':'1:2','ā':'1:2','v':'1:3','b':'1:3','k':'1:4','h':'1:5','ḍ':'1:6','m':'2:7','ṭ':'3:7','p':'4:7','r':'5:7','th':'6:7','n':'7:6','y':'7:5','bh':'7:4','j':'7:3','kh':'7:2','g':'6:1','s':'5:1','ś':'5:1','dh':'4:1','ch':'3:1','l':'2:1'};
+function birthSounds(n){if(!n||n.gridStar!==n.name)return {syllable:null,swara:null,akshara:null,reason:'Abhijit has no established ordinary quarter mapping.'};
+ const syllable=SYLLABLES[n.index]?.[n.pada-1];if(!syllable)return {syllable:null,swara:null,akshara:null,reason:'Missing quarter'};
+ if(['nka','sma','gna'].includes(syllable))return {syllable,swara:null,akshara:null,reason:'Compound sound in Appendix A; verify manually.'};
+ if(n.name==='Krittika'){const cells=['0:8','8:0','1:1','1:2'];return {syllable,swara:['0:8','8:0','1:1','0:0'][n.pada-1],akshara:cells[n.pada-1],reason:'Rau Appendix B Krittika vowel/name cell; anchors may share one cell.'};}
+ if(n.name==='Rohini'&&n.pada===1)return {syllable,swara:'3:3',akshara:'3:3',reason:'Rau Appendix B Rohini vowel-initial O; anchors share a cell.'};
+ const v=Object.keys(SV).sort((a,b)=>b.length-a.length).find(x=>syllable.endsWith(x)),con=v?syllable.slice(0,-v.length):'';
+ return {syllable,swara:SV[v]||null,akshara:LETTER[con||v]||null,reason:'Appendix A/B ordinary birth-pada sound; transliteration convention; manual override available.'};
+}
+function rauNature(name,tr){
+ if(name==='Moon'){const t=tithiOf(tr.Sun?.sid,tr.Moon?.sid);return !t?'undetermined':t.number>=5&&t.number<=25?'supportive':'challenging';}
+ if(name==='Mercury'){
+  const m=nak(tr.Mercury?.sid,false);if(!m)return 'undetermined';
+  const mal=['Sun','Mars','Saturn','Rahu','Ketu',...(rauNature('Moon',tr)==='challenging'?['Moon']:[])];
+  if(mal.some(p=>{const z=nak(tr[p]?.sid,false);return z&&z.index===m.index&&z.pada===m.pada;}))return 'challenging';
+  return mal.every(p=>valid(tr[p]?.sid))&&rauNature('Moon',tr)!=='undetermined'?'supportive':'undetermined';
+ }
+ return ['Jupiter','Venus'].includes(name)?'supportive':'challenging';
+}
+function rauStrength(p,sign,ntr,m,dignity){
+ const own=p==='Rahu'?5:p==='Ketu'?11:null, lord=sign===own?p:LORDS[sign];
+ const relation=lord===p?'own':RAU_FRIENDS[p]?.includes(lord)?'friendly':RAU_ENEMIES[p]?.includes(lord)?'enemy':'neutral';
+ const base={own:100,friendly:75,neutral:50,enemy:25}[relation],effect=ntr==='supportive'?base:ntr==='challenging'?125-base:null;
+ const multiplier=dignity==='exalted'||m.label.startsWith('Fast')?3:m.label==='Retrograde'?2:1;
+ return {relation,base,effect,multiplier,weighted:effect===null?null:effect*multiplier,rule:'Rau p.10–11 sign relation and motion multiplier; descriptive units, not probability'};
+}
+// Ch.5 symbolic placements only, not physical planet positions. Each table
+// uses an inclusive 28-star cycle (offset 28 = preceding star).
+const SYMBOLIC_LAYOUTS={fortnight:{seed:'Sun',offsets:{Ketu:12,Mercury:28,Venus:3,Mars:5,Moon:12,Rahu:16,Saturn:26,Jupiter:17}},day:{seed:'Moon',offsets:{Sun:5,Mars:7,Mercury:10,Rahu:13,Jupiter:14,Venus:19,Ketu:21,Saturn:25}},moment:{seed:'Sun',offsets:{Moon:3,Mars:7,Saturn:12,Mercury:13,Rahu:19,Jupiter:20,Ketu:25,Venus:27}}};
+function symbolicLayout(points,kind){
+ const spec=SYMBOLIC_LAYOUTS[kind],seed=spec&&points?.find(x=>x.planet===spec.seed),i=N28.indexOf(seed?.gridStar);
+ if(i<0)return null;
+ return {kind,seed:spec.seed,seedStar:seed.gridStar,points:PLANETS.map(planet=>{const offset=planet===spec.seed?1:spec.offsets[planet],star=N28[MOD(i+offset-1,28)];return {planet,offset,star,cellId:byLabel(star,'nakshatra').id};})};
+}
+const CORNERS={'Bharani:4':'0:0','Krittika:1':'0:0','Ashlesha:4':'0:8','Magha:1':'0:8','Vishakha:4':'8:8','Anuradha:1':'8:8','Shravana:4':'8:0','Dhanishta:1':'8:0'};
+const LINKED={Ardra:[36,50,46,55],Hasta:[42,53,46,54,44],'Purva Ashadha':[35,38,42,54],'Uttara Bhadrapada':[38,44,49,47]};
+// Distinct additional contacts, not additional geometric rays.
+function specialVedha(n,paths){
+ const out=[];if(n.gridStar===n.name&&CORNERS[n.name+':'+n.pada]){out.push({cellId:CORNERS[n.name+':'+n.pada],direction:'Corner quarter',rule:'Rau p.8 corner-adjacent quarter'});out.push({cellId:'4:4',direction:'Corner quarter',rule:'Rau p.8 paired Purna tithi'});}
+ for(const id of new Set(paths.flatMap(r=>r.path))){const c=cell(id);for(const num of LINKED[c?.label]||[]){const t=CELLS.find(c=>c.number===num);out.push({cellId:t.id,direction:'Linked letter',from:id,rule:'Rau p.8 and Appendix B linked Namanakshatra'});}}
+ return [...new Map(out.map(x=>[x.cellId+'|'+x.direction,x])).values()];
+}
+function rauLatta(n,p){if(!n||!RAU_LATTA[p])return null;const count=RAU_LATTA[p],index=MOD(n.index+Math.sign(count)*(Math.abs(count)-1),27);return {planet:p,offset:Math.abs(count),direction:count>0?'forward':'backward',from:n.name,index,name:N27[index],cellId:byLabel(N27[index],'nakshatra').id};}
+function chartContacts(report){
+ const rows=[];for(const r of report.allRays||[])for(const cellId of r.path)rows.push({planet:r.planet,cellId,direction:r.direction,nature:r.nature,mechanism:'Vedha'});
+ rows.push(...(report.specialContacts||[]).filter(x=>x.direction!=='Juti'));for(const p of report.points||[])rows.push({planet:p.planet,cellId:p.gridCell,nature:p.nature,mechanism:'Occupancy',direction:'Juti'});
+ return rows;
+}
+
+function motion(name,pos,sun,mode='measured'){
+ if(['Sun','Moon','Rahu','Ketu'].includes(name))return {label:'All three',dirs:['Front','Vama','Dakshina']};
+ if(!valid(pos?.speed))return {label:'Unknown speed',dirs:[]};
+ if(pos.speed<0)return {label:'Retrograde',dirs:['Dakshina']};
+ if(pos.speed===0)return {label:'Stationary (front convention)',dirs:['Front']};
+ if(mode==='front')return {label:'Direct (front only)',dirs:['Front']};
+ if(mode==='lecture'&&!valid(sun?.sid))return {label:'Solar longitude unavailable',dirs:[]};
+ const fast=mode==='lecture'?Math.abs(MOD(pos.sid-sun.sid+180,360)-180)<=60:pos.speed>(mode==='rau'?RAU_SPEED[name]:MEAN[name]);
+ return {label:fast?'Fast (convention)':'Direct',dirs:[fast?'Vama':'Front']};
+}
+function tithiOf(sun,moon){
+ if(!valid(sun)||!valid(moon))return null;
+ const n=Math.floor(MOD(moon-sun,360)/12)+1, group=TITHI[(n-1)%5];
+ return {number:n,withinPaksha:(n-1)%15+1,paksha:n<=15?'Shukla':'Krishna',group:group[0],weekday:group[1],cell:byLabel(group[0],'tithi').id};
+}
+function anchors(natal,options={}){
+ const moon=nak(natal?.Moon?.sid,options.abhijit!==false), tithi=tithiOf(natal?.Sun?.sid,natal?.Moon?.sid);
+ const a=[{name:'Janma Nakshatra',cell:moon?.gridCell||null,label:moon?.gridStar||null},{name:'Rashi (Moon sign)',cell:moon?byLabel(SIGNS[moon.sign],'rashi').id:null,label:moon?SIGNS[moon.sign]:null},{name:'Tithi',cell:tithi?.cell||null,label:tithi?`${tithi.paksha} ${tithi.withinPaksha} · ${tithi.group}`:null}];
+ for(const [key,type,name] of [['swara','swara','Swara'],['akshara','akshara','Akshara']]){
+  const auto=options.anchorBasis==='birth'&&moon?birthSounds(moon):null;
+  const choice=auto?.[key]||options[key],c=cell(choice),compatible=c&&(c.type===type||auto&&key==='akshara'&&c.type==='swara');a.push({name,cell:compatible?c.id:null,label:compatible?(options.motion==='rau'?c.referenceLabel:c.label):null,source:auto?auto.reason:'Manually verified name cell'});
+ }
+ return {moon,tithi,anchors:a,birthSound:moon?birthSounds(moon):null};
+}
+function houseForSign(asc,sign){
+ if(!Number.isInteger(asc)||asc<0||asc>11||!Number.isInteger(sign)||sign<0||sign>11)return null;
+ const shared=root.JYOTISH_SHARED_ENGINE;
+ return shared?.houseFromAsc?.({asc:{sn:asc}},{sn:sign})??MOD(sign-asc,12)+1;
+}
+function houseInfo(name,natal,asc){
+ const sign=valid(natal?.[name]?.sid)?Math.floor(MOD(natal[name].sid,360)/30):null;
+ const placement=houseForSign(asc,sign);
+ const owned=LORDS.flatMap((lord,s)=>lord===name?[houseForSign(asc,s)]:[]).filter(Boolean);
+ return {placement,owned,areas:[...new Set([placement,...owned].flatMap(h=>AREAS[h]||[]))]};
+}
+function starSigns(index){if(!Number.isInteger(index)||index<0||index>=27)return [];const begin=index*360/27,end=(index+1)*360/27-1e-7;return [...new Set([Math.floor(begin/30),Math.floor(end/30)])];}
+function natural(name,transits){
+ if(['Jupiter','Venus'].includes(name))return 'supportive';
+ if(['Sun','Mars','Saturn','Rahu','Ketu'].includes(name))return 'challenging';
+ if(name==='Moon'){
+  const elong=valid(transits.Sun?.sid)&&valid(transits.Moon?.sid)?MOD(transits.Moon.sid-transits.Sun.sid,360):null;
+  return elong===null?'undetermined':elong<180?'supportive':'challenging'; // phase-based convention, not strength score
+ }
+ return 'conditional'; // Mercury needs association/aspect convention, not assumed.
+}
+function nature(name,transits,info,mode){
+ if(mode==='rau')return {nature:rauNature(name,transits),rule:'Rau p.8: Moon tithis 5–25; Mercury same ordinary pada with malefic'};
+ const base=natural(name,transits);if(mode!=='functional')return {nature:base,rule:'Natural/phase convention; Mercury conditional'};
+ const h=info.owned, judgments=[];
+ if(h.includes(1)||h.some(x=>[5,9].includes(x)))judgments.push('supportive');
+ if(h.some(x=>[3,6,8,11].includes(x)))judgments.push('challenging');
+ if(h.some(x=>[4,7,10].includes(x))&&['supportive','challenging'].includes(base))judgments.push(base==='supportive'?'challenging':'supportive');
+ const unique=[...new Set(judgments)];
+ return {nature:unique.length>1?'mixed':unique[0]||(h.length&&h.every(x=>[2,12].includes(x))?'neutral':base),rule:'Guide §3 functional lordship; conflicting ownership left mixed; node/dispositor and Mercury aspect conditions not evaluated'};
+}
+function evaluate(ctx={}){
+ const natal=ctx.natal||{}, transits=ctx.transits||{}, options=ctx.options||{}, a=anchors(natal,options), asc=valid(ctx.asc?.sid)?Math.floor(MOD(ctx.asc.sid,360)/30):null, activeDasha=Array.isArray(ctx.dasha)?ctx.dasha.filter(x=>PLANETS.includes(x.lord)):[];
+ const dashaKnown=activeDasha.some(x=>x.level==='MD'), active=new Set(activeDasha.map(x=>x.lord));
+ const missingNatal=PLANETS.filter(p=>!nak(natal[p]?.sid,options.abhijit!==false)),missingTransit=PLANETS.filter(p=>!nak(transits[p]?.sid,options.abhijit!==false));
+ if(!a.moon||!a.tithi||asc===null)return {status:'unavailable',reason:'Natal D1 Ascendant and both luminary longitudes are required.',anchors:a.anchors,missingNatal,missingTransit};
+ const rau=options.motion==='rau',janma=a.moon.index, sensitive=Object.entries(rau?RAU_SENSITIVE:SENSITIVE).map(([n,label])=>({offset:+n,label,index:offset(janma,+n),name:N27[offset(janma,+n)]})),
+ latta=rau?PLANETS.map(p=>rauLatta(nak(transits[p]?.sid,false),p)).filter(Boolean):PLANETS.map(p=>({planet:p,offset:LATTA[p],index:offset(janma,LATTA[p]),name:N27[offset(janma,LATTA[p])]})), p88=pada88(a.moon);
+ const sun=nak(transits.Sun?.sid,options.abhijit!==false);
+ const upagrahas=sun?Object.entries(UPA).map(([off,name])=>({name,offset:+off,index:rau?N27.indexOf(N28[MOD(N28.indexOf(sun.gridStar)+(+off)-1,28)]):offset(sun.index,+off),star:rau?N28[MOD(N28.indexOf(sun.gridStar)+(+off)-1,28)]:N27[offset(sun.index,+off)]})):[];
+ const points=[], natalPoints=[], allRays=[], evidence=[],specialContacts=[];
+ const push=(p,mechanism,target,meta={})=>{
+  const info=houseInfo(p,natal,asc), related=meta.natalPlanet?houseInfo(meta.natalPlanet,natal,asc):null;
+  const dasha=dashaKnown?(active.has(p)&&(!meta.natalPlanet||active.has(meta.natalPlanet))?'active':active.has(p)||meta.natalPlanet&&active.has(meta.natalPlanet)?'partial':'background'):'unknown';
+  const signs=meta.targetSigns??(Number.isInteger(meta.targetIndex)?starSigns(meta.targetIndex):[]), targetHouses=signs.map(s=>houseForSign(asc,s)).filter(Boolean);
+  const houses=[...new Set([...targetHouses,info.placement,...info.owned,related?.placement,...(related?.owned||[])].filter(Boolean))].sort((a,b)=>a-b);
+  const areas=[...new Set(houses.flatMap(h=>AREAS[h]||[]))], n=nature(p,transits,info,options.nature);
+  const point=points.find(q=>q.planet===p);
+  evidence.push({id:[p,mechanism,target,meta.direction||'',meta.natalPlanet||''].join('|'),planet:p,mechanism,target,...meta,transitStar:point?.name||null,transitPada:point?.pada??null,transitGrid:point?.gridStar||null,dasha,houses,houseLords:houses.map(h=>`H${h} ${LORDS[MOD(asc+h-1,12)]}`),areas,planetHouse:info.placement,ownedHouses:info.owned,nature:meta.natureOverride||n.nature,natureRule:meta.natureOverride?'Rau p.19 Latta is always a caution indicator':n.rule,
+  interpretation:mechanism==='Vedha'?(n.nature==='supportive'?'Traditional support signal; consider constructive action.':n.nature==='challenging'?'Traditional friction signal; review commitments and allow flexibility.':'Traditional mixed or conditional contact; no directional claim.'):'Traditional attention indicator; review the relevant life themes without treating it as an event forecast.'});
+ };
+ for(const p of PLANETS){const n=nak(natal[p]?.sid,options.abhijit!==false);if(n)natalPoints.push({planet:p,...n,nature:nature(p,natal,houseInfo(p,natal,asc),options.nature).nature});}
+ for(const p of PLANETS){
+  const pos=transits[p], n=nak(pos?.sid,options.abhijit!==false);if(!n)continue;
+  const m=motion(p,pos,transits.Sun,options.motion||'measured'), info=houseInfo(p,natal,asc), ntr=nature(p,transits,info,options.nature);
+  const ex=rau&&p==='Rahu'?2:rau&&p==='Ketu'?8:EXALT[p], dignity=ex===undefined?'unrated':n.sign===ex?'exalted':n.sign===MOD(ex+6,12)?'debilitated':'normal';
+  const multiplier=dignity==='exalted'?3:dignity==='debilitated'?0.5:m.label==='Retrograde'?2:1;
+  const strength=rau?rauStrength(p,n.sign,ntr.nature,m,dignity):null;
+  points.push({planet:p,...n,strength,speed:valid(pos.speed)?pos.speed:null,motion:m.label,nature:ntr.nature,dignity,multiplier:strength?.multiplier??multiplier});
+  for(const dir of m.dirs){
+   const path=rays(n.gridCell,dir);if(!path.length)continue;
+   const fp=dir==='Front'?frontPada(n,options.abhijit!==false):null;
+   allRays.push({planet:p,direction:dir,from:n.gridCell,path:path.map(x=>x.id),nature:ntr.nature,frontPada:fp,quarterCoverage:dir==='Front'?fp:{status:'star-level-only',reason:'Agarwal Navamsa Vedha is explicitly front-direction only. No diagonal quarter refinement in this convention.'}});
+   if(fp?.status==='calculated'){
+    const hit=(target)=>fp.targetIndex===target.index&&fp.targetPada===target.pada;
+    if(hit(a.moon))push(p,'Birth Pada front Vedha',fp.targetStar+' P'+fp.targetPada,{direction:dir,cellId:fp.cellId,targetIndex:fp.targetIndex,targetPada:fp.targetPada,targetSigns:[fp.targetSign],navamsa:fp.navamsa,precision:'quarter',rule:fp.rule});
+    if(hit(p88))push(p,'88th Pada front Vedha',fp.targetStar+' P'+fp.targetPada,{direction:dir,cellId:fp.cellId,targetIndex:fp.targetIndex,targetPada:fp.targetPada,targetSigns:[fp.targetSign],navamsa:fp.navamsa,precision:'quarter',rule:fp.rule});
+   }
+   for(const anchor of a.anchors.filter(x=>x.cell&&path.some(c=>c.id===x.cell))){
+    const target=cell(anchor.cell),meta={direction:dir,cellId:anchor.cell,rule:rau?'Rau pp.7–8 directional geometry':'Guide §3/4A; screenshot ray geometry'};
+    if(target.type==='rashi')meta.targetSigns=[SIGNS.indexOf(target.label)];
+    if(target.type==='nakshatra')meta.targetIndex=janma;
+    push(p,'Vedha',anchor.name+' · '+anchor.label,meta);
+   }
+   // Sensitive-star ray hits (not an exact pada ray): distinct from anchor hits.
+   for(const s of sensitive.filter(s=>s.offset!==1&&path.some(c=>c.label===s.name)))push(p,'Sensitive Vedha',s.name,{direction:dir,cellId:byLabel(s.name,'nakshatra').id,targetIndex:s.index,offset:s.offset,rule:'Guide §4F; star-level only'});
+   if(path.some(c=>c.label===p88.name))push(p,'88th Pada star Vedha',p88.name+' (star only)',{direction:dir,cellId:byLabel(p88.name,'nakshatra').id,targetIndex:p88.index,rule:'Guide §4C; star-level ray, quarter refinement is listed separately where established'});
+   for(const u of upagrahas.filter(u=>path.some(c=>c.label===u.star)))push(p,'Upagraha Vedha',u.name+' · '+u.star,{direction:dir,offset:u.offset,targetIndex:u.index,cellId:byLabel(u.star,'nakshatra').id,rule:'Guide §4D; star-level ray contact'});
+
+  }
+  if(rau){
+   const extra=specialVedha(n,allRays.filter(r=>r.planet===p)),sounds=birthSounds(n);
+   extra.push({cellId:n.gridCell,direction:'Juti',rule:'Rau p.13 occupancy of natal star'});
+   extra.push({cellId:byLabel(SIGNS[n.sign],'rashi').id,direction:'Sign occupancy',rule:'Rau p.13 rashi occupancy'});
+   if(sounds.akshara)extra.push({cellId:sounds.akshara,direction:'Pada letter',rule:'Rau p.16 quarter Namanakshatra'});
+   for(const x of extra){specialContacts.push({...x,planet:p,nature:ntr.nature,mechanism:'Vedha'});for(const anchor of a.anchors.filter(a=>a.cell===x.cellId))push(p,'Vedha',anchor.name+' · '+anchor.label,{direction:x.direction,cellId:x.cellId,rule:x.rule});}
+  }
+  const l=latta.find(x=>x.planet===p);if(rau?l?.index===janma:l&&n.index===l.index)push(p,'Latta',l.name,{offset:l.offset,targetIndex:l.index,cellId:rau?l.cellId:n.gridCell,...(rau?{direction:l.direction,natureOverride:'challenging'}:{}),rule:rau?'Rau p.19 directional inclusive 27-star count from transit planet; Abhijit omitted':'Guide §4B, inclusive 27-star count from Janma'});
+  if(n.index===janma&&n.pada===a.moon.pada)push(p,'Birth Pada transit',n.name+' P'+n.pada,{targetIndex:n.index,cellId:n.gridCell,rule:'Guide §4F; exact 27-star birth pada occupancy, not exact pada Vedha'});
+  if(n.index===p88.index&&n.pada===p88.pada)push(p,'88th Pada',p88.name+' P'+p88.pada,{targetIndex:p88.index,cellId:n.gridCell,rule:'Guide §4C, 88th inclusive pada of 108'});
+  for(const s of sensitive.filter(s=>s.index===n.index))push(p,'Sensitive transit',s.name,{offset:s.offset,targetIndex:s.index,cellId:n.gridCell,rule:'Guide §4F, inclusive 27-star count'});
+  for(const u of upagrahas.filter(u=>rau?u.star===n.gridStar:u.index===n.index))push(p,'Upagraha contact',u.name+' · '+u.star,{offset:u.offset,targetIndex:u.index,cellId:n.gridCell,rule:'Guide §4D; direct occupancy only; compound confirmation below'});
+  for(const [np,specs] of Object.entries(SMT)){
+   const nn=nak(natal[np]?.sid,false);if(!nn)continue;
+   for(const [tp,count] of specs)if(tp===p&&n.index===offset(nn.index,count))push(p,'SMT',np+' · '+n.name,{natalPlanet:np,offset:count,targetIndex:n.index,cellId:n.gridCell,rule:'Guide §4E; both natal and transit lords must be active'});
+  }
+ }
+ const challengingJanma=new Set(evidence.filter(e=>e.mechanism==='Vedha'&&e.target.startsWith('Janma Nakshatra')&&e.nature==='challenging').map(e=>e.planet));
+ for(const e of evidence.filter(e=>e.mechanism==='Upagraha contact'||e.mechanism==='Upagraha Vedha')){
+  e.compound=challengingJanma.size>=2&&(e.nature==='challenging'||active.has(e.planet))?'two challenging Janma Vedha contacts + challenging/active occupant':'single contact; compound rule not confirmed';
+ }
+ const sunSide=sun?(rau?['North','East','East','East','South','South','South','West','West','West','North','North'][sun.sign]:cell(sun.gridCell).side):null;
+ const sideSigns={East:['Taurus','Gemini','Cancer'],South:['Leo','Virgo','Libra'],West:['Scorpio','Sagittarius','Capricorn'],North:['Aquarius','Pisces','Aries']};
+ const sideTithi={East:'Nanda',South:'Bhadra',West:'Jaya',North:'Rikta'};
+ const solarVowels={East:[1,33,57,73],South:[9,39,61,75],West:[17,45,65,77],North:[25,51,69,79]};
+ const asta=a.anchors.map(x=>{
+  const c=cell(x.cell);let affected=null;
+  if(c&&sunSide){if(c.type==='nakshatra')affected=c.side===sunSide;else if(c.type==='rashi')affected=sideSigns[sunSide].includes(c.label);else if(c.type==='tithi')affected=sideTithi[sunSide]===c.label;else if(rau&&c.type==='swara')affected=solarVowels[sunSide].includes(c.number);else if(rau&&c.type==='akshara')affected=({East:c.number>=34&&c.number<=38,South:c.number>=40&&c.number<=44,West:c.number>=46&&c.number<=50,North:c.number>=52&&c.number<=56})[sunSide];}
+  return {anchor:x.name,affected}; // name-letter directional zones not inferred.
+ });
+ const unknownMotion=points.filter(x=>x.motion==='Unknown speed'||x.motion==='Solar longitude unavailable').map(x=>x.planet);
+ const themes=Object.values(AREAS).flat().filter((x,i,arr)=>arr.indexOf(x)===i).map(area=>{
+  const rows=evidence.filter(e=>e.areas.includes(area)), confirmed=rows.filter(e=>e.dasha==='active');
+  const support=confirmed.filter(e=>e.mechanism==='Vedha'&&e.nature==='supportive').length, friction=confirmed.filter(e=>e.mechanism==='Vedha'&&e.nature==='challenging').length;
+  return {area,contacts:rows.length,active:confirmed.length,support,friction,summary:support&&friction?'Mixed traditional contacts':support?'Supportive Vedha contacts':friction?'Challenging Vedha contacts':confirmed.length?'Active traditional attention indicators':rows.length?'Background / unconfirmed contacts':'No sampled contact; not a prediction of absence'};
+ });
+ const gaps=[];if(missingNatal.length)gaps.push('Missing natal planets: '+missingNatal.join(', '));if(missingTransit.length)gaps.push('Missing transit planets: '+missingTransit.join(', '));if(unknownMotion.length)gaps.push('Speed unavailable: '+unknownMotion.join(', '));if(a.anchors.some(x=>!x.cell))gaps.push('Some Panchka name cells are unresolved; choose a verified spoken name or manual cells.');if(!dashaKnown)gaps.push('No active MD in shared Vimshottari tree; Dasha confirmation unavailable.');
+ return {status:gaps.length?'partial':'calculated',convention:{grid:'Screenshot east-top clockwise',counts:rau?'Rau: 27-star Latta / sensitive counts; 28-star solar Upagrahas (p.18 example)':'27-star inclusive offsets; Abhijit used only for grid placement',motion:options.motion||'measured',nature:options.nature||'natural'},anchors:a.anchors,birthSound:a.birthSound,moon:a.moon,tithi:a.tithi,natalPoints,points,allRays,specialContacts,evidence,sensitive,latta,p88,upagrahas,asta,sunSide,challengingJanma:[...challengingJanma],themes,dasha:activeDasha,gaps,missingNatal,missingTransit,limits:['Exact front-quarter Vedha uses the mirrored ordinary pada convention; diagonal paths remain star-level under the documented front-only Navamsa rule; Abhijit quarter assignment remains unverified.','Upagraha star-level Vedha is evaluated; other aspect traditions and Graha Yuddha are not evaluated. Direct/ray contacts are distinct from compound confirmation.','No guaranteed events, financial, health or mortality outcomes. Dignity multipliers are descriptive, not probabilities.']};
+}
+// Collect discrete observed intervals; does not fabricate precise ingress/egress time.
+function windows(samples){
+ const out=[],open=new Map();
+ for(const sample of samples){
+  const present=new Map((sample.evidence||[]).map(e=>[e.id+'|'+e.dasha,e]));
+  for(const [id,w] of open){if(!present.has(id)){w.nextAbsent=sample.at;out.push(w);open.delete(id);}}
+  for(const [id,e] of present){if(open.has(id)){open.get(id).lastSeen=sample.at;}else open.set(id,{id,planet:e.planet,mechanism:e.mechanism,target:e.target,dasha:e.dasha,firstSeen:sample.at,lastSeen:sample.at,nextAbsent:null});}
+ }
+ return out.concat([...open.values()]).sort((a,b)=>a.firstSeen-b.firstSeen||a.planet.localeCompare(b.planet));
+}
+root.SARVATOBHADRA_ENGINE=Object.freeze({version:'1.4.0-agent21',cells:CELLS,nakshatras27:Object.freeze(N27),nakshatras28:Object.freeze(N28),nak,offset,padaNavamsas,pada88,rays,frontPada,motion,naturalNature:natural,rauNature,rauLatta,rauStrength,birthSounds,chartContacts,symbolicLayout,tithiOf,anchors,evaluate,windows,constants:Object.freeze({LATTA,SENSITIVE,UPA,SMT,MEAN,RAU_SPEED,RAU_LATTA,RAU_SENSITIVE})});
+})(typeof window!=='undefined'?window:globalThis);
+
+/* Agent 18 — daily symbolic evidence + dated market observations.
+ * Distinguish planet nature, SBC contact summaries, and actual price direction.
+ * No price projection or trading recommendations.
+ */
+(function(root){
+'use strict';
+const E=root.SARVATOBHADRA_ENGINE;
+const PLANETS=['Sun','Moon','Mars','Mercury','Jupiter','Venus','Saturn','Rahu','Ketu'];
+const DAY=86400000;
+const PALETTE=Object.freeze({
+ supportive:{label:'Benefic / supportive',grade:'Good / supportive',fg:'#86efac',bg:'#164e36',ray:'#52d987'},
+ challenging:{label:'Malefic / challenging',grade:'Bad / challenging',fg:'#fecaca',bg:'#6b2634',ray:'#f87171'},
+ neutral:{label:'Neutral',grade:'Neutral',fg:'#e2e8f0',bg:'#39475b',ray:'#a7b4c7'},
+ mixed:{label:'Mixed',grade:'Mixed',fg:'#fde68a',bg:'#684b1c',ray:'#eab946'},
+ conditional:{label:'Conditional',grade:'Conditional',fg:'#ddd6fe',bg:'#49376b',ray:'#bca6fa'},
+ undetermined:{label:'Unknown / incomplete',grade:'Not evaluated',fg:'#cbd5e1',bg:'#374151',ray:'#79899e'}
+});
+const tone=x=>Object.hasOwn(PALETTE,x)?x:'undetermined';
+function summarize(rows,complete=true){
+ const count={supportive:0,challenging:0,neutral:0,mixed:0,conditional:0,undetermined:0};
+ for(const e of rows)count[tone(e.nature)]++;
+ const grade=!complete||count.undetermined?'undetermined':count.mixed||count.supportive&&count.challenging?'mixed':count.supportive?'supportive':count.challenging?'challenging':count.conditional?'conditional':count.undetermined?'undetermined':'neutral';
+ return {grade,count,total:rows.length,meaning:!complete?'Required inputs are missing; no directional label.':!rows.length?'No qualifying observed contact; not a prediction of absence.':'Traditional observed contact classification, not a forecast.'};
+}
+function dailyAreas(report){
+ const complete=report?.status!=='unavailable'&&Array.isArray(report?.evidence)&&!report.missingTransit?.length&&!report.missingNatal?.length&&report.dasha?.some(d=>d.level==='MD')&&PLANETS.every(p=>report.points?.some(x=>x.planet===p&&Number.isFinite(x.speed))&&report.natalPoints?.some(x=>x.planet===p));
+ const rows=report?.evidence||[];
+ const qualifying=rows.filter(e=>e.mechanism==='Vedha'&&e.dasha==='active');
+ const areas=(report?.themes||[]).map(t=>({area:t.area,...summarize(qualifying.filter(e=>e.areas.includes(t.area)),complete)}));
+ return {complete:!!complete,partialName:(report?.anchors||[]).filter(a=>a.cell).length<5,overall:summarize(qualifying,complete),areas,active:rows.filter(x=>x.dasha==='active').length,qualifying:qualifying.length,
+  moon:report?.points?.find(x=>x.planet==='Moon')?.name||null,moonPada:report?.points?.find(x=>x.planet==='Moon')?.pada||null,dasha:report?.dasha||[]};
+}
+function civilDay(date,offsetHours){
+ if(typeof date!=='string'||!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(date)||typeof offsetHours!=='number'||!Number.isFinite(offsetHours)||Math.abs(offsetHours)>14||!Number.isInteger(offsetHours*60))throw Error('Choose a valid civil date and UTC offset in minutes.');
+ const start=Date.parse(date+'T00:00:00Z');
+ if(!Number.isFinite(start)||new Date(start).toISOString().slice(0,10)!==date)throw Error('Invalid calendar date.');
+ return start-offsetHours*3600000;
+}
+const counts=()=>Object.fromEntries(Object.keys(PALETTE).map(k=>[k,0]));
+function aggregateGrades(grades){
+ const count=counts();for(const g of grades)count[tone(g)]++;
+ // Unknown samples aren't treated as neutral or positive.
+ const grade=count.undetermined?'undetermined':count.mixed||count.supportive&&count.challenging?'mixed':count.supportive?'supportive':count.challenging?'challenging':count.conditional?'conditional':'neutral';
+ return {grade,count,samples:grades.length};
+}
+async function dailySeries({date,offsetHours,days=1,owners,evaluate,interpretKP=()=>null,cancel=()=>false,onProgress=()=>{}}){
+ if(![1,7,30,365].includes(days)||!Array.isArray(owners)||!owners.length||owners.length>2||new Set(owners).size!==owners.length||typeof evaluate!=='function')throw Error('Invalid daily series settings.');
+ const start=civilDay(date,offsetHours),perDay=days===1?24:days===365?1:4;
+ const step=DAY/perDay,out=[],yearly=new Map();let done=0;
+ for(let i=0;i<days;i++){
+  const day=start+i*DAY,byOwner=[];
+  for(const owner of owners){
+   const samples=[];
+   for(let j=0;j<perDay;j++){
+    if(cancel())throw Error('Daily analysis cancelled.');
+    const at=day+(days===365?12*3600000:j*step),report=await evaluate(at,owner);
+    const a=dailyAreas(report),kp=interpretKP(report,owner);
+    samples.push({at,...a,kp:kp?.status==='calculated'?{csl:kp.csl,promise:kp.promise.passed,timing:kp.timing,matched:kp.matched,pdSupport:kp.pdSupport}:null});
+    if(++done%12===0){onProgress({done,total:days*owners.length*perDay});await new Promise(r=>setTimeout(r,0));}
+   }
+   const names=[...new Set(samples.flatMap(s=>s.areas.map(a=>a.area)))];
+   const overall=aggregateGrades(samples.map(s=>s.overall.grade)),areas=names.map(area=>({area,...aggregateGrades(samples.map(s=>s.areas.find(a=>a.area===area)?.grade||'undetermined'))}));
+   const kpCounts={matched:0,notMatched:0,stopped:0,unavailable:0};
+   for(const s of samples){const t=s.kp?.timing;kpCounts[t==='MD/AD rule matched'?'matched':t==='MD/AD rule not matched'?'notMatched':t?.startsWith('stopped')?'stopped':'unavailable']++;}
+   byOwner.push({owner,overall,areas,kpCounts,samples,partialName:samples.some(s=>s.partialName)});
+   const year=new Date(day+offsetHours*3600000).getUTCFullYear(),key=owner+'|'+year;
+   const y=yearly.get(key)||{owner,year,days:0,counts:counts()};y.days++;y.counts[overall.grade]++;yearly.set(key,y);
+  }
+  out.push({date:new Date(day+offsetHours*3600000).toISOString().slice(0,10),start:day,end:day+DAY,owners:byOwner});
+ }
+ return {start,end:start+days*DAY,date,offsetHours,days,samplesPerDay:perDay,evaluated:done,rows:out,yearly:[...yearly.values()],limitations:'Discrete traditional observations only. Daily labels summarize sampled active Vedha contacts; hourly, six-hour, or noon-only sampling can miss shorter contacts. KP natal gate and MD/AD rule are reported separately; not validated outcomes.'};
+}
+// Reference-backed limited classification. No conflation of generic historic oil
+// with crude petroleum, or generic grain with corn/soybeans. Metal proxy opt-in.
+const COMMODITIES=Object.freeze({
+ GOLD:{label:'Gold',stars:['Krittika','Pushya','Chitra'],scope:'Explicit gold references'},
+ SILVER:{label:'Silver',stars:['Krittika','Pushya','Purva Phalguni'],scope:'Explicit silver references'},
+ COPPER:{label:'Copper',stars:[],proxy:['Krittika','Rohini'],scope:'Generic metals proxy only (not copper-specific)'},
+ WHEAT:{label:'Wheat',stars:['Bharani','Ashlesha','Vishakha'],scope:'Explicit wheat references'},
+ COTTON:{label:'Cotton',stars:['Punarvasu'],scope:'Explicit cotton reference'},
+ RICE:{label:'Rice',stars:['Ashwini','Bharani','Krittika','Pushya','Ashlesha','Uttara Phalguni','Vishakha','Anuradha'],scope:'Explicit rice references'},
+ WTI:{label:'WTI crude oil',stars:[],scope:'No verified petroleum-specific star mapping'},
+ BRENT:{label:'Brent crude oil',stars:[],scope:'No verified petroleum-specific star mapping'},
+ GAS:{label:'Natural gas',stars:[],scope:'No verified natural-gas mapping'},
+ CORN:{label:'Corn',stars:[],scope:'No exact modern corn mapping verified'},
+ SOY:{label:'Soybeans',stars:[],scope:'No exact soybean mapping verified'}
+});
+const MAP_SOURCE='https://www.scribd.com/document/523639794/Toaz-info-Sarvatobhadra-Chakra-and-Astrological-Predictions-Chi-Ff-Pr-1a0fe16d85abbf39b29bf742bd563775';
+const RAU_COMMODITY={GOLD:['Punarvasu','Pushya','Chitra','Dhanishta'],SILVER:['Punarvasu','Pushya','Purva Phalguni','Dhanishta'],COPPER:[],WHEAT:['Ashlesha','Vishakha'],COTTON:['Punarvasu','Mula'],RICE:['Krittika','Pushya','Ashlesha','Uttara Phalguni','Vishakha','Anuradha','Purva Ashadha','Uttara Bhadrapada','Ashwini']};
+function commodityContacts(transits,{motion='measured',abhijit=true,metalProxy=false}={}){
+ const ready=PLANETS.every(p=>Number.isFinite(transits?.[p]?.sid)&&Number.isFinite(transits?.[p]?.speed));
+ const rays=[];
+ if(ready)for(const planet of PLANETS){
+  const pos=transits[planet],n=E.nak(pos.sid,abhijit),m=E.motion(planet,pos,transits.Sun,motion),nature=motion==='rau'?E.rauNature(planet,transits):E.naturalNature(planet,transits);
+  if(motion==='rau')rays.push({planet,nature,direction:'Occupancy',source:n.gridStar,target:n.gridStar});
+  for(const dir of m.dirs)for(const c of E.rays(n.gridCell,dir))if(c.type==='nakshatra')rays.push({planet,nature,direction:dir,source:n.gridStar,target:c.label});
+ }
+ return Object.entries(COMMODITIES).map(([symbol,spec])=>{
+  const proxy=!!(metalProxy&&spec.proxy),stars=motion==='rau'?(proxy?['Krittika','Purva Bhadrapada']:RAU_COMMODITY[symbol]||spec.stars):(proxy?spec.proxy:spec.stars);
+  const contacts=rays.filter(r=>stars.includes(r.target));
+  // One planet/target/path evidence row; don't turn duplicated contact counts into a probability.
+  return {symbol,label:spec.label,stars:[...stars],scope:motion==='rau'&&stars.length?(proxy?'Generic metals only; not copper-specific · Rau p.25':'Explicit commodity association · Rau p.25'):spec.scope,proxy,contacts,moonContacts:contacts.filter(x=>x.planet==='Moon'),...summarize(contacts,ready&&stars.length>0),mappingSource:motion==='rau'?'Rau & Choudhary, supplied PDF, printed p.25':MAP_SOURCE};
+ });
+}
+async function commodityDaily({date,offsetHours,motion='measured',abhijit=true,metalProxy=false,evaluateSnapshot,cancel=()=>false,onProgress=()=>{}}){
+ const start=civilDay(date,offsetHours);
+ if(typeof evaluateSnapshot!=='function')throw Error('Commodity transit provider unavailable.');
+ const samples=[];
+ for(let h=0;h<24;h++){
+  if(cancel())throw Error('Commodity day analysis cancelled.');
+  const at=start+h*3600000,transits=await evaluateSnapshot(at);
+  samples.push({at,moon:E.nak(transits?.Moon?.sid,abhijit)?.gridStar||null,commodities:commodityContacts(transits,{motion,abhijit,metalProxy})});
+  if(h%6===5){onProgress({done:h+1,total:24});await new Promise(r=>setTimeout(r,0));}
+ }
+ return {date,offsetHours,start,end:start+DAY,samples,summary:Object.keys(COMMODITIES).map(symbol=>{
+  const rows=samples.map(s=>s.commodities.find(c=>c.symbol===symbol));
+  return {symbol,...aggregateGrades(rows.map(c=>c.grade)),moonContactSamples:rows.filter(c=>c.moonContacts.length).length,scope:rows[0]?.scope||COMMODITIES[symbol].scope};
+ }),limitations:'Hourly symbolic commodity-star observations only; no future price, price direction, return or trading action is predicted.'};
+}
+const SOURCES={
+ eia:'https://www.eia.gov/TODAYINENERGY/prices.php',
+ wsj:'https://www.wsj.com/finance/commodities-futures/gold-rises-in-likely-technical-rebound-d041ae7a',
+ copper:'https://www.brecorder.com/news/amp/40454056',
+ grain:'https://www.agriculture.com/3-big-things-today-dec-17-2026-12388727'
+};
+const pct=(price,change)=>100*change/(price-change);
+// Published, dated observations; price fields are never reused as a live feed.
+// Reported day / timestamp kept, separate instrument and unit for each series.
+const MARKET_SNAPSHOT=Object.freeze([
+ {symbol:'WTI',series:'WTI wholesale spot',price:80.10,unit:'USD/barrel',changePct:3.0,asOf:'2026-12-16',kind:'Close',source:'EIA publication 17 Dec',url:SOURCES.eia},
+ {symbol:'BRENT',series:'Brent wholesale spot',price:85.39,unit:'USD/barrel',changePct:2.5,asOf:'2026-12-16',kind:'Close',source:'EIA publication 17 Dec',url:SOURCES.eia},
+ {symbol:'GAS',series:'Louisiana regional gas spot',price:3.55,unit:'USD/MMBtu',changePct:7.6,asOf:'2026-12-17',kind:'Delivery-day quote',source:'EIA publication 17 Dec',url:SOURCES.eia},
+ {symbol:'GOLD',series:'COMEX December gold',price:3714.30,unit:'USD/troy oz',changePct:2.67,asOf:'2026-12-17',kind:'Settlement',source:'WSJ, 17 Dec',url:SOURCES.wsj},
+ {symbol:'SILVER',series:'Silver futures reported by WSJ',price:43.322,unit:'USD/troy oz',changePct:4.7,asOf:'2026-12-17',kind:'Reported futures quote (contract unspecified)',source:'WSJ, 17 Dec',url:SOURCES.wsj},
+ {symbol:'COPPER',series:'LME 3-month copper',price:11886.5,unit:'USD/metric ton',changePct:2.14,asOf:'2026-12-17',kind:'02:47 GMT intraday quote',source:'Reuters via Business Recorder, 17 Dec',url:SOURCES.copper},
+ {symbol:'WHEAT',series:'March wheat futures',price:5.485,unit:'USD/bushel',changePct:pct(5.485,.0225),asOf:'2026-12-17',kind:'Overnight quote (change calculated)',source:'Successful Farming, 17 Dec',url:SOURCES.grain},
+ {symbol:'CORN',series:'March CBOT corn',price:4.40,unit:'USD/bushel',changePct:pct(4.40,.0225),asOf:'2026-12-17',kind:'Overnight quote (change calculated)',source:'Successful Farming, 17 Dec',url:SOURCES.grain},
+ {symbol:'SOY',series:'January soybean futures',price:12.4275,unit:'USD/bushel',changePct:pct(12.4275,.08),asOf:'2026-12-17',kind:'Overnight quote (change calculated)',source:'Successful Farming, 17 Dec',url:SOURCES.grain}
+].map(Object.freeze));
+const COLS=['symbol','series','price','unit','changePct','asOf','kind','source','url'];
+function csvRows(raw){
+ const rows=[];let cells=[],cell='',quoted=false,closed=false;
+ const finish=()=>{cells.push(cell);rows.push(cells);cells=[];cell='';closed=false;};
+ for(let i=0;i<raw.length;i++){const c=raw[i];
+  if(quoted){if(c==='"'){if(raw[i+1]==='"'){cell+='"';i++;}else{quoted=false;closed=true;}}else cell+=c;continue;}
+  if(c==='"'){if(cell||closed)throw Error('Invalid CSV quote.');quoted=true;continue;}
+  if(c===','){cells.push(cell);cell='';closed=false;continue;}
+  if(c==='\r'||c==='\n'){if(c==='\r'&&raw[i+1]==='\n')i++;finish();continue;}
+  if(closed)throw Error('Invalid characters after CSV quote.');cell+=c;
+ }
+ if(quoted)throw Error('Unclosed CSV quote.');if(cell||cells.length||closed)finish();return rows.filter(r=>r.some(c=>c.trim()));
+}
+function parseMarketCSV(raw){
+ if(typeof raw!=='string'||raw.length>2000000)throw Error('CSV too large (maximum 2 MB).');
+ const rows=csvRows(raw.replace(/^\uFEFF/,'')),head=rows.shift()?.map(x=>x.trim());
+ if(!head||head.join(',')!==COLS.join(','))throw Error('Use the exact CSV header: '+COLS.join(','));
+ if(!rows.length||rows.length>10000)throw Error('Import 1–10,000 observations.');
+ const seen=new Set();
+ return rows.map((r,i)=>{
+  if(r.length!==COLS.length)throw Error('CSV column count on row '+(i+2));
+  const o=Object.fromEntries(COLS.map((k,j)=>[k,r[j].trim()]));
+  if(!Object.hasOwn(COMMODITIES,o.symbol)||!o.series||!o.unit||!o.kind||!o.source)throw Error('Unknown commodity or missing metadata on row '+(i+2));
+  civilDay(o.asOf,0);
+  if(!o.price||!o.changePct||!Number.isFinite(+o.price)||!Number.isFinite(+o.changePct))throw Error('Non-numeric market data on row '+(i+2));
+  if(o.url&&!/^https?:\/\/[^\s]+$/i.test(o.url))throw Error('Only HTTP(S) source URLs accepted.');
+  o.price=+o.price;o.changePct=+o.changePct;
+  const k=[o.symbol,o.series,o.unit,o.asOf,o.kind].join('|');if(seen.has(k))throw Error('Duplicate observation on row '+(i+2));seen.add(k);return o;
+ });
+}
+function marketView(rows,asOf){
+ const now=civilDay(asOf,0);
+ // Source/instrument detail stays separate. Don't compare unmatched contracts, units or quote kinds.
+ return Object.keys(COMMODITIES).map(symbol=>{
+  const sorted=rows.filter(r=>r.symbol===symbol&&civilDay(r.asOf,0)<=now).sort((a,b)=>b.asOf.localeCompare(a.asOf));
+  const q=sorted[0];if(!q)return {symbol,status:'unavailable',direction:'unknown',quote:null};
+  const age=(now-civilDay(q.asOf,0))/DAY;
+  const history=sorted.filter(r=>r.series===q.series&&r.unit===q.unit&&r.kind===q.kind&&r.source===q.source);
+  const distinct=[...new Map(history.slice().reverse().map(r=>[r.asOf,r])).values()].sort((a,b)=>b.asOf.localeCompare(a.asOf));
+  const older=distinct[4],five=older&&older.price!==0?100*(q.price-older.price)/Math.abs(older.price):null;
+  return {symbol,alternatives:sorted.filter(r=>r.asOf===q.asOf).length,status:age>3?'stale':'dated observation',direction:q.changePct>0?'rising':q.changePct<0?'falling':'flat',quote:q,ageDays:age,fiveObservationChange:five};
+ });
+}
+const csvTemplate=()=>[COLS.join(','),...MARKET_SNAPSHOT.map(r=>COLS.map(k=>'"'+String(r[k]).replace(/"/g,'""')+'"').join(','))].join('\n');
+root.SBC_DAILY_MARKET=Object.freeze({PALETTE,tone,summarize,dailyAreas,civilDay,aggregateGrades,dailySeries,COMMODITIES,commodityContacts,commodityDaily,MARKET_SNAPSHOT,parseMarketCSV,marketView,csvTemplate,MAP_SOURCE});
+})(typeof window!=='undefined'?window:globalThis);
+
+/* Agent 22 — source-separated supplemental SBC interpretation.
+ * Part II pp.3–7; Agarwal, Mystics of SBC (2012 ed.), pp.42–55, 58, 67–71, 76–77.
+ * Traditional symbolic contacts only; not medical, disaster, political or financial forecasts.
+ */
+(function(root){
+'use strict';
+const E=root.SARVATOBHADRA_ENGINE,M=root.SBC_DAILY_MARKET;
+const G=['Sun','Moon','Mars','Mercury','Jupiter','Venus','Saturn','Rahu','Ketu'];
+const SIGNS=['Aries','Taurus','Gemini','Cancer','Leo','Virgo','Libra','Scorpio','Sagittarius','Capricorn','Aquarius','Pisces'];
+const LORDS=['Mars','Venus','Mercury','Moon','Sun','Mercury','Venus','Mars','Jupiter','Saturn','Saturn','Jupiter'];
+const mod=(n,m)=>((n%m)+m)%m, finite=Number.isFinite;
+const cell=(label,type)=>E.cells.find(c=>c.label===label&&c.type===type)?.id||null;
+const TARA=[
+ ['Janma','neutral','Personal priorities and adjustment'],['Sampat','supportive','Resources and opportunity'],
+ ['Vipat','challenging','Obstacles and extra review'],['Kshema','supportive','Stability and family support'],
+ ['Pratyari','challenging','Competition and indirect setbacks'],['Sadhaka','supportive','Effort and completion'],
+ ['Naidhana','challenging','Caution and unresolved commitments'],['Maitra','supportive','Cooperation and networks'],
+ ['Parama Maitra','supportive','Support through people and organizations']
+];
+function tara(base,target){
+ if(!Number.isInteger(base)||base<0||base>26||!Number.isInteger(target)||target<0||target>26)return null;
+ const count=mod(target-base,27)+1,i=(count-1)%9;return {count,cycle:Math.floor((count-1)/9)+1,star:E.nakshatras27[target],name:TARA[i][0],grade:TARA[i][1],theme:TARA[i][2]};
+}
+const NADI=[
+ ['Prachanda','Saturn',['Krittika','Vishakha','Anuradha','Bharani'],'Intense effort and change'],
+ ['Pavana','Sun',['Rohini','Swati','Jyeshtha','Ashwini'],'Mobility and faster developments'],
+ ['Dahana','Mars',['Mrigashira','Chitra','Mula','Revati'],'Effort, friction and patience'],
+ ['Sodhya / Sobhaya','Jupiter',['Ardra','Hasta','Purva Ashadha','Uttara Bhadrapada'],'Learning and development'],
+ ['Neera','Venus',['Punarvasu','Uttara Phalguni','Uttara Ashadha','Purva Bhadrapada'],'Uncertainty and sustained effort'],
+ ['Jala','Mercury',['Pushya','Purva Phalguni','Abhijit','Shatabhisha'],'Longer-lasting themes'],
+ ['Amrita','Moon',['Ashlesha','Magha','Shravana','Dhanishta'],'Continuity and support']
+];
+function nadiFor(star){const n=NADI.find(x=>x[2].includes(star));return n?{name:n[0],lord:n[1],stars:[...n[2]],theme:n[3]}:null;}
+function ageYears(birthInstant,offset,base,at,count=120){
+ if(!finite(birthInstant)||!finite(at)||!finite(offset)||Math.abs(offset)>14||!Number.isInteger(count)||count<1||count>360||!tara(base,base))return null;
+ const local=new Date(birthInstant+offset*3600000),y=local.getUTCFullYear(),m=local.getUTCMonth(),d=local.getUTCDate();
+ const anniversary=i=>Date.UTC(y+i,m,Math.min(d,new Date(Date.UTC(y+i,m+1,0)).getUTCDate()),local.getUTCHours(),local.getUTCMinutes(),local.getUTCSeconds(),local.getUTCMilliseconds())-offset*3600000;
+ return Array.from({length:count},(_,i)=>{const start=anniversary(i),end=anniversary(i+1);return {year:i+1,completedAge:i,start,end,active:at>=start&&at<end,...tara(base,mod(base+i,27))};});
+}
+function complete(report){return !!report&&report.status!=='unavailable'&&G.every(p=>report.points?.some(x=>x.planet===p&&finite(x.sid)&&finite(x.speed)&&x.nature!=='undetermined'&&x.motion!=='Unknown speed'&&x.motion!=='Solar longitude unavailable'));}
+function unique(rows){return [...new Map(rows.map(r=>[[r.planet,r.cellId,r.direction,r.mechanism].join('|'),r])).values()];}
+function contactSummary(report,ids){
+ const wanted=new Set(ids.filter(Boolean)),rows=unique(E.chartContacts(report).filter(x=>wanted.has(x.cellId)));
+ return {rows,...M.summarize(rows,complete(report)&&wanted.size>0)};
+}
+function taraReport(report,birthInstant,offset,at){
+ if(!report?.moon||report.status==='unavailable')return null;
+ const base=report.moon.index, birthNadi=nadiFor(report.moon.gridStar);
+ const rows=report.points.map(p=>({planet:p.planet,star:p.name,gridStar:p.gridStar,pada:p.pada,nature:p.nature,tara:tara(base,p.index),nadi:nadiFor(p.gridStar),dasha:report.dasha.filter(d=>d.lord===p.planet).map(d=>d.level)}));
+ const dasha=report.dasha.map(d=>{const n=report.natalPoints.find(p=>p.planet===d.lord);return {...d,natalTara:n?tara(base,n.index):null,transitTara:rows.find(p=>p.planet===d.lord)?.tara||null};});
+ const moon=rows.find(x=>x.planet==='Moon'),t=E.tithiOf(report.points.find(x=>x.planet==='Sun')?.sid,report.points.find(x=>x.planet==='Moon')?.sid);
+ const nadiRows=rows.filter(x=>x.nadi?.name===birthNadi?.name), lord=rows.find(x=>x.planet===birthNadi?.lord),window=!!t&&t.number>=6&&t.number<=21;
+ const geometric=E.chartContacts(report).filter(x=>x.mechanism==='Vedha'&&x.nature==='supportive');
+ const aspectsOf=p=>p?geometric.filter(x=>x.planet!==p.planet&&x.cellId===cell(p.gridStar,'nakshatra')):[];
+ const moonVedha=aspectsOf(moon),lordVedha=aspectsOf(lord);
+ return {base:E.nakshatras27[base],rows,dasha,moon,birthNadi,nadiRows,nadiLord:lord,brightWindow:t?window:null,moonVedha,lordVedha,nadiCondition:!t||!moon||!lord||!complete(report)?'undetermined':window&&moon.nadi?.name===birthNadi.name&&lord.nadi?.name===birthNadi.name&&moon.nature==='supportive'&&lord.nature==='supportive'&&moonVedha.length>0&&lordVedha.length>0?'supportive':'conditional',years:ageYears(birthInstant,offset,base,at)};
+}
+function punyaSaham(natal,asc,report,mode='auto',orb=1){
+ const sun=natal?.Sun?.sid,moon=natal?.Moon?.sid,lagna=asc?.sid;
+ if(![sun,moon,lagna].every(finite)||!finite(orb)||orb<=0||orb>5)return {status:'unavailable'};
+ const elong=mod(sun-lagna,360),near=Math.min(elong,Math.abs(elong-180),360-elong)<.01;
+ const phase=mode==='day'||mode==='night'?mode:near?null:elong>180?'day':'night';
+ if(!phase)return {status:'unavailable',reason:'Sun is near the geometric horizon; select day/night explicitly.'};
+ const longitude=mod(lagna+(phase==='day'?moon-sun:sun-moon),360),sign=Math.floor(longitude/30),lord=LORDS[sign],n=E.nak(longitude,false);
+ const lordLon=natal[lord]?.sid,lordHouse=finite(lordLon)?mod(Math.floor(lordLon/30)-Math.floor(mod(lagna,360)/30),12)+1:null;
+ const dist=(a,b)=>Math.abs(mod(a-b+180,360)-180);
+ const contacts=(report?.points||[]).flatMap(p=>[['Saham',longitude],['Natal Saham lord',lordLon]].flatMap(([target,value])=>finite(value)&&dist(p.sid,value)<=orb?[{planet:p.planet,nature:p.nature,target,orb:dist(p.sid,value)}]:[]));
+ return {status:'calculated',phase,longitude,sign:SIGNS[sign],star:n.name,pada:n.pada,lord,lordHouse,lordInAngleTrine:lordHouse===null?null:[1,4,7,10,5,9].includes(lordHouse),orb,contacts,...M.summarize(contacts,complete(report))};
+}
+function muhurta(report){
+ if(!report?.moon||report.status==='unavailable')return null;
+ const janma=report.moon,moon=report.points.find(p=>p.planet==='Moon'),sun=report.points.find(p=>p.planet==='Sun');
+ const lunarTara=moon?tara(janma.index,moon.index):null,anchors=report.anchors.filter(a=>a.cell);
+ const anchorRows=report.anchors.map(a=>({anchor:a.name,label:a.label,cell:a.cell,...contactSummary(report,[a.cell])}));
+ const moonRows=moon?contactSummary(report,[moon.gridCell]):null;
+ // Agarwal p.54 explicitly counts Upagrahas without Abhijit. Keep independent
+ // from the Rau 28-star list in the existing report.
+ const upa=sun?Object.entries(E.constants.UPA).map(([n,name])=>({name,star:E.nakshatras27[mod(sun.index+Number(n)-1,27)]})):[],upaMoon=moon?upa.filter(x=>x.star===moon.name):[],upaJanma=upa.filter(x=>x.star===janma.name);
+ const latta=report.points.map(p=>E.rauLatta(p,p.planet)).filter(Boolean),lattaJanma=latta.filter(x=>x.name===janma.name),lattaMoon=moon?latta.filter(x=>x.name===moon.name):[];
+ const exactPada=(report.allRays||[]).filter(r=>r.frontPada?.status==='calculated'&&r.frontPada.targetIndex===janma.index&&r.frontPada.targetPada===janma.pada);
+ const a=anchorRows.find(x=>x.anchor==='Janma Nakshatra'),jupiter=!!a?.rows.some(x=>x.planet==='Jupiter'&&x.nature==='supportive');
+ const challenging=anchorRows.some(x=>x.count.challenging)||!!moonRows?.count.challenging||lunarTara?.grade==='challenging'||lattaJanma.length>0||lattaMoon.length>0||upaJanma.length>0||upaMoon.length>0;
+ const supportive=anchorRows.some(x=>x.count.supportive)||!!moonRows?.count.supportive||lunarTara?.grade==='supportive';
+ const ready=complete(report)&&anchors.length===5&&!!moon&&!!sun;
+ return {grade:!ready?'undetermined':challenging&&supportive?'mixed':challenging?'challenging':supportive?'supportive':'neutral',ready,lunarTara,anchorRows,moonRows,upaMoon,upaJanma,lattaJanma,lattaMoon,exactPada,jupiter,solar:report.asta,limitation:'Conservative symbolic screening, no probabilities or guaranteed outcomes. Other activity-specific Muhurta rules are outside this check.'};
+}
+// Explicit user-selected sound/pada only; no ambiguous first-letter guesses.
+function prasnaCandidates(akshara){
+ const out=[];for(let i=0;i<27;i++)for(let p=1;p<=4;p++){
+  const n=E.nak((i*4+p-.5)*360/108,false),a=E.birthSounds(n);
+  if(a.akshara===akshara)out.push({key:i+':'+p,star:n.name,pada:p,sign:SIGNS[n.sign],syllable:a.syllable,swara:a.swara,cell:n.gridCell});
+ }return out;
+}
+function prasna(report,akshara,key){
+ const q=prasnaCandidates(akshara).find(x=>x.key===key);if(!q)return null;
+ const sign=SIGNS.indexOf(q.sign),targets=[['Question letter',akshara],['Question vowel',q.swara],['Question star',q.cell],['Question Rashi',cell(q.sign,'rashi')]];
+ const rows=targets.map(([label,id])=>({label,cell:id,...contactSummary(report,[id])}));
+ const [i,p]=key.split(':').map(Number),quarter=(report.allRays||[]).filter(x=>x.frontPada?.status==='calculated'&&x.frontPada.targetIndex===i&&x.frontPada.targetPada===p);
+ const summary=contactSummary(report,targets.map(x=>x[1]));if(targets.some(x=>!x[1]))summary.grade='undetermined';
+ return {...q,modality:['Movable','Fixed','Dual'][sign%3],...summary,contacts:summary.rows,rows,quarter,limitation:'Horary symbolic contact reading only; not a yes/no guarantee.'};
+}
+// Historical symbolic assignments, not modern boundaries, national facts or forecasts.
+// Explicit country matches from Agarwal pp.67–68; partial assignments remain partial.
+const COUNTRY_SIGNS={
+ india:[['Aries','part'],['Virgo','part'],['Libra','part'],['Capricorn','part']],
+ usa:[['Gemini','listed'],['Libra','part']],uk:[['Aries','England'],['Gemini','western England'],['Cancer','Scotland']],
+ germany:[['Aries','listed'],['Gemini','part']],france:[['Leo','listed'],['Gemini','part'],['Sagittarius','part']],
+ china:[['Virgo','part'],['Libra','north']],japan:[['Aries','listed'],['Libra','part']],
+ russia:[['Taurus','south'],['Cancer','former USSR (part)'],['Aquarius','historical Red Russia']],
+ brazil:[['Virgo','listed'],['Scorpio','part']],uae:[],pakistan:[],israel:[],
+ saudi_arabia:[['Sagittarius','listed']],
+ iran:[['Taurus','Persia (historical)'],['Scorpio','listed']],egypt:[['Gemini','lower Egypt'],['Libra','north'],['Pisces','part']],
+ australia:[['Sagittarius','listed']],canada:[['Gemini','listed'],['Virgo','part']],
+ turkey:[['Virgo','listed']],bangladesh:[['Capricorn','listed']],sri_lanka:[['Pisces','listed']],afghanistan:[['Capricorn','part']],
+ italy:[['Leo','listed'],['Sagittarius','part']],spain:[['Sagittarius','listed']],portugal:[['Pisces','listed']],
+ ireland:[['Taurus','listed']],switzerland:[['Taurus','listed'],['Virgo','part']],
+ netherlands:[['Taurus','Holland'],['Cancer','part']],belgium:[['Gemini','listed']],
+ sweden:[['Scorpio','listed'],['Aquarius','part']],norway:[['Scorpio','listed']],denmark:[['Aries','listed']],
+ poland:[['Aries','part'],['Taurus','part'],['Aquarius','part']],mexico:[['Capricorn','listed']],
+ argentina:[['Libra','listed']],peru:[['Aries','listed']],chile:[['Taurus','listed']],
+ new_zealand:[['Cancer','listed']],lebanon:[['Aries','listed']],syria:[['Aries','listed'],['Scorpio','north'],['Capricorn','part']],
+ morocco:[['Scorpio','listed']],algeria:[['Scorpio','listed']],greece:[['Virgo','part'],['Capricorn','part']]
+};
+const CITIES=[
+ ['Mumbai','Leo'],['Delhi','Taurus'],['Chennai','Aries','Scorpio'],['Pune','Virgo'],['Hyderabad','Scorpio','Sagittarius'],
+ ['London','Gemini'],['New York','Cancer'],['Washington','Scorpio'],['Los Angeles','Virgo'],['Paris','Virgo'],['Moscow','Capricorn'],
+ ['Tokyo','Capricorn'],['Beijing (Peking)','Sagittarius'],['Jerusalem','Virgo'],['Dubai'],['Abu Dhabi'],['Karachi']
+];
+const KURM=[
+ ['Central India',['Krittika','Rohini','Mrigashira'],'Jaipur, Ujjain, Mathura'],
+ ['East India',['Ardra','Punarvasu','Pushya'],'Patna, Puri, Varanasi'],
+ ['South-east India / Delhi',['Ashlesha','Magha','Purva Phalguni'],'Delhi, Gwalior'],
+ ['South India',['Uttara Phalguni','Hasta','Chitra'],'Chennai, Bengaluru, Kochi'],
+ ['South-west India',['Swati','Vishakha','Anuradha'],'Mumbai, Surat, Ahmedabad'],
+ ['West India',['Jyeshtha','Mula','Purva Ashadha'],'Amritsar, Jodhpur, Bhuj'],
+ ['North-west India',['Uttara Ashadha','Shravana','Dhanishta'],'Srinagar, Jammu, Manali'],
+ ['North India',['Shatabhisha','Purva Bhadrapada','Uttara Bhadrapada'],'Nainital, Kedarnath'],
+ ['North-east India',['Revati','Ashwini','Bharani'],'Assam, Sikkim, Arunachal']
+];
+function geography(report,countryKey){
+ const signs=(COUNTRY_SIGNS[countryKey]||[]).map(([name,scope])=>({name,scope,...contactSummary(report,[cell(name,'rashi')])}));
+ const cities=CITIES.map(([name,...s])=>({name,signs:s,...contactSummary(report,s.map(x=>cell(x,'rashi')))}));
+ const regions=KURM.map(([name,stars,examples])=>({name,stars,examples,...contactSummary(report,stars.map(x=>cell(x,'nakshatra')))}));
+ return {signs,cities,regions};
+}
+const CIVIC=[
+ ['Government and administration',[1,10,11],['Sun','Saturn','Jupiter']],
+ ['Public finance and economy',[2,5,11,12],['Jupiter','Venus','Mercury','Saturn']],
+ ['Infrastructure and property',[4,10,11],['Mars','Saturn','Venus']],
+ ['Transport and communication',[3,9],['Mercury','Moon']],
+ ['Education and innovation',[5,9],['Mercury','Jupiter']],
+ ['Diplomacy and institutions',[7,9,11],['Venus','Jupiter','Mercury']],
+ ['Employment and public services',[6,10],['Saturn','Mercury','Sun']],
+ ['Community and social conditions',[1,4,5],['Moon','Venus']]
+];
+const PERSONAL=[
+ ['Career and promotion',[2,6,10,11],['Sun','Saturn','Mercury','Jupiter']],
+ ['Business and contracts',[2,3,7,10,11],['Mercury','Jupiter','Venus','Saturn']],
+ ['Staff, recruitment and work routines',[3,6,10,11],['Mercury','Saturn','Sun']],
+ ['Income and savings',[2,11],['Jupiter','Venus','Mercury']],
+ ['Property, office and vehicles',[4,10,11],['Mars','Saturn','Venus']],
+ ['Family and relationships',[2,4,5,7],['Moon','Venus','Jupiter']],
+ ['Learning and mentors',[5,9,11],['Mercury','Jupiter']],
+ ['Travel and relocation',[3,9,12],['Moon','Mercury','Jupiter']],
+ ['Personal stability and routines',[1,4,6],['Moon','Sun','Saturn']]
+];
+function personal(report){return themes(report,PERSONAL);}
+function civic(report){return themes(report,CIVIC);}
+function themes(report,definitions){
+ const valid=complete(report);
+ return definitions.map(([name,houses,planets])=>{
+  // Existing engine evidence is indexed by natal/transit graha relationships;
+  // no arbitrary probability scale or outcome forecast.
+  const rows=(report?.evidence||[]).filter(x=>x.mechanism==='Vedha'&&(x.houses||[]).some(h=>houses.includes(h))&&planets.includes(x.planet));
+  const uniqueRows=[...new Map(rows.map(x=>[x.planet+'|'+x.cellId,x])).values()];
+  return {name,houses,planets,rows:uniqueRows,active:report?.dasha?.some(x=>x.level==='MD')?uniqueRows.filter(x=>x.dasha==='active').length:'—',...M.summarize(uniqueRows,valid)};
+ });
+}
+const AGARWAL_COMMODITY={
+ Gold:{stars:['Krittika','Pushya','Chitra','Dhanishta'],signs:['Aries','Leo','Capricorn'],lords:['Sun','Mars','Jupiter']},
+ Silver:{stars:['Krittika','Pushya','Purva Phalguni','Dhanishta'],signs:['Cancer'],lords:['Moon','Jupiter','Venus']},
+ Copper:{stars:['Uttara Ashadha'],signs:['Aries','Capricorn'],lords:['Sun','Mars','Mercury','Venus','Saturn']},
+ Steel:{stars:['Uttara Ashadha'],signs:[],lords:['Mars','Saturn']},
+ Wheat:{stars:['Bharani','Ashlesha','Vishakha'],signs:['Aries','Taurus','Virgo','Libra'],lords:['Moon','Mercury','Venus']},
+ Cotton:{stars:['Punarvasu','Mula'],signs:['Aries','Taurus','Gemini','Libra'],lords:['Sun','Mercury','Venus']},
+ Rice:{stars:['Ashwini','Bharani','Krittika','Pushya','Ashlesha','Uttara Phalguni','Vishakha','Anuradha'],signs:['Aries','Taurus','Leo','Virgo','Libra'],lords:['Sun','Moon','Mars','Venus']},
+ Sugar:{stars:['Shravana','Uttara Bhadrapada'],signs:['Aries','Taurus','Leo','Virgo','Scorpio'],lords:['Mercury','Venus']},
+ Cement:{stars:[],signs:[],lords:['Saturn']},
+ Coal:{stars:[],signs:['Capricorn','Aquarius'],lords:['Saturn']}
+};
+function commodities(report){
+ return Object.entries(AGARWAL_COMMODITY).map(([name,x])=>({name,...x,starContacts:contactSummary(report,x.stars.map(s=>cell(s,'nakshatra'))),signContacts:contactSummary(report,x.signs.map(s=>cell(s,'rashi'))),grahas:(report?.points||[]).filter(p=>x.lords.includes(p.planet)).map(p=>({planet:p.planet,nature:p.nature,star:p.gridStar}))}));
+}
+root.SBC_EXTENDED=Object.freeze({tara,nadiFor,ageYears,taraReport,punyaSaham,muhurta,prasnaCandidates,prasna,complete,contactSummary,geography,civic,personal,commodities,constants:{TARA,NADI,COUNTRY_SIGNS,CITIES,KURM,AGARWAL_COMMODITY}});
+})(typeof window!=='undefined'?window:globalThis);
+
+/* Agent 23: reference-style chart facade, separate Tara and transcript views.
+   81 cells / ordinary 108 quarters / Abhijit overlap. No change to the
+   underlying Rau calculation convention or the natal Dasha state. */
+(function(root){
+'use strict';
+const E=root.SARVATOBHADRA_ENGINE,X=root.SBC_EXTENDED;
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const signs=['Aries','Taurus','Gemini','Cancer','Leo','Virgo','Libra','Scorpio','Sagittarius','Capricorn','Aquarius','Pisces'];
+const signHindi=['मेष','वृषभ','मिथुन','कर्क','सिंह','कन्या','तुला','वृश्चिक','धनु','मकर','कुम्भ','मीन'];
+const starsHindi=['अश्विनी','भरणी','कृत्तिका','रोहिणी','मृगशिरा','आर्द्रा','पुनर्वसु','पुष्य','आश्लेषा','मघा','पूर्व फाल्गुनी','उत्तर फाल्गुनी','हस्त','चित्रा','स्वाती','विशाखा','अनुराधा','ज्येष्ठा','मूल','पूर्वाषाढ़ा','उत्तराषाढ़ा','श्रवण','धनिष्ठा','शतभिषा','पूर्व भाद्रपद','उत्तर भाद्रपद','रेवती'];
+const starsShort=['Asw','Bha','Kri','Roh','Mri','Ard','Pun','Pus','Asl','Mag','PPa','UPa','Has','Cit','Swa','Vis','Anu','Jye','Mul','PAs','UAs','Sra','Dha','Sat','PBa','UBa','Rev'];
+const starLords=['Ketu','Venus','Sun','Moon','Mars','Rahu','Jupiter','Saturn','Mercury'];
+const signLords=['Mars','Venus','Mercury','Moon','Sun','Mercury','Venus','Mars','Jupiter','Saturn','Saturn','Jupiter'];
+const palette={Ketu:'#c4c6c6',Venus:'#efb1ee',Sun:'#fff193',Moon:'#ffe1c4',Mars:'#f4a7a4',Rahu:'#d1d4d5',Jupiter:'#ffd19a',Saturn:'#a9def1',Mercury:'#c8e6a0',Abhijit:'#e4b3a2'};
+const grades={supportive:'#c9efc8',challenging:'#ffc6c3',neutral:'#e2e8f0',conditional:'#f5dd9e',undetermined:'#e2e8f0'};
+const names=['Janma','Sampath','Vipath','Kshemya','Pratwara','Sadhaka','Naidhana','Maitra','Parama Maitra'];
+const themes=['Danger / caution (traditional)','Wealth & prosperity','Loss / accident symbolism','Prosperity','Loss in business (traditional)','Success','Mortality symbolism (not literal)','Friendship','Intimate friendship'];
+const hTithi={Nanda:'नन्दा',Bhadra:'भद्रा',Jaya:'जया',Rikta:'रिक्ता',Purna:'पूर्णा'};
+const hLetters={'1:2':'अ','1:3':'व / ब','1:4':'क','1:5':'ह','1:6':'ड','2:1':'ल','2:7':'म','3:1':'च','3:7':'ट','4:1':'ध','4:7':'प / श / न','5:1':'स','5:7':'र','6:1':'ग','6:7':'त','7:2':'ख','7:3':'ज','7:4':'भ','7:5':'य','7:6':'न'};
+const abb={Sun:'Su',Moon:'Mo',Mars:'Ma',Mercury:'Me',Jupiter:'Ju',Venus:'Ve',Saturn:'Sa',Rahu:'Ra',Ketu:'Ke'};
+const mod=(a,b)=>(a%b+b)%b;
+function tara(base,target,policy='table'){
+ const t=X.tara(base,target);if(!t)return null;
+ const i=(t.count-1)%9;
+ return {...t,name:names[i],grade:i===0?(policy==='video'?'supportive':policy==='agarwal'?'neutral':'challenging'):t.grade,theme:i===0?(policy==='video'?'Birth / supportive':policy==='agarwal'?'Birth / neutral':themes[0]):themes[i]};
+}
+function starInfo(c){
+ const i=E.nakshatras27.indexOf(c.label);
+ return i>=0?{number:i+1,short:starsShort[i],hindi:starsHindi[i],lord:starLords[i%9]}:c.label==='Abhijit'?{number:0,short:'Abh',hindi:'अभिजित्',lord:'Abhijit'}:null;
+}
+function color(c,report,theme='reference',policy='table'){
+ if(theme==='contact')return '';
+ const s=starInfo(c),i=signs.indexOf(c.label);
+ if(s){const t=tara(report?.moon?.index,E.nakshatras27.indexOf(c.label),policy);return theme==='tara'?(t?grades[t.grade]:'#edd9cb'):palette[s.lord];}
+ if(i>=0)return palette[signLords[i]];
+ return c.type==='swara'?'#fffdf6':c.type==='akshara'?'#d6e6f4':c.type==='tithi'?'#f9dfc4':'#fff';
+}
+function label(c,theme='reference'){
+ if(theme==='contact')return esc(c.referenceLabel);
+ const s=starInfo(c),i=signs.indexOf(c.label);
+ if(s)return '<span class="sbc-ref-star">'+String(s.number).padStart(2,'0')+' '+esc(s.short)+'</span><span class="sbc-ref-hindi" lang="hi">'+esc(s.hindi)+'</span><span class="sbc-ref-full">'+esc(c.label)+'</span>';
+ if(i>=0)return '<span class="sbc-ref-zodiac">'+String.fromCodePoint(0x2648+i)+'</span><span class="sbc-ref-hindi" lang="hi">'+signHindi[i]+'</span><span class="sbc-ref-full">'+esc(c.label)+'</span>';
+ if(c.type==='tithi')return esc(c.label)+'<span class="sbc-ref-hindi" lang="hi">'+hTithi[c.label]+'</span>';
+ return esc(c.referenceLabel.split(' (')[0])+'<span class="sbc-ref-hindi" lang="hi">'+esc(hLetters[c.id]||c.referenceLabel.match(/\(([^)]+)\)/)?.[1]||'')+'</span>';
+}
+function taraBadge(c,report,policy='table'){
+ if(c.type!=='nakshatra')return '';
+ const t=tara(report?.moon?.index,E.nakshatras27.indexOf(c.label),policy);
+ return t?'<span class="sbc-tara-chip sbc-tara-'+t.grade+'" title="'+esc(t.name+' · '+t.theme+' · inclusive count '+t.count)+'">'+esc(t.name)+' '+t.count+'</span>':'<span class="sbc-tara-chip sbc-tara-neutral">Abhijit · no Tara</span>';
+}
+function quarters(c){
+ if(c.label==='Abhijit')return [];
+ let q=E.padaNavamsas(c.label).map(p=>{
+ const i=E.nakshatras27.indexOf(c.label),n=E.nak((i*4+p.pada-.5)*360/108,false);
+ return {...p,syllable:E.birthSounds(n).syllable||'?',index:i,cellId:c.id};
+ });
+ if(c.side==='West'||c.side==='North')q.reverse();
+ return q;
+}
+function quarterLabel(q){return 'P'+q.pada+' · D1 '+signs[q.sign-1]+' ('+q.sign+') · D9 '+signs[q.navamsa-1]+' ('+q.navamsa+') · '+q.syllable;}
+function marks(reports,c,q){
+ return reports.flatMap(({report,tag,kind})=>(report?.[kind]||[]).filter(p=>p.gridCell===c.id&&(!q||p.pada===q.pada)).map(p=>'<span class="sbc-quarter-marker" title="'+esc(tag+' '+p.planet+' · '+(q?quarterLabel(q):'Abhijit overlap'))+'">'+esc(tag+abb[p.planet])+'</span>')).join('');
+}
+function band(side,reports=[]){
+ const horizontal=side==='East'||side==='West';
+ const list=E.cells.filter(c=>c.side===side);
+ return '<div class="sbc-ref-band sbc-band-'+side.toLowerCase()+'" aria-label="'+side+' pada, Navamsa, Rashi and sound band">'+
+ '<div class="sbc-band-key">D1 · D9 · P · Sound</div>'+list.map(c=>{
+ const qs=quarters(c);
+ if(!qs.length)return '<div class="sbc-band-star sbc-band-abhijit" title="Abhijit spans 276°40′–280°53′20″; ordinary quarter numbering unavailable.">Abhijit · overlap'+marks(reports,c,null)+'</div>';
+ return '<div class="sbc-band-star" data-band-star="'+c.id+'">'+qs.map(q=>'<div class="sbc-band-quarter" data-quarter="'+q.index+':'+q.pada+'" title="'+esc(c.label+' · '+quarterLabel(q))+'"><span class="sbc-band-sign" style="background:'+palette[signLords[q.sign-1]]+'">'+q.sign+'</span><span class="sbc-band-d9" style="background:'+palette[signLords[q.navamsa-1]]+'">'+q.navamsa+'</span><b class="sbc-band-pada">'+q.pada+'</b><span class="sbc-band-sound">'+esc(q.syllable)+'</span><span class="sbc-quarter-markers">'+marks(reports,c,q)+'</span></div>').join('')+'</div>';
+ }).join('')+'<div class="sbc-band-key">'+(horizontal?side.toUpperCase():side)+'</div></div>';
+}
+function frame(inner,{bands=true,reports=[]}={}){
+ return '<div class="sbc-reference-frame'+(bands?'':' sbc-frame-no-bands')+'">'+(bands?band('East',reports)+band('North',reports)+band('South',reports)+band('West',reports):'')+'<div class="sbc-reference-core">'+inner+'</div></div>';
+}
+function matrix(report,policy='table'){
+ const base=report?.moon?.index;if(!Number.isInteger(base))return '';
+ const rows=names.map((name,i)=>{
+ const samples=[i,i+9,i+18].map(k=>tara(base,mod(base+k,27),policy));
+ return '<tr><th scope="row">'+esc(name)+'</th><td>'+esc(samples[0].theme)+'</td>'+samples.map(t=>'<td class="sbc-tara-'+t.grade+'"><b>'+t.count+'</b> '+esc(t.star)+'</td>').join('')+'<td><span class="sbc-tara-chip sbc-tara-'+samples[0].grade+'">'+esc({supportive:'Benefic',challenging:'Malefic / caution',neutral:'Neutral'}[samples[0].grade])+'</span></td></tr>';
+ }).join('');
+ const moon=report.points?.find(p=>p.planet==='Moon'),mt=moon?tara(base,moon.index,policy):null;
+ return '<div class="sbc-meta"><strong>Navatara · birth Moon '+esc(E.nakshatras27[base])+'</strong>'+(mt?' · Transit Moon '+esc(mt.star+' / '+mt.name+' ('+mt.count+')'):'')+'</div><div class="sbc-table-wrap"><table class="sbc-table sbc-tara-matrix"><thead><tr><th>Tara</th><th>Traditional theme</th><th>1st series</th><th>2nd series</th><th>3rd series</th><th>Nature</th></tr></thead><tbody>'+rows+'</tbody></table></div><p class="sbc-muted">Inclusive ordinary 27-star count. Abhijit has no separate Tara. Janma convention is display-only; existing prediction scores retain their source-specific rules. Traditional themes are not predictions of accidents, mortality or investment outcomes.</p>';
+}
+function legend(){
+ return '<div class="sbc-ref-legend"><strong>Reference lord palette (not a nature score)</strong>'+Object.entries(palette).map(([lord,bg])=>'<span style="background:'+bg+'">'+esc(lord)+'</span>').join('')+'</div><p class="sbc-muted">D1 / D9 sign numbering: '+signs.map((s,i)=>(i+1)+' '+s).join(' · ')+'</p>';
+}
+function controls(prefix='sbc'){
+ return '<label>Chart colours<select id="'+prefix+'ChartTheme"><option value="reference">Reference · star/sign lords</option><option value="tara">Tara · benefic / malefic</option><option value="contact">Previous · Vedha colours</option></select></label><label>Janma Tara<select id="'+prefix+'TaraPolicy"><option value="table">Your table · caution</option><option value="video">Video · supportive</option><option value="agarwal">Agarwal · neutral</option></select></label>';
+}
+function transcript(report){
+ const r=report,base=r?.moon;if(!base)return '';
+ const count28=(star,n)=>{const i=E.nakshatras28.indexOf(star);return i<0?'—':E.nakshatras28[mod(i+n-1,28)];};
+ const sun=r.points?.find(p=>p.planet==='Sun');
+ const sensitiveNames={1:'Janma',10:'Karma',16:'Sanghatika',18:'Samudayika',19:'Adhana',23:'Vinasa',26:'Jati (video order)',27:'Desha (video order)',28:'Abhisheka'};
+ const positions=Object.keys(sensitiveNames).map(Number).map(n=>'<tr><td>'+n+'</td><td>'+esc(sensitiveNames[n])+'</td><td>'+esc(count28(base.gridStar,n))+'</td><td>'+esc(r.sensitive?.find(s=>s.offset===n)?.name||'Not same offset in selected scheme')+'</td></tr>').join('');
+ const upa=sun?Object.entries(E.constants.UPA).map(([n,name])=>'<tr><td>'+esc(name)+'</td><td>'+n+'</td><td>'+esc(E.nakshatras27[mod(sun.index+Number(n)-1,27)])+'</td><td>'+esc(r.upagrahas?.find(u=>u.offset===Number(n))?.star||'—')+'</td></tr>').join(''):'';
+ const speed=r.points?.filter(p=>['Mars','Mercury'].includes(p.planet)).map(p=>{const threshold=p.planet==='Mars'?39/60+1/3600:1.7;return '<tr><td>'+p.planet+'</td><td>'+esc(Number.isFinite(p.speed)?p.speed.toFixed(5):'—')+'</td><td>'+threshold.toFixed(5)+'</td><td>'+esc(!Number.isFinite(p.speed)?'Unknown':p.speed<0?'Retrograde · right':p.speed>threshold?'Fast · left':'Direct · front')+'</td><td>'+esc(p.motion)+'</td></tr>';}).join('')||'';
+ return '<details class="sbc-details"><summary>Transcript cross-check · video vs selected engine</summary><p class="sbc-muted">4:18–7:11: 81 cells; 16 vowels, 20 consonants, 28 stars, 12 signs and 5 weekday/tithi cells. 15:14–17:30: seven Nadi groups. 17:37–18:43: Janma described positively; Vipat, Pratyari, Naidhana challenging. 26:04–28:17: Sun, Moon, Rahu and Ketu cast all three directions; direct front, fast left, retrograde right. Front star only; diagonal cells traversed. These match the geometric engine.</p><h5>Measured speed examples (19:04–25:54)</h5><p class="sbc-muted">Video gives Mars 39′01″/day, Mercury about 1.7°/day. Remaining speed thresholds not reliably recoverable from the automatic transcript. Solar-distance heuristic is not used as measured speed.</p><div class="sbc-table-wrap"><table class="sbc-table"><thead><tr><th>Planet</th><th>°/day</th><th>Video fast cutoff</th><th>Video classification</th><th>Selected engine</th></tr></thead><tbody>'+speed+'</tbody></table></div><h5>Sensitive stars · 28-star comparison (30:09–32:53)</h5><p class="sbc-muted">Transcript appears to list these offsets. 16/18 and the names of 26/27 are imperfectly transcribed; the traditional labels shown are cross-referenced to the supplied books, not independently certified video wording. These are reference comparisons, not additional scored contacts.</p><div class="sbc-table-wrap"><table class="sbc-table"><thead><tr><th>Inclusive offset</th><th>Traditional label</th><th>Video 28-star count</th><th>Selected scheme at same offset</th></tr></thead><tbody>'+positions+'</tbody></table></div><h5>Solar Upagrahas · 27 vs selected count (32:03–32:53)</h5><div class="sbc-table-wrap"><table class="sbc-table"><thead><tr><th>Upagraha</th><th>Offset</th><th>Video 27 stars</th><th>Selected engine</th></tr></thead><tbody>'+upa+'</tbody></table></div><p class="sbc-muted">33:01–34:13: Latta counts from transit graha, forwards/backwards (Rau mode already supports these). 28:17–30:02: natural planetary nature, Moon phase and Mercury association; exact phase and association cutoffs differ among sources. Reference modes are retained separately; no double-counted Vedha or fabricated threshold.</p></details>';
+}
+root.SBC_REFERENCE_CHART=Object.freeze({tara,starInfo,color,label,taraBadge,quarters,quarterLabel,band,frame,matrix,controls,legend,transcript,palette});
+})(typeof window!=='undefined'?window:globalThis);
+</script><script>
+const E=window.SARVATOBHADRA_ENGINE,V=window.SBC_REFERENCE_CHART,$=s=>document.getElementById(s);
+$('birthStar').innerHTML=E.nakshatras27.map((n,i)=>'<option value="'+i+'">'+n+'</option>').join('');$('birthStar').value='8';
+$('opts').innerHTML=V.controls('preview');$('legend').innerHTML=V.legend();
+function draw(){
+ const base=Number($('birthStar').value),theme=$('previewChartTheme').value,policy=$('previewTaraPolicy').value,r={moon:{index:base},points:[]};
+ const cells=E.cells.map(c=>'<button class="sbc-cell sbc-'+c.type+(c.label===E.nakshatras27[base]?' is-anchor':'')+'" data-cell="'+c.id+'" style="--sbc-ref-bg:'+V.color(c,r,theme,policy)+'"><small class="sbc-cell-number">'+c.number+'</small><span class="sbc-cell-label">'+V.label(c,theme)+'</span>'+(c.type==='tithi'?'<small>'+({Nanda:'1,6,11 · Sun/Tue',Bhadra:'2,7,12 · Mon/Wed',Jaya:'3,8,13 · Thu',Rikta:'4,9,14 · Fri',Purna:'5,10,15,30 · Sat'})[c.label]+'</small>':'')+V.taraBadge(c,r,policy)+'</button>').join('');
+ $('frame').innerHTML=V.frame('<div class="sbc-grid '+(theme==='contact'?'':'sbc-ref-colors')+'">'+cells+'</div>',{bands:$('bands').value==='show'});
+ $('matrix').innerHTML=V.matrix(r,policy);
+ $('frame').querySelectorAll('[data-cell]').forEach(b=>b.onclick=()=>{const c=E.cells.find(c=>c.id===b.dataset.cell),t=V.tara(base,E.nakshatras27.indexOf(c.label),policy);$('details').textContent='Cell '+c.number+' · '+c.referenceLabel+(t?' · '+t.name+' · '+t.count:'')+' · '+V.quarters(c).map(V.quarterLabel).join(' | ');$('frame').querySelectorAll('.is-selected').forEach(x=>x.classList.remove('is-selected'));b.classList.add('is-selected');});
+}
+for(const k of ['birthStar','bands','previewChartTheme','previewTaraPolicy'])$(k).addEventListener('change',draw);draw();
+</script></body></html>

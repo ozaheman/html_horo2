@@ -1,4 +1,8 @@
 {
+  "nationalSamples": 24,
+  "nationalProfiles": 2,
+  "rauDailyObservations": 48,
+  "rauCommodityObservations": 24,
   "status": "PASS",
   "kpSubMidpoints": 243,
   "kpSubSubMidpoints": 2187,
