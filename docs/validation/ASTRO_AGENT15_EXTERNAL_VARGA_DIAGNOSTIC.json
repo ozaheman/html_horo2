@@ -22,7 +22,7 @@
   },
   "jd": 2446231.875,
   "appAyanamsa": 23.653893704713283,
-  "internalPlacementsMatched": 15,
+  "internalPlacementsMatched": 21,
   "internalPlacementCount": 27,
   "sourceInternal": [
     {
@@ -162,8 +162,8 @@
       "division": 10,
       "planet": "Moon",
       "source": "Leo",
-      "fromPrintedD1": "Virgo",
-      "match": false
+      "fromPrintedD1": "Leo",
+      "match": true
     },
     {
       "division": 10,
@@ -183,36 +183,36 @@
       "division": 10,
       "planet": "Jupiter",
       "source": "Taurus",
-      "fromPrintedD1": "Gemini",
-      "match": false
+      "fromPrintedD1": "Taurus",
+      "match": true
     },
     {
       "division": 10,
       "planet": "Venus",
       "source": "Aquarius",
-      "fromPrintedD1": "Pisces",
-      "match": false
+      "fromPrintedD1": "Aquarius",
+      "match": true
     },
     {
       "division": 10,
       "planet": "Saturn",
       "source": "Virgo",
-      "fromPrintedD1": "Libra",
-      "match": false
+      "fromPrintedD1": "Virgo",
+      "match": true
     },
     {
       "division": 10,
       "planet": "Rahu",
       "source": "Gemini",
-      "fromPrintedD1": "Cancer",
-      "match": false
+      "fromPrintedD1": "Gemini",
+      "match": true
     },
     {
       "division": 10,
       "planet": "Ketu",
       "source": "Sagittarius",
-      "fromPrintedD1": "Capricorn",
-      "match": false
+      "fromPrintedD1": "Sagittarius",
+      "match": true
     }
   ],
   "appComparison": [
@@ -298,7 +298,7 @@
         "D1": "Capricorn",
         "D7": "Sagittarius",
         "D9": "Cancer",
-        "D10": "Taurus"
+        "D10": "Aries"
       },
       "reference": {
         "D1": "Capricorn",
@@ -308,8 +308,7 @@
       },
       "matches": [
         "D1",
-        "D7",
-        "D10"
+        "D7"
       ]
     },
     {
@@ -462,7 +461,7 @@
         "D1": "Capricorn",
         "D7": "Sagittarius",
         "D9": "Cancer",
-        "D10": "Taurus"
+        "D10": "Aries"
       },
       "reference": {
         "D1": "Capricorn",
@@ -472,8 +471,7 @@
       },
       "matches": [
         "D1",
-        "D7",
-        "D10"
+        "D7"
       ]
     },
     {
@@ -546,8 +544,8 @@
     }
   ],
   "appMatchCounts": {
-    "mean": 8,
-    "true": 8
+    "mean": 7,
+    "true": 7
   },
   "note": "Comparisons under explicitly assumed application Lahiri and both node variants are for diagnosis only; not independent agreement or acceptance. Public sample may be illustrative rather than astronomical."
 }

@@ -1,0 +1,7128 @@
+{
+  "status": "calculated",
+  "reference": 1797530400000,
+  "offset": 5.5,
+  "asc": {
+    "sign": 2,
+    "name": "Gemini",
+    "degree": 16.89423415483219,
+    "dms": "16° 53′ 39″",
+    "parity": "Odd",
+    "element": "Air",
+    "modality": "Dual",
+    "rising": "Sirodaya",
+    "timeStrength": "Night (Gemini exception)",
+    "voice": true,
+    "form": "Human",
+    "traditionalGrowth": "Barren",
+    "ascensionNorthern": "Short (northern convention)"
+  },
+  "planets": [
+    {
+      "planet": "Sun",
+      "traits": {
+        "sign": 5,
+        "name": "Virgo",
+        "degree": 20.81648054867526,
+        "dms": "20° 48′ 59″",
+        "parity": "Even",
+        "element": "Earth",
+        "modality": "Dual",
+        "rising": "Sirodaya",
+        "timeStrength": "Day",
+        "voice": true,
+        "form": "Human",
+        "traditionalGrowth": "Barren",
+        "ascensionNorthern": "Long (northern convention)"
+      },
+      "functional": {
+        "planet": "Sun",
+        "houses": [
+          3
+        ],
+        "items": [
+          {
+            "house": 3,
+            "tone": "challenging",
+            "label": "Trishadaya · 3"
+          }
+        ],
+        "moolatrikonaSign": null,
+        "moolatrikonaHouse": null,
+        "raw": "challenging",
+        "tone": "challenging",
+        "yogakaraka": false,
+        "lagnaLord": false,
+        "kendradhipatyaCaution": false,
+        "traditional27": [],
+        "natural": "challenging",
+        "reason": "Association-dependent ownership"
+      },
+      "dispositors": [
+        {
+          "basis": "Rashi",
+          "lord": "Mercury",
+          "house": 4,
+          "dignity": "Exalted sign",
+          "functional": "supportive",
+          "owned": [
+            1,
+            4
+          ]
+        },
+        {
+          "basis": "Navamsa",
+          "lord": "Moon",
+          "house": 2,
+          "dignity": "Own sign",
+          "functional": "neutral",
+          "owned": [
+            2
+          ]
+        },
+        {
+          "basis": "Nakshatra",
+          "lord": "Moon",
+          "house": 2,
+          "dignity": "Own sign",
+          "functional": "neutral",
+          "owned": [
+            2
+          ]
+        }
+      ],
+      "avastha": "Kumara (developing)",
+      "capacity": "Developing",
+      "dignity": "Enemy sign",
+      "natural": "Natural malefic",
+      "combust": "Not applicable",
+      "shad": {
+        "total": 12.1,
+        "entries": [
+          {
+            "div": 1,
+            "weight": 6,
+            "sign": "Virgo",
+            "relation": "Enemy",
+            "points": 7,
+            "contribution": 2.1
+          },
+          {
+            "div": 2,
+            "weight": 2,
+            "sign": "Leo",
+            "relation": "Own",
+            "points": 20,
+            "contribution": 2
+          },
+          {
+            "div": 3,
+            "weight": 4,
+            "sign": "Taurus",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 2
+          },
+          {
+            "div": 9,
+            "weight": 5,
+            "sign": "Cancer",
+            "relation": "Great friend",
+            "points": 18,
+            "contribution": 4.5
+          },
+          {
+            "div": 12,
+            "weight": 2,
+            "sign": "Taurus",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 1
+          },
+          {
+            "div": 30,
+            "weight": 1,
+            "sign": "Capricorn",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 0.5
+          }
+        ]
+      },
+      "sapt": {
+        "total": 13.05,
+        "entries": [
+          {
+            "div": 1,
+            "weight": 5,
+            "sign": "Virgo",
+            "relation": "Enemy",
+            "points": 7,
+            "contribution": 1.75
+          },
+          {
+            "div": 2,
+            "weight": 2,
+            "sign": "Leo",
+            "relation": "Own",
+            "points": 20,
+            "contribution": 2
+          },
+          {
+            "div": 3,
+            "weight": 3,
+            "sign": "Taurus",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 1.5
+          },
+          {
+            "div": 7,
+            "weight": 2.5,
+            "sign": "Cancer",
+            "relation": "Great friend",
+            "points": 18,
+            "contribution": 2.25
+          },
+          {
+            "div": 9,
+            "weight": 4.5,
+            "sign": "Cancer",
+            "relation": "Great friend",
+            "points": 18,
+            "contribution": 4.05
+          },
+          {
+            "div": 12,
+            "weight": 2,
+            "sign": "Taurus",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 1
+          },
+          {
+            "div": 30,
+            "weight": 1,
+            "sign": "Capricorn",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 0.5
+          }
+        ]
+      },
+      "sth": 170.39450648377493,
+      "drik": -13.456816001716554,
+      "natalBav": 5,
+      "natalSav": 27,
+      "cuspProximity": {
+        "house": 4,
+        "distance": 11.199610264702983
+      },
+      "phaseVariant": null
+    },
+    {
+      "planet": "Moon",
+      "traits": {
+        "sign": 3,
+        "name": "Cancer",
+        "degree": 17.44721523598514,
+        "dms": "17° 26′ 49″",
+        "parity": "Even",
+        "element": "Water",
+        "modality": "Movable",
+        "rising": "Prushtodaya",
+        "timeStrength": "Night (Gemini exception)",
+        "voice": false,
+        "form": "Watery",
+        "traditionalGrowth": "Fruitful",
+        "ascensionNorthern": "Long (northern convention)"
+      },
+      "functional": {
+        "planet": "Moon",
+        "houses": [
+          2
+        ],
+        "items": [
+          {
+            "house": 2,
+            "tone": "neutral",
+            "label": "H2 · association-dependent"
+          }
+        ],
+        "moolatrikonaSign": null,
+        "moolatrikonaHouse": null,
+        "raw": "neutral",
+        "tone": "neutral",
+        "yogakaraka": false,
+        "lagnaLord": false,
+        "kendradhipatyaCaution": false,
+        "traditional27": [
+          2
+        ],
+        "natural": "challenging",
+        "reason": "Association-dependent ownership"
+      },
+      "dispositors": [
+        {
+          "basis": "Rashi",
+          "lord": "Moon",
+          "house": 2,
+          "dignity": "Own sign",
+          "functional": "neutral",
+          "owned": [
+            2
+          ]
+        },
+        {
+          "basis": "Navamsa",
+          "lord": "Jupiter",
+          "house": 1,
+          "dignity": "Neutral sign",
+          "functional": "neutral",
+          "owned": [
+            7,
+            10
+          ]
+        },
+        {
+          "basis": "Nakshatra",
+          "lord": "Mercury",
+          "house": 4,
+          "dignity": "Exalted sign",
+          "functional": "supportive",
+          "owned": [
+            1,
+            4
+          ]
+        }
+      ],
+      "avastha": "Yuva (mature)",
+      "capacity": "Full traditional expression",
+      "dignity": "Own sign",
+      "natural": "Waning/new Moon · malefic",
+      "combust": "Outside combustion orb",
+      "shad": {
+        "total": 16.8,
+        "entries": [
+          {
+            "div": 1,
+            "weight": 6,
+            "sign": "Cancer",
+            "relation": "Own",
+            "points": 20,
+            "contribution": 6
+          },
+          {
+            "div": 2,
+            "weight": 2,
+            "sign": "Leo",
+            "relation": "Great friend",
+            "points": 18,
+            "contribution": 1.8
+          },
+          {
+            "div": 3,
+            "weight": 4,
+            "sign": "Scorpio",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 3
+          },
+          {
+            "div": 9,
+            "weight": 5,
+            "sign": "Sagittarius",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 3.75
+          },
+          {
+            "div": 12,
+            "weight": 2,
+            "sign": "Capricorn",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 1.5
+          },
+          {
+            "div": 30,
+            "weight": 1,
+            "sign": "Pisces",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 0.75
+          }
+        ]
+      },
+      "sapt": {
+        "total": 16.55,
+        "entries": [
+          {
+            "div": 1,
+            "weight": 5,
+            "sign": "Cancer",
+            "relation": "Own",
+            "points": 20,
+            "contribution": 5
+          },
+          {
+            "div": 2,
+            "weight": 2,
+            "sign": "Leo",
+            "relation": "Great friend",
+            "points": 18,
+            "contribution": 1.8
+          },
+          {
+            "div": 3,
+            "weight": 3,
+            "sign": "Scorpio",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 2.25
+          },
+          {
+            "div": 7,
+            "weight": 2.5,
+            "sign": "Taurus",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 1.875
+          },
+          {
+            "div": 9,
+            "weight": 4.5,
+            "sign": "Sagittarius",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 3.375
+          },
+          {
+            "div": 12,
+            "weight": 2,
+            "sign": "Capricorn",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 1.5
+          },
+          {
+            "div": 30,
+            "weight": 1,
+            "sign": "Pisces",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 0.75
+          }
+        ]
+      },
+      "sth": 205.18426158800494,
+      "drik": 0.24238539058585928,
+      "natalBav": 4,
+      "natalSav": 29,
+      "cuspProximity": {
+        "house": 2,
+        "distance": 5.887412245399901
+      },
+      "phaseVariant": {
+        "tithi": 25,
+        "tone": "challenging"
+      }
+    },
+    {
+      "planet": "Mars",
+      "traits": {
+        "sign": 2,
+        "name": "Gemini",
+        "degree": 27.449714430094673,
+        "dms": "27° 26′ 58″",
+        "parity": "Odd",
+        "element": "Air",
+        "modality": "Dual",
+        "rising": "Sirodaya",
+        "timeStrength": "Night (Gemini exception)",
+        "voice": true,
+        "form": "Human",
+        "traditionalGrowth": "Barren",
+        "ascensionNorthern": "Short (northern convention)"
+      },
+      "functional": {
+        "planet": "Mars",
+        "houses": [
+          6,
+          11
+        ],
+        "items": [
+          {
+            "house": 6,
+            "tone": "challenging",
+            "label": "Trishadaya · 6"
+          },
+          {
+            "house": 11,
+            "tone": "challenging",
+            "label": "Trishadaya · 11"
+          }
+        ],
+        "moolatrikonaSign": "Aries",
+        "moolatrikonaHouse": 11,
+        "raw": "challenging",
+        "tone": "challenging",
+        "yogakaraka": false,
+        "lagnaLord": false,
+        "kendradhipatyaCaution": false,
+        "traditional27": [],
+        "natural": "challenging",
+        "reason": "Guide convention: Moolatrikona portfolio prioritized"
+      },
+      "dispositors": [
+        {
+          "basis": "Rashi",
+          "lord": "Mercury",
+          "house": 4,
+          "dignity": "Exalted sign",
+          "functional": "supportive",
+          "owned": [
+            1,
+            4
+          ]
+        },
+        {
+          "basis": "Navamsa",
+          "lord": "Mercury",
+          "house": 4,
+          "dignity": "Exalted sign",
+          "functional": "supportive",
+          "owned": [
+            1,
+            4
+          ]
+        },
+        {
+          "basis": "Nakshatra",
+          "lord": "Jupiter",
+          "house": 1,
+          "dignity": "Neutral sign",
+          "functional": "neutral",
+          "owned": [
+            7,
+            10
+          ]
+        }
+      ],
+      "avastha": "Mrita (inactive)",
+      "capacity": "Dormant traditional state",
+      "dignity": "Neutral sign",
+      "natural": "Natural malefic",
+      "combust": "Outside combustion orb",
+      "shad": {
+        "total": 13.05,
+        "entries": [
+          {
+            "div": 1,
+            "weight": 6,
+            "sign": "Gemini",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 3
+          },
+          {
+            "div": 2,
+            "weight": 2,
+            "sign": "Cancer",
+            "relation": "Great friend",
+            "points": 18,
+            "contribution": 1.8
+          },
+          {
+            "div": 3,
+            "weight": 4,
+            "sign": "Aquarius",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 3
+          },
+          {
+            "div": 9,
+            "weight": 5,
+            "sign": "Gemini",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 2.5
+          },
+          {
+            "div": 12,
+            "weight": 2,
+            "sign": "Aries",
+            "relation": "Own",
+            "points": 20,
+            "contribution": 2
+          },
+          {
+            "div": 30,
+            "weight": 1,
+            "sign": "Libra",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 0.75
+          }
+        ]
+      },
+      "sapt": {
+        "total": 12.8,
+        "entries": [
+          {
+            "div": 1,
+            "weight": 5,
+            "sign": "Gemini",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 2.5
+          },
+          {
+            "div": 2,
+            "weight": 2,
+            "sign": "Cancer",
+            "relation": "Great friend",
+            "points": 18,
+            "contribution": 1.8
+          },
+          {
+            "div": 3,
+            "weight": 3,
+            "sign": "Aquarius",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 2.25
+          },
+          {
+            "div": 7,
+            "weight": 2.5,
+            "sign": "Sagittarius",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 1.25
+          },
+          {
+            "div": 9,
+            "weight": 4.5,
+            "sign": "Gemini",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 2.25
+          },
+          {
+            "div": 12,
+            "weight": 2,
+            "sign": "Aries",
+            "relation": "Own",
+            "points": 20,
+            "contribution": 2
+          },
+          {
+            "div": 30,
+            "weight": 1,
+            "sign": "Libra",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 0.75
+          }
+        ]
+      },
+      "sth": 210.18342852330176,
+      "drik": -4.793855507157986,
+      "natalBav": 5,
+      "natalSav": 34,
+      "cuspProximity": {
+        "house": 1,
+        "distance": 10.55548027519967
+      },
+      "phaseVariant": null
+    },
+    {
+      "planet": "Mercury",
+      "traits": {
+        "sign": 5,
+        "name": "Virgo",
+        "degree": 12.433792368777972,
+        "dms": "12° 26′ 01″",
+        "parity": "Even",
+        "element": "Earth",
+        "modality": "Dual",
+        "rising": "Sirodaya",
+        "timeStrength": "Day",
+        "voice": true,
+        "form": "Human",
+        "traditionalGrowth": "Barren",
+        "ascensionNorthern": "Long (northern convention)"
+      },
+      "functional": {
+        "planet": "Mercury",
+        "houses": [
+          1,
+          4
+        ],
+        "items": [
+          {
+            "house": 1,
+            "tone": "supportive",
+            "label": "Lagna / Trikona"
+          },
+          {
+            "house": 4,
+            "tone": "neutral",
+            "label": "Kendra · neutral ownership"
+          }
+        ],
+        "moolatrikonaSign": "Virgo",
+        "moolatrikonaHouse": 4,
+        "raw": "supportive",
+        "tone": "supportive",
+        "yogakaraka": false,
+        "lagnaLord": true,
+        "kendradhipatyaCaution": false,
+        "traditional27": [],
+        "natural": "challenging",
+        "reason": "Lagna ownership retained; secondary ownership still shown"
+      },
+      "dispositors": [
+        {
+          "basis": "Rashi",
+          "lord": "Mercury",
+          "house": 4,
+          "dignity": "Exalted sign",
+          "functional": "supportive",
+          "owned": [
+            1,
+            4
+          ]
+        },
+        {
+          "basis": "Navamsa",
+          "lord": "Mars",
+          "house": 1,
+          "dignity": "Neutral sign",
+          "functional": "challenging",
+          "owned": [
+            6,
+            11
+          ]
+        },
+        {
+          "basis": "Nakshatra",
+          "lord": "Moon",
+          "house": 2,
+          "dignity": "Own sign",
+          "functional": "neutral",
+          "owned": [
+            2
+          ]
+        }
+      ],
+      "avastha": "Yuva (mature)",
+      "capacity": "Full traditional expression",
+      "dignity": "Exalted sign",
+      "natural": "Mercury · malefic association",
+      "combust": "Astangata (combust)",
+      "shad": {
+        "total": 16,
+        "entries": [
+          {
+            "div": 1,
+            "weight": 6,
+            "sign": "Virgo",
+            "relation": "Own",
+            "points": 20,
+            "contribution": 6
+          },
+          {
+            "div": 2,
+            "weight": 2,
+            "sign": "Cancer",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 1
+          },
+          {
+            "div": 3,
+            "weight": 4,
+            "sign": "Capricorn",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 3
+          },
+          {
+            "div": 9,
+            "weight": 5,
+            "sign": "Aries",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 3.75
+          },
+          {
+            "div": 12,
+            "weight": 2,
+            "sign": "Capricorn",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 1.5
+          },
+          {
+            "div": 30,
+            "weight": 1,
+            "sign": "Pisces",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 0.75
+          }
+        ]
+      },
+      "sapt": {
+        "total": 16.125,
+        "entries": [
+          {
+            "div": 1,
+            "weight": 5,
+            "sign": "Virgo",
+            "relation": "Own",
+            "points": 20,
+            "contribution": 5
+          },
+          {
+            "div": 2,
+            "weight": 2,
+            "sign": "Cancer",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 1
+          },
+          {
+            "div": 3,
+            "weight": 3,
+            "sign": "Capricorn",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 2.25
+          },
+          {
+            "div": 7,
+            "weight": 2.5,
+            "sign": "Taurus",
+            "relation": "Great friend",
+            "points": 18,
+            "contribution": 2.25
+          },
+          {
+            "div": 9,
+            "weight": 4.5,
+            "sign": "Aries",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 3.375
+          },
+          {
+            "div": 12,
+            "weight": 2,
+            "sign": "Capricorn",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 1.5
+          },
+          {
+            "div": 30,
+            "weight": 1,
+            "sign": "Pisces",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 0.75
+          }
+        ]
+      },
+      "sth": 269.14459745625936,
+      "drik": -5.700805680220164,
+      "natalBav": 5,
+      "natalSav": 27,
+      "cuspProximity": {
+        "house": 4,
+        "distance": 2.8169220848056966
+      },
+      "phaseVariant": null
+    },
+    {
+      "planet": "Jupiter",
+      "traits": {
+        "sign": 2,
+        "name": "Gemini",
+        "degree": 12.138866798608149,
+        "dms": "12° 08′ 19″",
+        "parity": "Odd",
+        "element": "Air",
+        "modality": "Dual",
+        "rising": "Sirodaya",
+        "timeStrength": "Night (Gemini exception)",
+        "voice": true,
+        "form": "Human",
+        "traditionalGrowth": "Barren",
+        "ascensionNorthern": "Short (northern convention)"
+      },
+      "functional": {
+        "planet": "Jupiter",
+        "houses": [
+          7,
+          10
+        ],
+        "items": [
+          {
+            "house": 7,
+            "tone": "neutral",
+            "label": "Kendra · Kendradhipatya caution"
+          },
+          {
+            "house": 10,
+            "tone": "neutral",
+            "label": "Kendra · Kendradhipatya caution"
+          }
+        ],
+        "moolatrikonaSign": "Sagittarius",
+        "moolatrikonaHouse": 7,
+        "raw": "neutral",
+        "tone": "neutral",
+        "yogakaraka": false,
+        "lagnaLord": false,
+        "kendradhipatyaCaution": true,
+        "traditional27": [
+          7
+        ],
+        "natural": "supportive",
+        "reason": "Association-dependent ownership"
+      },
+      "dispositors": [
+        {
+          "basis": "Rashi",
+          "lord": "Mercury",
+          "house": 4,
+          "dignity": "Exalted sign",
+          "functional": "supportive",
+          "owned": [
+            1,
+            4
+          ]
+        },
+        {
+          "basis": "Navamsa",
+          "lord": "Saturn",
+          "house": 3,
+          "dignity": "Neutral sign",
+          "functional": "supportive",
+          "owned": [
+            8,
+            9
+          ]
+        },
+        {
+          "basis": "Nakshatra",
+          "lord": "Rahu",
+          "house": 4,
+          "dignity": "Node dignity convention not assigned",
+          "functional": "mixed",
+          "owned": []
+        }
+      ],
+      "avastha": "Yuva (mature)",
+      "capacity": "Full traditional expression",
+      "dignity": "Neutral sign",
+      "natural": "Natural benefic",
+      "combust": "Outside combustion orb",
+      "shad": {
+        "total": 12.55,
+        "entries": [
+          {
+            "div": 1,
+            "weight": 6,
+            "sign": "Gemini",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 3
+          },
+          {
+            "div": 2,
+            "weight": 2,
+            "sign": "Leo",
+            "relation": "Great friend",
+            "points": 18,
+            "contribution": 1.8
+          },
+          {
+            "div": 3,
+            "weight": 4,
+            "sign": "Libra",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 2
+          },
+          {
+            "div": 9,
+            "weight": 5,
+            "sign": "Capricorn",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 3.75
+          },
+          {
+            "div": 12,
+            "weight": 2,
+            "sign": "Libra",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 1
+          },
+          {
+            "div": 30,
+            "weight": 1,
+            "sign": "Sagittarius",
+            "relation": "Own",
+            "points": 20,
+            "contribution": 1
+          }
+        ]
+      },
+      "sapt": {
+        "total": 13.425,
+        "entries": [
+          {
+            "div": 1,
+            "weight": 5,
+            "sign": "Gemini",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 2.5
+          },
+          {
+            "div": 2,
+            "weight": 2,
+            "sign": "Leo",
+            "relation": "Great friend",
+            "points": 18,
+            "contribution": 1.8
+          },
+          {
+            "div": 3,
+            "weight": 3,
+            "sign": "Libra",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 1.5
+          },
+          {
+            "div": 7,
+            "weight": 2.5,
+            "sign": "Leo",
+            "relation": "Great friend",
+            "points": 18,
+            "contribution": 2.25
+          },
+          {
+            "div": 9,
+            "weight": 4.5,
+            "sign": "Capricorn",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 3.375
+          },
+          {
+            "div": 12,
+            "weight": 2,
+            "sign": "Libra",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 1
+          },
+          {
+            "div": 30,
+            "weight": 1,
+            "sign": "Sagittarius",
+            "relation": "Own",
+            "points": 20,
+            "contribution": 1
+          }
+        ]
+      },
+      "sth": 242.37962226620272,
+      "drik": -7.018494217784742,
+      "natalBav": 6,
+      "natalSav": 34,
+      "cuspProximity": {
+        "house": 1,
+        "distance": 4.755367356286797
+      },
+      "phaseVariant": null
+    },
+    {
+      "planet": "Venus",
+      "traits": {
+        "sign": 4,
+        "name": "Leo",
+        "degree": 24.963452376567147,
+        "dms": "24° 57′ 48″",
+        "parity": "Odd",
+        "element": "Fire",
+        "modality": "Fixed",
+        "rising": "Sirodaya",
+        "timeStrength": "Day",
+        "voice": false,
+        "form": "Quadruped",
+        "traditionalGrowth": "Barren",
+        "ascensionNorthern": "Long (northern convention)"
+      },
+      "functional": {
+        "planet": "Venus",
+        "houses": [
+          5,
+          12
+        ],
+        "items": [
+          {
+            "house": 5,
+            "tone": "supportive",
+            "label": "Trikona · 5th"
+          },
+          {
+            "house": 12,
+            "tone": "neutral",
+            "label": "H12 · association-dependent"
+          }
+        ],
+        "moolatrikonaSign": "Libra",
+        "moolatrikonaHouse": 5,
+        "raw": "supportive",
+        "tone": "supportive",
+        "yogakaraka": false,
+        "lagnaLord": false,
+        "kendradhipatyaCaution": false,
+        "traditional27": [],
+        "natural": "supportive",
+        "reason": "Guide convention: Moolatrikona portfolio prioritized"
+      },
+      "dispositors": [
+        {
+          "basis": "Rashi",
+          "lord": "Sun",
+          "house": 4,
+          "dignity": "Enemy sign",
+          "functional": "challenging",
+          "owned": [
+            3
+          ]
+        },
+        {
+          "basis": "Navamsa",
+          "lord": "Mars",
+          "house": 1,
+          "dignity": "Neutral sign",
+          "functional": "challenging",
+          "owned": [
+            6,
+            11
+          ]
+        },
+        {
+          "basis": "Nakshatra",
+          "lord": "Venus",
+          "house": 3,
+          "dignity": "Neutral sign",
+          "functional": "supportive",
+          "owned": [
+            5,
+            12
+          ]
+        }
+      ],
+      "avastha": "Mrita (inactive)",
+      "capacity": "Dormant traditional state",
+      "dignity": "Neutral sign",
+      "natural": "Natural benefic",
+      "combust": "Outside combustion orb",
+      "shad": {
+        "total": 13.65,
+        "entries": [
+          {
+            "div": 1,
+            "weight": 6,
+            "sign": "Leo",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 3
+          },
+          {
+            "div": 2,
+            "weight": 2,
+            "sign": "Cancer",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 1
+          },
+          {
+            "div": 3,
+            "weight": 4,
+            "sign": "Aries",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 3
+          },
+          {
+            "div": 9,
+            "weight": 5,
+            "sign": "Scorpio",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 3.75
+          },
+          {
+            "div": 12,
+            "weight": 2,
+            "sign": "Taurus",
+            "relation": "Own",
+            "points": 20,
+            "contribution": 2
+          },
+          {
+            "div": 30,
+            "weight": 1,
+            "sign": "Gemini",
+            "relation": "Great friend",
+            "points": 18,
+            "contribution": 0.9
+          }
+        ]
+      },
+      "sapt": {
+        "total": 13.275,
+        "entries": [
+          {
+            "div": 1,
+            "weight": 5,
+            "sign": "Leo",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 2.5
+          },
+          {
+            "div": 2,
+            "weight": 2,
+            "sign": "Cancer",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 1
+          },
+          {
+            "div": 3,
+            "weight": 3,
+            "sign": "Aries",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 2.25
+          },
+          {
+            "div": 7,
+            "weight": 2.5,
+            "sign": "Capricorn",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 1.25
+          },
+          {
+            "div": 9,
+            "weight": 4.5,
+            "sign": "Scorpio",
+            "relation": "Friend",
+            "points": 15,
+            "contribution": 3.375
+          },
+          {
+            "div": 12,
+            "weight": 2,
+            "sign": "Taurus",
+            "relation": "Own",
+            "points": 20,
+            "contribution": 2
+          },
+          {
+            "div": 30,
+            "weight": 1,
+            "sign": "Gemini",
+            "relation": "Great friend",
+            "points": 18,
+            "contribution": 0.9
+          }
+        ]
+      },
+      "sth": 165.67884920781094,
+      "drik": 2.5773995086079395,
+      "natalBav": 5,
+      "natalSav": 22,
+      "cuspProximity": {
+        "house": 4,
+        "distance": 14.653417907405128
+      },
+      "phaseVariant": null
+    },
+    {
+      "planet": "Saturn",
+      "traits": {
+        "sign": 4,
+        "name": "Leo",
+        "degree": 3.443152353005871,
+        "dms": "3° 26′ 35″",
+        "parity": "Odd",
+        "element": "Fire",
+        "modality": "Fixed",
+        "rising": "Sirodaya",
+        "timeStrength": "Day",
+        "voice": false,
+        "form": "Quadruped",
+        "traditionalGrowth": "Barren",
+        "ascensionNorthern": "Long (northern convention)"
+      },
+      "functional": {
+        "planet": "Saturn",
+        "houses": [
+          8,
+          9
+        ],
+        "items": [
+          {
+            "house": 8,
+            "tone": "challenging",
+            "label": "8th · change / obligations"
+          },
+          {
+            "house": 9,
+            "tone": "supportive",
+            "label": "Trikona · 9th"
+          }
+        ],
+        "moolatrikonaSign": "Aquarius",
+        "moolatrikonaHouse": 9,
+        "raw": "mixed",
+        "tone": "supportive",
+        "yogakaraka": false,
+        "lagnaLord": false,
+        "kendradhipatyaCaution": false,
+        "traditional27": [],
+        "natural": "challenging",
+        "reason": "Guide convention: Moolatrikona portfolio prioritized"
+      },
+      "dispositors": [
+        {
+          "basis": "Rashi",
+          "lord": "Sun",
+          "house": 4,
+          "dignity": "Enemy sign",
+          "functional": "challenging",
+          "owned": [
+            3
+          ]
+        },
+        {
+          "basis": "Navamsa",
+          "lord": "Venus",
+          "house": 3,
+          "dignity": "Neutral sign",
+          "functional": "supportive",
+          "owned": [
+            5,
+            12
+          ]
+        },
+        {
+          "basis": "Nakshatra",
+          "lord": "Ketu",
+          "house": 10,
+          "dignity": "Node dignity convention not assigned",
+          "functional": "neutral",
+          "owned": []
+        }
+      ],
+      "avastha": "Bala (early)",
+      "capacity": "Budding",
+      "dignity": "Neutral sign",
+      "natural": "Natural malefic",
+      "combust": "Outside combustion orb",
+      "shad": {
+        "total": 10.8,
+        "entries": [
+          {
+            "div": 1,
+            "weight": 6,
+            "sign": "Leo",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 3
+          },
+          {
+            "div": 2,
+            "weight": 2,
+            "sign": "Leo",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 1
+          },
+          {
+            "div": 3,
+            "weight": 4,
+            "sign": "Leo",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 2
+          },
+          {
+            "div": 9,
+            "weight": 5,
+            "sign": "Taurus",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 2.5
+          },
+          {
+            "div": 12,
+            "weight": 2,
+            "sign": "Virgo",
+            "relation": "Great friend",
+            "points": 18,
+            "contribution": 1.8
+          },
+          {
+            "div": 30,
+            "weight": 1,
+            "sign": "Aries",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 0.5
+          }
+        ]
+      },
+      "sapt": {
+        "total": 10.8,
+        "entries": [
+          {
+            "div": 1,
+            "weight": 5,
+            "sign": "Leo",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 2.5
+          },
+          {
+            "div": 2,
+            "weight": 2,
+            "sign": "Leo",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 1
+          },
+          {
+            "div": 3,
+            "weight": 3,
+            "sign": "Leo",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 1.5
+          },
+          {
+            "div": 7,
+            "weight": 2.5,
+            "sign": "Leo",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 1.25
+          },
+          {
+            "div": 9,
+            "weight": 4.5,
+            "sign": "Taurus",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 2.25
+          },
+          {
+            "div": 12,
+            "weight": 2,
+            "sign": "Virgo",
+            "relation": "Great friend",
+            "points": 18,
+            "contribution": 1.8
+          },
+          {
+            "div": 30,
+            "weight": 1,
+            "sign": "Aries",
+            "relation": "Neutral",
+            "points": 10,
+            "contribution": 0.5
+          }
+        ]
+      },
+      "sth": 144.48105078433528,
+      "drik": 1.9138559539358155,
+      "natalBav": 3,
+      "natalSav": 22,
+      "cuspProximity": {
+        "house": 3,
+        "distance": 5.174895398238846
+      },
+      "phaseVariant": null
+    },
+    {
+      "planet": "Rahu",
+      "traits": {
+        "sign": 5,
+        "name": "Virgo",
+        "degree": 21.522939382269556,
+        "dms": "21° 31′ 22″",
+        "parity": "Even",
+        "element": "Earth",
+        "modality": "Dual",
+        "rising": "Sirodaya",
+        "timeStrength": "Day",
+        "voice": true,
+        "form": "Human",
+        "traditionalGrowth": "Barren",
+        "ascensionNorthern": "Long (northern convention)"
+      },
+      "functional": {
+        "planet": "Rahu",
+        "houses": [],
+        "items": [],
+        "moolatrikonaSign": null,
+        "moolatrikonaHouse": null,
+        "raw": "neutral",
+        "tone": "mixed",
+        "yogakaraka": false,
+        "nodeYogaAssociation": true,
+        "lagnaLord": false,
+        "kendradhipatyaCaution": false,
+        "traditional27": [],
+        "natural": "challenging",
+        "dispositor": "Mercury",
+        "placement": 4,
+        "associations": [
+          {
+            "planet": "Sun",
+            "tone": "challenging"
+          },
+          {
+            "planet": "Mercury",
+            "tone": "supportive"
+          }
+        ],
+        "reason": "Node agency: placement, classical sign ruler and conjunctions; no disputed sign ownership assigned"
+      },
+      "dispositors": [
+        {
+          "basis": "Rashi",
+          "lord": "Mercury",
+          "house": 4,
+          "dignity": "Exalted sign",
+          "functional": "supportive",
+          "owned": [
+            1,
+            4
+          ]
+        },
+        {
+          "basis": "Navamsa",
+          "lord": "Moon",
+          "house": 2,
+          "dignity": "Own sign",
+          "functional": "neutral",
+          "owned": [
+            2
+          ]
+        },
+        {
+          "basis": "Nakshatra",
+          "lord": "Moon",
+          "house": 2,
+          "dignity": "Own sign",
+          "functional": "neutral",
+          "owned": [
+            2
+          ]
+        }
+      ],
+      "avastha": "Kumara (developing)",
+      "capacity": "Developing",
+      "dignity": "Node dignity convention not assigned",
+      "natural": "Natural malefic",
+      "combust": "Not applicable",
+      "shad": {
+        "total": null,
+        "entries": []
+      },
+      "sapt": {
+        "total": null,
+        "entries": []
+      },
+      "sth": null,
+      "drik": null,
+      "natalBav": null,
+      "natalSav": 27,
+      "cuspProximity": {
+        "house": 4,
+        "distance": 11.90606909829728
+      },
+      "phaseVariant": null
+    },
+    {
+      "planet": "Ketu",
+      "traits": {
+        "sign": 11,
+        "name": "Pisces",
+        "degree": 21.522939382269442,
+        "dms": "21° 31′ 22″",
+        "parity": "Even",
+        "element": "Water",
+        "modality": "Dual",
+        "rising": "Ubhayodaya",
+        "timeStrength": "Day and night",
+        "voice": false,
+        "form": "Watery",
+        "traditionalGrowth": "Fruitful",
+        "ascensionNorthern": "Short (northern convention)"
+      },
+      "functional": {
+        "planet": "Ketu",
+        "houses": [],
+        "items": [],
+        "moolatrikonaSign": null,
+        "moolatrikonaHouse": null,
+        "raw": "neutral",
+        "tone": "neutral",
+        "yogakaraka": false,
+        "nodeYogaAssociation": false,
+        "lagnaLord": false,
+        "kendradhipatyaCaution": false,
+        "traditional27": [],
+        "natural": "challenging",
+        "dispositor": "Jupiter",
+        "placement": 10,
+        "associations": [],
+        "reason": "Node agency: placement, classical sign ruler and conjunctions; no disputed sign ownership assigned"
+      },
+      "dispositors": [
+        {
+          "basis": "Rashi",
+          "lord": "Jupiter",
+          "house": 1,
+          "dignity": "Neutral sign",
+          "functional": "neutral",
+          "owned": [
+            7,
+            10
+          ]
+        },
+        {
+          "basis": "Navamsa",
+          "lord": "Saturn",
+          "house": 3,
+          "dignity": "Neutral sign",
+          "functional": "supportive",
+          "owned": [
+            8,
+            9
+          ]
+        },
+        {
+          "basis": "Nakshatra",
+          "lord": "Mercury",
+          "house": 4,
+          "dignity": "Exalted sign",
+          "functional": "supportive",
+          "owned": [
+            1,
+            4
+          ]
+        }
+      ],
+      "avastha": "Kumara (developing)",
+      "capacity": "Developing",
+      "dignity": "Node dignity convention not assigned",
+      "natural": "Natural malefic",
+      "combust": "Not applicable",
+      "shad": {
+        "total": null,
+        "entries": []
+      },
+      "sapt": {
+        "total": null,
+        "entries": []
+      },
+      "sth": null,
+      "drik": null,
+      "natalBav": null,
+      "natalSav": 30,
+      "cuspProximity": {
+        "house": 10,
+        "distance": 11.906069098297166
+      },
+      "phaseVariant": null
+    }
+  ],
+  "houses": [
+    {
+      "house": 1,
+      "topic": "identity and initiative",
+      "karaka": "Sun",
+      "lord": "Mercury",
+      "lordHouse": 4,
+      "views": [
+        {
+          "name": "D1 Lagna",
+          "status": "calculated",
+          "sign": "Gemini",
+          "signIndex": 2,
+          "lord": "Mercury",
+          "lordHouse": 4,
+          "lordDignity": "Exalted sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Mars",
+          "starLord": "Moon",
+          "occupants": [
+            "Mars",
+            "Jupiter"
+          ],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Mercury",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Dignity",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Combustion",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Occupant · natural",
+              "tone": "supportive"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Chandra Lagna",
+          "status": "calculated",
+          "sign": "Cancer",
+          "signIndex": 3,
+          "lord": "Moon",
+          "lordHouse": 1,
+          "lordDignity": "Own sign",
+          "rashiLord": "Moon",
+          "navamsaLord": "Jupiter",
+          "starLord": "Mercury",
+          "occupants": [
+            "Moon"
+          ],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Moon",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Moon",
+              "via": "Dignity",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Moon",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Surya Lagna",
+          "status": "calculated",
+          "sign": "Virgo",
+          "signIndex": 5,
+          "lord": "Mercury",
+          "lordHouse": 1,
+          "lordDignity": "Exalted sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Mars",
+          "starLord": "Moon",
+          "occupants": [
+            "Sun",
+            "Mercury",
+            "Rahu"
+          ],
+          "aspectors": [
+            "Mars"
+          ],
+          "evidence": [
+            {
+              "planet": "Mercury",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Dignity",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Combustion",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Sun",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Rahu",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Karakamsa · D1 projection",
+          "status": "calculated",
+          "sign": "Gemini",
+          "signIndex": 2,
+          "lord": "Mercury",
+          "lordHouse": 4,
+          "lordDignity": "Exalted sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Mars",
+          "starLord": "Moon",
+          "occupants": [
+            "Mars",
+            "Jupiter"
+          ],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Mercury",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Dignity",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Combustion",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Occupant · natural",
+              "tone": "supportive"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Arudha Lagna",
+          "status": "calculated",
+          "sign": "Virgo",
+          "signIndex": 5,
+          "lord": "Mercury",
+          "lordHouse": 1,
+          "lordDignity": "Exalted sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Mars",
+          "starLord": "Moon",
+          "occupants": [
+            "Sun",
+            "Mercury",
+            "Rahu"
+          ],
+          "aspectors": [
+            "Mars"
+          ],
+          "evidence": [
+            {
+              "planet": "Mercury",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Dignity",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Combustion",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Sun",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Rahu",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "MD lord Lagna",
+          "status": "calculated",
+          "sign": "Cancer",
+          "signIndex": 3,
+          "lord": "Moon",
+          "lordHouse": 1,
+          "lordDignity": "Own sign",
+          "rashiLord": "Moon",
+          "navamsaLord": "Jupiter",
+          "starLord": "Mercury",
+          "occupants": [
+            "Moon"
+          ],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Moon",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Moon",
+              "via": "Dignity",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Moon",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        }
+      ],
+      "majority": "mixed",
+      "support": [
+        "Mercury functional lordship supportive",
+        "Mercury Exalted sign",
+        "Mercury Yuva degree state",
+        "Jupiter Occupant · natural"
+      ],
+      "caution": [
+        "Mercury combust",
+        "Mars Occupant · natural"
+      ],
+      "info": [],
+      "motif": "Angular/trinal Lagna lord connects identity with self-direction, responsibility and development",
+      "rules": [
+        {
+          "label": "Lagna lord dignified in angular/trinal house",
+          "status": "matched",
+          "theme": "Traditional emphasis on self-direction and development"
+        },
+        {
+          "label": "Lagna lord in 10th",
+          "status": "not matched",
+          "theme": "Identity and public responsibilities are connected"
+        }
+      ],
+      "active": [
+        {
+          "level": "MD",
+          "lord": "Moon",
+          "routes": [
+            "Navamsa dispositor Jupiter D1 occupation",
+            "Nakshatra lord of Mercury (1 occupation/ownership)"
+          ]
+        },
+        {
+          "level": "AD",
+          "lord": "Moon",
+          "routes": [
+            "Navamsa dispositor Jupiter D1 occupation",
+            "Nakshatra lord of Mercury (1 occupation/ownership)"
+          ]
+        },
+        {
+          "level": "PD",
+          "lord": "Rahu",
+          "routes": [
+            "Nakshatra lord of Jupiter (1 occupation/ownership)"
+          ]
+        }
+      ],
+      "kph": [
+        {
+          "level": "MD",
+          "lord": "Moon",
+          "star": true,
+          "sub": true,
+          "ssl": false
+        },
+        {
+          "level": "AD",
+          "lord": "Moon",
+          "star": true,
+          "sub": true,
+          "ssl": false
+        }
+      ],
+      "trans": [],
+      "timingEvidence": [
+        {
+          "source": "Moon Gochara · active lord",
+          "tone": "challenging"
+        },
+        {
+          "source": "Moon BAV 5 vs own mean 4.08",
+          "tone": "supportive"
+        },
+        {
+          "source": "Moon Kakshya Mars",
+          "tone": "supportive"
+        },
+        {
+          "source": "Rahu Gochara · active lord",
+          "tone": "challenging"
+        }
+      ],
+      "timingTone": "mixed",
+      "sbcContacts": [
+        {
+          "planet": "Jupiter",
+          "target": "Janma Nakshatra · Ashlesha",
+          "tone": "supportive",
+          "direction": "Dakshina",
+          "houses": [
+            1,
+            2,
+            7,
+            10
+          ]
+        },
+        {
+          "planet": "Jupiter",
+          "target": "Tithi · Krishna 10 · Purna",
+          "tone": "supportive",
+          "direction": "Corner quarter",
+          "houses": [
+            1,
+            7,
+            10
+          ]
+        }
+      ],
+      "sav": 34,
+      "bb": 1,
+      "dig": {
+        "zero": 7,
+        "zeroLongitude": 256.894234154895,
+        "strength": 59.99999999999998
+      },
+      "cusp": 76.89423415489495,
+      "sthana": 269.14459745625936,
+      "fullBhavaBala": null,
+      "tone": "mixed"
+    },
+    {
+      "house": 2,
+      "topic": "family, speech and resources",
+      "karaka": "Jupiter",
+      "lord": "Moon",
+      "lordHouse": 2,
+      "views": [
+        {
+          "name": "D1 Lagna",
+          "status": "calculated",
+          "sign": "Cancer",
+          "signIndex": 3,
+          "lord": "Moon",
+          "lordHouse": 2,
+          "lordDignity": "Own sign",
+          "rashiLord": "Moon",
+          "navamsaLord": "Jupiter",
+          "starLord": "Mercury",
+          "occupants": [
+            "Moon"
+          ],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Moon",
+              "via": "Lordship",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Moon",
+              "via": "Dignity",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Moon",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Chandra Lagna",
+          "status": "calculated",
+          "sign": "Leo",
+          "signIndex": 4,
+          "lord": "Sun",
+          "lordHouse": 3,
+          "lordDignity": "Enemy sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Moon",
+          "starLord": "Moon",
+          "occupants": [
+            "Venus",
+            "Saturn"
+          ],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Sun",
+              "via": "Lordship",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Sun",
+              "via": "Dignity",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Venus",
+              "via": "Occupant · natural",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Surya Lagna",
+          "status": "calculated",
+          "sign": "Libra",
+          "signIndex": 6,
+          "lord": "Venus",
+          "lordHouse": 12,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Sun",
+          "navamsaLord": "Mars",
+          "starLord": "Venus",
+          "occupants": [],
+          "aspectors": [
+            "Jupiter",
+            "Saturn"
+          ],
+          "evidence": [
+            {
+              "planet": "Venus",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Venus",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Full aspect · natural",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Karakamsa · D1 projection",
+          "status": "calculated",
+          "sign": "Cancer",
+          "signIndex": 3,
+          "lord": "Moon",
+          "lordHouse": 2,
+          "lordDignity": "Own sign",
+          "rashiLord": "Moon",
+          "navamsaLord": "Jupiter",
+          "starLord": "Mercury",
+          "occupants": [
+            "Moon"
+          ],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Moon",
+              "via": "Lordship",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Moon",
+              "via": "Dignity",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Moon",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Arudha Lagna",
+          "status": "calculated",
+          "sign": "Libra",
+          "signIndex": 6,
+          "lord": "Venus",
+          "lordHouse": 12,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Sun",
+          "navamsaLord": "Mars",
+          "starLord": "Venus",
+          "occupants": [],
+          "aspectors": [
+            "Jupiter",
+            "Saturn"
+          ],
+          "evidence": [
+            {
+              "planet": "Venus",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Venus",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Full aspect · natural",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "MD lord Lagna",
+          "status": "calculated",
+          "sign": "Leo",
+          "signIndex": 4,
+          "lord": "Sun",
+          "lordHouse": 3,
+          "lordDignity": "Enemy sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Moon",
+          "starLord": "Moon",
+          "occupants": [
+            "Venus",
+            "Saturn"
+          ],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Sun",
+              "via": "Lordship",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Sun",
+              "via": "Dignity",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Venus",
+              "via": "Occupant · natural",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        }
+      ],
+      "majority": "mixed",
+      "support": [
+        "Moon Own sign",
+        "Moon Yuva degree state"
+      ],
+      "caution": [
+        "Moon Occupant · natural"
+      ],
+      "info": [],
+      "motif": null,
+      "rules": [
+        {
+          "label": "2nd lord in 4th, exalted and with Jupiter",
+          "status": "not matched",
+          "theme": "Resource and domestic foundations are linked"
+        },
+        {
+          "label": "2nd lord in 10th",
+          "status": "not matched",
+          "theme": "Resource administration and professional responsibilities are connected"
+        }
+      ],
+      "active": [
+        {
+          "level": "MD",
+          "lord": "Moon",
+          "routes": [
+            "occupation",
+            "ownership",
+            "Rashi dispositor"
+          ]
+        },
+        {
+          "level": "AD",
+          "lord": "Moon",
+          "routes": [
+            "occupation",
+            "ownership",
+            "Rashi dispositor"
+          ]
+        },
+        {
+          "level": "PD",
+          "lord": "Rahu",
+          "routes": [
+            "Nakshatra dispositor",
+            "Navamsa dispositor Moon D1 occupation"
+          ]
+        }
+      ],
+      "kph": [
+        {
+          "level": "MD",
+          "lord": "Moon",
+          "star": false,
+          "sub": true,
+          "ssl": true
+        },
+        {
+          "level": "AD",
+          "lord": "Moon",
+          "star": false,
+          "sub": true,
+          "ssl": true
+        },
+        {
+          "level": "PD",
+          "lord": "Rahu",
+          "star": true,
+          "sub": false,
+          "ssl": true
+        }
+      ],
+      "trans": [
+        {
+          "planet": "Ketu",
+          "longitude": 119.36466528883852,
+          "sign": "Cancer",
+          "house": 1,
+          "natalHouse": 2,
+          "base": "challenging",
+          "tone": "challenging",
+          "blockedHouse": null,
+          "blockers": [],
+          "reverseH": [],
+          "mitigators": [],
+          "incomplete": [],
+          "unmapped": false,
+          "bav": null,
+          "sav": 29,
+          "kakshya": "Ascendant",
+          "kakshyaIndex": 8,
+          "binduGiven": null,
+          "contributors": null,
+          "average": null
+        }
+      ],
+      "timingEvidence": [
+        {
+          "source": "Moon Gochara · active lord",
+          "tone": "challenging"
+        },
+        {
+          "source": "Moon BAV 5 vs own mean 4.08",
+          "tone": "supportive"
+        },
+        {
+          "source": "Moon Kakshya Mars",
+          "tone": "supportive"
+        },
+        {
+          "source": "Rahu Gochara · active lord",
+          "tone": "challenging"
+        },
+        {
+          "source": "Ketu Gochara",
+          "tone": "challenging"
+        },
+        {
+          "source": "Moon SBC · Akshara · Ḍ / D",
+          "tone": "supportive"
+        },
+        {
+          "source": "Rahu SBC · Janma Nakshatra · Ashlesha",
+          "tone": "challenging"
+        },
+        {
+          "source": "Rahu SBC · Rashi (Moon sign) · Cancer",
+          "tone": "challenging"
+        }
+      ],
+      "timingTone": "mixed",
+      "sbcContacts": [
+        {
+          "planet": "Moon",
+          "target": "Akshara · Ḍ / D",
+          "tone": "supportive",
+          "direction": "Linked letter",
+          "houses": [
+            2
+          ]
+        },
+        {
+          "planet": "Jupiter",
+          "target": "Janma Nakshatra · Ashlesha",
+          "tone": "supportive",
+          "direction": "Dakshina",
+          "houses": [
+            1,
+            2,
+            7,
+            10
+          ]
+        },
+        {
+          "planet": "Rahu",
+          "target": "Janma Nakshatra · Ashlesha",
+          "tone": "challenging",
+          "direction": "Vama",
+          "houses": [
+            2,
+            4
+          ]
+        },
+        {
+          "planet": "Rahu",
+          "target": "Rashi (Moon sign) · Cancer",
+          "tone": "challenging",
+          "direction": "Vama",
+          "houses": [
+            2,
+            4
+          ]
+        },
+        {
+          "planet": "Ketu",
+          "target": "Rashi (Moon sign) · Cancer",
+          "tone": "challenging",
+          "direction": "Dakshina",
+          "houses": [
+            2,
+            10
+          ]
+        }
+      ],
+      "sav": 29,
+      "bb": 3,
+      "dig": {
+        "zero": 1,
+        "zeroLongitude": 76.89423415489495,
+        "strength": 8.221856278563413
+      },
+      "cusp": 101.55980299058518,
+      "sthana": 205.18426158800494,
+      "fullBhavaBala": null,
+      "tone": "mixed"
+    },
+    {
+      "house": 3,
+      "topic": "communication and enterprise",
+      "karaka": "Mars",
+      "lord": "Sun",
+      "lordHouse": 4,
+      "views": [
+        {
+          "name": "D1 Lagna",
+          "status": "calculated",
+          "sign": "Leo",
+          "signIndex": 4,
+          "lord": "Sun",
+          "lordHouse": 4,
+          "lordDignity": "Enemy sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Moon",
+          "starLord": "Moon",
+          "occupants": [
+            "Venus",
+            "Saturn"
+          ],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Sun",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Sun",
+              "via": "Dignity",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Venus",
+              "via": "Occupant · natural",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Chandra Lagna",
+          "status": "calculated",
+          "sign": "Virgo",
+          "signIndex": 5,
+          "lord": "Mercury",
+          "lordHouse": 3,
+          "lordDignity": "Exalted sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Mars",
+          "starLord": "Moon",
+          "occupants": [
+            "Sun",
+            "Mercury",
+            "Rahu"
+          ],
+          "aspectors": [
+            "Mars"
+          ],
+          "evidence": [
+            {
+              "planet": "Mercury",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Dignity",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Combustion",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Sun",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Rahu",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Surya Lagna",
+          "status": "calculated",
+          "sign": "Scorpio",
+          "signIndex": 7,
+          "lord": "Mars",
+          "lordHouse": 10,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Mercury",
+          "starLord": "Jupiter",
+          "occupants": [],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Mars",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Dignity",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "challenging"
+        },
+        {
+          "name": "Karakamsa · D1 projection",
+          "status": "calculated",
+          "sign": "Leo",
+          "signIndex": 4,
+          "lord": "Sun",
+          "lordHouse": 4,
+          "lordDignity": "Enemy sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Moon",
+          "starLord": "Moon",
+          "occupants": [
+            "Venus",
+            "Saturn"
+          ],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Sun",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Sun",
+              "via": "Dignity",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Venus",
+              "via": "Occupant · natural",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Arudha Lagna",
+          "status": "calculated",
+          "sign": "Scorpio",
+          "signIndex": 7,
+          "lord": "Mars",
+          "lordHouse": 10,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Mercury",
+          "starLord": "Jupiter",
+          "occupants": [],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Mars",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Dignity",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "challenging"
+        },
+        {
+          "name": "MD lord Lagna",
+          "status": "calculated",
+          "sign": "Virgo",
+          "signIndex": 5,
+          "lord": "Mercury",
+          "lordHouse": 3,
+          "lordDignity": "Exalted sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Mars",
+          "starLord": "Moon",
+          "occupants": [
+            "Sun",
+            "Mercury",
+            "Rahu"
+          ],
+          "aspectors": [
+            "Mars"
+          ],
+          "evidence": [
+            {
+              "planet": "Mercury",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Dignity",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Combustion",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Sun",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Rahu",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        }
+      ],
+      "majority": "mixed",
+      "support": [
+        "Venus Occupant · natural"
+      ],
+      "caution": [
+        "Sun functional lordship challenging",
+        "Sun Enemy sign",
+        "Saturn Occupant · natural"
+      ],
+      "info": [],
+      "motif": null,
+      "rules": [
+        {
+          "label": "2nd lord in 3rd with natural malefic",
+          "status": "not matched",
+          "theme": "Communication and family-resource obligations may be competing themes"
+        },
+        {
+          "label": "3rd lord dignified",
+          "status": "not matched",
+          "theme": "Traditional emphasis on practical skills and self-effort"
+        }
+      ],
+      "active": [
+        {
+          "level": "MD",
+          "lord": "Moon",
+          "routes": [
+            "Nakshatra lord of Sun (3 occupation/ownership)"
+          ]
+        },
+        {
+          "level": "AD",
+          "lord": "Moon",
+          "routes": [
+            "Nakshatra lord of Sun (3 occupation/ownership)"
+          ]
+        }
+      ],
+      "kph": [
+        {
+          "level": "MD",
+          "lord": "Moon",
+          "star": false,
+          "sub": false,
+          "ssl": true
+        },
+        {
+          "level": "AD",
+          "lord": "Moon",
+          "star": false,
+          "sub": false,
+          "ssl": true
+        },
+        {
+          "level": "PD",
+          "lord": "Rahu",
+          "star": false,
+          "sub": true,
+          "ssl": false
+        }
+      ],
+      "trans": [
+        {
+          "planet": "Mars",
+          "longitude": 132.97901260916598,
+          "sign": "Leo",
+          "house": 2,
+          "natalHouse": 3,
+          "base": "challenging",
+          "tone": "challenging",
+          "blockedHouse": null,
+          "blockers": [],
+          "reverseH": [],
+          "mitigators": [],
+          "incomplete": [],
+          "unmapped": false,
+          "bav": 2,
+          "sav": 22,
+          "kakshya": "Sun",
+          "kakshyaIndex": 4,
+          "binduGiven": false,
+          "contributors": [
+            "Saturn",
+            "Ascendant"
+          ],
+          "average": 3.25
+        },
+        {
+          "planet": "Jupiter",
+          "longitude": 122.75443479009368,
+          "sign": "Leo",
+          "house": 2,
+          "natalHouse": 3,
+          "base": "supportive",
+          "tone": "supportive",
+          "blockedHouse": 12,
+          "blockers": [],
+          "reverseH": [],
+          "mitigators": [],
+          "incomplete": [],
+          "unmapped": false,
+          "bav": 2,
+          "sav": 22,
+          "kakshya": "Saturn",
+          "kakshyaIndex": 1,
+          "binduGiven": false,
+          "contributors": [
+            "Moon",
+            "Jupiter"
+          ],
+          "average": 4.666666666666667
+        }
+      ],
+      "timingEvidence": [
+        {
+          "source": "Moon Gochara · active lord",
+          "tone": "challenging"
+        },
+        {
+          "source": "Moon BAV 5 vs own mean 4.08",
+          "tone": "supportive"
+        },
+        {
+          "source": "Moon Kakshya Mars",
+          "tone": "supportive"
+        },
+        {
+          "source": "Mars Gochara",
+          "tone": "challenging"
+        },
+        {
+          "source": "Mars BAV 2 vs own mean 3.25",
+          "tone": "challenging"
+        },
+        {
+          "source": "Mars Kakshya Sun",
+          "tone": "challenging"
+        },
+        {
+          "source": "Jupiter Gochara",
+          "tone": "supportive"
+        },
+        {
+          "source": "Jupiter BAV 2 vs own mean 4.67",
+          "tone": "challenging"
+        },
+        {
+          "source": "Jupiter Kakshya Saturn",
+          "tone": "challenging"
+        },
+        {
+          "source": "Natal-area SAV below guide threshold (25)",
+          "tone": "challenging"
+        }
+      ],
+      "timingTone": "mixed",
+      "sbcContacts": [],
+      "sav": 22,
+      "bb": 5,
+      "dig": {
+        "zero": 4,
+        "zeroLongitude": 159.61687028397228,
+        "strength": 10.33294084424252
+      },
+      "cusp": 128.61804775124472,
+      "sthana": 170.39450648377493,
+      "fullBhavaBala": null,
+      "tone": "mixed"
+    },
+    {
+      "house": 4,
+      "topic": "home, property and foundations",
+      "karaka": "Moon",
+      "lord": "Mercury",
+      "lordHouse": 4,
+      "views": [
+        {
+          "name": "D1 Lagna",
+          "status": "calculated",
+          "sign": "Virgo",
+          "signIndex": 5,
+          "lord": "Mercury",
+          "lordHouse": 4,
+          "lordDignity": "Exalted sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Mars",
+          "starLord": "Moon",
+          "occupants": [
+            "Sun",
+            "Mercury",
+            "Rahu"
+          ],
+          "aspectors": [
+            "Mars"
+          ],
+          "evidence": [
+            {
+              "planet": "Mercury",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Dignity",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Combustion",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Sun",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Rahu",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Chandra Lagna",
+          "status": "calculated",
+          "sign": "Libra",
+          "signIndex": 6,
+          "lord": "Venus",
+          "lordHouse": 2,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Sun",
+          "navamsaLord": "Mars",
+          "starLord": "Venus",
+          "occupants": [],
+          "aspectors": [
+            "Jupiter",
+            "Saturn"
+          ],
+          "evidence": [
+            {
+              "planet": "Venus",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Venus",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Full aspect · natural",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Surya Lagna",
+          "status": "calculated",
+          "sign": "Sagittarius",
+          "signIndex": 8,
+          "lord": "Jupiter",
+          "lordHouse": 10,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Saturn",
+          "starLord": "Rahu",
+          "occupants": [],
+          "aspectors": [
+            "Mars",
+            "Jupiter"
+          ],
+          "evidence": [
+            {
+              "planet": "Jupiter",
+              "via": "Lordship",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Mars",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Full aspect · natural",
+              "tone": "supportive"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Karakamsa · D1 projection",
+          "status": "calculated",
+          "sign": "Virgo",
+          "signIndex": 5,
+          "lord": "Mercury",
+          "lordHouse": 4,
+          "lordDignity": "Exalted sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Mars",
+          "starLord": "Moon",
+          "occupants": [
+            "Sun",
+            "Mercury",
+            "Rahu"
+          ],
+          "aspectors": [
+            "Mars"
+          ],
+          "evidence": [
+            {
+              "planet": "Mercury",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Dignity",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Combustion",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Sun",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Rahu",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Arudha Lagna",
+          "status": "calculated",
+          "sign": "Sagittarius",
+          "signIndex": 8,
+          "lord": "Jupiter",
+          "lordHouse": 10,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Saturn",
+          "starLord": "Rahu",
+          "occupants": [],
+          "aspectors": [
+            "Mars",
+            "Jupiter"
+          ],
+          "evidence": [
+            {
+              "planet": "Jupiter",
+              "via": "Lordship",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Mars",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Full aspect · natural",
+              "tone": "supportive"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "MD lord Lagna",
+          "status": "calculated",
+          "sign": "Libra",
+          "signIndex": 6,
+          "lord": "Venus",
+          "lordHouse": 2,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Sun",
+          "navamsaLord": "Mars",
+          "starLord": "Venus",
+          "occupants": [],
+          "aspectors": [
+            "Jupiter",
+            "Saturn"
+          ],
+          "evidence": [
+            {
+              "planet": "Venus",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Venus",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Full aspect · natural",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        }
+      ],
+      "majority": "mixed",
+      "support": [
+        "Mercury functional lordship supportive",
+        "Mercury Exalted sign",
+        "Mercury Yuva degree state"
+      ],
+      "caution": [
+        "Mercury combust",
+        "Sun Occupant · natural",
+        "Mercury Occupant · natural",
+        "Rahu Occupant · natural",
+        "Mars Full aspect · natural"
+      ],
+      "info": [],
+      "motif": null,
+      "rules": [
+        {
+          "label": "4th lord dignified or benefic occupying H4",
+          "status": "matched",
+          "theme": "Home foundations and stewardship are emphasized"
+        },
+        {
+          "label": "4th lord in H6 or H7",
+          "status": "not matched",
+          "theme": "Domestic themes connect with service obligations or agreements"
+        }
+      ],
+      "active": [
+        {
+          "level": "MD",
+          "lord": "Moon",
+          "routes": [
+            "Nakshatra dispositor",
+            "Nakshatra lord of Sun (4 occupation/ownership)",
+            "Nakshatra lord of Mercury (4 occupation/ownership)",
+            "Nakshatra lord of Rahu (4 occupation/ownership)"
+          ]
+        },
+        {
+          "level": "AD",
+          "lord": "Moon",
+          "routes": [
+            "Nakshatra dispositor",
+            "Nakshatra lord of Sun (4 occupation/ownership)",
+            "Nakshatra lord of Mercury (4 occupation/ownership)",
+            "Nakshatra lord of Rahu (4 occupation/ownership)"
+          ]
+        },
+        {
+          "level": "PD",
+          "lord": "Rahu",
+          "routes": [
+            "occupation",
+            "Rashi dispositor"
+          ]
+        }
+      ],
+      "kph": [
+        {
+          "level": "MD",
+          "lord": "Moon",
+          "star": true,
+          "sub": true,
+          "ssl": true
+        },
+        {
+          "level": "AD",
+          "lord": "Moon",
+          "star": true,
+          "sub": true,
+          "ssl": true
+        },
+        {
+          "level": "PD",
+          "lord": "Rahu",
+          "star": false,
+          "sub": false,
+          "ssl": true
+        }
+      ],
+      "trans": [],
+      "timingEvidence": [
+        {
+          "source": "Moon Gochara · active lord",
+          "tone": "challenging"
+        },
+        {
+          "source": "Moon BAV 5 vs own mean 4.08",
+          "tone": "supportive"
+        },
+        {
+          "source": "Moon Kakshya Mars",
+          "tone": "supportive"
+        },
+        {
+          "source": "Rahu Gochara · active lord",
+          "tone": "challenging"
+        },
+        {
+          "source": "Rahu SBC · Janma Nakshatra · Ashlesha",
+          "tone": "challenging"
+        },
+        {
+          "source": "Rahu SBC · Rashi (Moon sign) · Cancer",
+          "tone": "challenging"
+        },
+        {
+          "source": "Rahu SBC · Akshara · Ḍ / D",
+          "tone": "challenging"
+        }
+      ],
+      "timingTone": "mixed",
+      "sbcContacts": [
+        {
+          "planet": "Rahu",
+          "target": "Janma Nakshatra · Ashlesha",
+          "tone": "challenging",
+          "direction": "Vama",
+          "houses": [
+            2,
+            4
+          ]
+        },
+        {
+          "planet": "Rahu",
+          "target": "Rashi (Moon sign) · Cancer",
+          "tone": "challenging",
+          "direction": "Vama",
+          "houses": [
+            2,
+            4
+          ]
+        },
+        {
+          "planet": "Rahu",
+          "target": "Akshara · Ḍ / D",
+          "tone": "challenging",
+          "direction": "Vama",
+          "houses": [
+            4
+          ]
+        }
+      ],
+      "sav": 27,
+      "bb": 7,
+      "dig": {
+        "zero": 7,
+        "zeroLongitude": 256.894234154895,
+        "strength": 32.42578795697424
+      },
+      "cusp": 159.61687028397228,
+      "sthana": 269.14459745625936,
+      "fullBhavaBala": null,
+      "tone": "mixed"
+    },
+    {
+      "house": 5,
+      "topic": "learning and creative pursuits",
+      "karaka": "Jupiter",
+      "lord": "Venus",
+      "lordHouse": 3,
+      "views": [
+        {
+          "name": "D1 Lagna",
+          "status": "calculated",
+          "sign": "Libra",
+          "signIndex": 6,
+          "lord": "Venus",
+          "lordHouse": 3,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Sun",
+          "navamsaLord": "Mars",
+          "starLord": "Venus",
+          "occupants": [],
+          "aspectors": [
+            "Jupiter",
+            "Saturn"
+          ],
+          "evidence": [
+            {
+              "planet": "Venus",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Venus",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Full aspect · natural",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Chandra Lagna",
+          "status": "calculated",
+          "sign": "Scorpio",
+          "signIndex": 7,
+          "lord": "Mars",
+          "lordHouse": 12,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Mercury",
+          "starLord": "Jupiter",
+          "occupants": [],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Mars",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Mars",
+              "via": "Dignity",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "supportive"
+        },
+        {
+          "name": "Surya Lagna",
+          "status": "calculated",
+          "sign": "Capricorn",
+          "signIndex": 9,
+          "lord": "Saturn",
+          "lordHouse": 12,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Sun",
+          "navamsaLord": "Venus",
+          "starLord": "Ketu",
+          "occupants": [],
+          "aspectors": [
+            "Moon",
+            "Mars"
+          ],
+          "evidence": [
+            {
+              "planet": "Saturn",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Moon",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "challenging"
+        },
+        {
+          "name": "Karakamsa · D1 projection",
+          "status": "calculated",
+          "sign": "Libra",
+          "signIndex": 6,
+          "lord": "Venus",
+          "lordHouse": 3,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Sun",
+          "navamsaLord": "Mars",
+          "starLord": "Venus",
+          "occupants": [],
+          "aspectors": [
+            "Jupiter",
+            "Saturn"
+          ],
+          "evidence": [
+            {
+              "planet": "Venus",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Venus",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Full aspect · natural",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Arudha Lagna",
+          "status": "calculated",
+          "sign": "Capricorn",
+          "signIndex": 9,
+          "lord": "Saturn",
+          "lordHouse": 12,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Sun",
+          "navamsaLord": "Venus",
+          "starLord": "Ketu",
+          "occupants": [],
+          "aspectors": [
+            "Moon",
+            "Mars"
+          ],
+          "evidence": [
+            {
+              "planet": "Saturn",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Moon",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "challenging"
+        },
+        {
+          "name": "MD lord Lagna",
+          "status": "calculated",
+          "sign": "Scorpio",
+          "signIndex": 7,
+          "lord": "Mars",
+          "lordHouse": 12,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Mercury",
+          "starLord": "Jupiter",
+          "occupants": [],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Mars",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Mars",
+              "via": "Dignity",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "supportive"
+        }
+      ],
+      "majority": "mixed",
+      "support": [
+        "Venus functional lordship supportive",
+        "Jupiter Full aspect · natural"
+      ],
+      "caution": [
+        "Venus Mrita (inactive)",
+        "Saturn Full aspect · natural"
+      ],
+      "info": [],
+      "motif": null,
+      "rules": [
+        {
+          "label": "5th lord in own H5",
+          "status": "not matched",
+          "theme": "Learning, creative work and teaching are highlighted"
+        },
+        {
+          "label": "5th lord conjoined with distinct Kendra lord",
+          "status": "not matched",
+          "theme": "Kendra–Trikona connection candidate only, full Yoga conditions not established"
+        }
+      ],
+      "active": [],
+      "kph": [
+        {
+          "level": "PD",
+          "lord": "Rahu",
+          "star": false,
+          "sub": true,
+          "ssl": false
+        }
+      ],
+      "trans": [
+        {
+          "planet": "Venus",
+          "longitude": 195.92429698405226,
+          "sign": "Libra",
+          "house": 4,
+          "natalHouse": 5,
+          "base": "supportive",
+          "tone": "supportive",
+          "blockedHouse": 10,
+          "blockers": [],
+          "reverseH": [],
+          "mitigators": [],
+          "incomplete": [],
+          "unmapped": false,
+          "bav": 6,
+          "sav": 21,
+          "kakshya": "Venus",
+          "kakshyaIndex": 5,
+          "binduGiven": true,
+          "contributors": [
+            "Moon",
+            "Mars",
+            "Jupiter",
+            "Venus",
+            "Saturn",
+            "Ascendant"
+          ],
+          "average": 4.333333333333333
+        }
+      ],
+      "timingEvidence": [
+        {
+          "source": "Venus Gochara",
+          "tone": "supportive"
+        },
+        {
+          "source": "Venus BAV 6 vs own mean 4.33",
+          "tone": "supportive"
+        },
+        {
+          "source": "Venus Kakshya Venus",
+          "tone": "supportive"
+        },
+        {
+          "source": "Natal-area SAV below guide threshold (25)",
+          "tone": "challenging"
+        }
+      ],
+      "timingTone": "neutral",
+      "sbcContacts": [],
+      "sav": 21,
+      "bb": 9,
+      "dig": {
+        "zero": 7,
+        "zeroLongitude": 256.894234154895,
+        "strength": 21.191580765508814
+      },
+      "cusp": 193.31949185836856,
+      "sthana": 165.67884920781094,
+      "fullBhavaBala": null,
+      "tone": "mixed"
+    },
+    {
+      "house": 6,
+      "topic": "service, routines and competition",
+      "karaka": "Mars",
+      "lord": "Mars",
+      "lordHouse": 1,
+      "views": [
+        {
+          "name": "D1 Lagna",
+          "status": "calculated",
+          "sign": "Scorpio",
+          "signIndex": 7,
+          "lord": "Mars",
+          "lordHouse": 1,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Mercury",
+          "starLord": "Jupiter",
+          "occupants": [],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Mars",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Dignity",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "challenging"
+        },
+        {
+          "name": "Chandra Lagna",
+          "status": "calculated",
+          "sign": "Sagittarius",
+          "signIndex": 8,
+          "lord": "Jupiter",
+          "lordHouse": 12,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Saturn",
+          "starLord": "Rahu",
+          "occupants": [],
+          "aspectors": [
+            "Mars",
+            "Jupiter"
+          ],
+          "evidence": [
+            {
+              "planet": "Jupiter",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Mars",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Full aspect · natural",
+              "tone": "supportive"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Surya Lagna",
+          "status": "calculated",
+          "sign": "Aquarius",
+          "signIndex": 10,
+          "lord": "Saturn",
+          "lordHouse": 12,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Sun",
+          "navamsaLord": "Venus",
+          "starLord": "Ketu",
+          "occupants": [],
+          "aspectors": [
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "evidence": [
+            {
+              "planet": "Saturn",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Full aspect · natural",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Venus",
+              "via": "Full aspect · natural",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Karakamsa · D1 projection",
+          "status": "calculated",
+          "sign": "Scorpio",
+          "signIndex": 7,
+          "lord": "Mars",
+          "lordHouse": 1,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Mercury",
+          "starLord": "Jupiter",
+          "occupants": [],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Mars",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Dignity",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "challenging"
+        },
+        {
+          "name": "Arudha Lagna",
+          "status": "calculated",
+          "sign": "Aquarius",
+          "signIndex": 10,
+          "lord": "Saturn",
+          "lordHouse": 12,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Sun",
+          "navamsaLord": "Venus",
+          "starLord": "Ketu",
+          "occupants": [],
+          "aspectors": [
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "evidence": [
+            {
+              "planet": "Saturn",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Full aspect · natural",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Venus",
+              "via": "Full aspect · natural",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "MD lord Lagna",
+          "status": "calculated",
+          "sign": "Sagittarius",
+          "signIndex": 8,
+          "lord": "Jupiter",
+          "lordHouse": 12,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Saturn",
+          "starLord": "Rahu",
+          "occupants": [],
+          "aspectors": [
+            "Mars",
+            "Jupiter"
+          ],
+          "evidence": [
+            {
+              "planet": "Jupiter",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Mars",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Full aspect · natural",
+              "tone": "supportive"
+            }
+          ],
+          "tone": "mixed"
+        }
+      ],
+      "majority": "mixed",
+      "support": [],
+      "caution": [
+        "Mars functional lordship challenging",
+        "Mars Mrita (inactive)"
+      ],
+      "info": [],
+      "motif": null,
+      "rules": [
+        {
+          "label": "6th lord in H6",
+          "status": "not matched",
+          "theme": "Service and routine responsibilities are central"
+        },
+        {
+          "label": "6th and 8th lords in Lagna",
+          "status": "not matched",
+          "theme": "Self-direction, service and shared obligations are linked; no health result inferred"
+        }
+      ],
+      "active": [],
+      "kph": [],
+      "trans": [
+        {
+          "planet": "Mercury",
+          "longitude": 233.24983206064223,
+          "sign": "Scorpio",
+          "house": 5,
+          "natalHouse": 6,
+          "base": "challenging",
+          "tone": "mixed",
+          "blockedHouse": null,
+          "blockers": [],
+          "reverseH": [
+            2
+          ],
+          "mitigators": [
+            "Mars",
+            "Jupiter"
+          ],
+          "incomplete": [],
+          "unmapped": false,
+          "bav": 5,
+          "sav": 30,
+          "kakshya": "Moon",
+          "kakshyaIndex": 7,
+          "binduGiven": false,
+          "contributors": [
+            "Mercury",
+            "Jupiter",
+            "Venus",
+            "Saturn",
+            "Ascendant"
+          ],
+          "average": 4.5
+        }
+      ],
+      "timingEvidence": [
+        {
+          "source": "Mercury Gochara",
+          "tone": "mixed"
+        },
+        {
+          "source": "Mercury BAV 5 vs own mean 4.50",
+          "tone": "supportive"
+        },
+        {
+          "source": "Mercury Kakshya Moon",
+          "tone": "challenging"
+        }
+      ],
+      "timingTone": "neutral",
+      "sbcContacts": [],
+      "sav": 30,
+      "bb": 11,
+      "dig": {
+        "zero": 1,
+        "zeroLongitude": 76.89423415489495,
+        "strength": 49.81510543183041
+      },
+      "cusp": 226.33955045038624,
+      "sthana": 210.18342852330176,
+      "fullBhavaBala": null,
+      "tone": "mixed"
+    },
+    {
+      "house": 7,
+      "topic": "marriage, clients and agreements",
+      "karaka": "Venus",
+      "lord": "Jupiter",
+      "lordHouse": 1,
+      "views": [
+        {
+          "name": "D1 Lagna",
+          "status": "calculated",
+          "sign": "Sagittarius",
+          "signIndex": 8,
+          "lord": "Jupiter",
+          "lordHouse": 1,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Saturn",
+          "starLord": "Rahu",
+          "occupants": [],
+          "aspectors": [
+            "Mars",
+            "Jupiter"
+          ],
+          "evidence": [
+            {
+              "planet": "Jupiter",
+              "via": "Lordship",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Mars",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Full aspect · natural",
+              "tone": "supportive"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Chandra Lagna",
+          "status": "calculated",
+          "sign": "Capricorn",
+          "signIndex": 9,
+          "lord": "Saturn",
+          "lordHouse": 2,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Sun",
+          "navamsaLord": "Venus",
+          "starLord": "Ketu",
+          "occupants": [],
+          "aspectors": [
+            "Moon",
+            "Mars"
+          ],
+          "evidence": [
+            {
+              "planet": "Saturn",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Moon",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "challenging"
+        },
+        {
+          "name": "Surya Lagna",
+          "status": "calculated",
+          "sign": "Pisces",
+          "signIndex": 11,
+          "lord": "Jupiter",
+          "lordHouse": 10,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Saturn",
+          "starLord": "Rahu",
+          "occupants": [
+            "Ketu"
+          ],
+          "aspectors": [
+            "Sun",
+            "Mercury"
+          ],
+          "evidence": [
+            {
+              "planet": "Jupiter",
+              "via": "Lordship",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Ketu",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Sun",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "challenging"
+        },
+        {
+          "name": "Karakamsa · D1 projection",
+          "status": "calculated",
+          "sign": "Sagittarius",
+          "signIndex": 8,
+          "lord": "Jupiter",
+          "lordHouse": 1,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Saturn",
+          "starLord": "Rahu",
+          "occupants": [],
+          "aspectors": [
+            "Mars",
+            "Jupiter"
+          ],
+          "evidence": [
+            {
+              "planet": "Jupiter",
+              "via": "Lordship",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Mars",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Full aspect · natural",
+              "tone": "supportive"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Arudha Lagna",
+          "status": "calculated",
+          "sign": "Pisces",
+          "signIndex": 11,
+          "lord": "Jupiter",
+          "lordHouse": 10,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Saturn",
+          "starLord": "Rahu",
+          "occupants": [
+            "Ketu"
+          ],
+          "aspectors": [
+            "Sun",
+            "Mercury"
+          ],
+          "evidence": [
+            {
+              "planet": "Jupiter",
+              "via": "Lordship",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Ketu",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Sun",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "challenging"
+        },
+        {
+          "name": "MD lord Lagna",
+          "status": "calculated",
+          "sign": "Capricorn",
+          "signIndex": 9,
+          "lord": "Saturn",
+          "lordHouse": 2,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Sun",
+          "navamsaLord": "Venus",
+          "starLord": "Ketu",
+          "occupants": [],
+          "aspectors": [
+            "Moon",
+            "Mars"
+          ],
+          "evidence": [
+            {
+              "planet": "Saturn",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Moon",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "challenging"
+        }
+      ],
+      "majority": "challenging",
+      "support": [
+        "Jupiter Yuva degree state",
+        "Jupiter Full aspect · natural"
+      ],
+      "caution": [
+        "Mars Full aspect · natural"
+      ],
+      "info": [],
+      "motif": null,
+      "rules": [
+        {
+          "label": "7th lord dignified with benefic association or aspect",
+          "status": "not matched",
+          "theme": "Partnership and agreement themes carry traditional supportive evidence"
+        },
+        {
+          "label": "7th lord combust or debilitated",
+          "status": "not matched",
+          "theme": "Review competing relationship and contract themes"
+        }
+      ],
+      "active": [
+        {
+          "level": "PD",
+          "lord": "Rahu",
+          "routes": [
+            "Nakshatra lord of Jupiter (7 occupation/ownership)"
+          ]
+        }
+      ],
+      "kph": [],
+      "trans": [
+        {
+          "planet": "Sun",
+          "longitude": 241.5748122716892,
+          "sign": "Sagittarius",
+          "house": 6,
+          "natalHouse": 7,
+          "base": "supportive",
+          "tone": "supportive",
+          "blockedHouse": 12,
+          "blockers": [],
+          "reverseH": [],
+          "mitigators": [],
+          "incomplete": [],
+          "unmapped": false,
+          "bav": 3,
+          "sav": 25,
+          "kakshya": "Saturn",
+          "kakshyaIndex": 1,
+          "binduGiven": false,
+          "contributors": [
+            "Sun",
+            "Moon",
+            "Mars"
+          ],
+          "average": 4
+        }
+      ],
+      "timingEvidence": [
+        {
+          "source": "Sun Gochara",
+          "tone": "supportive"
+        },
+        {
+          "source": "Sun BAV 3 vs own mean 4.00",
+          "tone": "challenging"
+        },
+        {
+          "source": "Sun Kakshya Saturn",
+          "tone": "challenging"
+        },
+        {
+          "source": "Rahu Gochara · active lord",
+          "tone": "challenging"
+        }
+      ],
+      "timingTone": "mixed",
+      "sbcContacts": [
+        {
+          "planet": "Jupiter",
+          "target": "Janma Nakshatra · Ashlesha",
+          "tone": "supportive",
+          "direction": "Dakshina",
+          "houses": [
+            1,
+            2,
+            7,
+            10
+          ]
+        },
+        {
+          "planet": "Jupiter",
+          "target": "Tithi · Krishna 10 · Purna",
+          "tone": "supportive",
+          "direction": "Corner quarter",
+          "houses": [
+            1,
+            7,
+            10
+          ]
+        }
+      ],
+      "sav": 25,
+      "bb": 1,
+      "dig": {
+        "zero": 4,
+        "zeroLongitude": 159.61687028397228,
+        "strength": 32.42578795697424
+      },
+      "cusp": 256.894234154895,
+      "sthana": 242.37962226620272,
+      "fullBhavaBala": null,
+      "tone": "mixed"
+    },
+    {
+      "house": 8,
+      "topic": "shared resources and research",
+      "karaka": "Saturn",
+      "lord": "Saturn",
+      "lordHouse": 3,
+      "views": [
+        {
+          "name": "D1 Lagna",
+          "status": "calculated",
+          "sign": "Capricorn",
+          "signIndex": 9,
+          "lord": "Saturn",
+          "lordHouse": 3,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Sun",
+          "navamsaLord": "Venus",
+          "starLord": "Ketu",
+          "occupants": [],
+          "aspectors": [
+            "Moon",
+            "Mars"
+          ],
+          "evidence": [
+            {
+              "planet": "Saturn",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Moon",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Chandra Lagna",
+          "status": "calculated",
+          "sign": "Aquarius",
+          "signIndex": 10,
+          "lord": "Saturn",
+          "lordHouse": 2,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Sun",
+          "navamsaLord": "Venus",
+          "starLord": "Ketu",
+          "occupants": [],
+          "aspectors": [
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "evidence": [
+            {
+              "planet": "Saturn",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Full aspect · natural",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Venus",
+              "via": "Full aspect · natural",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Surya Lagna",
+          "status": "calculated",
+          "sign": "Aries",
+          "signIndex": 0,
+          "lord": "Mars",
+          "lordHouse": 10,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Mercury",
+          "starLord": "Jupiter",
+          "occupants": [],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Mars",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Dignity",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "challenging"
+        },
+        {
+          "name": "Karakamsa · D1 projection",
+          "status": "calculated",
+          "sign": "Capricorn",
+          "signIndex": 9,
+          "lord": "Saturn",
+          "lordHouse": 3,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Sun",
+          "navamsaLord": "Venus",
+          "starLord": "Ketu",
+          "occupants": [],
+          "aspectors": [
+            "Moon",
+            "Mars"
+          ],
+          "evidence": [
+            {
+              "planet": "Saturn",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Moon",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Arudha Lagna",
+          "status": "calculated",
+          "sign": "Aries",
+          "signIndex": 0,
+          "lord": "Mars",
+          "lordHouse": 10,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Mercury",
+          "starLord": "Jupiter",
+          "occupants": [],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Mars",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Dignity",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "challenging"
+        },
+        {
+          "name": "MD lord Lagna",
+          "status": "calculated",
+          "sign": "Aquarius",
+          "signIndex": 10,
+          "lord": "Saturn",
+          "lordHouse": 2,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Sun",
+          "navamsaLord": "Venus",
+          "starLord": "Ketu",
+          "occupants": [],
+          "aspectors": [
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "evidence": [
+            {
+              "planet": "Saturn",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Full aspect · natural",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Venus",
+              "via": "Full aspect · natural",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        }
+      ],
+      "majority": "mixed",
+      "support": [
+        "Saturn functional lordship supportive"
+      ],
+      "caution": [
+        "Moon Full aspect · natural",
+        "Mars Full aspect · natural"
+      ],
+      "info": [
+        "Competing ownership portfolios retained"
+      ],
+      "motif": null,
+      "rules": [
+        {
+          "label": "8th lord in its own H8",
+          "status": "not matched",
+          "theme": "Shared commitments and complex administrative duties are central; no complete cancellation claim"
+        },
+        {
+          "label": "8th lord in H12 with malefic",
+          "status": "not matched",
+          "theme": "Shared obligations and completion themes intersect"
+        }
+      ],
+      "active": [
+        {
+          "level": "MD",
+          "lord": "Moon",
+          "routes": [
+            "aspect"
+          ]
+        },
+        {
+          "level": "AD",
+          "lord": "Moon",
+          "routes": [
+            "aspect"
+          ]
+        }
+      ],
+      "kph": [],
+      "trans": [
+        {
+          "planet": "Rahu",
+          "longitude": 299.3646652888385,
+          "sign": "Capricorn",
+          "house": 7,
+          "natalHouse": 8,
+          "base": "challenging",
+          "tone": "challenging",
+          "blockedHouse": null,
+          "blockers": [],
+          "reverseH": [],
+          "mitigators": [],
+          "incomplete": [],
+          "unmapped": false,
+          "bav": null,
+          "sav": 27,
+          "kakshya": "Ascendant",
+          "kakshyaIndex": 8,
+          "binduGiven": null,
+          "contributors": null,
+          "average": null
+        }
+      ],
+      "timingEvidence": [
+        {
+          "source": "Moon Gochara · active lord",
+          "tone": "challenging"
+        },
+        {
+          "source": "Moon BAV 5 vs own mean 4.08",
+          "tone": "supportive"
+        },
+        {
+          "source": "Moon Kakshya Mars",
+          "tone": "supportive"
+        },
+        {
+          "source": "Rahu Gochara",
+          "tone": "challenging"
+        }
+      ],
+      "timingTone": "mixed",
+      "sbcContacts": [],
+      "sav": 27,
+      "bb": 3,
+      "dig": {
+        "zero": 4,
+        "zeroLongitude": 159.61687028397228,
+        "strength": 40.647644235537655
+      },
+      "cusp": 281.55980299058524,
+      "sthana": 144.48105078433528,
+      "fullBhavaBala": null,
+      "tone": "mixed"
+    },
+    {
+      "house": 9,
+      "topic": "values, mentors and distant journeys",
+      "karaka": "Jupiter",
+      "lord": "Saturn",
+      "lordHouse": 3,
+      "views": [
+        {
+          "name": "D1 Lagna",
+          "status": "calculated",
+          "sign": "Aquarius",
+          "signIndex": 10,
+          "lord": "Saturn",
+          "lordHouse": 3,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Sun",
+          "navamsaLord": "Venus",
+          "starLord": "Ketu",
+          "occupants": [],
+          "aspectors": [
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "evidence": [
+            {
+              "planet": "Saturn",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Full aspect · natural",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Venus",
+              "via": "Full aspect · natural",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Chandra Lagna",
+          "status": "calculated",
+          "sign": "Pisces",
+          "signIndex": 11,
+          "lord": "Jupiter",
+          "lordHouse": 12,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Saturn",
+          "starLord": "Rahu",
+          "occupants": [
+            "Ketu"
+          ],
+          "aspectors": [
+            "Sun",
+            "Mercury"
+          ],
+          "evidence": [
+            {
+              "planet": "Jupiter",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Ketu",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Sun",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "challenging"
+        },
+        {
+          "name": "Surya Lagna",
+          "status": "calculated",
+          "sign": "Taurus",
+          "signIndex": 1,
+          "lord": "Venus",
+          "lordHouse": 12,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Sun",
+          "navamsaLord": "Mars",
+          "starLord": "Venus",
+          "occupants": [],
+          "aspectors": [
+            "Saturn"
+          ],
+          "evidence": [
+            {
+              "planet": "Venus",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Venus",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Karakamsa · D1 projection",
+          "status": "calculated",
+          "sign": "Aquarius",
+          "signIndex": 10,
+          "lord": "Saturn",
+          "lordHouse": 3,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Sun",
+          "navamsaLord": "Venus",
+          "starLord": "Ketu",
+          "occupants": [],
+          "aspectors": [
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "evidence": [
+            {
+              "planet": "Saturn",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Full aspect · natural",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Venus",
+              "via": "Full aspect · natural",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Arudha Lagna",
+          "status": "calculated",
+          "sign": "Taurus",
+          "signIndex": 1,
+          "lord": "Venus",
+          "lordHouse": 12,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Sun",
+          "navamsaLord": "Mars",
+          "starLord": "Venus",
+          "occupants": [],
+          "aspectors": [
+            "Saturn"
+          ],
+          "evidence": [
+            {
+              "planet": "Venus",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Venus",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "MD lord Lagna",
+          "status": "calculated",
+          "sign": "Pisces",
+          "signIndex": 11,
+          "lord": "Jupiter",
+          "lordHouse": 12,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Saturn",
+          "starLord": "Rahu",
+          "occupants": [
+            "Ketu"
+          ],
+          "aspectors": [
+            "Sun",
+            "Mercury"
+          ],
+          "evidence": [
+            {
+              "planet": "Jupiter",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Ketu",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Sun",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "challenging"
+        }
+      ],
+      "majority": "mixed",
+      "support": [
+        "Saturn functional lordship supportive",
+        "Jupiter Full aspect · natural",
+        "Venus Full aspect · natural"
+      ],
+      "caution": [
+        "Saturn Full aspect · natural"
+      ],
+      "info": [
+        "Competing ownership portfolios retained"
+      ],
+      "motif": null,
+      "rules": [
+        {
+          "label": "9th lord in Lagna",
+          "status": "not matched",
+          "theme": "Education, values and mentorship connect with personal direction"
+        },
+        {
+          "label": "12th lord in H9",
+          "status": "not matched",
+          "theme": "Study and distant contexts connect with expenditure or completion"
+        }
+      ],
+      "active": [],
+      "kph": [],
+      "trans": [],
+      "timingEvidence": [
+        {
+          "source": "Natal-area SAV below guide threshold (25)",
+          "tone": "challenging"
+        }
+      ],
+      "timingTone": "neutral",
+      "sbcContacts": [],
+      "sav": 24,
+      "bb": 5,
+      "dig": {
+        "zero": 7,
+        "zeroLongitude": 256.894234154895,
+        "strength": 17.2412711987832
+      },
+      "cusp": 308.6180477512446,
+      "sthana": 144.48105078433528,
+      "fullBhavaBala": null,
+      "tone": "mixed"
+    },
+    {
+      "house": 10,
+      "topic": "profession and responsibility",
+      "karaka": "Mercury",
+      "lord": "Jupiter",
+      "lordHouse": 1,
+      "views": [
+        {
+          "name": "D1 Lagna",
+          "status": "calculated",
+          "sign": "Pisces",
+          "signIndex": 11,
+          "lord": "Jupiter",
+          "lordHouse": 1,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Saturn",
+          "starLord": "Rahu",
+          "occupants": [
+            "Ketu"
+          ],
+          "aspectors": [
+            "Sun",
+            "Mercury"
+          ],
+          "evidence": [
+            {
+              "planet": "Jupiter",
+              "via": "Lordship",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Ketu",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Sun",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "challenging"
+        },
+        {
+          "name": "Chandra Lagna",
+          "status": "calculated",
+          "sign": "Aries",
+          "signIndex": 0,
+          "lord": "Mars",
+          "lordHouse": 12,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Mercury",
+          "starLord": "Jupiter",
+          "occupants": [],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Mars",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Mars",
+              "via": "Dignity",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "supportive"
+        },
+        {
+          "name": "Surya Lagna",
+          "status": "calculated",
+          "sign": "Gemini",
+          "signIndex": 2,
+          "lord": "Mercury",
+          "lordHouse": 1,
+          "lordDignity": "Exalted sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Mars",
+          "starLord": "Moon",
+          "occupants": [
+            "Mars",
+            "Jupiter"
+          ],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Mercury",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Dignity",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Combustion",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Occupant · natural",
+              "tone": "supportive"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Karakamsa · D1 projection",
+          "status": "calculated",
+          "sign": "Pisces",
+          "signIndex": 11,
+          "lord": "Jupiter",
+          "lordHouse": 1,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Saturn",
+          "starLord": "Rahu",
+          "occupants": [
+            "Ketu"
+          ],
+          "aspectors": [
+            "Sun",
+            "Mercury"
+          ],
+          "evidence": [
+            {
+              "planet": "Jupiter",
+              "via": "Lordship",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Ketu",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Sun",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "challenging"
+        },
+        {
+          "name": "Arudha Lagna",
+          "status": "calculated",
+          "sign": "Gemini",
+          "signIndex": 2,
+          "lord": "Mercury",
+          "lordHouse": 1,
+          "lordDignity": "Exalted sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Mars",
+          "starLord": "Moon",
+          "occupants": [
+            "Mars",
+            "Jupiter"
+          ],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Mercury",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Dignity",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Combustion",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Occupant · natural",
+              "tone": "supportive"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "MD lord Lagna",
+          "status": "calculated",
+          "sign": "Aries",
+          "signIndex": 0,
+          "lord": "Mars",
+          "lordHouse": 12,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Mercury",
+          "starLord": "Jupiter",
+          "occupants": [],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Mars",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Mars",
+              "via": "Dignity",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "supportive"
+        }
+      ],
+      "majority": "mixed",
+      "support": [
+        "Jupiter Yuva degree state"
+      ],
+      "caution": [
+        "Ketu Occupant · natural",
+        "Sun Full aspect · natural",
+        "Mercury Full aspect · natural"
+      ],
+      "info": [],
+      "motif": null,
+      "rules": [
+        {
+          "label": "10th lord dignified",
+          "status": "not matched",
+          "theme": "Traditional professional capacity screen"
+        },
+        {
+          "label": "Ketu occupies H10",
+          "status": "matched",
+          "theme": "Professional motif: research and specialized work"
+        },
+        {
+          "label": "12th lord in H10",
+          "status": "not matched",
+          "theme": "Public responsibilities and expenditure/completion intersect"
+        }
+      ],
+      "active": [
+        {
+          "level": "PD",
+          "lord": "Rahu",
+          "routes": [
+            "Nakshatra lord of Jupiter (10 occupation/ownership)"
+          ]
+        }
+      ],
+      "kph": [],
+      "trans": [
+        {
+          "planet": "Moon",
+          "longitude": 337.60368287773287,
+          "sign": "Pisces",
+          "house": 9,
+          "natalHouse": 10,
+          "base": "challenging",
+          "tone": "challenging",
+          "blockedHouse": null,
+          "blockers": [],
+          "reverseH": [
+            3
+          ],
+          "mitigators": [],
+          "incomplete": [],
+          "unmapped": false,
+          "bav": 5,
+          "sav": 30,
+          "kakshya": "Mars",
+          "kakshyaIndex": 3,
+          "binduGiven": true,
+          "contributors": [
+            "Sun",
+            "Mars",
+            "Mercury",
+            "Jupiter",
+            "Ascendant"
+          ],
+          "average": 4.083333333333333
+        },
+        {
+          "planet": "Saturn",
+          "longitude": 343.7392194108301,
+          "sign": "Pisces",
+          "house": 9,
+          "natalHouse": 10,
+          "base": "challenging",
+          "tone": "challenging",
+          "blockedHouse": null,
+          "blockers": [],
+          "reverseH": [
+            6
+          ],
+          "mitigators": [],
+          "incomplete": [],
+          "unmapped": false,
+          "bav": 3,
+          "sav": 30,
+          "kakshya": "Sun",
+          "kakshyaIndex": 4,
+          "binduGiven": true,
+          "contributors": [
+            "Sun",
+            "Mars",
+            "Ascendant"
+          ],
+          "average": 3.25
+        }
+      ],
+      "timingEvidence": [
+        {
+          "source": "Moon Gochara",
+          "tone": "challenging"
+        },
+        {
+          "source": "Moon BAV 5 vs own mean 4.08",
+          "tone": "supportive"
+        },
+        {
+          "source": "Moon Kakshya Mars",
+          "tone": "supportive"
+        },
+        {
+          "source": "Saturn Gochara",
+          "tone": "challenging"
+        },
+        {
+          "source": "Saturn BAV 3 vs own mean 3.25",
+          "tone": "challenging"
+        },
+        {
+          "source": "Saturn Kakshya Sun",
+          "tone": "supportive"
+        },
+        {
+          "source": "Rahu Gochara · active lord",
+          "tone": "challenging"
+        }
+      ],
+      "timingTone": "mixed",
+      "sbcContacts": [
+        {
+          "planet": "Jupiter",
+          "target": "Janma Nakshatra · Ashlesha",
+          "tone": "supportive",
+          "direction": "Dakshina",
+          "houses": [
+            1,
+            2,
+            7,
+            10
+          ]
+        },
+        {
+          "planet": "Jupiter",
+          "target": "Tithi · Krishna 10 · Purna",
+          "tone": "supportive",
+          "direction": "Corner quarter",
+          "houses": [
+            1,
+            7,
+            10
+          ]
+        },
+        {
+          "planet": "Ketu",
+          "target": "Rashi (Moon sign) · Cancer",
+          "tone": "challenging",
+          "direction": "Dakshina",
+          "houses": [
+            2,
+            10
+          ]
+        },
+        {
+          "planet": "Ketu",
+          "target": "Akshara · Ḍ / D",
+          "tone": "challenging",
+          "direction": "Dakshina",
+          "houses": [
+            10
+          ]
+        },
+        {
+          "planet": "Ketu",
+          "target": "Tithi · Krishna 10 · Purna",
+          "tone": "challenging",
+          "direction": "Corner quarter",
+          "houses": [
+            10
+          ]
+        },
+        {
+          "planet": "Ketu",
+          "target": "Janma Nakshatra · Ashlesha",
+          "tone": "challenging",
+          "direction": "Juti",
+          "houses": [
+            10
+          ]
+        },
+        {
+          "planet": "Ketu",
+          "target": "Rashi (Moon sign) · Cancer",
+          "tone": "challenging",
+          "direction": "Sign occupancy",
+          "houses": [
+            10
+          ]
+        },
+        {
+          "planet": "Ketu",
+          "target": "Akshara · Ḍ / D",
+          "tone": "challenging",
+          "direction": "Pada letter",
+          "houses": [
+            10
+          ]
+        }
+      ],
+      "sav": 30,
+      "bb": 7,
+      "dig": {
+        "zero": 10,
+        "zeroLongitude": 339.6168702839723,
+        "strength": 0
+      },
+      "cusp": 339.6168702839723,
+      "sthana": 242.37962226620272,
+      "fullBhavaBala": null,
+      "tone": "mixed"
+    },
+    {
+      "house": 11,
+      "topic": "networks and aspirations",
+      "karaka": "Jupiter",
+      "lord": "Mars",
+      "lordHouse": 1,
+      "views": [
+        {
+          "name": "D1 Lagna",
+          "status": "calculated",
+          "sign": "Aries",
+          "signIndex": 0,
+          "lord": "Mars",
+          "lordHouse": 1,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Mercury",
+          "starLord": "Jupiter",
+          "occupants": [],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Mars",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Dignity",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "challenging"
+        },
+        {
+          "name": "Chandra Lagna",
+          "status": "calculated",
+          "sign": "Taurus",
+          "signIndex": 1,
+          "lord": "Venus",
+          "lordHouse": 2,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Sun",
+          "navamsaLord": "Mars",
+          "starLord": "Venus",
+          "occupants": [],
+          "aspectors": [
+            "Saturn"
+          ],
+          "evidence": [
+            {
+              "planet": "Venus",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Venus",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "challenging"
+        },
+        {
+          "name": "Surya Lagna",
+          "status": "calculated",
+          "sign": "Cancer",
+          "signIndex": 3,
+          "lord": "Moon",
+          "lordHouse": 11,
+          "lordDignity": "Own sign",
+          "rashiLord": "Moon",
+          "navamsaLord": "Jupiter",
+          "starLord": "Mercury",
+          "occupants": [
+            "Moon"
+          ],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Moon",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Moon",
+              "via": "Dignity",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Moon",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Karakamsa · D1 projection",
+          "status": "calculated",
+          "sign": "Aries",
+          "signIndex": 0,
+          "lord": "Mars",
+          "lordHouse": 1,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Mercury",
+          "starLord": "Jupiter",
+          "occupants": [],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Mars",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Dignity",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "challenging"
+        },
+        {
+          "name": "Arudha Lagna",
+          "status": "calculated",
+          "sign": "Cancer",
+          "signIndex": 3,
+          "lord": "Moon",
+          "lordHouse": 11,
+          "lordDignity": "Own sign",
+          "rashiLord": "Moon",
+          "navamsaLord": "Jupiter",
+          "starLord": "Mercury",
+          "occupants": [
+            "Moon"
+          ],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Moon",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Moon",
+              "via": "Dignity",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Moon",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "MD lord Lagna",
+          "status": "calculated",
+          "sign": "Taurus",
+          "signIndex": 1,
+          "lord": "Venus",
+          "lordHouse": 2,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Sun",
+          "navamsaLord": "Mars",
+          "starLord": "Venus",
+          "occupants": [],
+          "aspectors": [
+            "Saturn"
+          ],
+          "evidence": [
+            {
+              "planet": "Venus",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Venus",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "challenging"
+        }
+      ],
+      "majority": "challenging",
+      "support": [],
+      "caution": [
+        "Mars functional lordship challenging",
+        "Mars Mrita (inactive)"
+      ],
+      "info": [],
+      "motif": "Network lord connects group goals with angular/trinal activities",
+      "rules": [
+        {
+          "label": "11th lord with benefic in angular/trinal house",
+          "status": "matched",
+          "theme": "Network and collective objectives receive association-based support"
+        },
+        {
+          "label": "Jupiter H11, Moon H2, Venus H9",
+          "status": "not matched",
+          "theme": "Traditional multi-house resources, values and networks pattern; no income forecast"
+        }
+      ],
+      "active": [],
+      "kph": [],
+      "trans": [],
+      "timingEvidence": [],
+      "timingTone": "neutral",
+      "sbcContacts": [],
+      "sav": 39,
+      "bb": 9,
+      "dig": {
+        "zero": 4,
+        "zeroLongitude": 159.61687028397228,
+        "strength": 48.765792808534606
+      },
+      "cusp": 13.319491858368451,
+      "sthana": 210.18342852330176,
+      "fullBhavaBala": null,
+      "tone": "challenging"
+    },
+    {
+      "house": 12,
+      "topic": "retreat, expenditure and completion",
+      "karaka": "Saturn",
+      "lord": "Venus",
+      "lordHouse": 3,
+      "views": [
+        {
+          "name": "D1 Lagna",
+          "status": "calculated",
+          "sign": "Taurus",
+          "signIndex": 1,
+          "lord": "Venus",
+          "lordHouse": 3,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Sun",
+          "navamsaLord": "Mars",
+          "starLord": "Venus",
+          "occupants": [],
+          "aspectors": [
+            "Saturn"
+          ],
+          "evidence": [
+            {
+              "planet": "Venus",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Venus",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Chandra Lagna",
+          "status": "calculated",
+          "sign": "Gemini",
+          "signIndex": 2,
+          "lord": "Mercury",
+          "lordHouse": 3,
+          "lordDignity": "Exalted sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Mars",
+          "starLord": "Moon",
+          "occupants": [
+            "Mars",
+            "Jupiter"
+          ],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Mercury",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Dignity",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Combustion",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Occupant · natural",
+              "tone": "supportive"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Surya Lagna",
+          "status": "calculated",
+          "sign": "Leo",
+          "signIndex": 4,
+          "lord": "Sun",
+          "lordHouse": 1,
+          "lordDignity": "Enemy sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Moon",
+          "starLord": "Moon",
+          "occupants": [
+            "Venus",
+            "Saturn"
+          ],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Sun",
+              "via": "Lordship",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Sun",
+              "via": "Dignity",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Venus",
+              "via": "Occupant · natural",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Karakamsa · D1 projection",
+          "status": "calculated",
+          "sign": "Taurus",
+          "signIndex": 1,
+          "lord": "Venus",
+          "lordHouse": 3,
+          "lordDignity": "Neutral sign",
+          "rashiLord": "Sun",
+          "navamsaLord": "Mars",
+          "starLord": "Venus",
+          "occupants": [],
+          "aspectors": [
+            "Saturn"
+          ],
+          "evidence": [
+            {
+              "planet": "Venus",
+              "via": "Lordship",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Venus",
+              "via": "Dignity",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Full aspect · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "Arudha Lagna",
+          "status": "calculated",
+          "sign": "Leo",
+          "signIndex": 4,
+          "lord": "Sun",
+          "lordHouse": 1,
+          "lordDignity": "Enemy sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Moon",
+          "starLord": "Moon",
+          "occupants": [
+            "Venus",
+            "Saturn"
+          ],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Sun",
+              "via": "Lordship",
+              "tone": "neutral"
+            },
+            {
+              "planet": "Sun",
+              "via": "Dignity",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Venus",
+              "via": "Occupant · natural",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Saturn",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            }
+          ],
+          "tone": "mixed"
+        },
+        {
+          "name": "MD lord Lagna",
+          "status": "calculated",
+          "sign": "Gemini",
+          "signIndex": 2,
+          "lord": "Mercury",
+          "lordHouse": 3,
+          "lordDignity": "Exalted sign",
+          "rashiLord": "Mercury",
+          "navamsaLord": "Mars",
+          "starLord": "Moon",
+          "occupants": [
+            "Mars",
+            "Jupiter"
+          ],
+          "aspectors": [],
+          "evidence": [
+            {
+              "planet": "Mercury",
+              "via": "Lordship",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Dignity",
+              "tone": "supportive"
+            },
+            {
+              "planet": "Mercury",
+              "via": "Combustion",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Mars",
+              "via": "Occupant · natural",
+              "tone": "challenging"
+            },
+            {
+              "planet": "Jupiter",
+              "via": "Occupant · natural",
+              "tone": "supportive"
+            }
+          ],
+          "tone": "mixed"
+        }
+      ],
+      "majority": "mixed",
+      "support": [
+        "Venus functional lordship supportive"
+      ],
+      "caution": [
+        "Venus Mrita (inactive)",
+        "Saturn Full aspect · natural"
+      ],
+      "info": [],
+      "motif": null,
+      "rules": [
+        {
+          "label": "12th lord in H6 or H8",
+          "status": "not matched",
+          "theme": "Vipareeta Rajayoga candidate; full conditions and cancellation not established"
+        },
+        {
+          "label": "12th lord in H9 or H10",
+          "status": "not matched",
+          "theme": "Expenditure and closure themes connect with study or public duty"
+        }
+      ],
+      "active": [],
+      "kph": [
+        {
+          "level": "PD",
+          "lord": "Rahu",
+          "star": false,
+          "sub": true,
+          "ssl": false
+        }
+      ],
+      "trans": [],
+      "timingEvidence": [],
+      "timingTone": "neutral",
+      "sbcContacts": [],
+      "sav": 29,
+      "bb": 11,
+      "dig": {
+        "zero": 4,
+        "zeroLongitude": 159.61687028397228,
+        "strength": 37.759106611195385
+      },
+      "cusp": 46.33955045038613,
+      "sthana": 165.67884920781094,
+      "fullBhavaBala": null,
+      "tone": "mixed"
+    }
+  ],
+  "jaimini": {
+    "ak": "Mars",
+    "amk": "Venus",
+    "ranks": [
+      {
+        "planet": "Mars",
+        "degree": 27.449714430094673
+      },
+      {
+        "planet": "Venus",
+        "degree": 24.963452376567147
+      },
+      {
+        "planet": "Sun",
+        "degree": 20.81648054867526
+      },
+      {
+        "planet": "Moon",
+        "degree": 17.44721523598514
+      },
+      {
+        "planet": "Mercury",
+        "degree": 12.433792368777972
+      },
+      {
+        "planet": "Jupiter",
+        "degree": 12.138866798608149
+      },
+      {
+        "planet": "Saturn",
+        "degree": 3.443152353005871
+      }
+    ],
+    "karakamsa": 2,
+    "al": {
+      "status": "calculated",
+      "house": 1,
+      "sourceSign": 2,
+      "sourceSignName": "Gemini",
+      "lord": "Mercury",
+      "lordSign": 5,
+      "padaSign": 5,
+      "sign": 5,
+      "signName": "Virgo",
+      "chartHouse": 4,
+      "exception": "Computed pada fell in the 1st or 7th from its source; shifted to the 10th from the computed pada.",
+      "method": "House-to-lord distance projected from lord; 1st/7th exception applied.",
+      "coLordChoice": null
+    },
+    "ul": {
+      "status": "calculated",
+      "house": 12,
+      "sourceSign": 1,
+      "sourceSignName": "Taurus",
+      "lord": "Venus",
+      "lordSign": 4,
+      "padaSign": 4,
+      "sign": 4,
+      "signName": "Leo",
+      "chartHouse": 3,
+      "exception": "Computed pada fell in the 1st or 7th from its source; shifted to the 10th from the computed pada.",
+      "method": "House-to-lord distance projected from lord; 1st/7th exception applied.",
+      "coLordChoice": null
+    },
+    "relative": [
+      {
+        "planet": "Sun",
+        "house": 4,
+        "capacity": 100
+      },
+      {
+        "planet": "Moon",
+        "house": 2,
+        "capacity": 50
+      },
+      {
+        "planet": "Mars",
+        "house": 1,
+        "capacity": 100
+      },
+      {
+        "planet": "Mercury",
+        "house": 4,
+        "capacity": 100
+      },
+      {
+        "planet": "Jupiter",
+        "house": 1,
+        "capacity": 100
+      },
+      {
+        "planet": "Venus",
+        "house": 3,
+        "capacity": 25
+      },
+      {
+        "planet": "Saturn",
+        "house": 3,
+        "capacity": 25
+      },
+      {
+        "planet": "Rahu",
+        "house": 4,
+        "capacity": 100
+      },
+      {
+        "planet": "Ketu",
+        "house": 10,
+        "capacity": 100
+      }
+    ],
+    "method": "Seven-graha advancement scheme; exact unresolved ties left incomplete; Karakamsa sign projected onto D1 as a separate lens"
+  },
+  "segments": [
+    {
+      "name": "64th Navamsa · Lagna",
+      "segment": {
+        "index": 87,
+        "start": 286.6666666666667,
+        "end": 290,
+        "sign": "Capricorn",
+        "division": 9,
+        "count": 64
+      },
+      "natalHits": [],
+      "transitHits": []
+    },
+    {
+      "name": "64th Navamsa · Moon",
+      "segment": {
+        "index": 96,
+        "start": 316.6666666666667,
+        "end": 320,
+        "sign": "Aquarius",
+        "division": 9,
+        "count": 64
+      },
+      "natalHits": [],
+      "transitHits": []
+    },
+    {
+      "name": "22nd Drekkana · Lagna",
+      "segment": {
+        "index": 29,
+        "start": 280,
+        "end": 290,
+        "sign": "Capricorn",
+        "division": 3,
+        "count": 22
+      },
+      "natalHits": [],
+      "transitHits": []
+    },
+    {
+      "name": "22nd Drekkana · Moon",
+      "segment": {
+        "index": 32,
+        "start": 310,
+        "end": 320,
+        "sign": "Aquarius",
+        "division": 3,
+        "count": 22
+      },
+      "natalHits": [],
+      "transitHits": []
+    },
+    {
+      "name": "88th Pada · Moon",
+      "segment": {
+        "index": 12,
+        "start": 36.666666666666664,
+        "end": 40,
+        "sign": "Taurus",
+        "division": 9,
+        "count": 88
+      },
+      "natalHits": [],
+      "transitHits": []
+    }
+  ],
+  "gochara": [
+    {
+      "planet": "Sun",
+      "longitude": 241.5748122716892,
+      "sign": "Sagittarius",
+      "house": 6,
+      "natalHouse": 7,
+      "base": "supportive",
+      "tone": "supportive",
+      "blockedHouse": 12,
+      "blockers": [],
+      "reverseH": [],
+      "mitigators": [],
+      "incomplete": [],
+      "unmapped": false,
+      "bav": 3,
+      "sav": 25,
+      "kakshya": "Saturn",
+      "kakshyaIndex": 1,
+      "binduGiven": false,
+      "contributors": [
+        "Sun",
+        "Moon",
+        "Mars"
+      ],
+      "average": 4
+    },
+    {
+      "planet": "Moon",
+      "longitude": 337.60368287773287,
+      "sign": "Pisces",
+      "house": 9,
+      "natalHouse": 10,
+      "base": "challenging",
+      "tone": "challenging",
+      "blockedHouse": null,
+      "blockers": [],
+      "reverseH": [
+        3
+      ],
+      "mitigators": [],
+      "incomplete": [],
+      "unmapped": false,
+      "bav": 5,
+      "sav": 30,
+      "kakshya": "Mars",
+      "kakshyaIndex": 3,
+      "binduGiven": true,
+      "contributors": [
+        "Sun",
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Ascendant"
+      ],
+      "average": 4.083333333333333
+    },
+    {
+      "planet": "Mars",
+      "longitude": 132.97901260916598,
+      "sign": "Leo",
+      "house": 2,
+      "natalHouse": 3,
+      "base": "challenging",
+      "tone": "challenging",
+      "blockedHouse": null,
+      "blockers": [],
+      "reverseH": [],
+      "mitigators": [],
+      "incomplete": [],
+      "unmapped": false,
+      "bav": 2,
+      "sav": 22,
+      "kakshya": "Sun",
+      "kakshyaIndex": 4,
+      "binduGiven": false,
+      "contributors": [
+        "Saturn",
+        "Ascendant"
+      ],
+      "average": 3.25
+    },
+    {
+      "planet": "Mercury",
+      "longitude": 233.24983206064223,
+      "sign": "Scorpio",
+      "house": 5,
+      "natalHouse": 6,
+      "base": "challenging",
+      "tone": "mixed",
+      "blockedHouse": null,
+      "blockers": [],
+      "reverseH": [
+        2
+      ],
+      "mitigators": [
+        "Mars",
+        "Jupiter"
+      ],
+      "incomplete": [],
+      "unmapped": false,
+      "bav": 5,
+      "sav": 30,
+      "kakshya": "Moon",
+      "kakshyaIndex": 7,
+      "binduGiven": false,
+      "contributors": [
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Ascendant"
+      ],
+      "average": 4.5
+    },
+    {
+      "planet": "Jupiter",
+      "longitude": 122.75443479009368,
+      "sign": "Leo",
+      "house": 2,
+      "natalHouse": 3,
+      "base": "supportive",
+      "tone": "supportive",
+      "blockedHouse": 12,
+      "blockers": [],
+      "reverseH": [],
+      "mitigators": [],
+      "incomplete": [],
+      "unmapped": false,
+      "bav": 2,
+      "sav": 22,
+      "kakshya": "Saturn",
+      "kakshyaIndex": 1,
+      "binduGiven": false,
+      "contributors": [
+        "Moon",
+        "Jupiter"
+      ],
+      "average": 4.666666666666667
+    },
+    {
+      "planet": "Venus",
+      "longitude": 195.92429698405226,
+      "sign": "Libra",
+      "house": 4,
+      "natalHouse": 5,
+      "base": "supportive",
+      "tone": "supportive",
+      "blockedHouse": 10,
+      "blockers": [],
+      "reverseH": [],
+      "mitigators": [],
+      "incomplete": [],
+      "unmapped": false,
+      "bav": 6,
+      "sav": 21,
+      "kakshya": "Venus",
+      "kakshyaIndex": 5,
+      "binduGiven": true,
+      "contributors": [
+        "Moon",
+        "Mars",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Ascendant"
+      ],
+      "average": 4.333333333333333
+    },
+    {
+      "planet": "Saturn",
+      "longitude": 343.7392194108301,
+      "sign": "Pisces",
+      "house": 9,
+      "natalHouse": 10,
+      "base": "challenging",
+      "tone": "challenging",
+      "blockedHouse": null,
+      "blockers": [],
+      "reverseH": [
+        6
+      ],
+      "mitigators": [],
+      "incomplete": [],
+      "unmapped": false,
+      "bav": 3,
+      "sav": 30,
+      "kakshya": "Sun",
+      "kakshyaIndex": 4,
+      "binduGiven": true,
+      "contributors": [
+        "Sun",
+        "Mars",
+        "Ascendant"
+      ],
+      "average": 3.25
+    },
+    {
+      "planet": "Rahu",
+      "longitude": 299.3646652888385,
+      "sign": "Capricorn",
+      "house": 7,
+      "natalHouse": 8,
+      "base": "challenging",
+      "tone": "challenging",
+      "blockedHouse": null,
+      "blockers": [],
+      "reverseH": [],
+      "mitigators": [],
+      "incomplete": [],
+      "unmapped": false,
+      "bav": null,
+      "sav": 27,
+      "kakshya": "Ascendant",
+      "kakshyaIndex": 8,
+      "binduGiven": null,
+      "contributors": null,
+      "average": null
+    },
+    {
+      "planet": "Ketu",
+      "longitude": 119.36466528883852,
+      "sign": "Cancer",
+      "house": 1,
+      "natalHouse": 2,
+      "base": "challenging",
+      "tone": "challenging",
+      "blockedHouse": null,
+      "blockers": [],
+      "reverseH": [],
+      "mitigators": [],
+      "incomplete": [],
+      "unmapped": false,
+      "bav": null,
+      "sav": 29,
+      "kakshya": "Ascendant",
+      "kakshyaIndex": 8,
+      "binduGiven": null,
+      "contributors": null,
+      "average": null
+    }
+  ],
+  "ashtakvarga": {
+    "sav": [
+      39,
+      29,
+      34,
+      29,
+      22,
+      27,
+      21,
+      30,
+      25,
+      27,
+      24,
+      30
+    ],
+    "total": 337,
+    "bav": {
+      "Sun": [
+        6,
+        5,
+        4,
+        4,
+        3,
+        5,
+        2,
+        4,
+        3,
+        3,
+        5,
+        4
+      ],
+      "Moon": [
+        7,
+        3,
+        5,
+        4,
+        2,
+        3,
+        3,
+        5,
+        5,
+        4,
+        3,
+        5
+      ],
+      "Mars": [
+        4,
+        3,
+        5,
+        4,
+        2,
+        2,
+        0,
+        5,
+        2,
+        4,
+        3,
+        5
+      ],
+      "Mercury": [
+        6,
+        5,
+        5,
+        4,
+        5,
+        5,
+        2,
+        5,
+        3,
+        5,
+        5,
+        4
+      ],
+      "Jupiter": [
+        5,
+        4,
+        6,
+        6,
+        2,
+        6,
+        4,
+        3,
+        7,
+        6,
+        2,
+        5
+      ],
+      "Venus": [
+        6,
+        5,
+        4,
+        4,
+        5,
+        3,
+        6,
+        5,
+        2,
+        3,
+        5,
+        4
+      ],
+      "Saturn": [
+        5,
+        4,
+        5,
+        3,
+        3,
+        3,
+        4,
+        3,
+        3,
+        2,
+        1,
+        3
+      ]
+    }
+  },
+  "transitSource": "Supplied selected-instant transit positions",
+  "sbc": {
+    "status": "calculated",
+    "anchors": [
+      {
+        "name": "Janma Nakshatra",
+        "cell": "0:7",
+        "label": "Ashlesha"
+      },
+      {
+        "name": "Rashi (Moon sign)",
+        "cell": "2:5",
+        "label": "Cancer"
+      },
+      {
+        "name": "Tithi",
+        "cell": "4:4",
+        "label": "Krishna 10 · Purna"
+      },
+      {
+        "name": "Swara",
+        "cell": "8:0",
+        "label": "ī (ई)",
+        "source": "Appendix A/B ordinary birth-pada sound; transliteration convention; manual override available."
+      },
+      {
+        "name": "Akshara",
+        "cell": "1:6",
+        "label": "Ḍ / D",
+        "source": "Appendix A/B ordinary birth-pada sound; transliteration convention; manual override available."
+      }
+    ],
+    "gaps": [],
+    "contacts": [
+      {
+        "planet": "Moon",
+        "target": "Akshara · Ḍ / D",
+        "tone": "supportive",
+        "direction": "Linked letter",
+        "houses": [
+          2
+        ]
+      },
+      {
+        "planet": "Jupiter",
+        "target": "Janma Nakshatra · Ashlesha",
+        "tone": "supportive",
+        "direction": "Dakshina",
+        "houses": [
+          1,
+          2,
+          7,
+          10
+        ]
+      },
+      {
+        "planet": "Jupiter",
+        "target": "Tithi · Krishna 10 · Purna",
+        "tone": "supportive",
+        "direction": "Corner quarter",
+        "houses": [
+          1,
+          7,
+          10
+        ]
+      },
+      {
+        "planet": "Rahu",
+        "target": "Janma Nakshatra · Ashlesha",
+        "tone": "challenging",
+        "direction": "Vama",
+        "houses": [
+          2,
+          4
+        ]
+      },
+      {
+        "planet": "Rahu",
+        "target": "Rashi (Moon sign) · Cancer",
+        "tone": "challenging",
+        "direction": "Vama",
+        "houses": [
+          2,
+          4
+        ]
+      },
+      {
+        "planet": "Rahu",
+        "target": "Akshara · Ḍ / D",
+        "tone": "challenging",
+        "direction": "Vama",
+        "houses": [
+          4
+        ]
+      },
+      {
+        "planet": "Ketu",
+        "target": "Rashi (Moon sign) · Cancer",
+        "tone": "challenging",
+        "direction": "Dakshina",
+        "houses": [
+          2,
+          10
+        ]
+      },
+      {
+        "planet": "Ketu",
+        "target": "Akshara · Ḍ / D",
+        "tone": "challenging",
+        "direction": "Dakshina",
+        "houses": [
+          10
+        ]
+      },
+      {
+        "planet": "Ketu",
+        "target": "Tithi · Krishna 10 · Purna",
+        "tone": "challenging",
+        "direction": "Corner quarter",
+        "houses": [
+          10
+        ]
+      },
+      {
+        "planet": "Ketu",
+        "target": "Janma Nakshatra · Ashlesha",
+        "tone": "challenging",
+        "direction": "Juti",
+        "houses": [
+          10
+        ]
+      },
+      {
+        "planet": "Ketu",
+        "target": "Rashi (Moon sign) · Cancer",
+        "tone": "challenging",
+        "direction": "Sign occupancy",
+        "houses": [
+          10
+        ]
+      },
+      {
+        "planet": "Ketu",
+        "target": "Akshara · Ḍ / D",
+        "tone": "challenging",
+        "direction": "Pada letter",
+        "houses": [
+          10
+        ]
+      }
+    ],
+    "p88": {
+      "index": 2,
+      "name": "Krittika",
+      "pada": 4
+    }
+  },
+  "balance": {
+    "lord": "Mercury",
+    "elapsed": 0.05854114269888555,
+    "remaining": 0.9414588573011144,
+    "totalYears": 17,
+    "years": 16.004800574118946
+  },
+  "periods": [
+    {
+      "level": "MD",
+      "lord": "Moon",
+      "start": 1791569994597.816,
+      "end": 2107145994597.816,
+      "active": true,
+      "links": [
+        1,
+        2,
+        3,
+        4,
+        8
+      ],
+      "planetTheme": "family continuity, speech and comfort",
+      "owned": [
+        2
+      ],
+      "occupied": 2,
+      "dispositor": 2,
+      "star": 4,
+      "aspected": [
+        8
+      ],
+      "nature": "challenging",
+      "dignity": "Own sign",
+      "kp": {
+        "planet": "Moon",
+        "nakshatra": "Ashlesha",
+        "star": "Mercury",
+        "sub": "Mercury",
+        "ssl": "Sun",
+        "direct": [
+          2
+        ],
+        "starHouses": [
+          1,
+          4
+        ],
+        "combined": [
+          1,
+          2,
+          4
+        ],
+        "subHouses": [
+          1,
+          2,
+          4
+        ],
+        "sslHouses": [
+          2,
+          3,
+          4
+        ],
+        "sources": {
+          "1": [
+            "star-lord Mercury cusp ownership"
+          ],
+          "2": [
+            "Moon occupation",
+            "Moon cusp ownership"
+          ],
+          "4": [
+            "star-lord Mercury occupation",
+            "star-lord Mercury cusp ownership"
+          ]
+        },
+        "subStar": "Moon"
+      },
+      "additional": [
+        {
+          "house": 1,
+          "reason": "Navamsa dispositor Jupiter D1 occupation"
+        },
+        {
+          "house": 4,
+          "reason": "Nakshatra lord of Sun (4 occupation/ownership)"
+        },
+        {
+          "house": 3,
+          "reason": "Nakshatra lord of Sun (3 occupation/ownership)"
+        },
+        {
+          "house": 4,
+          "reason": "Nakshatra lord of Mercury (4 occupation/ownership)"
+        },
+        {
+          "house": 1,
+          "reason": "Nakshatra lord of Mercury (1 occupation/ownership)"
+        },
+        {
+          "house": 4,
+          "reason": "Nakshatra lord of Rahu (4 occupation/ownership)"
+        }
+      ],
+      "stellarClients": [
+        "Sun",
+        "Mercury",
+        "Rahu"
+      ]
+    },
+    {
+      "level": "AD",
+      "lord": "Moon",
+      "start": 1791569994597.816,
+      "end": 1817867994597.816,
+      "active": true,
+      "links": [
+        1,
+        2,
+        3,
+        4,
+        8
+      ],
+      "planetTheme": "family continuity, speech and comfort",
+      "owned": [
+        2
+      ],
+      "occupied": 2,
+      "dispositor": 2,
+      "star": 4,
+      "aspected": [
+        8
+      ],
+      "nature": "challenging",
+      "dignity": "Own sign",
+      "kp": {
+        "planet": "Moon",
+        "nakshatra": "Ashlesha",
+        "star": "Mercury",
+        "sub": "Mercury",
+        "ssl": "Sun",
+        "direct": [
+          2
+        ],
+        "starHouses": [
+          1,
+          4
+        ],
+        "combined": [
+          1,
+          2,
+          4
+        ],
+        "subHouses": [
+          1,
+          2,
+          4
+        ],
+        "sslHouses": [
+          2,
+          3,
+          4
+        ],
+        "sources": {
+          "1": [
+            "star-lord Mercury cusp ownership"
+          ],
+          "2": [
+            "Moon occupation",
+            "Moon cusp ownership"
+          ],
+          "4": [
+            "star-lord Mercury occupation",
+            "star-lord Mercury cusp ownership"
+          ]
+        },
+        "subStar": "Moon"
+      },
+      "additional": [
+        {
+          "house": 1,
+          "reason": "Navamsa dispositor Jupiter D1 occupation"
+        },
+        {
+          "house": 4,
+          "reason": "Nakshatra lord of Sun (4 occupation/ownership)"
+        },
+        {
+          "house": 3,
+          "reason": "Nakshatra lord of Sun (3 occupation/ownership)"
+        },
+        {
+          "house": 4,
+          "reason": "Nakshatra lord of Mercury (4 occupation/ownership)"
+        },
+        {
+          "house": 1,
+          "reason": "Nakshatra lord of Mercury (1 occupation/ownership)"
+        },
+        {
+          "house": 4,
+          "reason": "Nakshatra lord of Rahu (4 occupation/ownership)"
+        }
+      ],
+      "stellarClients": [
+        "Sun",
+        "Mercury",
+        "Rahu"
+      ]
+    },
+    {
+      "level": "PD",
+      "lord": "Rahu",
+      "start": 1795295544597.816,
+      "end": 1799240244597.816,
+      "active": true,
+      "links": [
+        1,
+        2,
+        4,
+        7,
+        10
+      ],
+      "planetTheme": "changing interests in homes, property and belonging",
+      "owned": [],
+      "occupied": 4,
+      "dispositor": 4,
+      "star": 2,
+      "aspected": [],
+      "nature": "challenging",
+      "dignity": "Node dignity convention not assigned",
+      "kp": {
+        "planet": "Rahu",
+        "nakshatra": "Hasta",
+        "star": "Moon",
+        "sub": "Venus",
+        "ssl": "Rahu",
+        "direct": [
+          4
+        ],
+        "starHouses": [
+          2
+        ],
+        "combined": [
+          2,
+          4
+        ],
+        "subHouses": [
+          3,
+          5,
+          12
+        ],
+        "sslHouses": [
+          2,
+          4
+        ],
+        "sources": {
+          "2": [
+            "star-lord Moon occupation",
+            "star-lord Moon cusp ownership"
+          ],
+          "4": [
+            "Rahu occupation"
+          ]
+        },
+        "subStar": "Venus"
+      },
+      "additional": [
+        {
+          "house": 2,
+          "reason": "Navamsa dispositor Moon D1 occupation"
+        },
+        {
+          "house": 1,
+          "reason": "Nakshatra lord of Jupiter (1 occupation/ownership)"
+        },
+        {
+          "house": 7,
+          "reason": "Nakshatra lord of Jupiter (7 occupation/ownership)"
+        },
+        {
+          "house": 10,
+          "reason": "Nakshatra lord of Jupiter (10 occupation/ownership)"
+        }
+      ],
+      "stellarClients": [
+        "Jupiter"
+      ]
+    }
+  ],
+  "dashaPairs": [
+    {
+      "pair": "MD–AD",
+      "lords": [
+        "Moon",
+        "Moon"
+      ],
+      "relative": 1,
+      "reverse": 1,
+      "relations": [
+        "Swabhukti / same lord",
+        "Rashi dispositor"
+      ],
+      "friction": false,
+      "placementTara": {
+        "count": 1,
+        "tara": "Janma",
+        "tone": "neutral"
+      },
+      "lordTara": {
+        "count": 5,
+        "tara": "Pratyari",
+        "tone": "challenging"
+      },
+      "tone": "neutral"
+    },
+    {
+      "pair": "AD–PD",
+      "lords": [
+        "Moon",
+        "Rahu"
+      ],
+      "relative": 3,
+      "reverse": 11,
+      "relations": [
+        "Nakshatra dispositor"
+      ],
+      "friction": false,
+      "placementTara": {
+        "count": 5,
+        "tara": "Pratyari",
+        "tone": "challenging"
+      },
+      "lordTara": {
+        "count": 7,
+        "tara": "Naidhana",
+        "tone": "challenging"
+      },
+      "tone": "supportive"
+    },
+    {
+      "pair": "MD–PD",
+      "lords": [
+        "Moon",
+        "Rahu"
+      ],
+      "relative": 3,
+      "reverse": 11,
+      "relations": [
+        "Nakshatra dispositor"
+      ],
+      "friction": false,
+      "placementTara": {
+        "count": 5,
+        "tara": "Pratyari",
+        "tone": "challenging"
+      },
+      "lordTara": {
+        "count": 7,
+        "tara": "Naidhana",
+        "tone": "challenging"
+      },
+      "tone": "supportive"
+    }
+  ],
+  "ranking": [
+    {
+      "planet": "Moon",
+      "points": 16.55,
+      "sthana": 205.18426158800494
+    },
+    {
+      "planet": "Mercury",
+      "points": 16.125,
+      "sthana": 269.14459745625936
+    },
+    {
+      "planet": "Jupiter",
+      "points": 13.425,
+      "sthana": 242.37962226620272
+    },
+    {
+      "planet": "Venus",
+      "points": 13.275,
+      "sthana": 165.67884920781094
+    },
+    {
+      "planet": "Sun",
+      "points": 13.05,
+      "sthana": 170.39450648377493
+    },
+    {
+      "planet": "Mars",
+      "points": 12.8,
+      "sthana": 210.18342852330176
+    },
+    {
+      "planet": "Saturn",
+      "points": 10.8,
+      "sthana": 144.48105078433528
+    }
+  ],
+  "fullShadbala": null,
+  "fullBhavaBala": null
+}

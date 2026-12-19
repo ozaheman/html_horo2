@@ -1,0 +1,7238 @@
+{
+  "status": "calculated",
+  "asc": 2,
+  "charts": {
+    "1": {
+      "div": 1,
+      "asc": 2,
+      "planets": {
+        "Sun": {
+          "sign": 5,
+          "lon": 170.81648054867526
+        },
+        "Moon": {
+          "sign": 3,
+          "lon": 107.44721523598514
+        },
+        "Mars": {
+          "sign": 2,
+          "lon": 87.44971443009467
+        },
+        "Mercury": {
+          "sign": 5,
+          "lon": 162.43379236877797
+        },
+        "Jupiter": {
+          "sign": 2,
+          "lon": 72.13886679860815
+        },
+        "Venus": {
+          "sign": 4,
+          "lon": 144.96345237656715
+        },
+        "Saturn": {
+          "sign": 4,
+          "lon": 123.44315235300587
+        },
+        "Rahu": {
+          "sign": 5,
+          "lon": 171.52293938226956
+        },
+        "Ketu": {
+          "sign": 11,
+          "lon": 351.52293938226944
+        }
+      },
+      "ready": true,
+      "status": "calculated"
+    },
+    "2": {
+      "div": 2,
+      "asc": 3,
+      "planets": {
+        "Sun": {
+          "sign": 4,
+          "lon": 131.63296109735052
+        },
+        "Moon": {
+          "sign": 4,
+          "lon": 124.89443047197028
+        },
+        "Mars": {
+          "sign": 3,
+          "lon": 114.89942886018935
+        },
+        "Mercury": {
+          "sign": 3,
+          "lon": 114.86758473755594
+        },
+        "Jupiter": {
+          "sign": 4,
+          "lon": 144.2777335972163
+        },
+        "Venus": {
+          "sign": 3,
+          "lon": 109.9269047531343
+        },
+        "Saturn": {
+          "sign": 4,
+          "lon": 126.88630470601174
+        },
+        "Rahu": {
+          "sign": 4,
+          "lon": 133.0458787645391
+        },
+        "Ketu": {
+          "sign": 4,
+          "lon": 133.04587876453888
+        }
+      },
+      "ready": true,
+      "status": "calculated"
+    },
+    "3": {
+      "div": 3,
+      "asc": 6,
+      "planets": {
+        "Sun": {
+          "sign": 1,
+          "lon": 32.449441646025775
+        },
+        "Moon": {
+          "sign": 7,
+          "lon": 232.34164570795542
+        },
+        "Mars": {
+          "sign": 10,
+          "lon": 322.349143290284
+        },
+        "Mercury": {
+          "sign": 9,
+          "lon": 277.3013771063339
+        },
+        "Jupiter": {
+          "sign": 6,
+          "lon": 186.4166003958244
+        },
+        "Venus": {
+          "sign": 0,
+          "lon": 14.890357129701442
+        },
+        "Saturn": {
+          "sign": 4,
+          "lon": 130.3294570590176
+        },
+        "Rahu": {
+          "sign": 1,
+          "lon": 34.56881814680867
+        },
+        "Ketu": {
+          "sign": 7,
+          "lon": 214.56881814680833
+        }
+      },
+      "ready": true,
+      "status": "calculated"
+    },
+    "4": {
+      "div": 4,
+      "asc": 8,
+      "planets": {
+        "Sun": {
+          "sign": 11,
+          "lon": 353.26592219470103
+        },
+        "Moon": {
+          "sign": 9,
+          "lon": 279.78886094394056
+        },
+        "Mars": {
+          "sign": 11,
+          "lon": 349.7988577203787
+        },
+        "Mercury": {
+          "sign": 8,
+          "lon": 259.7351694751119
+        },
+        "Jupiter": {
+          "sign": 5,
+          "lon": 168.5554671944326
+        },
+        "Venus": {
+          "sign": 1,
+          "lon": 39.85380950626859
+        },
+        "Saturn": {
+          "sign": 4,
+          "lon": 133.77260941202348
+        },
+        "Rahu": {
+          "sign": 11,
+          "lon": 356.0917575290782
+        },
+        "Ketu": {
+          "sign": 5,
+          "lon": 176.09175752907777
+        }
+      },
+      "ready": true,
+      "status": "calculated"
+    },
+    "7": {
+      "div": 7,
+      "asc": 5,
+      "planets": {
+        "Sun": {
+          "sign": 3,
+          "lon": 115.71536384072681
+        },
+        "Moon": {
+          "sign": 1,
+          "lon": 32.130506651895985
+        },
+        "Mars": {
+          "sign": 8,
+          "lon": 252.1480010106627
+        },
+        "Mercury": {
+          "sign": 1,
+          "lon": 57.036546581445805
+        },
+        "Jupiter": {
+          "sign": 4,
+          "lon": 144.97206759025704
+        },
+        "Venus": {
+          "sign": 9,
+          "lon": 294.74416663597003
+        },
+        "Saturn": {
+          "sign": 4,
+          "lon": 144.1020664710411
+        },
+        "Rahu": {
+          "sign": 4,
+          "lon": 120.66057567588689
+        },
+        "Ketu": {
+          "sign": 10,
+          "lon": 300.6605756758861
+        }
+      },
+      "ready": true,
+      "status": "calculated"
+    },
+    "9": {
+      "div": 9,
+      "asc": 11,
+      "planets": {
+        "Sun": {
+          "sign": 3,
+          "lon": 97.34832493807733
+        },
+        "Moon": {
+          "sign": 8,
+          "lon": 247.02493712386627
+        },
+        "Mars": {
+          "sign": 2,
+          "lon": 67.04742987085206
+        },
+        "Mercury": {
+          "sign": 0,
+          "lon": 21.90413131900175
+        },
+        "Jupiter": {
+          "sign": 9,
+          "lon": 289.2498011874734
+        },
+        "Venus": {
+          "sign": 7,
+          "lon": 224.67107138910433
+        },
+        "Saturn": {
+          "sign": 1,
+          "lon": 30.98837117705284
+        },
+        "Rahu": {
+          "sign": 3,
+          "lon": 103.706454440426
+        },
+        "Ketu": {
+          "sign": 9,
+          "lon": 283.706454440425
+        }
+      },
+      "ready": true,
+      "status": "calculated"
+    },
+    "10": {
+      "div": 10,
+      "asc": 7,
+      "planets": {
+        "Sun": {
+          "sign": 7,
+          "lon": 238.16480548675258
+        },
+        "Moon": {
+          "sign": 4,
+          "lon": 144.4721523598514
+        },
+        "Mars": {
+          "sign": 11,
+          "lon": 334.49714430094673
+        },
+        "Mercury": {
+          "sign": 5,
+          "lon": 154.33792368777972
+        },
+        "Jupiter": {
+          "sign": 6,
+          "lon": 181.3886679860815
+        },
+        "Venus": {
+          "sign": 0,
+          "lon": 9.634523765671474
+        },
+        "Saturn": {
+          "sign": 5,
+          "lon": 154.4315235300587
+        },
+        "Rahu": {
+          "sign": 8,
+          "lon": 245.22939382269556
+        },
+        "Ketu": {
+          "sign": 2,
+          "lon": 65.22939382269442
+        }
+      },
+      "ready": true,
+      "status": "calculated"
+    },
+    "12": {
+      "div": 12,
+      "asc": 8,
+      "planets": {
+        "Sun": {
+          "sign": 1,
+          "lon": 39.7977665841031
+        },
+        "Moon": {
+          "sign": 9,
+          "lon": 299.3665828318217
+        },
+        "Mars": {
+          "sign": 0,
+          "lon": 29.396573161136075
+        },
+        "Mercury": {
+          "sign": 9,
+          "lon": 299.20550842533567
+        },
+        "Jupiter": {
+          "sign": 6,
+          "lon": 205.66640158329778
+        },
+        "Venus": {
+          "sign": 1,
+          "lon": 59.56142851880577
+        },
+        "Saturn": {
+          "sign": 5,
+          "lon": 161.31782823607045
+        },
+        "Rahu": {
+          "sign": 1,
+          "lon": 48.27527258723467
+        },
+        "Ketu": {
+          "sign": 7,
+          "lon": 228.2752725872333
+        }
+      },
+      "ready": true,
+      "status": "calculated"
+    },
+    "16": {
+      "div": 16,
+      "asc": 5,
+      "planets": {
+        "Sun": {
+          "sign": 7,
+          "lon": 213.06368877880413
+        },
+        "Moon": {
+          "sign": 9,
+          "lon": 279.15544377576225
+        },
+        "Mars": {
+          "sign": 10,
+          "lon": 319.19543088151477
+        },
+        "Mercury": {
+          "sign": 2,
+          "lon": 78.94067790044755
+        },
+        "Jupiter": {
+          "sign": 2,
+          "lon": 74.22186877773038
+        },
+        "Venus": {
+          "sign": 5,
+          "lon": 159.41523802507436
+        },
+        "Saturn": {
+          "sign": 5,
+          "lon": 175.09043764809394
+        },
+        "Rahu": {
+          "sign": 7,
+          "lon": 224.3670301163129
+        },
+        "Ketu": {
+          "sign": 7,
+          "lon": 224.36703011631107
+        }
+      },
+      "ready": true,
+      "status": "calculated"
+    },
+    "20": {
+      "div": 20,
+      "asc": 7,
+      "planets": {
+        "Sun": {
+          "sign": 9,
+          "lon": 296.32961097350517
+        },
+        "Moon": {
+          "sign": 11,
+          "lon": 348.9443047197028
+        },
+        "Mars": {
+          "sign": 2,
+          "lon": 68.99428860189346
+        },
+        "Mercury": {
+          "sign": 4,
+          "lon": 128.67584737555944
+        },
+        "Jupiter": {
+          "sign": 4,
+          "lon": 122.77733597216297
+        },
+        "Venus": {
+          "sign": 8,
+          "lon": 259.26904753134295
+        },
+        "Saturn": {
+          "sign": 6,
+          "lon": 188.86304706011742
+        },
+        "Rahu": {
+          "sign": 10,
+          "lon": 310.4587876453911
+        },
+        "Ketu": {
+          "sign": 10,
+          "lon": 310.45878764538884
+        }
+      },
+      "ready": true,
+      "status": "calculated"
+    },
+    "24": {
+      "div": 24,
+      "asc": 5,
+      "planets": {
+        "Sun": {
+          "sign": 7,
+          "lon": 229.5955331682062
+        },
+        "Moon": {
+          "sign": 4,
+          "lon": 148.73316566364338
+        },
+        "Mars": {
+          "sign": 1,
+          "lon": 58.79314632227215
+        },
+        "Mercury": {
+          "sign": 0,
+          "lon": 28.41101685067133
+        },
+        "Jupiter": {
+          "sign": 1,
+          "lon": 51.33280316659557
+        },
+        "Venus": {
+          "sign": 11,
+          "lon": 359.12285703761154
+        },
+        "Saturn": {
+          "sign": 6,
+          "lon": 202.6356564721409
+        },
+        "Rahu": {
+          "sign": 8,
+          "lon": 246.55054517446933
+        },
+        "Ketu": {
+          "sign": 8,
+          "lon": 246.5505451744666
+        }
+      },
+      "ready": true,
+      "status": "calculated"
+    },
+    "27": {
+      "div": 27,
+      "asc": 5,
+      "planets": {
+        "Sun": {
+          "sign": 0,
+          "lon": 22.044974814231864
+        },
+        "Moon": {
+          "sign": 8,
+          "lon": 261.074811371599
+        },
+        "Mars": {
+          "sign": 6,
+          "lon": 201.14228961255594
+        },
+        "Mercury": {
+          "sign": 0,
+          "lon": 5.712393957005588
+        },
+        "Jupiter": {
+          "sign": 5,
+          "lon": 177.74940356241996
+        },
+        "Venus": {
+          "sign": 10,
+          "lon": 314.013214167313
+        },
+        "Saturn": {
+          "sign": 9,
+          "lon": 272.96511353115875
+        },
+        "Rahu": {
+          "sign": 0,
+          "lon": 11.119363321277888
+        },
+        "Ketu": {
+          "sign": 2,
+          "lon": 71.11936332127516
+        }
+      },
+      "ready": true,
+      "status": "calculated"
+    }
+  },
+  "houses": [
+    {
+      "house": 1,
+      "title": "Physical appearance, Nature and profession",
+      "topics": [
+        {
+          "name": "Physical appearance",
+          "karakas": [
+            "Sun",
+            "Moon"
+          ],
+          "additional": [],
+          "extra": [],
+          "karakaEvidence": [
+            {
+              "planet": "Sun",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 5,
+                  "house": 4,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 3,
+                  "house": 5,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 7,
+                  "house": 1,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 2,
+              "tulya10": 6
+            },
+            {
+              "planet": "Moon",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 3,
+                  "house": 2,
+                  "dignity": "Own sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 8,
+                  "house": 10,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 4,
+                  "house": 10,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 7,
+              "tulya10": 3
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "MD",
+              "lord": "Moon"
+            },
+            {
+              "level": "AD",
+              "lord": "Moon"
+            },
+            {
+              "level": "SD",
+              "lord": "Mercury"
+            }
+          ],
+          "tone": "mixed",
+          "observationOnly": false
+        },
+        {
+          "name": "Nature",
+          "karakas": [
+            "Moon",
+            "Mercury"
+          ],
+          "additional": [
+            [
+              27,
+              1
+            ]
+          ],
+          "extra": [
+            {
+              "label": "D27 topic H1",
+              "div": 27,
+              "overlay": false,
+              "asc": 5,
+              "ascName": "Virgo",
+              "primary": {
+                "house": 1,
+                "status": "calculated",
+                "sign": 5,
+                "signName": "Virgo",
+                "lord": "Mercury",
+                "lordSign": 0,
+                "lordSignName": "Aries",
+                "lordHouse": 8,
+                "dignity": "Other sign",
+                "occupants": [
+                  "Jupiter"
+                ],
+                "aspects": []
+              },
+              "derived": {
+                "house": 1,
+                "status": "calculated",
+                "sign": 5,
+                "signName": "Virgo",
+                "lord": "Mercury",
+                "lordSign": 0,
+                "lordSignName": "Aries",
+                "lordHouse": 8,
+                "dignity": "Other sign",
+                "occupants": [
+                  "Jupiter"
+                ],
+                "aspects": []
+              },
+              "supportive": [],
+              "challenging": [],
+              "tone": "neutral",
+              "status": "calculated"
+            }
+          ],
+          "karakaEvidence": [
+            {
+              "planet": "Moon",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 3,
+                  "house": 2,
+                  "dignity": "Own sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 8,
+                  "house": 10,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 4,
+                  "house": 10,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 7,
+              "tulya10": 3
+            },
+            {
+              "planet": "Mercury",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 5,
+                  "house": 4,
+                  "dignity": "Exalted"
+                },
+                {
+                  "div": 9,
+                  "sign": 0,
+                  "house": 2,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 5,
+                  "house": 11,
+                  "dignity": "Exalted"
+                }
+              ],
+              "tulya9": 11,
+              "tulya10": 4
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "MD",
+              "lord": "Moon"
+            },
+            {
+              "level": "AD",
+              "lord": "Moon"
+            },
+            {
+              "level": "SD",
+              "lord": "Mercury"
+            }
+          ],
+          "tone": "mixed",
+          "observationOnly": false
+        },
+        {
+          "name": "Profession",
+          "karakas": [
+            "Sun",
+            "Saturn",
+            "Mercury"
+          ],
+          "additional": [
+            [
+              10,
+              10
+            ]
+          ],
+          "extra": [
+            {
+              "label": "D10 topic H10",
+              "div": 10,
+              "overlay": false,
+              "asc": 7,
+              "ascName": "Scorpio",
+              "primary": {
+                "house": 10,
+                "status": "calculated",
+                "sign": 4,
+                "signName": "Leo",
+                "lord": "Sun",
+                "lordSign": 7,
+                "lordSignName": "Scorpio",
+                "lordHouse": 1,
+                "dignity": "Other sign",
+                "occupants": [
+                  "Moon"
+                ],
+                "aspects": []
+              },
+              "derived": {
+                "house": 7,
+                "status": "calculated",
+                "sign": 1,
+                "signName": "Taurus",
+                "lord": "Venus",
+                "lordSign": 0,
+                "lordSignName": "Aries",
+                "lordHouse": 6,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": [
+                  "Sun"
+                ]
+              },
+              "supportive": [],
+              "challenging": [],
+              "tone": "neutral",
+              "status": "calculated"
+            }
+          ],
+          "karakaEvidence": [
+            {
+              "planet": "Sun",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 5,
+                  "house": 4,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 3,
+                  "house": 5,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 7,
+                  "house": 1,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 2,
+              "tulya10": 6
+            },
+            {
+              "planet": "Saturn",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 4,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 1,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 5,
+                  "house": 11,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 12,
+              "tulya10": 4
+            },
+            {
+              "planet": "Mercury",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 5,
+                  "house": 4,
+                  "dignity": "Exalted"
+                },
+                {
+                  "div": 9,
+                  "sign": 0,
+                  "house": 2,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 5,
+                  "house": 11,
+                  "dignity": "Exalted"
+                }
+              ],
+              "tulya9": 11,
+              "tulya10": 4
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "SD",
+              "lord": "Mercury"
+            },
+            {
+              "level": "Prana",
+              "lord": "Saturn"
+            }
+          ],
+          "tone": "mixed",
+          "observationOnly": false
+        }
+      ],
+      "bb": 1,
+      "layers": [
+        {
+          "label": "D1 natal",
+          "div": 1,
+          "overlay": false,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 1,
+            "status": "calculated",
+            "sign": 2,
+            "signName": "Gemini",
+            "lord": "Mercury",
+            "lordSign": 5,
+            "lordSignName": "Virgo",
+            "lordHouse": 4,
+            "dignity": "Exalted",
+            "occupants": [
+              "Mars",
+              "Jupiter"
+            ],
+            "aspects": []
+          },
+          "derived": {
+            "house": 1,
+            "status": "calculated",
+            "sign": 2,
+            "signName": "Gemini",
+            "lord": "Mercury",
+            "lordSign": 5,
+            "lordSignName": "Virgo",
+            "lordHouse": 4,
+            "dignity": "Exalted",
+            "occupants": [
+              "Mars",
+              "Jupiter"
+            ],
+            "aspects": []
+          },
+          "supportive": [
+            "Mercury"
+          ],
+          "challenging": [],
+          "tone": "supportive",
+          "status": "calculated"
+        },
+        {
+          "label": "D9 own Lagna",
+          "div": 9,
+          "overlay": false,
+          "asc": 11,
+          "ascName": "Pisces",
+          "primary": {
+            "house": 1,
+            "status": "calculated",
+            "sign": 11,
+            "signName": "Pisces",
+            "lord": "Jupiter",
+            "lordSign": 9,
+            "lordSignName": "Capricorn",
+            "lordHouse": 11,
+            "dignity": "Debilitated",
+            "occupants": [],
+            "aspects": []
+          },
+          "derived": {
+            "house": 1,
+            "status": "calculated",
+            "sign": 11,
+            "signName": "Pisces",
+            "lord": "Jupiter",
+            "lordSign": 9,
+            "lordSignName": "Capricorn",
+            "lordHouse": 11,
+            "dignity": "Debilitated",
+            "occupants": [],
+            "aspects": []
+          },
+          "supportive": [],
+          "challenging": [
+            "Jupiter"
+          ],
+          "tone": "challenging",
+          "status": "calculated"
+        },
+        {
+          "label": "D10 own Lagna",
+          "div": 10,
+          "overlay": false,
+          "asc": 7,
+          "ascName": "Scorpio",
+          "primary": {
+            "house": 1,
+            "status": "calculated",
+            "sign": 7,
+            "signName": "Scorpio",
+            "lord": "Mars",
+            "lordSign": 11,
+            "lordSignName": "Pisces",
+            "lordHouse": 5,
+            "dignity": "Other sign",
+            "occupants": [
+              "Sun"
+            ],
+            "aspects": [
+              "Saturn"
+            ]
+          },
+          "derived": {
+            "house": 1,
+            "status": "calculated",
+            "sign": 7,
+            "signName": "Scorpio",
+            "lord": "Mars",
+            "lordSign": 11,
+            "lordSignName": "Pisces",
+            "lordHouse": 5,
+            "dignity": "Other sign",
+            "occupants": [
+              "Sun"
+            ],
+            "aspects": [
+              "Saturn"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "Rashi Tulya D9",
+          "div": 9,
+          "overlay": true,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 1,
+            "status": "calculated",
+            "sign": 2,
+            "signName": "Gemini",
+            "lord": "Mercury",
+            "lordSign": 0,
+            "lordSignName": "Aries",
+            "lordHouse": 11,
+            "dignity": "Other sign",
+            "occupants": [
+              "Mars"
+            ],
+            "aspects": [
+              "Moon"
+            ]
+          },
+          "derived": {
+            "house": 1,
+            "status": "calculated",
+            "sign": 2,
+            "signName": "Gemini",
+            "lord": "Mercury",
+            "lordSign": 0,
+            "lordSignName": "Aries",
+            "lordHouse": 11,
+            "dignity": "Other sign",
+            "occupants": [
+              "Mars"
+            ],
+            "aspects": [
+              "Moon"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "Rashi Tulya D10",
+          "div": 10,
+          "overlay": true,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 1,
+            "status": "calculated",
+            "sign": 2,
+            "signName": "Gemini",
+            "lord": "Mercury",
+            "lordSign": 5,
+            "lordSignName": "Virgo",
+            "lordHouse": 4,
+            "dignity": "Exalted",
+            "occupants": [
+              "Ketu"
+            ],
+            "aspects": [
+              "Mars",
+              "Jupiter",
+              "Saturn"
+            ]
+          },
+          "derived": {
+            "house": 1,
+            "status": "calculated",
+            "sign": 2,
+            "signName": "Gemini",
+            "lord": "Mercury",
+            "lordSign": 5,
+            "lordSignName": "Virgo",
+            "lordHouse": 4,
+            "dignity": "Exalted",
+            "occupants": [
+              "Ketu"
+            ],
+            "aspects": [
+              "Mars",
+              "Jupiter",
+              "Saturn"
+            ]
+          },
+          "supportive": [
+            "Mercury"
+          ],
+          "challenging": [],
+          "tone": "supportive",
+          "status": "calculated"
+        }
+      ],
+      "tone": "mixed",
+      "crossCheck": "mixed"
+    },
+    {
+      "house": 2,
+      "title": "Wealth, family, eyes and speech",
+      "topics": [
+        {
+          "name": "Wealth",
+          "karakas": [
+            "Jupiter",
+            "Mercury"
+          ],
+          "additional": [
+            [
+              2,
+              2
+            ]
+          ],
+          "extra": [
+            {
+              "label": "D2 topic H2",
+              "div": 2,
+              "overlay": false,
+              "asc": 3,
+              "ascName": "Cancer",
+              "primary": {
+                "house": 2,
+                "status": "calculated",
+                "sign": 4,
+                "signName": "Leo",
+                "lord": "Sun",
+                "lordSign": 4,
+                "lordSignName": "Leo",
+                "lordHouse": 2,
+                "dignity": "Own sign",
+                "occupants": [
+                  "Sun",
+                  "Moon",
+                  "Jupiter",
+                  "Saturn",
+                  "Rahu",
+                  "Ketu"
+                ],
+                "aspects": []
+              },
+              "derived": {
+                "house": 3,
+                "status": "calculated",
+                "sign": 5,
+                "signName": "Virgo",
+                "lord": "Mercury",
+                "lordSign": 3,
+                "lordSignName": "Cancer",
+                "lordHouse": 1,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": []
+              },
+              "supportive": [
+                "Sun"
+              ],
+              "challenging": [],
+              "tone": "supportive",
+              "status": "calculated"
+            }
+          ],
+          "karakaEvidence": [
+            {
+              "planet": "Jupiter",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 2,
+                  "house": 1,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 9,
+                  "house": 11,
+                  "dignity": "Debilitated"
+                },
+                {
+                  "div": 10,
+                  "sign": 6,
+                  "house": 12,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 8,
+              "tulya10": 5
+            },
+            {
+              "planet": "Mercury",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 5,
+                  "house": 4,
+                  "dignity": "Exalted"
+                },
+                {
+                  "div": 9,
+                  "sign": 0,
+                  "house": 2,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 5,
+                  "house": 11,
+                  "dignity": "Exalted"
+                }
+              ],
+              "tulya9": 11,
+              "tulya10": 4
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "MD",
+              "lord": "Moon"
+            },
+            {
+              "level": "AD",
+              "lord": "Moon"
+            },
+            {
+              "level": "SD",
+              "lord": "Mercury"
+            }
+          ],
+          "tone": "supportive",
+          "observationOnly": false
+        },
+        {
+          "name": "Family",
+          "karakas": [
+            "Moon",
+            "Jupiter"
+          ],
+          "additional": [
+            [
+              12,
+              2
+            ]
+          ],
+          "extra": [
+            {
+              "label": "D12 topic H2",
+              "div": 12,
+              "overlay": false,
+              "asc": 8,
+              "ascName": "Sagittarius",
+              "primary": {
+                "house": 2,
+                "status": "calculated",
+                "sign": 9,
+                "signName": "Capricorn",
+                "lord": "Saturn",
+                "lordSign": 5,
+                "lordSignName": "Virgo",
+                "lordHouse": 10,
+                "dignity": "Other sign",
+                "occupants": [
+                  "Moon",
+                  "Mercury"
+                ],
+                "aspects": []
+              },
+              "derived": {
+                "house": 3,
+                "status": "calculated",
+                "sign": 10,
+                "signName": "Aquarius",
+                "lord": "Saturn",
+                "lordSign": 5,
+                "lordSignName": "Virgo",
+                "lordHouse": 10,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": [
+                  "Jupiter"
+                ]
+              },
+              "supportive": [],
+              "challenging": [],
+              "tone": "neutral",
+              "status": "calculated"
+            }
+          ],
+          "karakaEvidence": [
+            {
+              "planet": "Moon",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 3,
+                  "house": 2,
+                  "dignity": "Own sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 8,
+                  "house": 10,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 4,
+                  "house": 10,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 7,
+              "tulya10": 3
+            },
+            {
+              "planet": "Jupiter",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 2,
+                  "house": 1,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 9,
+                  "house": 11,
+                  "dignity": "Debilitated"
+                },
+                {
+                  "div": 10,
+                  "sign": 6,
+                  "house": 12,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 8,
+              "tulya10": 5
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "MD",
+              "lord": "Moon"
+            },
+            {
+              "level": "AD",
+              "lord": "Moon"
+            }
+          ],
+          "tone": "supportive",
+          "observationOnly": false
+        },
+        {
+          "name": "Eyes",
+          "karakas": [
+            "Sun",
+            "Moon"
+          ],
+          "additional": [],
+          "extra": [],
+          "karakaEvidence": [
+            {
+              "planet": "Sun",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 5,
+                  "house": 4,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 3,
+                  "house": 5,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 7,
+                  "house": 1,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 2,
+              "tulya10": 6
+            },
+            {
+              "planet": "Moon",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 3,
+                  "house": 2,
+                  "dignity": "Own sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 8,
+                  "house": 10,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 4,
+                  "house": 10,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 7,
+              "tulya10": 3
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "MD",
+              "lord": "Moon"
+            },
+            {
+              "level": "AD",
+              "lord": "Moon"
+            }
+          ],
+          "tone": "observation",
+          "observationOnly": true
+        },
+        {
+          "name": "Speech",
+          "karakas": [
+            "Mercury"
+          ],
+          "additional": [],
+          "extra": [],
+          "karakaEvidence": [
+            {
+              "planet": "Mercury",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 5,
+                  "house": 4,
+                  "dignity": "Exalted"
+                },
+                {
+                  "div": 9,
+                  "sign": 0,
+                  "house": 2,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 5,
+                  "house": 11,
+                  "dignity": "Exalted"
+                }
+              ],
+              "tulya9": 11,
+              "tulya10": 4
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "MD",
+              "lord": "Moon"
+            },
+            {
+              "level": "AD",
+              "lord": "Moon"
+            },
+            {
+              "level": "SD",
+              "lord": "Mercury"
+            }
+          ],
+          "tone": "supportive",
+          "observationOnly": false
+        }
+      ],
+      "bb": 3,
+      "layers": [
+        {
+          "label": "D1 natal",
+          "div": 1,
+          "overlay": false,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 2,
+            "status": "calculated",
+            "sign": 3,
+            "signName": "Cancer",
+            "lord": "Moon",
+            "lordSign": 3,
+            "lordSignName": "Cancer",
+            "lordHouse": 2,
+            "dignity": "Own sign",
+            "occupants": [
+              "Moon"
+            ],
+            "aspects": []
+          },
+          "derived": {
+            "house": 3,
+            "status": "calculated",
+            "sign": 4,
+            "signName": "Leo",
+            "lord": "Sun",
+            "lordSign": 5,
+            "lordSignName": "Virgo",
+            "lordHouse": 4,
+            "dignity": "Other sign",
+            "occupants": [
+              "Venus",
+              "Saturn"
+            ],
+            "aspects": []
+          },
+          "supportive": [
+            "Moon"
+          ],
+          "challenging": [],
+          "tone": "supportive",
+          "status": "calculated"
+        },
+        {
+          "label": "D9 own Lagna",
+          "div": 9,
+          "overlay": false,
+          "asc": 11,
+          "ascName": "Pisces",
+          "primary": {
+            "house": 2,
+            "status": "calculated",
+            "sign": 0,
+            "signName": "Aries",
+            "lord": "Mars",
+            "lordSign": 2,
+            "lordSignName": "Gemini",
+            "lordHouse": 4,
+            "dignity": "Other sign",
+            "occupants": [
+              "Mercury"
+            ],
+            "aspects": []
+          },
+          "derived": {
+            "house": 3,
+            "status": "calculated",
+            "sign": 1,
+            "signName": "Taurus",
+            "lord": "Venus",
+            "lordSign": 7,
+            "lordSignName": "Scorpio",
+            "lordHouse": 9,
+            "dignity": "Other sign",
+            "occupants": [
+              "Saturn"
+            ],
+            "aspects": [
+              "Jupiter",
+              "Venus"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "D10 own Lagna",
+          "div": 10,
+          "overlay": false,
+          "asc": 7,
+          "ascName": "Scorpio",
+          "primary": {
+            "house": 2,
+            "status": "calculated",
+            "sign": 8,
+            "signName": "Sagittarius",
+            "lord": "Jupiter",
+            "lordSign": 6,
+            "lordSignName": "Libra",
+            "lordHouse": 12,
+            "dignity": "Other sign",
+            "occupants": [
+              "Rahu"
+            ],
+            "aspects": []
+          },
+          "derived": {
+            "house": 3,
+            "status": "calculated",
+            "sign": 9,
+            "signName": "Capricorn",
+            "lord": "Saturn",
+            "lordSign": 5,
+            "lordSignName": "Virgo",
+            "lordHouse": 11,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": []
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "Rashi Tulya D9",
+          "div": 9,
+          "overlay": true,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 2,
+            "status": "calculated",
+            "sign": 3,
+            "signName": "Cancer",
+            "lord": "Moon",
+            "lordSign": 8,
+            "lordSignName": "Sagittarius",
+            "lordHouse": 7,
+            "dignity": "Other sign",
+            "occupants": [
+              "Sun",
+              "Rahu"
+            ],
+            "aspects": [
+              "Jupiter",
+              "Saturn"
+            ]
+          },
+          "derived": {
+            "house": 3,
+            "status": "calculated",
+            "sign": 4,
+            "signName": "Leo",
+            "lord": "Sun",
+            "lordSign": 3,
+            "lordSignName": "Cancer",
+            "lordHouse": 2,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": []
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "Rashi Tulya D10",
+          "div": 10,
+          "overlay": true,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 2,
+            "status": "calculated",
+            "sign": 3,
+            "signName": "Cancer",
+            "lord": "Moon",
+            "lordSign": 4,
+            "lordSignName": "Leo",
+            "lordHouse": 3,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": []
+          },
+          "derived": {
+            "house": 3,
+            "status": "calculated",
+            "sign": 4,
+            "signName": "Leo",
+            "lord": "Sun",
+            "lordSign": 7,
+            "lordSignName": "Scorpio",
+            "lordHouse": 6,
+            "dignity": "Other sign",
+            "occupants": [
+              "Moon"
+            ],
+            "aspects": []
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        }
+      ],
+      "tone": "supportive",
+      "crossCheck": "supportive"
+    },
+    {
+      "house": 3,
+      "title": "Courage, mental strength and short journeys",
+      "topics": [
+        {
+          "name": "Courage",
+          "karakas": [
+            "Mars"
+          ],
+          "additional": [
+            [
+              3,
+              3
+            ],
+            [
+              27,
+              3
+            ]
+          ],
+          "extra": [
+            {
+              "label": "D3 topic H3",
+              "div": 3,
+              "overlay": false,
+              "asc": 6,
+              "ascName": "Libra",
+              "primary": {
+                "house": 3,
+                "status": "calculated",
+                "sign": 8,
+                "signName": "Sagittarius",
+                "lord": "Jupiter",
+                "lordSign": 6,
+                "lordSignName": "Libra",
+                "lordHouse": 1,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": []
+              },
+              "derived": {
+                "house": 5,
+                "status": "calculated",
+                "sign": 10,
+                "signName": "Aquarius",
+                "lord": "Saturn",
+                "lordSign": 4,
+                "lordSignName": "Leo",
+                "lordHouse": 11,
+                "dignity": "Other sign",
+                "occupants": [
+                  "Mars"
+                ],
+                "aspects": [
+                  "Jupiter",
+                  "Saturn"
+                ]
+              },
+              "supportive": [],
+              "challenging": [],
+              "tone": "neutral",
+              "status": "calculated"
+            },
+            {
+              "label": "D27 topic H3",
+              "div": 27,
+              "overlay": false,
+              "asc": 5,
+              "ascName": "Virgo",
+              "primary": {
+                "house": 3,
+                "status": "calculated",
+                "sign": 7,
+                "signName": "Scorpio",
+                "lord": "Mars",
+                "lordSign": 6,
+                "lordSignName": "Libra",
+                "lordHouse": 2,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": []
+              },
+              "derived": {
+                "house": 5,
+                "status": "calculated",
+                "sign": 9,
+                "signName": "Capricorn",
+                "lord": "Saturn",
+                "lordSign": 9,
+                "lordSignName": "Capricorn",
+                "lordHouse": 5,
+                "dignity": "Own sign",
+                "occupants": [
+                  "Saturn"
+                ],
+                "aspects": [
+                  "Mars",
+                  "Jupiter"
+                ]
+              },
+              "supportive": [
+                "Saturn"
+              ],
+              "challenging": [],
+              "tone": "supportive",
+              "status": "calculated"
+            }
+          ],
+          "karakaEvidence": [
+            {
+              "planet": "Mars",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 2,
+                  "house": 1,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 2,
+                  "house": 4,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 11,
+                  "house": 5,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 1,
+              "tulya10": 10
+            }
+          ],
+          "dashaMatches": [],
+          "tone": "supportive",
+          "observationOnly": false
+        },
+        {
+          "name": "Mental strength",
+          "karakas": [
+            "Moon",
+            "Mars"
+          ],
+          "additional": [
+            [
+              27,
+              1
+            ]
+          ],
+          "extra": [
+            {
+              "label": "D27 topic H1",
+              "div": 27,
+              "overlay": false,
+              "asc": 5,
+              "ascName": "Virgo",
+              "primary": {
+                "house": 1,
+                "status": "calculated",
+                "sign": 5,
+                "signName": "Virgo",
+                "lord": "Mercury",
+                "lordSign": 0,
+                "lordSignName": "Aries",
+                "lordHouse": 8,
+                "dignity": "Other sign",
+                "occupants": [
+                  "Jupiter"
+                ],
+                "aspects": []
+              },
+              "derived": {
+                "house": 1,
+                "status": "calculated",
+                "sign": 5,
+                "signName": "Virgo",
+                "lord": "Mercury",
+                "lordSign": 0,
+                "lordSignName": "Aries",
+                "lordHouse": 8,
+                "dignity": "Other sign",
+                "occupants": [
+                  "Jupiter"
+                ],
+                "aspects": []
+              },
+              "supportive": [],
+              "challenging": [],
+              "tone": "neutral",
+              "status": "calculated"
+            }
+          ],
+          "karakaEvidence": [
+            {
+              "planet": "Moon",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 3,
+                  "house": 2,
+                  "dignity": "Own sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 8,
+                  "house": 10,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 4,
+                  "house": 10,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 7,
+              "tulya10": 3
+            },
+            {
+              "planet": "Mars",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 2,
+                  "house": 1,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 2,
+                  "house": 4,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 11,
+                  "house": 5,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 1,
+              "tulya10": 10
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "MD",
+              "lord": "Moon"
+            },
+            {
+              "level": "AD",
+              "lord": "Moon"
+            }
+          ],
+          "tone": "neutral",
+          "observationOnly": false
+        },
+        {
+          "name": "Short journeys",
+          "karakas": [
+            "Mercury"
+          ],
+          "additional": [
+            [
+              3,
+              3
+            ]
+          ],
+          "extra": [
+            {
+              "label": "D3 topic H3",
+              "div": 3,
+              "overlay": false,
+              "asc": 6,
+              "ascName": "Libra",
+              "primary": {
+                "house": 3,
+                "status": "calculated",
+                "sign": 8,
+                "signName": "Sagittarius",
+                "lord": "Jupiter",
+                "lordSign": 6,
+                "lordSignName": "Libra",
+                "lordHouse": 1,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": []
+              },
+              "derived": {
+                "house": 5,
+                "status": "calculated",
+                "sign": 10,
+                "signName": "Aquarius",
+                "lord": "Saturn",
+                "lordSign": 4,
+                "lordSignName": "Leo",
+                "lordHouse": 11,
+                "dignity": "Other sign",
+                "occupants": [
+                  "Mars"
+                ],
+                "aspects": [
+                  "Jupiter",
+                  "Saturn"
+                ]
+              },
+              "supportive": [],
+              "challenging": [],
+              "tone": "neutral",
+              "status": "calculated"
+            }
+          ],
+          "karakaEvidence": [
+            {
+              "planet": "Mercury",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 5,
+                  "house": 4,
+                  "dignity": "Exalted"
+                },
+                {
+                  "div": 9,
+                  "sign": 0,
+                  "house": 2,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 5,
+                  "house": 11,
+                  "dignity": "Exalted"
+                }
+              ],
+              "tulya9": 11,
+              "tulya10": 4
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "SD",
+              "lord": "Mercury"
+            }
+          ],
+          "tone": "neutral",
+          "observationOnly": false
+        }
+      ],
+      "bb": 5,
+      "layers": [
+        {
+          "label": "D1 natal",
+          "div": 1,
+          "overlay": false,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 3,
+            "status": "calculated",
+            "sign": 4,
+            "signName": "Leo",
+            "lord": "Sun",
+            "lordSign": 5,
+            "lordSignName": "Virgo",
+            "lordHouse": 4,
+            "dignity": "Other sign",
+            "occupants": [
+              "Venus",
+              "Saturn"
+            ],
+            "aspects": []
+          },
+          "derived": {
+            "house": 5,
+            "status": "calculated",
+            "sign": 6,
+            "signName": "Libra",
+            "lord": "Venus",
+            "lordSign": 4,
+            "lordSignName": "Leo",
+            "lordHouse": 3,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Jupiter",
+              "Saturn"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "D9 own Lagna",
+          "div": 9,
+          "overlay": false,
+          "asc": 11,
+          "ascName": "Pisces",
+          "primary": {
+            "house": 3,
+            "status": "calculated",
+            "sign": 1,
+            "signName": "Taurus",
+            "lord": "Venus",
+            "lordSign": 7,
+            "lordSignName": "Scorpio",
+            "lordHouse": 9,
+            "dignity": "Other sign",
+            "occupants": [
+              "Saturn"
+            ],
+            "aspects": [
+              "Jupiter",
+              "Venus"
+            ]
+          },
+          "derived": {
+            "house": 5,
+            "status": "calculated",
+            "sign": 3,
+            "signName": "Cancer",
+            "lord": "Moon",
+            "lordSign": 8,
+            "lordSignName": "Sagittarius",
+            "lordHouse": 10,
+            "dignity": "Other sign",
+            "occupants": [
+              "Sun",
+              "Rahu"
+            ],
+            "aspects": [
+              "Jupiter",
+              "Saturn"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "D10 own Lagna",
+          "div": 10,
+          "overlay": false,
+          "asc": 7,
+          "ascName": "Scorpio",
+          "primary": {
+            "house": 3,
+            "status": "calculated",
+            "sign": 9,
+            "signName": "Capricorn",
+            "lord": "Saturn",
+            "lordSign": 5,
+            "lordSignName": "Virgo",
+            "lordHouse": 11,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": []
+          },
+          "derived": {
+            "house": 5,
+            "status": "calculated",
+            "sign": 11,
+            "signName": "Pisces",
+            "lord": "Jupiter",
+            "lordSign": 6,
+            "lordSignName": "Libra",
+            "lordHouse": 12,
+            "dignity": "Other sign",
+            "occupants": [
+              "Mars"
+            ],
+            "aspects": [
+              "Mercury",
+              "Saturn"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "Rashi Tulya D9",
+          "div": 9,
+          "overlay": true,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 3,
+            "status": "calculated",
+            "sign": 4,
+            "signName": "Leo",
+            "lord": "Sun",
+            "lordSign": 3,
+            "lordSignName": "Cancer",
+            "lordHouse": 2,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": []
+          },
+          "derived": {
+            "house": 5,
+            "status": "calculated",
+            "sign": 6,
+            "signName": "Libra",
+            "lord": "Venus",
+            "lordSign": 7,
+            "lordSignName": "Scorpio",
+            "lordHouse": 6,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Mercury"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "Rashi Tulya D10",
+          "div": 10,
+          "overlay": true,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 3,
+            "status": "calculated",
+            "sign": 4,
+            "signName": "Leo",
+            "lord": "Sun",
+            "lordSign": 7,
+            "lordSignName": "Scorpio",
+            "lordHouse": 6,
+            "dignity": "Other sign",
+            "occupants": [
+              "Moon"
+            ],
+            "aspects": []
+          },
+          "derived": {
+            "house": 5,
+            "status": "calculated",
+            "sign": 6,
+            "signName": "Libra",
+            "lord": "Venus",
+            "lordSign": 0,
+            "lordSignName": "Aries",
+            "lordHouse": 11,
+            "dignity": "Other sign",
+            "occupants": [
+              "Jupiter"
+            ],
+            "aspects": [
+              "Mars",
+              "Venus"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        }
+      ],
+      "tone": "neutral",
+      "crossCheck": "neutral"
+    },
+    {
+      "house": 4,
+      "title": "Mother, vehicles and property",
+      "topics": [
+        {
+          "name": "Mother",
+          "karakas": [
+            "Moon"
+          ],
+          "additional": [
+            [
+              12,
+              4
+            ]
+          ],
+          "extra": [
+            {
+              "label": "D12 topic H4",
+              "div": 12,
+              "overlay": false,
+              "asc": 8,
+              "ascName": "Sagittarius",
+              "primary": {
+                "house": 4,
+                "status": "calculated",
+                "sign": 11,
+                "signName": "Pisces",
+                "lord": "Jupiter",
+                "lordSign": 6,
+                "lordSignName": "Libra",
+                "lordHouse": 11,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": [
+                  "Saturn"
+                ]
+              },
+              "derived": {
+                "house": 7,
+                "status": "calculated",
+                "sign": 2,
+                "signName": "Gemini",
+                "lord": "Mercury",
+                "lordSign": 9,
+                "lordSignName": "Capricorn",
+                "lordHouse": 2,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": [
+                  "Jupiter",
+                  "Saturn"
+                ]
+              },
+              "supportive": [],
+              "challenging": [],
+              "tone": "neutral",
+              "status": "calculated"
+            }
+          ],
+          "karakaEvidence": [
+            {
+              "planet": "Moon",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 3,
+                  "house": 2,
+                  "dignity": "Own sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 8,
+                  "house": 10,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 4,
+                  "house": 10,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 7,
+              "tulya10": 3
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "MD",
+              "lord": "Moon"
+            },
+            {
+              "level": "AD",
+              "lord": "Moon"
+            },
+            {
+              "level": "SD",
+              "lord": "Mercury"
+            }
+          ],
+          "tone": "supportive",
+          "observationOnly": false
+        },
+        {
+          "name": "Vehicles",
+          "karakas": [
+            "Venus"
+          ],
+          "additional": [
+            [
+              16,
+              4
+            ]
+          ],
+          "extra": [
+            {
+              "label": "D16 topic H4",
+              "div": 16,
+              "overlay": false,
+              "asc": 5,
+              "ascName": "Virgo",
+              "primary": {
+                "house": 4,
+                "status": "calculated",
+                "sign": 8,
+                "signName": "Sagittarius",
+                "lord": "Jupiter",
+                "lordSign": 2,
+                "lordSignName": "Gemini",
+                "lordHouse": 10,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": [
+                  "Mercury",
+                  "Jupiter"
+                ]
+              },
+              "derived": {
+                "house": 7,
+                "status": "calculated",
+                "sign": 11,
+                "signName": "Pisces",
+                "lord": "Jupiter",
+                "lordSign": 2,
+                "lordSignName": "Gemini",
+                "lordHouse": 10,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": [
+                  "Venus",
+                  "Saturn"
+                ]
+              },
+              "supportive": [],
+              "challenging": [],
+              "tone": "neutral",
+              "status": "calculated"
+            }
+          ],
+          "karakaEvidence": [
+            {
+              "planet": "Venus",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 4,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 7,
+                  "house": 9,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 0,
+                  "house": 6,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 6,
+              "tulya10": 11
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "SD",
+              "lord": "Mercury"
+            }
+          ],
+          "tone": "supportive",
+          "observationOnly": false
+        },
+        {
+          "name": "Property",
+          "karakas": [
+            "Mars",
+            "Moon"
+          ],
+          "additional": [
+            [
+              4,
+              4
+            ]
+          ],
+          "extra": [
+            {
+              "label": "D4 topic H4",
+              "div": 4,
+              "overlay": false,
+              "asc": 8,
+              "ascName": "Sagittarius",
+              "primary": {
+                "house": 4,
+                "status": "calculated",
+                "sign": 11,
+                "signName": "Pisces",
+                "lord": "Jupiter",
+                "lordSign": 5,
+                "lordSignName": "Virgo",
+                "lordHouse": 10,
+                "dignity": "Other sign",
+                "occupants": [
+                  "Sun",
+                  "Mars",
+                  "Rahu"
+                ],
+                "aspects": [
+                  "Jupiter"
+                ]
+              },
+              "derived": {
+                "house": 7,
+                "status": "calculated",
+                "sign": 2,
+                "signName": "Gemini",
+                "lord": "Mercury",
+                "lordSign": 8,
+                "lordSignName": "Sagittarius",
+                "lordHouse": 1,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": [
+                  "Mars",
+                  "Mercury"
+                ]
+              },
+              "supportive": [],
+              "challenging": [],
+              "tone": "neutral",
+              "status": "calculated"
+            }
+          ],
+          "karakaEvidence": [
+            {
+              "planet": "Mars",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 2,
+                  "house": 1,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 2,
+                  "house": 4,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 11,
+                  "house": 5,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 1,
+              "tulya10": 10
+            },
+            {
+              "planet": "Moon",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 3,
+                  "house": 2,
+                  "dignity": "Own sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 8,
+                  "house": 10,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 4,
+                  "house": 10,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 7,
+              "tulya10": 3
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "MD",
+              "lord": "Moon"
+            },
+            {
+              "level": "AD",
+              "lord": "Moon"
+            },
+            {
+              "level": "SD",
+              "lord": "Mercury"
+            }
+          ],
+          "tone": "supportive",
+          "observationOnly": false
+        }
+      ],
+      "bb": 7,
+      "layers": [
+        {
+          "label": "D1 natal",
+          "div": 1,
+          "overlay": false,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 4,
+            "status": "calculated",
+            "sign": 5,
+            "signName": "Virgo",
+            "lord": "Mercury",
+            "lordSign": 5,
+            "lordSignName": "Virgo",
+            "lordHouse": 4,
+            "dignity": "Exalted",
+            "occupants": [
+              "Sun",
+              "Mercury",
+              "Rahu"
+            ],
+            "aspects": [
+              "Mars"
+            ]
+          },
+          "derived": {
+            "house": 7,
+            "status": "calculated",
+            "sign": 8,
+            "signName": "Sagittarius",
+            "lord": "Jupiter",
+            "lordSign": 2,
+            "lordSignName": "Gemini",
+            "lordHouse": 1,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Mars",
+              "Jupiter"
+            ]
+          },
+          "supportive": [
+            "Mercury"
+          ],
+          "challenging": [],
+          "tone": "supportive",
+          "status": "calculated"
+        },
+        {
+          "label": "D9 own Lagna",
+          "div": 9,
+          "overlay": false,
+          "asc": 11,
+          "ascName": "Pisces",
+          "primary": {
+            "house": 4,
+            "status": "calculated",
+            "sign": 2,
+            "signName": "Gemini",
+            "lord": "Mercury",
+            "lordSign": 0,
+            "lordSignName": "Aries",
+            "lordHouse": 2,
+            "dignity": "Other sign",
+            "occupants": [
+              "Mars"
+            ],
+            "aspects": [
+              "Moon"
+            ]
+          },
+          "derived": {
+            "house": 7,
+            "status": "calculated",
+            "sign": 5,
+            "signName": "Virgo",
+            "lord": "Mercury",
+            "lordSign": 0,
+            "lordSignName": "Aries",
+            "lordHouse": 2,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Mars",
+              "Jupiter"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "D10 own Lagna",
+          "div": 10,
+          "overlay": false,
+          "asc": 7,
+          "ascName": "Scorpio",
+          "primary": {
+            "house": 4,
+            "status": "calculated",
+            "sign": 10,
+            "signName": "Aquarius",
+            "lord": "Saturn",
+            "lordSign": 5,
+            "lordSignName": "Virgo",
+            "lordHouse": 11,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Moon",
+              "Jupiter"
+            ]
+          },
+          "derived": {
+            "house": 7,
+            "status": "calculated",
+            "sign": 1,
+            "signName": "Taurus",
+            "lord": "Venus",
+            "lordSign": 0,
+            "lordSignName": "Aries",
+            "lordHouse": 6,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Sun"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "Rashi Tulya D9",
+          "div": 9,
+          "overlay": true,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 4,
+            "status": "calculated",
+            "sign": 5,
+            "signName": "Virgo",
+            "lord": "Mercury",
+            "lordSign": 0,
+            "lordSignName": "Aries",
+            "lordHouse": 11,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Mars",
+              "Jupiter"
+            ]
+          },
+          "derived": {
+            "house": 7,
+            "status": "calculated",
+            "sign": 8,
+            "signName": "Sagittarius",
+            "lord": "Jupiter",
+            "lordSign": 9,
+            "lordSignName": "Capricorn",
+            "lordHouse": 8,
+            "dignity": "Debilitated",
+            "occupants": [
+              "Moon"
+            ],
+            "aspects": [
+              "Mars"
+            ]
+          },
+          "supportive": [],
+          "challenging": [
+            "Jupiter"
+          ],
+          "tone": "challenging",
+          "status": "calculated"
+        },
+        {
+          "label": "Rashi Tulya D10",
+          "div": 10,
+          "overlay": true,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 4,
+            "status": "calculated",
+            "sign": 5,
+            "signName": "Virgo",
+            "lord": "Mercury",
+            "lordSign": 5,
+            "lordSignName": "Virgo",
+            "lordHouse": 4,
+            "dignity": "Exalted",
+            "occupants": [
+              "Mercury",
+              "Saturn"
+            ],
+            "aspects": [
+              "Mars"
+            ]
+          },
+          "derived": {
+            "house": 7,
+            "status": "calculated",
+            "sign": 8,
+            "signName": "Sagittarius",
+            "lord": "Jupiter",
+            "lordSign": 6,
+            "lordSignName": "Libra",
+            "lordHouse": 5,
+            "dignity": "Other sign",
+            "occupants": [
+              "Rahu"
+            ],
+            "aspects": []
+          },
+          "supportive": [
+            "Mercury"
+          ],
+          "challenging": [],
+          "tone": "supportive",
+          "status": "calculated"
+        }
+      ],
+      "tone": "supportive",
+      "crossCheck": "mixed"
+    },
+    {
+      "house": 5,
+      "title": "Children, talent and love",
+      "topics": [
+        {
+          "name": "Children",
+          "karakas": [
+            "Jupiter"
+          ],
+          "additional": [
+            [
+              7,
+              5
+            ]
+          ],
+          "extra": [
+            {
+              "label": "D7 topic H5",
+              "div": 7,
+              "overlay": false,
+              "asc": 5,
+              "ascName": "Virgo",
+              "primary": {
+                "house": 5,
+                "status": "calculated",
+                "sign": 9,
+                "signName": "Capricorn",
+                "lord": "Saturn",
+                "lordSign": 4,
+                "lordSignName": "Leo",
+                "lordHouse": 12,
+                "dignity": "Other sign",
+                "occupants": [
+                  "Venus"
+                ],
+                "aspects": [
+                  "Sun"
+                ]
+              },
+              "derived": {
+                "house": 9,
+                "status": "calculated",
+                "sign": 1,
+                "signName": "Taurus",
+                "lord": "Venus",
+                "lordSign": 9,
+                "lordSignName": "Capricorn",
+                "lordHouse": 5,
+                "dignity": "Other sign",
+                "occupants": [
+                  "Moon",
+                  "Mercury"
+                ],
+                "aspects": [
+                  "Saturn"
+                ]
+              },
+              "supportive": [],
+              "challenging": [],
+              "tone": "neutral",
+              "status": "calculated"
+            }
+          ],
+          "karakaEvidence": [
+            {
+              "planet": "Jupiter",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 2,
+                  "house": 1,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 9,
+                  "house": 11,
+                  "dignity": "Debilitated"
+                },
+                {
+                  "div": 10,
+                  "sign": 6,
+                  "house": 12,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 8,
+              "tulya10": 5
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "Prana",
+              "lord": "Saturn"
+            }
+          ],
+          "tone": "neutral",
+          "observationOnly": false
+        },
+        {
+          "name": "Talent",
+          "karakas": [
+            "Mercury",
+            "Venus"
+          ],
+          "additional": [
+            [
+              24,
+              5
+            ]
+          ],
+          "extra": [
+            {
+              "label": "D24 topic H5",
+              "div": 24,
+              "overlay": false,
+              "asc": 5,
+              "ascName": "Virgo",
+              "primary": {
+                "house": 5,
+                "status": "calculated",
+                "sign": 9,
+                "signName": "Capricorn",
+                "lord": "Saturn",
+                "lordSign": 6,
+                "lordSignName": "Libra",
+                "lordHouse": 2,
+                "dignity": "Exalted",
+                "occupants": [],
+                "aspects": [
+                  "Jupiter"
+                ]
+              },
+              "derived": {
+                "house": 9,
+                "status": "calculated",
+                "sign": 1,
+                "signName": "Taurus",
+                "lord": "Venus",
+                "lordSign": 11,
+                "lordSignName": "Pisces",
+                "lordHouse": 7,
+                "dignity": "Exalted",
+                "occupants": [
+                  "Mars",
+                  "Jupiter"
+                ],
+                "aspects": [
+                  "Sun"
+                ]
+              },
+              "supportive": [
+                "Saturn",
+                "Venus"
+              ],
+              "challenging": [],
+              "tone": "supportive",
+              "status": "calculated"
+            }
+          ],
+          "karakaEvidence": [
+            {
+              "planet": "Mercury",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 5,
+                  "house": 4,
+                  "dignity": "Exalted"
+                },
+                {
+                  "div": 9,
+                  "sign": 0,
+                  "house": 2,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 5,
+                  "house": 11,
+                  "dignity": "Exalted"
+                }
+              ],
+              "tulya9": 11,
+              "tulya10": 4
+            },
+            {
+              "planet": "Venus",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 4,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 7,
+                  "house": 9,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 0,
+                  "house": 6,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 6,
+              "tulya10": 11
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "SD",
+              "lord": "Mercury"
+            },
+            {
+              "level": "Prana",
+              "lord": "Saturn"
+            }
+          ],
+          "tone": "supportive",
+          "observationOnly": false
+        },
+        {
+          "name": "Love",
+          "karakas": [
+            "Venus"
+          ],
+          "additional": [
+            [
+              9,
+              5
+            ]
+          ],
+          "extra": [],
+          "karakaEvidence": [
+            {
+              "planet": "Venus",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 4,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 7,
+                  "house": 9,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 0,
+                  "house": 6,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 6,
+              "tulya10": 11
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "Prana",
+              "lord": "Saturn"
+            }
+          ],
+          "tone": "neutral",
+          "observationOnly": false
+        }
+      ],
+      "bb": 9,
+      "layers": [
+        {
+          "label": "D1 natal",
+          "div": 1,
+          "overlay": false,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 5,
+            "status": "calculated",
+            "sign": 6,
+            "signName": "Libra",
+            "lord": "Venus",
+            "lordSign": 4,
+            "lordSignName": "Leo",
+            "lordHouse": 3,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Jupiter",
+              "Saturn"
+            ]
+          },
+          "derived": {
+            "house": 9,
+            "status": "calculated",
+            "sign": 10,
+            "signName": "Aquarius",
+            "lord": "Saturn",
+            "lordSign": 4,
+            "lordSignName": "Leo",
+            "lordHouse": 3,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Jupiter",
+              "Venus",
+              "Saturn"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "D9 own Lagna",
+          "div": 9,
+          "overlay": false,
+          "asc": 11,
+          "ascName": "Pisces",
+          "primary": {
+            "house": 5,
+            "status": "calculated",
+            "sign": 3,
+            "signName": "Cancer",
+            "lord": "Moon",
+            "lordSign": 8,
+            "lordSignName": "Sagittarius",
+            "lordHouse": 10,
+            "dignity": "Other sign",
+            "occupants": [
+              "Sun",
+              "Rahu"
+            ],
+            "aspects": [
+              "Jupiter",
+              "Saturn"
+            ]
+          },
+          "derived": {
+            "house": 9,
+            "status": "calculated",
+            "sign": 7,
+            "signName": "Scorpio",
+            "lord": "Mars",
+            "lordSign": 2,
+            "lordSignName": "Gemini",
+            "lordHouse": 4,
+            "dignity": "Other sign",
+            "occupants": [
+              "Venus"
+            ],
+            "aspects": [
+              "Saturn"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "D10 own Lagna",
+          "div": 10,
+          "overlay": false,
+          "asc": 7,
+          "ascName": "Scorpio",
+          "primary": {
+            "house": 5,
+            "status": "calculated",
+            "sign": 11,
+            "signName": "Pisces",
+            "lord": "Jupiter",
+            "lordSign": 6,
+            "lordSignName": "Libra",
+            "lordHouse": 12,
+            "dignity": "Other sign",
+            "occupants": [
+              "Mars"
+            ],
+            "aspects": [
+              "Mercury",
+              "Saturn"
+            ]
+          },
+          "derived": {
+            "house": 9,
+            "status": "calculated",
+            "sign": 3,
+            "signName": "Cancer",
+            "lord": "Moon",
+            "lordSign": 4,
+            "lordSignName": "Leo",
+            "lordHouse": 10,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": []
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "Rashi Tulya D9",
+          "div": 9,
+          "overlay": true,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 5,
+            "status": "calculated",
+            "sign": 6,
+            "signName": "Libra",
+            "lord": "Venus",
+            "lordSign": 7,
+            "lordSignName": "Scorpio",
+            "lordHouse": 6,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Mercury"
+            ]
+          },
+          "derived": {
+            "house": 9,
+            "status": "calculated",
+            "sign": 10,
+            "signName": "Aquarius",
+            "lord": "Saturn",
+            "lordSign": 1,
+            "lordSignName": "Taurus",
+            "lordHouse": 12,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Saturn"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "Rashi Tulya D10",
+          "div": 10,
+          "overlay": true,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 5,
+            "status": "calculated",
+            "sign": 6,
+            "signName": "Libra",
+            "lord": "Venus",
+            "lordSign": 0,
+            "lordSignName": "Aries",
+            "lordHouse": 11,
+            "dignity": "Other sign",
+            "occupants": [
+              "Jupiter"
+            ],
+            "aspects": [
+              "Mars",
+              "Venus"
+            ]
+          },
+          "derived": {
+            "house": 9,
+            "status": "calculated",
+            "sign": 10,
+            "signName": "Aquarius",
+            "lord": "Saturn",
+            "lordSign": 5,
+            "lordSignName": "Virgo",
+            "lordHouse": 4,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Moon",
+              "Jupiter"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        }
+      ],
+      "tone": "neutral",
+      "crossCheck": "neutral"
+    },
+    {
+      "house": 6,
+      "title": "Enemies, disease and uncle",
+      "topics": [
+        {
+          "name": "Enemies",
+          "karakas": [
+            "Mars",
+            "Saturn"
+          ],
+          "additional": [],
+          "extra": [],
+          "karakaEvidence": [
+            {
+              "planet": "Mars",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 2,
+                  "house": 1,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 2,
+                  "house": 4,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 11,
+                  "house": 5,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 1,
+              "tulya10": 10
+            },
+            {
+              "planet": "Saturn",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 4,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 1,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 5,
+                  "house": 11,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 12,
+              "tulya10": 4
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "Prana",
+              "lord": "Saturn"
+            }
+          ],
+          "tone": "neutral",
+          "observationOnly": false
+        },
+        {
+          "name": "Disease (traditional topic only)",
+          "karakas": [
+            "Sun",
+            "Saturn"
+          ],
+          "additional": [],
+          "extra": [],
+          "karakaEvidence": [
+            {
+              "planet": "Sun",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 5,
+                  "house": 4,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 3,
+                  "house": 5,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 7,
+                  "house": 1,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 2,
+              "tulya10": 6
+            },
+            {
+              "planet": "Saturn",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 4,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 1,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 5,
+                  "house": 11,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 12,
+              "tulya10": 4
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "Prana",
+              "lord": "Saturn"
+            }
+          ],
+          "tone": "observation",
+          "observationOnly": true
+        },
+        {
+          "name": "Uncle",
+          "karakas": [
+            "Mercury"
+          ],
+          "additional": [
+            [
+              12,
+              6
+            ]
+          ],
+          "extra": [
+            {
+              "label": "D12 topic H6",
+              "div": 12,
+              "overlay": false,
+              "asc": 8,
+              "ascName": "Sagittarius",
+              "primary": {
+                "house": 6,
+                "status": "calculated",
+                "sign": 1,
+                "signName": "Taurus",
+                "lord": "Venus",
+                "lordSign": 1,
+                "lordSignName": "Taurus",
+                "lordHouse": 6,
+                "dignity": "Own sign",
+                "occupants": [
+                  "Sun",
+                  "Venus",
+                  "Rahu"
+                ],
+                "aspects": []
+              },
+              "derived": {
+                "house": 11,
+                "status": "calculated",
+                "sign": 6,
+                "signName": "Libra",
+                "lord": "Venus",
+                "lordSign": 1,
+                "lordSignName": "Taurus",
+                "lordHouse": 6,
+                "dignity": "Own sign",
+                "occupants": [
+                  "Jupiter"
+                ],
+                "aspects": [
+                  "Mars"
+                ]
+              },
+              "supportive": [
+                "Venus"
+              ],
+              "challenging": [],
+              "tone": "supportive",
+              "status": "calculated"
+            }
+          ],
+          "karakaEvidence": [
+            {
+              "planet": "Mercury",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 5,
+                  "house": 4,
+                  "dignity": "Exalted"
+                },
+                {
+                  "div": 9,
+                  "sign": 0,
+                  "house": 2,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 5,
+                  "house": 11,
+                  "dignity": "Exalted"
+                }
+              ],
+              "tulya9": 11,
+              "tulya10": 4
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "SD",
+              "lord": "Mercury"
+            }
+          ],
+          "tone": "supportive",
+          "observationOnly": false
+        }
+      ],
+      "bb": 11,
+      "layers": [
+        {
+          "label": "D1 natal",
+          "div": 1,
+          "overlay": false,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 6,
+            "status": "calculated",
+            "sign": 7,
+            "signName": "Scorpio",
+            "lord": "Mars",
+            "lordSign": 2,
+            "lordSignName": "Gemini",
+            "lordHouse": 1,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": []
+          },
+          "derived": {
+            "house": 11,
+            "status": "calculated",
+            "sign": 0,
+            "signName": "Aries",
+            "lord": "Mars",
+            "lordSign": 2,
+            "lordSignName": "Gemini",
+            "lordHouse": 1,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": []
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "D9 own Lagna",
+          "div": 9,
+          "overlay": false,
+          "asc": 11,
+          "ascName": "Pisces",
+          "primary": {
+            "house": 6,
+            "status": "calculated",
+            "sign": 4,
+            "signName": "Leo",
+            "lord": "Sun",
+            "lordSign": 3,
+            "lordSignName": "Cancer",
+            "lordHouse": 5,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": []
+          },
+          "derived": {
+            "house": 11,
+            "status": "calculated",
+            "sign": 9,
+            "signName": "Capricorn",
+            "lord": "Saturn",
+            "lordSign": 1,
+            "lordSignName": "Taurus",
+            "lordHouse": 3,
+            "dignity": "Other sign",
+            "occupants": [
+              "Jupiter",
+              "Ketu"
+            ],
+            "aspects": [
+              "Sun",
+              "Mars"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "D10 own Lagna",
+          "div": 10,
+          "overlay": false,
+          "asc": 7,
+          "ascName": "Scorpio",
+          "primary": {
+            "house": 6,
+            "status": "calculated",
+            "sign": 0,
+            "signName": "Aries",
+            "lord": "Mars",
+            "lordSign": 11,
+            "lordSignName": "Pisces",
+            "lordHouse": 5,
+            "dignity": "Other sign",
+            "occupants": [
+              "Venus"
+            ],
+            "aspects": [
+              "Jupiter"
+            ]
+          },
+          "derived": {
+            "house": 11,
+            "status": "calculated",
+            "sign": 5,
+            "signName": "Virgo",
+            "lord": "Mercury",
+            "lordSign": 5,
+            "lordSignName": "Virgo",
+            "lordHouse": 11,
+            "dignity": "Exalted",
+            "occupants": [
+              "Mercury",
+              "Saturn"
+            ],
+            "aspects": [
+              "Mars"
+            ]
+          },
+          "supportive": [
+            "Mercury"
+          ],
+          "challenging": [],
+          "tone": "supportive",
+          "status": "calculated"
+        },
+        {
+          "label": "Rashi Tulya D9",
+          "div": 9,
+          "overlay": true,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 6,
+            "status": "calculated",
+            "sign": 7,
+            "signName": "Scorpio",
+            "lord": "Mars",
+            "lordSign": 2,
+            "lordSignName": "Gemini",
+            "lordHouse": 1,
+            "dignity": "Other sign",
+            "occupants": [
+              "Venus"
+            ],
+            "aspects": [
+              "Saturn"
+            ]
+          },
+          "derived": {
+            "house": 11,
+            "status": "calculated",
+            "sign": 0,
+            "signName": "Aries",
+            "lord": "Mars",
+            "lordSign": 2,
+            "lordSignName": "Gemini",
+            "lordHouse": 1,
+            "dignity": "Other sign",
+            "occupants": [
+              "Mercury"
+            ],
+            "aspects": []
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "Rashi Tulya D10",
+          "div": 10,
+          "overlay": true,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 6,
+            "status": "calculated",
+            "sign": 7,
+            "signName": "Scorpio",
+            "lord": "Mars",
+            "lordSign": 11,
+            "lordSignName": "Pisces",
+            "lordHouse": 10,
+            "dignity": "Other sign",
+            "occupants": [
+              "Sun"
+            ],
+            "aspects": [
+              "Saturn"
+            ]
+          },
+          "derived": {
+            "house": 11,
+            "status": "calculated",
+            "sign": 0,
+            "signName": "Aries",
+            "lord": "Mars",
+            "lordSign": 11,
+            "lordSignName": "Pisces",
+            "lordHouse": 10,
+            "dignity": "Other sign",
+            "occupants": [
+              "Venus"
+            ],
+            "aspects": [
+              "Jupiter"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        }
+      ],
+      "tone": "neutral",
+      "crossCheck": "supportive"
+    },
+    {
+      "house": 7,
+      "title": "Marriage, married life and domestic happiness",
+      "topics": [
+        {
+          "name": "Marriage",
+          "karakas": [
+            "Venus",
+            "Jupiter"
+          ],
+          "additional": [
+            [
+              9,
+              7
+            ]
+          ],
+          "extra": [],
+          "karakaEvidence": [
+            {
+              "planet": "Venus",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 4,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 7,
+                  "house": 9,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 0,
+                  "house": 6,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 6,
+              "tulya10": 11
+            },
+            {
+              "planet": "Jupiter",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 2,
+                  "house": 1,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 9,
+                  "house": 11,
+                  "dignity": "Debilitated"
+                },
+                {
+                  "div": 10,
+                  "sign": 6,
+                  "house": 12,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 8,
+              "tulya10": 5
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "SD",
+              "lord": "Mercury"
+            }
+          ],
+          "tone": "mixed",
+          "observationOnly": false
+        },
+        {
+          "name": "Married life",
+          "karakas": [
+            "Venus",
+            "Moon"
+          ],
+          "additional": [
+            [
+              9,
+              7
+            ]
+          ],
+          "extra": [],
+          "karakaEvidence": [
+            {
+              "planet": "Venus",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 4,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 7,
+                  "house": 9,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 0,
+                  "house": 6,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 6,
+              "tulya10": 11
+            },
+            {
+              "planet": "Moon",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 3,
+                  "house": 2,
+                  "dignity": "Own sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 8,
+                  "house": 10,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 4,
+                  "house": 10,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 7,
+              "tulya10": 3
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "MD",
+              "lord": "Moon"
+            },
+            {
+              "level": "AD",
+              "lord": "Moon"
+            },
+            {
+              "level": "SD",
+              "lord": "Mercury"
+            }
+          ],
+          "tone": "mixed",
+          "observationOnly": false
+        },
+        {
+          "name": "Domestic happiness",
+          "karakas": [
+            "Moon",
+            "Venus"
+          ],
+          "additional": [
+            [
+              4,
+              4
+            ],
+            [
+              9,
+              4
+            ]
+          ],
+          "extra": [
+            {
+              "label": "D4 topic H4",
+              "div": 4,
+              "overlay": false,
+              "asc": 8,
+              "ascName": "Sagittarius",
+              "primary": {
+                "house": 4,
+                "status": "calculated",
+                "sign": 11,
+                "signName": "Pisces",
+                "lord": "Jupiter",
+                "lordSign": 5,
+                "lordSignName": "Virgo",
+                "lordHouse": 10,
+                "dignity": "Other sign",
+                "occupants": [
+                  "Sun",
+                  "Mars",
+                  "Rahu"
+                ],
+                "aspects": [
+                  "Jupiter"
+                ]
+              },
+              "derived": {
+                "house": 7,
+                "status": "calculated",
+                "sign": 2,
+                "signName": "Gemini",
+                "lord": "Mercury",
+                "lordSign": 8,
+                "lordSignName": "Sagittarius",
+                "lordHouse": 1,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": [
+                  "Mars",
+                  "Mercury"
+                ]
+              },
+              "supportive": [],
+              "challenging": [],
+              "tone": "neutral",
+              "status": "calculated"
+            },
+            {
+              "label": "D9 topic H4",
+              "div": 9,
+              "overlay": false,
+              "asc": 11,
+              "ascName": "Pisces",
+              "primary": {
+                "house": 4,
+                "status": "calculated",
+                "sign": 2,
+                "signName": "Gemini",
+                "lord": "Mercury",
+                "lordSign": 0,
+                "lordSignName": "Aries",
+                "lordHouse": 2,
+                "dignity": "Other sign",
+                "occupants": [
+                  "Mars"
+                ],
+                "aspects": [
+                  "Moon"
+                ]
+              },
+              "derived": {
+                "house": 7,
+                "status": "calculated",
+                "sign": 5,
+                "signName": "Virgo",
+                "lord": "Mercury",
+                "lordSign": 0,
+                "lordSignName": "Aries",
+                "lordHouse": 2,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": [
+                  "Mars",
+                  "Jupiter"
+                ]
+              },
+              "supportive": [],
+              "challenging": [],
+              "tone": "neutral",
+              "status": "calculated"
+            }
+          ],
+          "karakaEvidence": [
+            {
+              "planet": "Moon",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 3,
+                  "house": 2,
+                  "dignity": "Own sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 8,
+                  "house": 10,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 4,
+                  "house": 10,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 7,
+              "tulya10": 3
+            },
+            {
+              "planet": "Venus",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 4,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 7,
+                  "house": 9,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 0,
+                  "house": 6,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 6,
+              "tulya10": 11
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "MD",
+              "lord": "Moon"
+            },
+            {
+              "level": "AD",
+              "lord": "Moon"
+            },
+            {
+              "level": "SD",
+              "lord": "Mercury"
+            }
+          ],
+          "tone": "mixed",
+          "observationOnly": false
+        },
+        {
+          "name": "Business and partnerships",
+          "karakas": [
+            "Mercury",
+            "Jupiter",
+            "Venus"
+          ],
+          "additional": [
+            [
+              10,
+              7
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "extra": [
+            {
+              "label": "D10 topic H10",
+              "div": 10,
+              "overlay": false,
+              "asc": 7,
+              "ascName": "Scorpio",
+              "primary": {
+                "house": 10,
+                "status": "calculated",
+                "sign": 4,
+                "signName": "Leo",
+                "lord": "Sun",
+                "lordSign": 7,
+                "lordSignName": "Scorpio",
+                "lordHouse": 1,
+                "dignity": "Other sign",
+                "occupants": [
+                  "Moon"
+                ],
+                "aspects": []
+              },
+              "derived": {
+                "house": 7,
+                "status": "calculated",
+                "sign": 1,
+                "signName": "Taurus",
+                "lord": "Venus",
+                "lordSign": 0,
+                "lordSignName": "Aries",
+                "lordHouse": 6,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": [
+                  "Sun"
+                ]
+              },
+              "supportive": [],
+              "challenging": [],
+              "tone": "neutral",
+              "status": "calculated"
+            },
+            {
+              "label": "D3 topic H3",
+              "div": 3,
+              "overlay": false,
+              "asc": 6,
+              "ascName": "Libra",
+              "primary": {
+                "house": 3,
+                "status": "calculated",
+                "sign": 8,
+                "signName": "Sagittarius",
+                "lord": "Jupiter",
+                "lordSign": 6,
+                "lordSignName": "Libra",
+                "lordHouse": 1,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": []
+              },
+              "derived": {
+                "house": 5,
+                "status": "calculated",
+                "sign": 10,
+                "signName": "Aquarius",
+                "lord": "Saturn",
+                "lordSign": 4,
+                "lordSignName": "Leo",
+                "lordHouse": 11,
+                "dignity": "Other sign",
+                "occupants": [
+                  "Mars"
+                ],
+                "aspects": [
+                  "Jupiter",
+                  "Saturn"
+                ]
+              },
+              "supportive": [],
+              "challenging": [],
+              "tone": "neutral",
+              "status": "calculated"
+            },
+            {
+              "label": "D2 topic H2",
+              "div": 2,
+              "overlay": false,
+              "asc": 3,
+              "ascName": "Cancer",
+              "primary": {
+                "house": 2,
+                "status": "calculated",
+                "sign": 4,
+                "signName": "Leo",
+                "lord": "Sun",
+                "lordSign": 4,
+                "lordSignName": "Leo",
+                "lordHouse": 2,
+                "dignity": "Own sign",
+                "occupants": [
+                  "Sun",
+                  "Moon",
+                  "Jupiter",
+                  "Saturn",
+                  "Rahu",
+                  "Ketu"
+                ],
+                "aspects": []
+              },
+              "derived": {
+                "house": 3,
+                "status": "calculated",
+                "sign": 5,
+                "signName": "Virgo",
+                "lord": "Mercury",
+                "lordSign": 3,
+                "lordSignName": "Cancer",
+                "lordHouse": 1,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": []
+              },
+              "supportive": [
+                "Sun"
+              ],
+              "challenging": [],
+              "tone": "supportive",
+              "status": "calculated"
+            }
+          ],
+          "karakaEvidence": [
+            {
+              "planet": "Mercury",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 5,
+                  "house": 4,
+                  "dignity": "Exalted"
+                },
+                {
+                  "div": 9,
+                  "sign": 0,
+                  "house": 2,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 5,
+                  "house": 11,
+                  "dignity": "Exalted"
+                }
+              ],
+              "tulya9": 11,
+              "tulya10": 4
+            },
+            {
+              "planet": "Jupiter",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 2,
+                  "house": 1,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 9,
+                  "house": 11,
+                  "dignity": "Debilitated"
+                },
+                {
+                  "div": 10,
+                  "sign": 6,
+                  "house": 12,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 8,
+              "tulya10": 5
+            },
+            {
+              "planet": "Venus",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 4,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 7,
+                  "house": 9,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 0,
+                  "house": 6,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 6,
+              "tulya10": 11
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "SD",
+              "lord": "Mercury"
+            }
+          ],
+          "tone": "mixed",
+          "observationOnly": false
+        }
+      ],
+      "bb": 1,
+      "layers": [
+        {
+          "label": "D1 natal",
+          "div": 1,
+          "overlay": false,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 7,
+            "status": "calculated",
+            "sign": 8,
+            "signName": "Sagittarius",
+            "lord": "Jupiter",
+            "lordSign": 2,
+            "lordSignName": "Gemini",
+            "lordHouse": 1,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Mars",
+              "Jupiter"
+            ]
+          },
+          "derived": {
+            "house": 1,
+            "status": "calculated",
+            "sign": 2,
+            "signName": "Gemini",
+            "lord": "Mercury",
+            "lordSign": 5,
+            "lordSignName": "Virgo",
+            "lordHouse": 4,
+            "dignity": "Exalted",
+            "occupants": [
+              "Mars",
+              "Jupiter"
+            ],
+            "aspects": []
+          },
+          "supportive": [
+            "Mercury"
+          ],
+          "challenging": [],
+          "tone": "supportive",
+          "status": "calculated"
+        },
+        {
+          "label": "D9 own Lagna",
+          "div": 9,
+          "overlay": false,
+          "asc": 11,
+          "ascName": "Pisces",
+          "primary": {
+            "house": 7,
+            "status": "calculated",
+            "sign": 5,
+            "signName": "Virgo",
+            "lord": "Mercury",
+            "lordSign": 0,
+            "lordSignName": "Aries",
+            "lordHouse": 2,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Mars",
+              "Jupiter"
+            ]
+          },
+          "derived": {
+            "house": 1,
+            "status": "calculated",
+            "sign": 11,
+            "signName": "Pisces",
+            "lord": "Jupiter",
+            "lordSign": 9,
+            "lordSignName": "Capricorn",
+            "lordHouse": 11,
+            "dignity": "Debilitated",
+            "occupants": [],
+            "aspects": []
+          },
+          "supportive": [],
+          "challenging": [
+            "Jupiter"
+          ],
+          "tone": "challenging",
+          "status": "calculated"
+        },
+        {
+          "label": "D10 own Lagna",
+          "div": 10,
+          "overlay": false,
+          "asc": 7,
+          "ascName": "Scorpio",
+          "primary": {
+            "house": 7,
+            "status": "calculated",
+            "sign": 1,
+            "signName": "Taurus",
+            "lord": "Venus",
+            "lordSign": 0,
+            "lordSignName": "Aries",
+            "lordHouse": 6,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Sun"
+            ]
+          },
+          "derived": {
+            "house": 1,
+            "status": "calculated",
+            "sign": 7,
+            "signName": "Scorpio",
+            "lord": "Mars",
+            "lordSign": 11,
+            "lordSignName": "Pisces",
+            "lordHouse": 5,
+            "dignity": "Other sign",
+            "occupants": [
+              "Sun"
+            ],
+            "aspects": [
+              "Saturn"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "Rashi Tulya D9",
+          "div": 9,
+          "overlay": true,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 7,
+            "status": "calculated",
+            "sign": 8,
+            "signName": "Sagittarius",
+            "lord": "Jupiter",
+            "lordSign": 9,
+            "lordSignName": "Capricorn",
+            "lordHouse": 8,
+            "dignity": "Debilitated",
+            "occupants": [
+              "Moon"
+            ],
+            "aspects": [
+              "Mars"
+            ]
+          },
+          "derived": {
+            "house": 1,
+            "status": "calculated",
+            "sign": 2,
+            "signName": "Gemini",
+            "lord": "Mercury",
+            "lordSign": 0,
+            "lordSignName": "Aries",
+            "lordHouse": 11,
+            "dignity": "Other sign",
+            "occupants": [
+              "Mars"
+            ],
+            "aspects": [
+              "Moon"
+            ]
+          },
+          "supportive": [],
+          "challenging": [
+            "Jupiter"
+          ],
+          "tone": "challenging",
+          "status": "calculated"
+        },
+        {
+          "label": "Rashi Tulya D10",
+          "div": 10,
+          "overlay": true,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 7,
+            "status": "calculated",
+            "sign": 8,
+            "signName": "Sagittarius",
+            "lord": "Jupiter",
+            "lordSign": 6,
+            "lordSignName": "Libra",
+            "lordHouse": 5,
+            "dignity": "Other sign",
+            "occupants": [
+              "Rahu"
+            ],
+            "aspects": []
+          },
+          "derived": {
+            "house": 1,
+            "status": "calculated",
+            "sign": 2,
+            "signName": "Gemini",
+            "lord": "Mercury",
+            "lordSign": 5,
+            "lordSignName": "Virgo",
+            "lordHouse": 4,
+            "dignity": "Exalted",
+            "occupants": [
+              "Ketu"
+            ],
+            "aspects": [
+              "Mars",
+              "Jupiter",
+              "Saturn"
+            ]
+          },
+          "supportive": [
+            "Mercury"
+          ],
+          "challenging": [],
+          "tone": "supportive",
+          "status": "calculated"
+        }
+      ],
+      "tone": "mixed",
+      "crossCheck": "mixed"
+    },
+    {
+      "house": 8,
+      "title": "Dowry, insurance and accidents",
+      "topics": [
+        {
+          "name": "Dowry (historical topic only)",
+          "karakas": [
+            "Venus"
+          ],
+          "additional": [
+            [
+              9,
+              8
+            ]
+          ],
+          "extra": [],
+          "karakaEvidence": [
+            {
+              "planet": "Venus",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 4,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 7,
+                  "house": 9,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 0,
+                  "house": 6,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 6,
+              "tulya10": 11
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "Prana",
+              "lord": "Saturn"
+            }
+          ],
+          "tone": "observation",
+          "observationOnly": true
+        },
+        {
+          "name": "Insurance",
+          "karakas": [
+            "Saturn",
+            "Jupiter"
+          ],
+          "additional": [
+            [
+              2,
+              8
+            ]
+          ],
+          "extra": [
+            {
+              "label": "D2 topic H8",
+              "div": 2,
+              "overlay": false,
+              "asc": 3,
+              "ascName": "Cancer",
+              "primary": {
+                "house": 8,
+                "status": "calculated",
+                "sign": 10,
+                "signName": "Aquarius",
+                "lord": "Saturn",
+                "lordSign": 4,
+                "lordSignName": "Leo",
+                "lordHouse": 2,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": [
+                  "Sun",
+                  "Moon",
+                  "Mars",
+                  "Jupiter",
+                  "Saturn"
+                ]
+              },
+              "derived": {
+                "house": 3,
+                "status": "calculated",
+                "sign": 5,
+                "signName": "Virgo",
+                "lord": "Mercury",
+                "lordSign": 3,
+                "lordSignName": "Cancer",
+                "lordHouse": 1,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": []
+              },
+              "supportive": [],
+              "challenging": [],
+              "tone": "neutral",
+              "status": "calculated"
+            }
+          ],
+          "karakaEvidence": [
+            {
+              "planet": "Saturn",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 4,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 1,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 5,
+                  "house": 11,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 12,
+              "tulya10": 4
+            },
+            {
+              "planet": "Jupiter",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 2,
+                  "house": 1,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 9,
+                  "house": 11,
+                  "dignity": "Debilitated"
+                },
+                {
+                  "div": 10,
+                  "sign": 6,
+                  "house": 12,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 8,
+              "tulya10": 5
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "Prana",
+              "lord": "Saturn"
+            }
+          ],
+          "tone": "neutral",
+          "observationOnly": false
+        },
+        {
+          "name": "Accidents (traditional topic only)",
+          "karakas": [
+            "Mars",
+            "Saturn"
+          ],
+          "additional": [],
+          "extra": [],
+          "karakaEvidence": [
+            {
+              "planet": "Mars",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 2,
+                  "house": 1,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 2,
+                  "house": 4,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 11,
+                  "house": 5,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 1,
+              "tulya10": 10
+            },
+            {
+              "planet": "Saturn",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 4,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 1,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 5,
+                  "house": 11,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 12,
+              "tulya10": 4
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "Prana",
+              "lord": "Saturn"
+            }
+          ],
+          "tone": "observation",
+          "observationOnly": true
+        }
+      ],
+      "bb": 3,
+      "layers": [
+        {
+          "label": "D1 natal",
+          "div": 1,
+          "overlay": false,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 8,
+            "status": "calculated",
+            "sign": 9,
+            "signName": "Capricorn",
+            "lord": "Saturn",
+            "lordSign": 4,
+            "lordSignName": "Leo",
+            "lordHouse": 3,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Moon",
+              "Mars"
+            ]
+          },
+          "derived": {
+            "house": 3,
+            "status": "calculated",
+            "sign": 4,
+            "signName": "Leo",
+            "lord": "Sun",
+            "lordSign": 5,
+            "lordSignName": "Virgo",
+            "lordHouse": 4,
+            "dignity": "Other sign",
+            "occupants": [
+              "Venus",
+              "Saturn"
+            ],
+            "aspects": []
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "D9 own Lagna",
+          "div": 9,
+          "overlay": false,
+          "asc": 11,
+          "ascName": "Pisces",
+          "primary": {
+            "house": 8,
+            "status": "calculated",
+            "sign": 6,
+            "signName": "Libra",
+            "lord": "Venus",
+            "lordSign": 7,
+            "lordSignName": "Scorpio",
+            "lordHouse": 9,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Mercury"
+            ]
+          },
+          "derived": {
+            "house": 3,
+            "status": "calculated",
+            "sign": 1,
+            "signName": "Taurus",
+            "lord": "Venus",
+            "lordSign": 7,
+            "lordSignName": "Scorpio",
+            "lordHouse": 9,
+            "dignity": "Other sign",
+            "occupants": [
+              "Saturn"
+            ],
+            "aspects": [
+              "Jupiter",
+              "Venus"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "D10 own Lagna",
+          "div": 10,
+          "overlay": false,
+          "asc": 7,
+          "ascName": "Scorpio",
+          "primary": {
+            "house": 8,
+            "status": "calculated",
+            "sign": 2,
+            "signName": "Gemini",
+            "lord": "Mercury",
+            "lordSign": 5,
+            "lordSignName": "Virgo",
+            "lordHouse": 11,
+            "dignity": "Exalted",
+            "occupants": [
+              "Ketu"
+            ],
+            "aspects": [
+              "Mars",
+              "Jupiter",
+              "Saturn"
+            ]
+          },
+          "derived": {
+            "house": 3,
+            "status": "calculated",
+            "sign": 9,
+            "signName": "Capricorn",
+            "lord": "Saturn",
+            "lordSign": 5,
+            "lordSignName": "Virgo",
+            "lordHouse": 11,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": []
+          },
+          "supportive": [
+            "Mercury"
+          ],
+          "challenging": [],
+          "tone": "supportive",
+          "status": "calculated"
+        },
+        {
+          "label": "Rashi Tulya D9",
+          "div": 9,
+          "overlay": true,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 8,
+            "status": "calculated",
+            "sign": 9,
+            "signName": "Capricorn",
+            "lord": "Saturn",
+            "lordSign": 1,
+            "lordSignName": "Taurus",
+            "lordHouse": 12,
+            "dignity": "Other sign",
+            "occupants": [
+              "Jupiter",
+              "Ketu"
+            ],
+            "aspects": [
+              "Sun",
+              "Mars"
+            ]
+          },
+          "derived": {
+            "house": 3,
+            "status": "calculated",
+            "sign": 4,
+            "signName": "Leo",
+            "lord": "Sun",
+            "lordSign": 3,
+            "lordSignName": "Cancer",
+            "lordHouse": 2,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": []
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "Rashi Tulya D10",
+          "div": 10,
+          "overlay": true,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 8,
+            "status": "calculated",
+            "sign": 9,
+            "signName": "Capricorn",
+            "lord": "Saturn",
+            "lordSign": 5,
+            "lordSignName": "Virgo",
+            "lordHouse": 4,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": []
+          },
+          "derived": {
+            "house": 3,
+            "status": "calculated",
+            "sign": 4,
+            "signName": "Leo",
+            "lord": "Sun",
+            "lordSign": 7,
+            "lordSignName": "Scorpio",
+            "lordHouse": 6,
+            "dignity": "Other sign",
+            "occupants": [
+              "Moon"
+            ],
+            "aspects": []
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        }
+      ],
+      "tone": "neutral",
+      "crossCheck": "supportive"
+    },
+    {
+      "house": 9,
+      "title": "Religion, philosophy and distant travels",
+      "topics": [
+        {
+          "name": "Religion",
+          "karakas": [
+            "Jupiter"
+          ],
+          "additional": [
+            [
+              20,
+              9
+            ]
+          ],
+          "extra": [
+            {
+              "label": "D20 topic H9",
+              "div": 20,
+              "overlay": false,
+              "asc": 7,
+              "ascName": "Scorpio",
+              "primary": {
+                "house": 9,
+                "status": "calculated",
+                "sign": 3,
+                "signName": "Cancer",
+                "lord": "Moon",
+                "lordSign": 11,
+                "lordSignName": "Pisces",
+                "lordHouse": 5,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": [
+                  "Sun",
+                  "Saturn"
+                ]
+              },
+              "derived": {
+                "house": 5,
+                "status": "calculated",
+                "sign": 11,
+                "signName": "Pisces",
+                "lord": "Jupiter",
+                "lordSign": 4,
+                "lordSignName": "Leo",
+                "lordHouse": 10,
+                "dignity": "Other sign",
+                "occupants": [
+                  "Moon"
+                ],
+                "aspects": []
+              },
+              "supportive": [],
+              "challenging": [],
+              "tone": "neutral",
+              "status": "calculated"
+            }
+          ],
+          "karakaEvidence": [
+            {
+              "planet": "Jupiter",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 2,
+                  "house": 1,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 9,
+                  "house": 11,
+                  "dignity": "Debilitated"
+                },
+                {
+                  "div": 10,
+                  "sign": 6,
+                  "house": 12,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 8,
+              "tulya10": 5
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "Prana",
+              "lord": "Saturn"
+            }
+          ],
+          "tone": "neutral",
+          "observationOnly": false
+        },
+        {
+          "name": "Philosophy",
+          "karakas": [
+            "Jupiter",
+            "Mercury"
+          ],
+          "additional": [
+            [
+              24,
+              9
+            ],
+            [
+              20,
+              9
+            ]
+          ],
+          "extra": [
+            {
+              "label": "D24 topic H9",
+              "div": 24,
+              "overlay": false,
+              "asc": 5,
+              "ascName": "Virgo",
+              "primary": {
+                "house": 9,
+                "status": "calculated",
+                "sign": 1,
+                "signName": "Taurus",
+                "lord": "Venus",
+                "lordSign": 11,
+                "lordSignName": "Pisces",
+                "lordHouse": 7,
+                "dignity": "Exalted",
+                "occupants": [
+                  "Mars",
+                  "Jupiter"
+                ],
+                "aspects": [
+                  "Sun"
+                ]
+              },
+              "derived": {
+                "house": 5,
+                "status": "calculated",
+                "sign": 9,
+                "signName": "Capricorn",
+                "lord": "Saturn",
+                "lordSign": 6,
+                "lordSignName": "Libra",
+                "lordHouse": 2,
+                "dignity": "Exalted",
+                "occupants": [],
+                "aspects": [
+                  "Jupiter"
+                ]
+              },
+              "supportive": [
+                "Venus",
+                "Saturn"
+              ],
+              "challenging": [],
+              "tone": "supportive",
+              "status": "calculated"
+            },
+            {
+              "label": "D20 topic H9",
+              "div": 20,
+              "overlay": false,
+              "asc": 7,
+              "ascName": "Scorpio",
+              "primary": {
+                "house": 9,
+                "status": "calculated",
+                "sign": 3,
+                "signName": "Cancer",
+                "lord": "Moon",
+                "lordSign": 11,
+                "lordSignName": "Pisces",
+                "lordHouse": 5,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": [
+                  "Sun",
+                  "Saturn"
+                ]
+              },
+              "derived": {
+                "house": 5,
+                "status": "calculated",
+                "sign": 11,
+                "signName": "Pisces",
+                "lord": "Jupiter",
+                "lordSign": 4,
+                "lordSignName": "Leo",
+                "lordHouse": 10,
+                "dignity": "Other sign",
+                "occupants": [
+                  "Moon"
+                ],
+                "aspects": []
+              },
+              "supportive": [],
+              "challenging": [],
+              "tone": "neutral",
+              "status": "calculated"
+            }
+          ],
+          "karakaEvidence": [
+            {
+              "planet": "Jupiter",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 2,
+                  "house": 1,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 9,
+                  "house": 11,
+                  "dignity": "Debilitated"
+                },
+                {
+                  "div": 10,
+                  "sign": 6,
+                  "house": 12,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 8,
+              "tulya10": 5
+            },
+            {
+              "planet": "Mercury",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 5,
+                  "house": 4,
+                  "dignity": "Exalted"
+                },
+                {
+                  "div": 9,
+                  "sign": 0,
+                  "house": 2,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 5,
+                  "house": 11,
+                  "dignity": "Exalted"
+                }
+              ],
+              "tulya9": 11,
+              "tulya10": 4
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "SD",
+              "lord": "Mercury"
+            },
+            {
+              "level": "Prana",
+              "lord": "Saturn"
+            }
+          ],
+          "tone": "supportive",
+          "observationOnly": false
+        },
+        {
+          "name": "Distant travels",
+          "karakas": [
+            "Jupiter",
+            "Rahu"
+          ],
+          "additional": [],
+          "extra": [],
+          "karakaEvidence": [
+            {
+              "planet": "Jupiter",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 2,
+                  "house": 1,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 9,
+                  "house": 11,
+                  "dignity": "Debilitated"
+                },
+                {
+                  "div": 10,
+                  "sign": 6,
+                  "house": 12,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 8,
+              "tulya10": 5
+            },
+            {
+              "planet": "Rahu",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 5,
+                  "house": 4,
+                  "dignity": "Undetermined"
+                },
+                {
+                  "div": 9,
+                  "sign": 3,
+                  "house": 5,
+                  "dignity": "Undetermined"
+                },
+                {
+                  "div": 10,
+                  "sign": 8,
+                  "house": 2,
+                  "dignity": "Undetermined"
+                }
+              ],
+              "tulya9": 2,
+              "tulya10": 7
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "PD",
+              "lord": "Rahu"
+            },
+            {
+              "level": "Prana",
+              "lord": "Saturn"
+            }
+          ],
+          "tone": "neutral",
+          "observationOnly": false
+        }
+      ],
+      "bb": 5,
+      "layers": [
+        {
+          "label": "D1 natal",
+          "div": 1,
+          "overlay": false,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 9,
+            "status": "calculated",
+            "sign": 10,
+            "signName": "Aquarius",
+            "lord": "Saturn",
+            "lordSign": 4,
+            "lordSignName": "Leo",
+            "lordHouse": 3,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Jupiter",
+              "Venus",
+              "Saturn"
+            ]
+          },
+          "derived": {
+            "house": 5,
+            "status": "calculated",
+            "sign": 6,
+            "signName": "Libra",
+            "lord": "Venus",
+            "lordSign": 4,
+            "lordSignName": "Leo",
+            "lordHouse": 3,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Jupiter",
+              "Saturn"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "D9 own Lagna",
+          "div": 9,
+          "overlay": false,
+          "asc": 11,
+          "ascName": "Pisces",
+          "primary": {
+            "house": 9,
+            "status": "calculated",
+            "sign": 7,
+            "signName": "Scorpio",
+            "lord": "Mars",
+            "lordSign": 2,
+            "lordSignName": "Gemini",
+            "lordHouse": 4,
+            "dignity": "Other sign",
+            "occupants": [
+              "Venus"
+            ],
+            "aspects": [
+              "Saturn"
+            ]
+          },
+          "derived": {
+            "house": 5,
+            "status": "calculated",
+            "sign": 3,
+            "signName": "Cancer",
+            "lord": "Moon",
+            "lordSign": 8,
+            "lordSignName": "Sagittarius",
+            "lordHouse": 10,
+            "dignity": "Other sign",
+            "occupants": [
+              "Sun",
+              "Rahu"
+            ],
+            "aspects": [
+              "Jupiter",
+              "Saturn"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "D10 own Lagna",
+          "div": 10,
+          "overlay": false,
+          "asc": 7,
+          "ascName": "Scorpio",
+          "primary": {
+            "house": 9,
+            "status": "calculated",
+            "sign": 3,
+            "signName": "Cancer",
+            "lord": "Moon",
+            "lordSign": 4,
+            "lordSignName": "Leo",
+            "lordHouse": 10,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": []
+          },
+          "derived": {
+            "house": 5,
+            "status": "calculated",
+            "sign": 11,
+            "signName": "Pisces",
+            "lord": "Jupiter",
+            "lordSign": 6,
+            "lordSignName": "Libra",
+            "lordHouse": 12,
+            "dignity": "Other sign",
+            "occupants": [
+              "Mars"
+            ],
+            "aspects": [
+              "Mercury",
+              "Saturn"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "Rashi Tulya D9",
+          "div": 9,
+          "overlay": true,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 9,
+            "status": "calculated",
+            "sign": 10,
+            "signName": "Aquarius",
+            "lord": "Saturn",
+            "lordSign": 1,
+            "lordSignName": "Taurus",
+            "lordHouse": 12,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Saturn"
+            ]
+          },
+          "derived": {
+            "house": 5,
+            "status": "calculated",
+            "sign": 6,
+            "signName": "Libra",
+            "lord": "Venus",
+            "lordSign": 7,
+            "lordSignName": "Scorpio",
+            "lordHouse": 6,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Mercury"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "Rashi Tulya D10",
+          "div": 10,
+          "overlay": true,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 9,
+            "status": "calculated",
+            "sign": 10,
+            "signName": "Aquarius",
+            "lord": "Saturn",
+            "lordSign": 5,
+            "lordSignName": "Virgo",
+            "lordHouse": 4,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Moon",
+              "Jupiter"
+            ]
+          },
+          "derived": {
+            "house": 5,
+            "status": "calculated",
+            "sign": 6,
+            "signName": "Libra",
+            "lord": "Venus",
+            "lordSign": 0,
+            "lordSignName": "Aries",
+            "lordHouse": 11,
+            "dignity": "Other sign",
+            "occupants": [
+              "Jupiter"
+            ],
+            "aspects": [
+              "Mars",
+              "Venus"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        }
+      ],
+      "tone": "neutral",
+      "crossCheck": "neutral"
+    },
+    {
+      "house": 10,
+      "title": "Father, honour, trade and respect",
+      "topics": [
+        {
+          "name": "Father",
+          "karakas": [
+            "Sun"
+          ],
+          "additional": [
+            [
+              12,
+              9
+            ]
+          ],
+          "extra": [
+            {
+              "label": "D12 topic H9",
+              "div": 12,
+              "overlay": false,
+              "asc": 8,
+              "ascName": "Sagittarius",
+              "primary": {
+                "house": 9,
+                "status": "calculated",
+                "sign": 4,
+                "signName": "Leo",
+                "lord": "Sun",
+                "lordSign": 1,
+                "lordSignName": "Taurus",
+                "lordHouse": 6,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": []
+              },
+              "derived": {
+                "house": 5,
+                "status": "calculated",
+                "sign": 0,
+                "signName": "Aries",
+                "lord": "Mars",
+                "lordSign": 0,
+                "lordSignName": "Aries",
+                "lordHouse": 5,
+                "dignity": "Own sign",
+                "occupants": [
+                  "Mars"
+                ],
+                "aspects": [
+                  "Jupiter"
+                ]
+              },
+              "supportive": [
+                "Mars"
+              ],
+              "challenging": [],
+              "tone": "supportive",
+              "status": "calculated"
+            }
+          ],
+          "karakaEvidence": [
+            {
+              "planet": "Sun",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 5,
+                  "house": 4,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 3,
+                  "house": 5,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 7,
+                  "house": 1,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 2,
+              "tulya10": 6
+            }
+          ],
+          "dashaMatches": [],
+          "tone": "mixed",
+          "observationOnly": false
+        },
+        {
+          "name": "Honour",
+          "karakas": [
+            "Sun",
+            "Jupiter"
+          ],
+          "additional": [
+            [
+              10,
+              10
+            ]
+          ],
+          "extra": [],
+          "karakaEvidence": [
+            {
+              "planet": "Sun",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 5,
+                  "house": 4,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 3,
+                  "house": 5,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 7,
+                  "house": 1,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 2,
+              "tulya10": 6
+            },
+            {
+              "planet": "Jupiter",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 2,
+                  "house": 1,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 9,
+                  "house": 11,
+                  "dignity": "Debilitated"
+                },
+                {
+                  "div": 10,
+                  "sign": 6,
+                  "house": 12,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 8,
+              "tulya10": 5
+            }
+          ],
+          "dashaMatches": [],
+          "tone": "challenging",
+          "observationOnly": false
+        },
+        {
+          "name": "Trade",
+          "karakas": [
+            "Mercury",
+            "Venus"
+          ],
+          "additional": [
+            [
+              10,
+              7
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "extra": [
+            {
+              "label": "D10 topic H7",
+              "div": 10,
+              "overlay": false,
+              "asc": 7,
+              "ascName": "Scorpio",
+              "primary": {
+                "house": 7,
+                "status": "calculated",
+                "sign": 1,
+                "signName": "Taurus",
+                "lord": "Venus",
+                "lordSign": 0,
+                "lordSignName": "Aries",
+                "lordHouse": 6,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": [
+                  "Sun"
+                ]
+              },
+              "derived": {
+                "house": 1,
+                "status": "calculated",
+                "sign": 7,
+                "signName": "Scorpio",
+                "lord": "Mars",
+                "lordSign": 11,
+                "lordSignName": "Pisces",
+                "lordHouse": 5,
+                "dignity": "Other sign",
+                "occupants": [
+                  "Sun"
+                ],
+                "aspects": [
+                  "Saturn"
+                ]
+              },
+              "supportive": [],
+              "challenging": [],
+              "tone": "neutral",
+              "status": "calculated"
+            },
+            {
+              "label": "D2 topic H2",
+              "div": 2,
+              "overlay": false,
+              "asc": 3,
+              "ascName": "Cancer",
+              "primary": {
+                "house": 2,
+                "status": "calculated",
+                "sign": 4,
+                "signName": "Leo",
+                "lord": "Sun",
+                "lordSign": 4,
+                "lordSignName": "Leo",
+                "lordHouse": 2,
+                "dignity": "Own sign",
+                "occupants": [
+                  "Sun",
+                  "Moon",
+                  "Jupiter",
+                  "Saturn",
+                  "Rahu",
+                  "Ketu"
+                ],
+                "aspects": []
+              },
+              "derived": {
+                "house": 3,
+                "status": "calculated",
+                "sign": 5,
+                "signName": "Virgo",
+                "lord": "Mercury",
+                "lordSign": 3,
+                "lordSignName": "Cancer",
+                "lordHouse": 1,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": []
+              },
+              "supportive": [
+                "Sun"
+              ],
+              "challenging": [],
+              "tone": "supportive",
+              "status": "calculated"
+            },
+            {
+              "label": "D3 topic H3",
+              "div": 3,
+              "overlay": false,
+              "asc": 6,
+              "ascName": "Libra",
+              "primary": {
+                "house": 3,
+                "status": "calculated",
+                "sign": 8,
+                "signName": "Sagittarius",
+                "lord": "Jupiter",
+                "lordSign": 6,
+                "lordSignName": "Libra",
+                "lordHouse": 1,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": []
+              },
+              "derived": {
+                "house": 5,
+                "status": "calculated",
+                "sign": 10,
+                "signName": "Aquarius",
+                "lord": "Saturn",
+                "lordSign": 4,
+                "lordSignName": "Leo",
+                "lordHouse": 11,
+                "dignity": "Other sign",
+                "occupants": [
+                  "Mars"
+                ],
+                "aspects": [
+                  "Jupiter",
+                  "Saturn"
+                ]
+              },
+              "supportive": [],
+              "challenging": [],
+              "tone": "neutral",
+              "status": "calculated"
+            }
+          ],
+          "karakaEvidence": [
+            {
+              "planet": "Mercury",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 5,
+                  "house": 4,
+                  "dignity": "Exalted"
+                },
+                {
+                  "div": 9,
+                  "sign": 0,
+                  "house": 2,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 5,
+                  "house": 11,
+                  "dignity": "Exalted"
+                }
+              ],
+              "tulya9": 11,
+              "tulya10": 4
+            },
+            {
+              "planet": "Venus",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 4,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 7,
+                  "house": 9,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 0,
+                  "house": 6,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 6,
+              "tulya10": 11
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "SD",
+              "lord": "Mercury"
+            }
+          ],
+          "tone": "mixed",
+          "observationOnly": false
+        },
+        {
+          "name": "Respect",
+          "karakas": [
+            "Sun",
+            "Saturn"
+          ],
+          "additional": [
+            [
+              10,
+              10
+            ]
+          ],
+          "extra": [],
+          "karakaEvidence": [
+            {
+              "planet": "Sun",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 5,
+                  "house": 4,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 3,
+                  "house": 5,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 7,
+                  "house": 1,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 2,
+              "tulya10": 6
+            },
+            {
+              "planet": "Saturn",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 4,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 1,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 5,
+                  "house": 11,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 12,
+              "tulya10": 4
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "Prana",
+              "lord": "Saturn"
+            }
+          ],
+          "tone": "challenging",
+          "observationOnly": false
+        }
+      ],
+      "bb": 7,
+      "layers": [
+        {
+          "label": "D1 natal",
+          "div": 1,
+          "overlay": false,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 10,
+            "status": "calculated",
+            "sign": 11,
+            "signName": "Pisces",
+            "lord": "Jupiter",
+            "lordSign": 2,
+            "lordSignName": "Gemini",
+            "lordHouse": 1,
+            "dignity": "Other sign",
+            "occupants": [
+              "Ketu"
+            ],
+            "aspects": [
+              "Sun",
+              "Mercury"
+            ]
+          },
+          "derived": {
+            "house": 7,
+            "status": "calculated",
+            "sign": 8,
+            "signName": "Sagittarius",
+            "lord": "Jupiter",
+            "lordSign": 2,
+            "lordSignName": "Gemini",
+            "lordHouse": 1,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Mars",
+              "Jupiter"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "D9 own Lagna",
+          "div": 9,
+          "overlay": false,
+          "asc": 11,
+          "ascName": "Pisces",
+          "primary": {
+            "house": 10,
+            "status": "calculated",
+            "sign": 8,
+            "signName": "Sagittarius",
+            "lord": "Jupiter",
+            "lordSign": 9,
+            "lordSignName": "Capricorn",
+            "lordHouse": 11,
+            "dignity": "Debilitated",
+            "occupants": [
+              "Moon"
+            ],
+            "aspects": [
+              "Mars"
+            ]
+          },
+          "derived": {
+            "house": 7,
+            "status": "calculated",
+            "sign": 5,
+            "signName": "Virgo",
+            "lord": "Mercury",
+            "lordSign": 0,
+            "lordSignName": "Aries",
+            "lordHouse": 2,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Mars",
+              "Jupiter"
+            ]
+          },
+          "supportive": [],
+          "challenging": [
+            "Jupiter"
+          ],
+          "tone": "challenging",
+          "status": "calculated"
+        },
+        {
+          "label": "D10 own Lagna",
+          "div": 10,
+          "overlay": false,
+          "asc": 7,
+          "ascName": "Scorpio",
+          "primary": {
+            "house": 10,
+            "status": "calculated",
+            "sign": 4,
+            "signName": "Leo",
+            "lord": "Sun",
+            "lordSign": 7,
+            "lordSignName": "Scorpio",
+            "lordHouse": 1,
+            "dignity": "Other sign",
+            "occupants": [
+              "Moon"
+            ],
+            "aspects": []
+          },
+          "derived": {
+            "house": 7,
+            "status": "calculated",
+            "sign": 1,
+            "signName": "Taurus",
+            "lord": "Venus",
+            "lordSign": 0,
+            "lordSignName": "Aries",
+            "lordHouse": 6,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Sun"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "Rashi Tulya D9",
+          "div": 9,
+          "overlay": true,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 10,
+            "status": "calculated",
+            "sign": 11,
+            "signName": "Pisces",
+            "lord": "Jupiter",
+            "lordSign": 9,
+            "lordSignName": "Capricorn",
+            "lordHouse": 8,
+            "dignity": "Debilitated",
+            "occupants": [],
+            "aspects": []
+          },
+          "derived": {
+            "house": 7,
+            "status": "calculated",
+            "sign": 8,
+            "signName": "Sagittarius",
+            "lord": "Jupiter",
+            "lordSign": 9,
+            "lordSignName": "Capricorn",
+            "lordHouse": 8,
+            "dignity": "Debilitated",
+            "occupants": [
+              "Moon"
+            ],
+            "aspects": [
+              "Mars"
+            ]
+          },
+          "supportive": [],
+          "challenging": [
+            "Jupiter"
+          ],
+          "tone": "challenging",
+          "status": "calculated"
+        },
+        {
+          "label": "Rashi Tulya D10",
+          "div": 10,
+          "overlay": true,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 10,
+            "status": "calculated",
+            "sign": 11,
+            "signName": "Pisces",
+            "lord": "Jupiter",
+            "lordSign": 6,
+            "lordSignName": "Libra",
+            "lordHouse": 5,
+            "dignity": "Other sign",
+            "occupants": [
+              "Mars"
+            ],
+            "aspects": [
+              "Mercury",
+              "Saturn"
+            ]
+          },
+          "derived": {
+            "house": 7,
+            "status": "calculated",
+            "sign": 8,
+            "signName": "Sagittarius",
+            "lord": "Jupiter",
+            "lordSign": 6,
+            "lordSignName": "Libra",
+            "lordHouse": 5,
+            "dignity": "Other sign",
+            "occupants": [
+              "Rahu"
+            ],
+            "aspects": []
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        }
+      ],
+      "tone": "challenging",
+      "crossCheck": "challenging"
+    },
+    {
+      "house": 11,
+      "title": "Ambitions, aspirations and fulfilments",
+      "topics": [
+        {
+          "name": "Ambitions",
+          "karakas": [
+            "Saturn",
+            "Sun"
+          ],
+          "additional": [
+            [
+              10,
+              11
+            ]
+          ],
+          "extra": [],
+          "karakaEvidence": [
+            {
+              "planet": "Saturn",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 4,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 1,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 5,
+                  "house": 11,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 12,
+              "tulya10": 4
+            },
+            {
+              "planet": "Sun",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 5,
+                  "house": 4,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 3,
+                  "house": 5,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 7,
+                  "house": 1,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 2,
+              "tulya10": 6
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "Prana",
+              "lord": "Saturn"
+            }
+          ],
+          "tone": "supportive",
+          "observationOnly": false
+        },
+        {
+          "name": "Aspirations",
+          "karakas": [
+            "Jupiter"
+          ],
+          "additional": [
+            [
+              10,
+              11
+            ]
+          ],
+          "extra": [],
+          "karakaEvidence": [
+            {
+              "planet": "Jupiter",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 2,
+                  "house": 1,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 9,
+                  "house": 11,
+                  "dignity": "Debilitated"
+                },
+                {
+                  "div": 10,
+                  "sign": 6,
+                  "house": 12,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 8,
+              "tulya10": 5
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "Prana",
+              "lord": "Saturn"
+            }
+          ],
+          "tone": "supportive",
+          "observationOnly": false
+        },
+        {
+          "name": "Fulfilments",
+          "karakas": [
+            "Jupiter",
+            "Mercury"
+          ],
+          "additional": [
+            [
+              2,
+              11
+            ]
+          ],
+          "extra": [
+            {
+              "label": "D2 topic H11",
+              "div": 2,
+              "overlay": false,
+              "asc": 3,
+              "ascName": "Cancer",
+              "primary": {
+                "house": 11,
+                "status": "calculated",
+                "sign": 1,
+                "signName": "Taurus",
+                "lord": "Venus",
+                "lordSign": 3,
+                "lordSignName": "Cancer",
+                "lordHouse": 1,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": [
+                  "Saturn"
+                ]
+              },
+              "derived": {
+                "house": 9,
+                "status": "calculated",
+                "sign": 11,
+                "signName": "Pisces",
+                "lord": "Jupiter",
+                "lordSign": 4,
+                "lordSignName": "Leo",
+                "lordHouse": 2,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": []
+              },
+              "supportive": [],
+              "challenging": [],
+              "tone": "neutral",
+              "status": "calculated"
+            }
+          ],
+          "karakaEvidence": [
+            {
+              "planet": "Jupiter",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 2,
+                  "house": 1,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 9,
+                  "house": 11,
+                  "dignity": "Debilitated"
+                },
+                {
+                  "div": 10,
+                  "sign": 6,
+                  "house": 12,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 8,
+              "tulya10": 5
+            },
+            {
+              "planet": "Mercury",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 5,
+                  "house": 4,
+                  "dignity": "Exalted"
+                },
+                {
+                  "div": 9,
+                  "sign": 0,
+                  "house": 2,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 5,
+                  "house": 11,
+                  "dignity": "Exalted"
+                }
+              ],
+              "tulya9": 11,
+              "tulya10": 4
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "SD",
+              "lord": "Mercury"
+            },
+            {
+              "level": "Prana",
+              "lord": "Saturn"
+            }
+          ],
+          "tone": "neutral",
+          "observationOnly": false
+        }
+      ],
+      "bb": 9,
+      "layers": [
+        {
+          "label": "D1 natal",
+          "div": 1,
+          "overlay": false,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 11,
+            "status": "calculated",
+            "sign": 0,
+            "signName": "Aries",
+            "lord": "Mars",
+            "lordSign": 2,
+            "lordSignName": "Gemini",
+            "lordHouse": 1,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": []
+          },
+          "derived": {
+            "house": 9,
+            "status": "calculated",
+            "sign": 10,
+            "signName": "Aquarius",
+            "lord": "Saturn",
+            "lordSign": 4,
+            "lordSignName": "Leo",
+            "lordHouse": 3,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Jupiter",
+              "Venus",
+              "Saturn"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "D9 own Lagna",
+          "div": 9,
+          "overlay": false,
+          "asc": 11,
+          "ascName": "Pisces",
+          "primary": {
+            "house": 11,
+            "status": "calculated",
+            "sign": 9,
+            "signName": "Capricorn",
+            "lord": "Saturn",
+            "lordSign": 1,
+            "lordSignName": "Taurus",
+            "lordHouse": 3,
+            "dignity": "Other sign",
+            "occupants": [
+              "Jupiter",
+              "Ketu"
+            ],
+            "aspects": [
+              "Sun",
+              "Mars"
+            ]
+          },
+          "derived": {
+            "house": 9,
+            "status": "calculated",
+            "sign": 7,
+            "signName": "Scorpio",
+            "lord": "Mars",
+            "lordSign": 2,
+            "lordSignName": "Gemini",
+            "lordHouse": 4,
+            "dignity": "Other sign",
+            "occupants": [
+              "Venus"
+            ],
+            "aspects": [
+              "Saturn"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "D10 own Lagna",
+          "div": 10,
+          "overlay": false,
+          "asc": 7,
+          "ascName": "Scorpio",
+          "primary": {
+            "house": 11,
+            "status": "calculated",
+            "sign": 5,
+            "signName": "Virgo",
+            "lord": "Mercury",
+            "lordSign": 5,
+            "lordSignName": "Virgo",
+            "lordHouse": 11,
+            "dignity": "Exalted",
+            "occupants": [
+              "Mercury",
+              "Saturn"
+            ],
+            "aspects": [
+              "Mars"
+            ]
+          },
+          "derived": {
+            "house": 9,
+            "status": "calculated",
+            "sign": 3,
+            "signName": "Cancer",
+            "lord": "Moon",
+            "lordSign": 4,
+            "lordSignName": "Leo",
+            "lordHouse": 10,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": []
+          },
+          "supportive": [
+            "Mercury"
+          ],
+          "challenging": [],
+          "tone": "supportive",
+          "status": "calculated"
+        },
+        {
+          "label": "Rashi Tulya D9",
+          "div": 9,
+          "overlay": true,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 11,
+            "status": "calculated",
+            "sign": 0,
+            "signName": "Aries",
+            "lord": "Mars",
+            "lordSign": 2,
+            "lordSignName": "Gemini",
+            "lordHouse": 1,
+            "dignity": "Other sign",
+            "occupants": [
+              "Mercury"
+            ],
+            "aspects": []
+          },
+          "derived": {
+            "house": 9,
+            "status": "calculated",
+            "sign": 10,
+            "signName": "Aquarius",
+            "lord": "Saturn",
+            "lordSign": 1,
+            "lordSignName": "Taurus",
+            "lordHouse": 12,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Saturn"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "Rashi Tulya D10",
+          "div": 10,
+          "overlay": true,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 11,
+            "status": "calculated",
+            "sign": 0,
+            "signName": "Aries",
+            "lord": "Mars",
+            "lordSign": 11,
+            "lordSignName": "Pisces",
+            "lordHouse": 10,
+            "dignity": "Other sign",
+            "occupants": [
+              "Venus"
+            ],
+            "aspects": [
+              "Jupiter"
+            ]
+          },
+          "derived": {
+            "house": 9,
+            "status": "calculated",
+            "sign": 10,
+            "signName": "Aquarius",
+            "lord": "Saturn",
+            "lordSign": 5,
+            "lordSignName": "Virgo",
+            "lordHouse": 4,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Moon",
+              "Jupiter"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        }
+      ],
+      "tone": "neutral",
+      "crossCheck": "supportive"
+    },
+    {
+      "house": 12,
+      "title": "Miseries, sufferings and losses",
+      "topics": [
+        {
+          "name": "Miseries (traditional topic only)",
+          "karakas": [
+            "Saturn"
+          ],
+          "additional": [],
+          "extra": [],
+          "karakaEvidence": [
+            {
+              "planet": "Saturn",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 4,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 1,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 5,
+                  "house": 11,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 12,
+              "tulya10": 4
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "Prana",
+              "lord": "Saturn"
+            }
+          ],
+          "tone": "observation",
+          "observationOnly": true
+        },
+        {
+          "name": "Sufferings (traditional topic only)",
+          "karakas": [
+            "Saturn",
+            "Ketu"
+          ],
+          "additional": [],
+          "extra": [],
+          "karakaEvidence": [
+            {
+              "planet": "Saturn",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 4,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 1,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 5,
+                  "house": 11,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 12,
+              "tulya10": 4
+            },
+            {
+              "planet": "Ketu",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 11,
+                  "house": 10,
+                  "dignity": "Undetermined"
+                },
+                {
+                  "div": 9,
+                  "sign": 9,
+                  "house": 11,
+                  "dignity": "Undetermined"
+                },
+                {
+                  "div": 10,
+                  "sign": 2,
+                  "house": 8,
+                  "dignity": "Undetermined"
+                }
+              ],
+              "tulya9": 8,
+              "tulya10": 1
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "Prana",
+              "lord": "Saturn"
+            }
+          ],
+          "tone": "observation",
+          "observationOnly": true
+        },
+        {
+          "name": "Losses / expenditure",
+          "karakas": [
+            "Saturn",
+            "Ketu"
+          ],
+          "additional": [
+            [
+              2,
+              12
+            ]
+          ],
+          "extra": [
+            {
+              "label": "D2 topic H12",
+              "div": 2,
+              "overlay": false,
+              "asc": 3,
+              "ascName": "Cancer",
+              "primary": {
+                "house": 12,
+                "status": "calculated",
+                "sign": 2,
+                "signName": "Gemini",
+                "lord": "Mercury",
+                "lordSign": 3,
+                "lordSignName": "Cancer",
+                "lordHouse": 1,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": []
+              },
+              "derived": {
+                "house": 11,
+                "status": "calculated",
+                "sign": 1,
+                "signName": "Taurus",
+                "lord": "Venus",
+                "lordSign": 3,
+                "lordSignName": "Cancer",
+                "lordHouse": 1,
+                "dignity": "Other sign",
+                "occupants": [],
+                "aspects": [
+                  "Saturn"
+                ]
+              },
+              "supportive": [],
+              "challenging": [],
+              "tone": "neutral",
+              "status": "calculated"
+            }
+          ],
+          "karakaEvidence": [
+            {
+              "planet": "Saturn",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 4,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 9,
+                  "sign": 1,
+                  "house": 3,
+                  "dignity": "Other sign"
+                },
+                {
+                  "div": 10,
+                  "sign": 5,
+                  "house": 11,
+                  "dignity": "Other sign"
+                }
+              ],
+              "tulya9": 12,
+              "tulya10": 4
+            },
+            {
+              "planet": "Ketu",
+              "placements": [
+                {
+                  "div": 1,
+                  "sign": 11,
+                  "house": 10,
+                  "dignity": "Undetermined"
+                },
+                {
+                  "div": 9,
+                  "sign": 9,
+                  "house": 11,
+                  "dignity": "Undetermined"
+                },
+                {
+                  "div": 10,
+                  "sign": 2,
+                  "house": 8,
+                  "dignity": "Undetermined"
+                }
+              ],
+              "tulya9": 8,
+              "tulya10": 1
+            }
+          ],
+          "dashaMatches": [
+            {
+              "level": "Prana",
+              "lord": "Saturn"
+            }
+          ],
+          "tone": "neutral",
+          "observationOnly": false
+        }
+      ],
+      "bb": 11,
+      "layers": [
+        {
+          "label": "D1 natal",
+          "div": 1,
+          "overlay": false,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 12,
+            "status": "calculated",
+            "sign": 1,
+            "signName": "Taurus",
+            "lord": "Venus",
+            "lordSign": 4,
+            "lordSignName": "Leo",
+            "lordHouse": 3,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Saturn"
+            ]
+          },
+          "derived": {
+            "house": 11,
+            "status": "calculated",
+            "sign": 0,
+            "signName": "Aries",
+            "lord": "Mars",
+            "lordSign": 2,
+            "lordSignName": "Gemini",
+            "lordHouse": 1,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": []
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "D9 own Lagna",
+          "div": 9,
+          "overlay": false,
+          "asc": 11,
+          "ascName": "Pisces",
+          "primary": {
+            "house": 12,
+            "status": "calculated",
+            "sign": 10,
+            "signName": "Aquarius",
+            "lord": "Saturn",
+            "lordSign": 1,
+            "lordSignName": "Taurus",
+            "lordHouse": 3,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Saturn"
+            ]
+          },
+          "derived": {
+            "house": 11,
+            "status": "calculated",
+            "sign": 9,
+            "signName": "Capricorn",
+            "lord": "Saturn",
+            "lordSign": 1,
+            "lordSignName": "Taurus",
+            "lordHouse": 3,
+            "dignity": "Other sign",
+            "occupants": [
+              "Jupiter",
+              "Ketu"
+            ],
+            "aspects": [
+              "Sun",
+              "Mars"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "D10 own Lagna",
+          "div": 10,
+          "overlay": false,
+          "asc": 7,
+          "ascName": "Scorpio",
+          "primary": {
+            "house": 12,
+            "status": "calculated",
+            "sign": 6,
+            "signName": "Libra",
+            "lord": "Venus",
+            "lordSign": 0,
+            "lordSignName": "Aries",
+            "lordHouse": 6,
+            "dignity": "Other sign",
+            "occupants": [
+              "Jupiter"
+            ],
+            "aspects": [
+              "Mars",
+              "Venus"
+            ]
+          },
+          "derived": {
+            "house": 11,
+            "status": "calculated",
+            "sign": 5,
+            "signName": "Virgo",
+            "lord": "Mercury",
+            "lordSign": 5,
+            "lordSignName": "Virgo",
+            "lordHouse": 11,
+            "dignity": "Exalted",
+            "occupants": [
+              "Mercury",
+              "Saturn"
+            ],
+            "aspects": [
+              "Mars"
+            ]
+          },
+          "supportive": [
+            "Mercury"
+          ],
+          "challenging": [],
+          "tone": "supportive",
+          "status": "calculated"
+        },
+        {
+          "label": "Rashi Tulya D9",
+          "div": 9,
+          "overlay": true,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 12,
+            "status": "calculated",
+            "sign": 1,
+            "signName": "Taurus",
+            "lord": "Venus",
+            "lordSign": 7,
+            "lordSignName": "Scorpio",
+            "lordHouse": 6,
+            "dignity": "Other sign",
+            "occupants": [
+              "Saturn"
+            ],
+            "aspects": [
+              "Jupiter",
+              "Venus"
+            ]
+          },
+          "derived": {
+            "house": 11,
+            "status": "calculated",
+            "sign": 0,
+            "signName": "Aries",
+            "lord": "Mars",
+            "lordSign": 2,
+            "lordSignName": "Gemini",
+            "lordHouse": 1,
+            "dignity": "Other sign",
+            "occupants": [
+              "Mercury"
+            ],
+            "aspects": []
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        },
+        {
+          "label": "Rashi Tulya D10",
+          "div": 10,
+          "overlay": true,
+          "asc": 2,
+          "ascName": "Gemini",
+          "primary": {
+            "house": 12,
+            "status": "calculated",
+            "sign": 1,
+            "signName": "Taurus",
+            "lord": "Venus",
+            "lordSign": 0,
+            "lordSignName": "Aries",
+            "lordHouse": 11,
+            "dignity": "Other sign",
+            "occupants": [],
+            "aspects": [
+              "Sun"
+            ]
+          },
+          "derived": {
+            "house": 11,
+            "status": "calculated",
+            "sign": 0,
+            "signName": "Aries",
+            "lord": "Mars",
+            "lordSign": 11,
+            "lordSignName": "Pisces",
+            "lordHouse": 10,
+            "dignity": "Other sign",
+            "occupants": [
+              "Venus"
+            ],
+            "aspects": [
+              "Jupiter"
+            ]
+          },
+          "supportive": [],
+          "challenging": [],
+          "tone": "neutral",
+          "status": "calculated"
+        }
+      ],
+      "tone": "neutral",
+      "crossCheck": "supportive"
+    }
+  ],
+  "limitations": "Traditional symbolic lord-dignity screening, not a validated prediction. Cross-check differences are not independent confirmations. D10 is career-specific and is included for comparison in other areas as requested. No diagnosis, accident, dowry, financial or safety outcome is predicted."
+}

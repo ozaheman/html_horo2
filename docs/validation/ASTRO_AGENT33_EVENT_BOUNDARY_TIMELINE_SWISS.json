@@ -1,0 +1,5020 @@
+{
+  "start": 1797530400000,
+  "end": 1955318400000,
+  "offset": 5.5,
+  "events": [
+    {
+      "id": 1,
+      "cusp": 1,
+      "name": "Personal initiative",
+      "promise": {
+        "cusp": {
+          "house": 1,
+          "sid": 76.89423783229444,
+          "rasLord": "Mercury",
+          "nakLord": "Rahu",
+          "subLord": "Venus",
+          "subSubLord": "Saturn"
+        },
+        "stellar": {
+          "status": "neutral",
+          "core": [],
+          "support": [],
+          "competing": [],
+          "relevant": false
+        },
+        "sl": {
+          "status": "mixed",
+          "core": [],
+          "support": [
+            3
+          ],
+          "competing": [
+            12
+          ],
+          "relevant": true
+        },
+        "ss": {
+          "status": "mixed",
+          "core": [],
+          "support": [
+            10
+          ],
+          "competing": [
+            8
+          ],
+          "relevant": true
+        },
+        "starHouses": [
+          4
+        ],
+        "subHouses": [
+          3,
+          5,
+          12
+        ],
+        "sslHouses": [
+          2,
+          8,
+          9,
+          10
+        ],
+        "guide": null,
+        "coreMatched": false,
+        "matched": false,
+        "status": "mixed"
+      },
+      "core": [
+        1
+      ],
+      "support": [
+        3,
+        10,
+        11
+      ],
+      "competing": [
+        8,
+        12
+      ],
+      "windows": [],
+      "matched": 0,
+      "intervals": [],
+      "details": [],
+      "checkedSegments": 0,
+      "missingSegments": 0
+    },
+    {
+      "id": 2,
+      "cusp": 2,
+      "name": "Wealth and income",
+      "promise": {
+        "cusp": {
+          "house": 2,
+          "sid": 101.55980295301919,
+          "rasLord": "Moon",
+          "nakLord": "Saturn",
+          "subLord": "Moon",
+          "subSubLord": "Saturn"
+        },
+        "stellar": {
+          "status": "mixed",
+          "core": [
+            2
+          ],
+          "support": [],
+          "competing": [
+            8,
+            9
+          ],
+          "relevant": true
+        },
+        "sl": {
+          "status": "supportive",
+          "core": [
+            2
+          ],
+          "support": [],
+          "competing": [],
+          "relevant": true
+        },
+        "ss": {
+          "status": "mixed",
+          "core": [
+            2
+          ],
+          "support": [
+            10
+          ],
+          "competing": [
+            8,
+            9
+          ],
+          "relevant": true
+        },
+        "starHouses": [
+          2,
+          8,
+          9
+        ],
+        "subHouses": [
+          1,
+          2,
+          4
+        ],
+        "sslHouses": [
+          2,
+          8,
+          9,
+          10
+        ],
+        "guide": {
+          "label": "General wealth / money",
+          "cusp": 2,
+          "csl": "Moon",
+          "passed": true,
+          "positive": [
+            2
+          ],
+          "negative": [],
+          "rule": "11th alone is not treated as sufficient; the guide emphasizes links with 2, 6 and/or 10."
+        },
+        "coreMatched": true,
+        "matched": true,
+        "status": "mixed"
+      },
+      "core": [
+        2
+      ],
+      "support": [
+        6,
+        10,
+        11
+      ],
+      "competing": [
+        5,
+        8,
+        9,
+        12
+      ],
+      "windows": [],
+      "matched": 0,
+      "intervals": [],
+      "details": [],
+      "checkedSegments": 0,
+      "missingSegments": 0
+    },
+    {
+      "id": 3,
+      "cusp": 3,
+      "name": "Communication and short journeys",
+      "promise": {
+        "cusp": {
+          "house": 3,
+          "sid": 128.61804623304397,
+          "rasLord": "Sun",
+          "nakLord": "Ketu",
+          "subLord": "Jupiter",
+          "subSubLord": "Venus"
+        },
+        "stellar": {
+          "status": "neutral",
+          "core": [],
+          "support": [],
+          "competing": [],
+          "relevant": false
+        },
+        "sl": {
+          "status": "challenging",
+          "core": [],
+          "support": [],
+          "competing": [
+            12
+          ],
+          "relevant": false
+        },
+        "ss": {
+          "status": "mixed",
+          "core": [
+            3
+          ],
+          "support": [],
+          "competing": [
+            12
+          ],
+          "relevant": true
+        },
+        "starHouses": [
+          10
+        ],
+        "subHouses": [
+          4,
+          7,
+          10,
+          12
+        ],
+        "sslHouses": [
+          3,
+          5,
+          12
+        ],
+        "guide": null,
+        "coreMatched": false,
+        "matched": false,
+        "status": "challenging"
+      },
+      "core": [
+        3
+      ],
+      "support": [
+        9,
+        11
+      ],
+      "competing": [
+        8,
+        12
+      ],
+      "windows": [],
+      "matched": 0,
+      "intervals": [],
+      "details": [],
+      "checkedSegments": 0,
+      "missingSegments": 0
+    },
+    {
+      "id": 4,
+      "cusp": 4,
+      "name": "Home, property and vehicles",
+      "promise": {
+        "cusp": {
+          "house": 4,
+          "sid": 159.61687058932148,
+          "rasLord": "Mercury",
+          "nakLord": "Sun",
+          "subLord": "Venus",
+          "subSubLord": "Mercury"
+        },
+        "stellar": {
+          "status": "mixed",
+          "core": [
+            4
+          ],
+          "support": [],
+          "competing": [
+            3
+          ],
+          "relevant": true
+        },
+        "sl": {
+          "status": "mixed",
+          "core": [],
+          "support": [
+            12
+          ],
+          "competing": [
+            3
+          ],
+          "relevant": true
+        },
+        "ss": {
+          "status": "supportive",
+          "core": [
+            4
+          ],
+          "support": [],
+          "competing": [],
+          "relevant": true
+        },
+        "starHouses": [
+          3,
+          4
+        ],
+        "subHouses": [
+          3,
+          5,
+          12
+        ],
+        "sslHouses": [
+          1,
+          2,
+          4
+        ],
+        "guide": {
+          "label": "Property / vehicle purchase",
+          "cusp": 4,
+          "csl": "Venus",
+          "passed": true,
+          "positive": [
+            12
+          ],
+          "negative": [
+            3
+          ],
+          "rule": "12 is treated as purchase expenditure/investment; 4 is the asset."
+        },
+        "coreMatched": false,
+        "matched": true,
+        "status": "mixed"
+      },
+      "core": [
+        4
+      ],
+      "support": [
+        11,
+        12
+      ],
+      "competing": [
+        3,
+        8,
+        10
+      ],
+      "windows": [
+        {
+          "start": 1810636044598,
+          "end": 1812170094598,
+          "rawStart": 1810636044597.816,
+          "rawEnd": 1812170094597.816,
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "status": "mixed",
+          "core": [
+            4
+          ],
+          "support": [
+            12
+          ],
+          "competing": [
+            3,
+            10
+          ]
+        },
+        {
+          "start": 1812170094598,
+          "end": 1816553094598,
+          "rawStart": 1812170094597.816,
+          "rawEnd": 1816553094597.816,
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Venus",
+          "status": "mixed",
+          "core": [
+            4
+          ],
+          "support": [
+            12
+          ],
+          "competing": [
+            3,
+            10
+          ]
+        },
+        {
+          "start": 1817867994598,
+          "end": 1818941829598,
+          "rawStart": 1817867994597.816,
+          "rawEnd": 1818941829597.816,
+          "md": "Moon",
+          "ad": "Mars",
+          "pd": "Mars",
+          "status": "mixed",
+          "core": [
+            4
+          ],
+          "support": [
+            12
+          ],
+          "competing": [
+            3,
+            10
+          ]
+        },
+        {
+          "start": 1829680179598,
+          "end": 1830754014598,
+          "rawStart": 1829680179597.816,
+          "rawEnd": 1830754014597.816,
+          "md": "Moon",
+          "ad": "Mars",
+          "pd": "Ketu",
+          "status": "mixed",
+          "core": [
+            4
+          ],
+          "support": [
+            12
+          ],
+          "competing": [
+            3,
+            10
+          ]
+        },
+        {
+          "start": 1830754014598,
+          "end": 1833822114598,
+          "rawStart": 1830754014597.816,
+          "rawEnd": 1833822114597.816,
+          "md": "Moon",
+          "ad": "Mars",
+          "pd": "Venus",
+          "status": "mixed",
+          "core": [
+            4
+          ],
+          "support": [
+            12
+          ],
+          "competing": [
+            3,
+            10
+          ]
+        },
+        {
+          "start": 1834742544598,
+          "end": 1836276594598,
+          "rawStart": 1834742544597.816,
+          "rawEnd": 1836276594597.816,
+          "md": "Moon",
+          "ad": "Mars",
+          "pd": "Moon",
+          "status": "mixed",
+          "core": [
+            4
+          ],
+          "support": [
+            12
+          ],
+          "competing": [
+            3,
+            10
+          ]
+        }
+      ],
+      "matched": 19,
+      "intervals": [
+        {
+          "start": 1810672260809,
+          "end": 1810672561394,
+          "at": 1810672411101,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "parentStatus": "mixed"
+        },
+        {
+          "start": 1810672562274,
+          "end": 1810673423601,
+          "at": 1810672992937,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "parentStatus": "mixed"
+        },
+        {
+          "start": 1810673424481,
+          "end": 1810673682879,
+          "at": 1810673553679,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "parentStatus": "mixed"
+        },
+        {
+          "start": 1810673683758,
+          "end": 1810674113542,
+          "at": 1810673898649,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "parentStatus": "mixed"
+        },
+        {
+          "start": 1810674114422,
+          "end": 1810674415886,
+          "at": 1810674265153,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "parentStatus": "mixed"
+        },
+        {
+          "start": 1810674416766,
+          "end": 1810675191961,
+          "at": 1810674804363,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "parentStatus": "mixed"
+        },
+        {
+          "start": 1810675192841,
+          "end": 1810675882781,
+          "at": 1810675537810,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "parentStatus": "mixed"
+        },
+        {
+          "start": 1810675883661,
+          "end": 1810676701921,
+          "at": 1810676292790,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "parentStatus": "mixed"
+        },
+        {
+          "start": 1810676702801,
+          "end": 1810677435808,
+          "at": 1810677069304,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "parentStatus": "mixed"
+        },
+        {
+          "start": 1810696706708,
+          "end": 1810697324578,
+          "at": 1810697015642,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "parentStatus": "mixed"
+        },
+        {
+          "start": 1810697325458,
+          "end": 1810697757879,
+          "at": 1810697541668,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "parentStatus": "mixed"
+        },
+        {
+          "start": 1810697758758,
+          "end": 1810698872332,
+          "at": 1810698315544,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "parentStatus": "mixed"
+        },
+        {
+          "start": 1810698873212,
+          "end": 1810699862859,
+          "at": 1810699368035,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "parentStatus": "mixed"
+        },
+        {
+          "start": 1810699863739,
+          "end": 1810700368230,
+          "at": 1810700115984,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "parentStatus": "mixed"
+        },
+        {
+          "start": 1810700369110,
+          "end": 1810701039715,
+          "at": 1810700704412,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "parentStatus": "mixed"
+        },
+        {
+          "start": 1810701040595,
+          "end": 1810702091765,
+          "at": 1810701566179,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "parentStatus": "mixed"
+        },
+        {
+          "start": 1810702092645,
+          "end": 1810702525945,
+          "at": 1810702309294,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "parentStatus": "mixed"
+        },
+        {
+          "start": 1810702526825,
+          "end": 1810703765203,
+          "at": 1810703146013,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "parentStatus": "mixed"
+        },
+        {
+          "start": 1810703766083,
+          "end": 1810704136980,
+          "at": 1810703951531,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "parentStatus": "mixed"
+        }
+      ],
+      "details": [
+        {
+          "start": 1810672260809,
+          "end": 1810672561394,
+          "at": 1810672411101,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "transit": {
+            "status": "mixed",
+            "matched": true,
+            "hits": [
+              "Moon"
+            ],
+            "rows": [
+              {
+                "planet": "Sun",
+                "star": "Sun",
+                "sub": "Saturn",
+                "ssl": "Mercury",
+                "starHouses": [
+                  2,
+                  3,
+                  4
+                ],
+                "subHouses": [
+                  2,
+                  8,
+                  9,
+                  10
+                ],
+                "sslHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "active": [],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  3,
+                  8,
+                  10
+                ],
+                "status": "mixed",
+                "matched": false
+              },
+              {
+                "planet": "Moon",
+                "star": "Rahu",
+                "sub": "Ketu",
+                "ssl": "Ketu",
+                "starHouses": [
+                  2,
+                  4
+                ],
+                "subHouses": [
+                  1,
+                  4,
+                  10
+                ],
+                "sslHouses": [
+                  1,
+                  4,
+                  10
+                ],
+                "active": [
+                  "Ketu"
+                ],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  10
+                ],
+                "status": "mixed",
+                "matched": true
+              },
+              {
+                "planet": "Jupiter",
+                "star": "Mercury",
+                "sub": "Rahu",
+                "ssl": "Jupiter",
+                "starHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "subHouses": [
+                  2,
+                  4
+                ],
+                "sslHouses": [
+                  4,
+                  7,
+                  10,
+                  12
+                ],
+                "active": [],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  10
+                ],
+                "status": "mixed",
+                "matched": false
+              },
+              {
+                "planet": "Saturn",
+                "star": "Mercury",
+                "sub": "Saturn",
+                "ssl": "Mercury",
+                "starHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "subHouses": [
+                  2,
+                  8,
+                  9,
+                  10
+                ],
+                "sslHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "active": [],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  8,
+                  10
+                ],
+                "status": "mixed",
+                "matched": false
+              }
+            ]
+          },
+          "parentStatus": "mixed",
+          "sbc": {
+            "status": "mixed",
+            "targets": [
+              {
+                "id": "4:6",
+                "label": "H4 Virgo",
+                "labels": [
+                  "H4 Virgo"
+                ],
+                "houses": [
+                  4
+                ]
+              },
+              {
+                "id": "4:8",
+                "label": "H4 lord Mercury · Hasta",
+                "labels": [
+                  "H4 lord Mercury · Hasta"
+                ],
+                "houses": [
+                  4
+                ]
+              },
+              {
+                "id": "3:2",
+                "label": "H11 Aries",
+                "labels": [
+                  "H11 Aries"
+                ],
+                "houses": [
+                  11
+                ]
+              },
+              {
+                "id": "0:5",
+                "label": "H11 lord Mars · Punarvasu",
+                "labels": [
+                  "H11 lord Mars · Punarvasu"
+                ],
+                "houses": [
+                  11
+                ]
+              },
+              {
+                "id": "2:3",
+                "label": "H12 Taurus",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ]
+              },
+              {
+                "id": "2:8",
+                "label": "H12 lord Venus · Purva Phalguni",
+                "labels": [
+                  "H12 lord Venus · Purva Phalguni"
+                ],
+                "houses": [
+                  12
+                ]
+              }
+            ],
+            "contacts": [
+              {
+                "planet": "Sun",
+                "target": "2:3",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Vama",
+                "kind": "Geometric Vedha",
+                "nature": "challenging",
+                "active": false
+              },
+              {
+                "planet": "Moon",
+                "target": "4:6",
+                "labels": [
+                  "H4 Virgo"
+                ],
+                "houses": [
+                  4
+                ],
+                "direction": "Dakshina",
+                "kind": "Geometric Vedha",
+                "nature": "supportive",
+                "active": true
+              },
+              {
+                "planet": "Venus",
+                "target": "2:8",
+                "labels": [
+                  "H12 lord Venus · Purva Phalguni"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Front",
+                "kind": "Geometric Vedha",
+                "nature": "supportive",
+                "active": false
+              },
+              {
+                "planet": "Sun",
+                "target": "2:3",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Sign occupancy",
+                "kind": "Special contact",
+                "nature": "challenging",
+                "active": false
+              },
+              {
+                "planet": "Mercury",
+                "target": "2:3",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Sign occupancy",
+                "kind": "Special contact",
+                "nature": "supportive",
+                "active": false
+              },
+              {
+                "planet": "Venus",
+                "target": "3:2",
+                "labels": [
+                  "H11 Aries"
+                ],
+                "houses": [
+                  11
+                ],
+                "direction": "Sign occupancy",
+                "kind": "Special contact",
+                "nature": "supportive",
+                "active": false
+              }
+            ],
+            "benefic": [
+              "Moon",
+              "Venus",
+              "Mercury"
+            ],
+            "malefic": [
+              "Sun"
+            ],
+            "challengingJanma": [
+              "Ketu"
+            ],
+            "convention": "Rau motion/nature · 28-star grid; personal Janma separate"
+          },
+          "annual": {
+            "year": 2026,
+            "start": 1791445114160,
+            "end": 1823003204590,
+            "rows": [
+              {
+                "role": "Mudda Dasha",
+                "lord": "Mercury",
+                "house": 11,
+                "start": 1809854000244.1667,
+                "end": 1814324729721.75,
+                "impact": {
+                  "status": "supportive",
+                  "core": [],
+                  "support": [
+                    11
+                  ],
+                  "competing": [],
+                  "relevant": true
+                }
+              },
+              {
+                "role": "Year lord",
+                "lord": "Saturn",
+                "house": 4,
+                "impact": {
+                  "status": "supportive",
+                  "core": [
+                    4
+                  ],
+                  "support": [],
+                  "competing": [],
+                  "relevant": true
+                }
+              },
+              {
+                "role": "Muntha",
+                "lord": "Moon",
+                "house": 8,
+                "impact": {
+                  "status": "challenging",
+                  "core": [],
+                  "support": [],
+                  "competing": [
+                    8
+                  ],
+                  "relevant": false
+                }
+              }
+            ],
+            "matched": true,
+            "status": "mixed",
+            "method": "heuristic contender score (not full Tajika Panchavargiya Bala)"
+          },
+          "combined": {
+            "label": "All checks match · competing links",
+            "tone": "mixed",
+            "qualified": true
+          },
+          "crossTone": "mixed"
+        },
+        {
+          "start": 1810672562274,
+          "end": 1810673423601,
+          "at": 1810672992937,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "transit": {
+            "status": "mixed",
+            "matched": true,
+            "hits": [
+              "Moon"
+            ],
+            "rows": [
+              {
+                "planet": "Sun",
+                "star": "Sun",
+                "sub": "Saturn",
+                "ssl": "Mercury",
+                "starHouses": [
+                  2,
+                  3,
+                  4
+                ],
+                "subHouses": [
+                  2,
+                  8,
+                  9,
+                  10
+                ],
+                "sslHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "active": [],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  3,
+                  8,
+                  10
+                ],
+                "status": "mixed",
+                "matched": false
+              },
+              {
+                "planet": "Moon",
+                "star": "Rahu",
+                "sub": "Ketu",
+                "ssl": "Venus",
+                "starHouses": [
+                  2,
+                  4
+                ],
+                "subHouses": [
+                  1,
+                  4,
+                  10
+                ],
+                "sslHouses": [
+                  3,
+                  5,
+                  12
+                ],
+                "active": [
+                  "Ketu"
+                ],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  3,
+                  10
+                ],
+                "status": "mixed",
+                "matched": true
+              },
+              {
+                "planet": "Jupiter",
+                "star": "Mercury",
+                "sub": "Rahu",
+                "ssl": "Jupiter",
+                "starHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "subHouses": [
+                  2,
+                  4
+                ],
+                "sslHouses": [
+                  4,
+                  7,
+                  10,
+                  12
+                ],
+                "active": [],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  10
+                ],
+                "status": "mixed",
+                "matched": false
+              },
+              {
+                "planet": "Saturn",
+                "star": "Mercury",
+                "sub": "Saturn",
+                "ssl": "Mercury",
+                "starHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "subHouses": [
+                  2,
+                  8,
+                  9,
+                  10
+                ],
+                "sslHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "active": [],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  8,
+                  10
+                ],
+                "status": "mixed",
+                "matched": false
+              }
+            ]
+          },
+          "parentStatus": "mixed",
+          "sbc": {
+            "status": "mixed",
+            "targets": [
+              {
+                "id": "4:6",
+                "label": "H4 Virgo",
+                "labels": [
+                  "H4 Virgo"
+                ],
+                "houses": [
+                  4
+                ]
+              },
+              {
+                "id": "4:8",
+                "label": "H4 lord Mercury · Hasta",
+                "labels": [
+                  "H4 lord Mercury · Hasta"
+                ],
+                "houses": [
+                  4
+                ]
+              },
+              {
+                "id": "3:2",
+                "label": "H11 Aries",
+                "labels": [
+                  "H11 Aries"
+                ],
+                "houses": [
+                  11
+                ]
+              },
+              {
+                "id": "0:5",
+                "label": "H11 lord Mars · Punarvasu",
+                "labels": [
+                  "H11 lord Mars · Punarvasu"
+                ],
+                "houses": [
+                  11
+                ]
+              },
+              {
+                "id": "2:3",
+                "label": "H12 Taurus",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ]
+              },
+              {
+                "id": "2:8",
+                "label": "H12 lord Venus · Purva Phalguni",
+                "labels": [
+                  "H12 lord Venus · Purva Phalguni"
+                ],
+                "houses": [
+                  12
+                ]
+              }
+            ],
+            "contacts": [
+              {
+                "planet": "Sun",
+                "target": "2:3",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Vama",
+                "kind": "Geometric Vedha",
+                "nature": "challenging",
+                "active": false
+              },
+              {
+                "planet": "Moon",
+                "target": "4:6",
+                "labels": [
+                  "H4 Virgo"
+                ],
+                "houses": [
+                  4
+                ],
+                "direction": "Dakshina",
+                "kind": "Geometric Vedha",
+                "nature": "supportive",
+                "active": true
+              },
+              {
+                "planet": "Venus",
+                "target": "2:8",
+                "labels": [
+                  "H12 lord Venus · Purva Phalguni"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Front",
+                "kind": "Geometric Vedha",
+                "nature": "supportive",
+                "active": false
+              },
+              {
+                "planet": "Sun",
+                "target": "2:3",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Sign occupancy",
+                "kind": "Special contact",
+                "nature": "challenging",
+                "active": false
+              },
+              {
+                "planet": "Mercury",
+                "target": "2:3",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Sign occupancy",
+                "kind": "Special contact",
+                "nature": "supportive",
+                "active": false
+              },
+              {
+                "planet": "Venus",
+                "target": "3:2",
+                "labels": [
+                  "H11 Aries"
+                ],
+                "houses": [
+                  11
+                ],
+                "direction": "Sign occupancy",
+                "kind": "Special contact",
+                "nature": "supportive",
+                "active": false
+              }
+            ],
+            "benefic": [
+              "Moon",
+              "Venus",
+              "Mercury"
+            ],
+            "malefic": [
+              "Sun"
+            ],
+            "challengingJanma": [
+              "Ketu"
+            ],
+            "convention": "Rau motion/nature · 28-star grid; personal Janma separate"
+          },
+          "annual": {
+            "year": 2026,
+            "start": 1791445114160,
+            "end": 1823003204590,
+            "rows": [
+              {
+                "role": "Mudda Dasha",
+                "lord": "Mercury",
+                "house": 11,
+                "start": 1809854000244.1667,
+                "end": 1814324729721.75,
+                "impact": {
+                  "status": "supportive",
+                  "core": [],
+                  "support": [
+                    11
+                  ],
+                  "competing": [],
+                  "relevant": true
+                }
+              },
+              {
+                "role": "Year lord",
+                "lord": "Saturn",
+                "house": 4,
+                "impact": {
+                  "status": "supportive",
+                  "core": [
+                    4
+                  ],
+                  "support": [],
+                  "competing": [],
+                  "relevant": true
+                }
+              },
+              {
+                "role": "Muntha",
+                "lord": "Moon",
+                "house": 8,
+                "impact": {
+                  "status": "challenging",
+                  "core": [],
+                  "support": [],
+                  "competing": [
+                    8
+                  ],
+                  "relevant": false
+                }
+              }
+            ],
+            "matched": true,
+            "status": "mixed",
+            "method": "heuristic contender score (not full Tajika Panchavargiya Bala)"
+          },
+          "combined": {
+            "label": "All checks match · competing links",
+            "tone": "mixed",
+            "qualified": true
+          },
+          "crossTone": "mixed"
+        },
+        {
+          "start": 1810673424481,
+          "end": 1810673682879,
+          "at": 1810673553679,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "transit": {
+            "status": "mixed",
+            "matched": true,
+            "hits": [
+              "Moon"
+            ],
+            "rows": [
+              {
+                "planet": "Sun",
+                "star": "Sun",
+                "sub": "Saturn",
+                "ssl": "Mercury",
+                "starHouses": [
+                  2,
+                  3,
+                  4
+                ],
+                "subHouses": [
+                  2,
+                  8,
+                  9,
+                  10
+                ],
+                "sslHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "active": [],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  3,
+                  8,
+                  10
+                ],
+                "status": "mixed",
+                "matched": false
+              },
+              {
+                "planet": "Moon",
+                "star": "Rahu",
+                "sub": "Ketu",
+                "ssl": "Sun",
+                "starHouses": [
+                  2,
+                  4
+                ],
+                "subHouses": [
+                  1,
+                  4,
+                  10
+                ],
+                "sslHouses": [
+                  2,
+                  3,
+                  4
+                ],
+                "active": [
+                  "Ketu"
+                ],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  3,
+                  10
+                ],
+                "status": "mixed",
+                "matched": true
+              },
+              {
+                "planet": "Jupiter",
+                "star": "Mercury",
+                "sub": "Rahu",
+                "ssl": "Jupiter",
+                "starHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "subHouses": [
+                  2,
+                  4
+                ],
+                "sslHouses": [
+                  4,
+                  7,
+                  10,
+                  12
+                ],
+                "active": [],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  10
+                ],
+                "status": "mixed",
+                "matched": false
+              },
+              {
+                "planet": "Saturn",
+                "star": "Mercury",
+                "sub": "Saturn",
+                "ssl": "Mercury",
+                "starHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "subHouses": [
+                  2,
+                  8,
+                  9,
+                  10
+                ],
+                "sslHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "active": [],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  8,
+                  10
+                ],
+                "status": "mixed",
+                "matched": false
+              }
+            ]
+          },
+          "parentStatus": "mixed",
+          "sbc": {
+            "status": "mixed",
+            "targets": [
+              {
+                "id": "4:6",
+                "label": "H4 Virgo",
+                "labels": [
+                  "H4 Virgo"
+                ],
+                "houses": [
+                  4
+                ]
+              },
+              {
+                "id": "4:8",
+                "label": "H4 lord Mercury · Hasta",
+                "labels": [
+                  "H4 lord Mercury · Hasta"
+                ],
+                "houses": [
+                  4
+                ]
+              },
+              {
+                "id": "3:2",
+                "label": "H11 Aries",
+                "labels": [
+                  "H11 Aries"
+                ],
+                "houses": [
+                  11
+                ]
+              },
+              {
+                "id": "0:5",
+                "label": "H11 lord Mars · Punarvasu",
+                "labels": [
+                  "H11 lord Mars · Punarvasu"
+                ],
+                "houses": [
+                  11
+                ]
+              },
+              {
+                "id": "2:3",
+                "label": "H12 Taurus",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ]
+              },
+              {
+                "id": "2:8",
+                "label": "H12 lord Venus · Purva Phalguni",
+                "labels": [
+                  "H12 lord Venus · Purva Phalguni"
+                ],
+                "houses": [
+                  12
+                ]
+              }
+            ],
+            "contacts": [
+              {
+                "planet": "Sun",
+                "target": "2:3",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Vama",
+                "kind": "Geometric Vedha",
+                "nature": "challenging",
+                "active": false
+              },
+              {
+                "planet": "Moon",
+                "target": "4:6",
+                "labels": [
+                  "H4 Virgo"
+                ],
+                "houses": [
+                  4
+                ],
+                "direction": "Dakshina",
+                "kind": "Geometric Vedha",
+                "nature": "supportive",
+                "active": true
+              },
+              {
+                "planet": "Venus",
+                "target": "2:8",
+                "labels": [
+                  "H12 lord Venus · Purva Phalguni"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Front",
+                "kind": "Geometric Vedha",
+                "nature": "supportive",
+                "active": false
+              },
+              {
+                "planet": "Sun",
+                "target": "2:3",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Sign occupancy",
+                "kind": "Special contact",
+                "nature": "challenging",
+                "active": false
+              },
+              {
+                "planet": "Mercury",
+                "target": "2:3",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Sign occupancy",
+                "kind": "Special contact",
+                "nature": "supportive",
+                "active": false
+              },
+              {
+                "planet": "Venus",
+                "target": "3:2",
+                "labels": [
+                  "H11 Aries"
+                ],
+                "houses": [
+                  11
+                ],
+                "direction": "Sign occupancy",
+                "kind": "Special contact",
+                "nature": "supportive",
+                "active": false
+              }
+            ],
+            "benefic": [
+              "Moon",
+              "Venus",
+              "Mercury"
+            ],
+            "malefic": [
+              "Sun"
+            ],
+            "challengingJanma": [
+              "Ketu"
+            ],
+            "convention": "Rau motion/nature · 28-star grid; personal Janma separate"
+          },
+          "annual": {
+            "year": 2026,
+            "start": 1791445114160,
+            "end": 1823003204590,
+            "rows": [
+              {
+                "role": "Mudda Dasha",
+                "lord": "Mercury",
+                "house": 11,
+                "start": 1809854000244.1667,
+                "end": 1814324729721.75,
+                "impact": {
+                  "status": "supportive",
+                  "core": [],
+                  "support": [
+                    11
+                  ],
+                  "competing": [],
+                  "relevant": true
+                }
+              },
+              {
+                "role": "Year lord",
+                "lord": "Saturn",
+                "house": 4,
+                "impact": {
+                  "status": "supportive",
+                  "core": [
+                    4
+                  ],
+                  "support": [],
+                  "competing": [],
+                  "relevant": true
+                }
+              },
+              {
+                "role": "Muntha",
+                "lord": "Moon",
+                "house": 8,
+                "impact": {
+                  "status": "challenging",
+                  "core": [],
+                  "support": [],
+                  "competing": [
+                    8
+                  ],
+                  "relevant": false
+                }
+              }
+            ],
+            "matched": true,
+            "status": "mixed",
+            "method": "heuristic contender score (not full Tajika Panchavargiya Bala)"
+          },
+          "combined": {
+            "label": "All checks match · competing links",
+            "tone": "mixed",
+            "qualified": true
+          },
+          "crossTone": "mixed"
+        },
+        {
+          "start": 1810673683758,
+          "end": 1810674113542,
+          "at": 1810673898649,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "transit": {
+            "status": "mixed",
+            "matched": true,
+            "hits": [
+              "Moon"
+            ],
+            "rows": [
+              {
+                "planet": "Sun",
+                "star": "Sun",
+                "sub": "Saturn",
+                "ssl": "Mercury",
+                "starHouses": [
+                  2,
+                  3,
+                  4
+                ],
+                "subHouses": [
+                  2,
+                  8,
+                  9,
+                  10
+                ],
+                "sslHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "active": [],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  3,
+                  8,
+                  10
+                ],
+                "status": "mixed",
+                "matched": false
+              },
+              {
+                "planet": "Moon",
+                "star": "Rahu",
+                "sub": "Ketu",
+                "ssl": "Moon",
+                "starHouses": [
+                  2,
+                  4
+                ],
+                "subHouses": [
+                  1,
+                  4,
+                  10
+                ],
+                "sslHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "active": [
+                  "Ketu"
+                ],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  10
+                ],
+                "status": "mixed",
+                "matched": true
+              },
+              {
+                "planet": "Jupiter",
+                "star": "Mercury",
+                "sub": "Rahu",
+                "ssl": "Jupiter",
+                "starHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "subHouses": [
+                  2,
+                  4
+                ],
+                "sslHouses": [
+                  4,
+                  7,
+                  10,
+                  12
+                ],
+                "active": [],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  10
+                ],
+                "status": "mixed",
+                "matched": false
+              },
+              {
+                "planet": "Saturn",
+                "star": "Mercury",
+                "sub": "Saturn",
+                "ssl": "Mercury",
+                "starHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "subHouses": [
+                  2,
+                  8,
+                  9,
+                  10
+                ],
+                "sslHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "active": [],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  8,
+                  10
+                ],
+                "status": "mixed",
+                "matched": false
+              }
+            ]
+          },
+          "parentStatus": "mixed",
+          "sbc": {
+            "status": "mixed",
+            "targets": [
+              {
+                "id": "4:6",
+                "label": "H4 Virgo",
+                "labels": [
+                  "H4 Virgo"
+                ],
+                "houses": [
+                  4
+                ]
+              },
+              {
+                "id": "4:8",
+                "label": "H4 lord Mercury · Hasta",
+                "labels": [
+                  "H4 lord Mercury · Hasta"
+                ],
+                "houses": [
+                  4
+                ]
+              },
+              {
+                "id": "3:2",
+                "label": "H11 Aries",
+                "labels": [
+                  "H11 Aries"
+                ],
+                "houses": [
+                  11
+                ]
+              },
+              {
+                "id": "0:5",
+                "label": "H11 lord Mars · Punarvasu",
+                "labels": [
+                  "H11 lord Mars · Punarvasu"
+                ],
+                "houses": [
+                  11
+                ]
+              },
+              {
+                "id": "2:3",
+                "label": "H12 Taurus",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ]
+              },
+              {
+                "id": "2:8",
+                "label": "H12 lord Venus · Purva Phalguni",
+                "labels": [
+                  "H12 lord Venus · Purva Phalguni"
+                ],
+                "houses": [
+                  12
+                ]
+              }
+            ],
+            "contacts": [
+              {
+                "planet": "Sun",
+                "target": "2:3",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Vama",
+                "kind": "Geometric Vedha",
+                "nature": "challenging",
+                "active": false
+              },
+              {
+                "planet": "Moon",
+                "target": "4:6",
+                "labels": [
+                  "H4 Virgo"
+                ],
+                "houses": [
+                  4
+                ],
+                "direction": "Dakshina",
+                "kind": "Geometric Vedha",
+                "nature": "supportive",
+                "active": true
+              },
+              {
+                "planet": "Venus",
+                "target": "2:8",
+                "labels": [
+                  "H12 lord Venus · Purva Phalguni"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Front",
+                "kind": "Geometric Vedha",
+                "nature": "supportive",
+                "active": false
+              },
+              {
+                "planet": "Sun",
+                "target": "2:3",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Sign occupancy",
+                "kind": "Special contact",
+                "nature": "challenging",
+                "active": false
+              },
+              {
+                "planet": "Mercury",
+                "target": "2:3",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Sign occupancy",
+                "kind": "Special contact",
+                "nature": "supportive",
+                "active": false
+              },
+              {
+                "planet": "Venus",
+                "target": "3:2",
+                "labels": [
+                  "H11 Aries"
+                ],
+                "houses": [
+                  11
+                ],
+                "direction": "Sign occupancy",
+                "kind": "Special contact",
+                "nature": "supportive",
+                "active": false
+              }
+            ],
+            "benefic": [
+              "Moon",
+              "Venus",
+              "Mercury"
+            ],
+            "malefic": [
+              "Sun"
+            ],
+            "challengingJanma": [
+              "Ketu"
+            ],
+            "convention": "Rau motion/nature · 28-star grid; personal Janma separate"
+          },
+          "annual": {
+            "year": 2026,
+            "start": 1791445114160,
+            "end": 1823003204590,
+            "rows": [
+              {
+                "role": "Mudda Dasha",
+                "lord": "Mercury",
+                "house": 11,
+                "start": 1809854000244.1667,
+                "end": 1814324729721.75,
+                "impact": {
+                  "status": "supportive",
+                  "core": [],
+                  "support": [
+                    11
+                  ],
+                  "competing": [],
+                  "relevant": true
+                }
+              },
+              {
+                "role": "Year lord",
+                "lord": "Saturn",
+                "house": 4,
+                "impact": {
+                  "status": "supportive",
+                  "core": [
+                    4
+                  ],
+                  "support": [],
+                  "competing": [],
+                  "relevant": true
+                }
+              },
+              {
+                "role": "Muntha",
+                "lord": "Moon",
+                "house": 8,
+                "impact": {
+                  "status": "challenging",
+                  "core": [],
+                  "support": [],
+                  "competing": [
+                    8
+                  ],
+                  "relevant": false
+                }
+              }
+            ],
+            "matched": true,
+            "status": "mixed",
+            "method": "heuristic contender score (not full Tajika Panchavargiya Bala)"
+          },
+          "combined": {
+            "label": "All checks match · competing links",
+            "tone": "mixed",
+            "qualified": true
+          },
+          "crossTone": "mixed"
+        },
+        {
+          "start": 1810674114422,
+          "end": 1810674415886,
+          "at": 1810674265153,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "transit": {
+            "status": "mixed",
+            "matched": true,
+            "hits": [
+              "Moon"
+            ],
+            "rows": [
+              {
+                "planet": "Sun",
+                "star": "Sun",
+                "sub": "Saturn",
+                "ssl": "Mercury",
+                "starHouses": [
+                  2,
+                  3,
+                  4
+                ],
+                "subHouses": [
+                  2,
+                  8,
+                  9,
+                  10
+                ],
+                "sslHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "active": [],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  3,
+                  8,
+                  10
+                ],
+                "status": "mixed",
+                "matched": false
+              },
+              {
+                "planet": "Moon",
+                "star": "Rahu",
+                "sub": "Ketu",
+                "ssl": "Mars",
+                "starHouses": [
+                  2,
+                  4
+                ],
+                "subHouses": [
+                  1,
+                  4,
+                  10
+                ],
+                "sslHouses": [
+                  1,
+                  6,
+                  7,
+                  10,
+                  11,
+                  12
+                ],
+                "active": [
+                  "Ketu"
+                ],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  10
+                ],
+                "status": "mixed",
+                "matched": true
+              },
+              {
+                "planet": "Jupiter",
+                "star": "Mercury",
+                "sub": "Rahu",
+                "ssl": "Jupiter",
+                "starHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "subHouses": [
+                  2,
+                  4
+                ],
+                "sslHouses": [
+                  4,
+                  7,
+                  10,
+                  12
+                ],
+                "active": [],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  10
+                ],
+                "status": "mixed",
+                "matched": false
+              },
+              {
+                "planet": "Saturn",
+                "star": "Mercury",
+                "sub": "Saturn",
+                "ssl": "Mercury",
+                "starHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "subHouses": [
+                  2,
+                  8,
+                  9,
+                  10
+                ],
+                "sslHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "active": [],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  8,
+                  10
+                ],
+                "status": "mixed",
+                "matched": false
+              }
+            ]
+          },
+          "parentStatus": "mixed",
+          "sbc": {
+            "status": "mixed",
+            "targets": [
+              {
+                "id": "4:6",
+                "label": "H4 Virgo",
+                "labels": [
+                  "H4 Virgo"
+                ],
+                "houses": [
+                  4
+                ]
+              },
+              {
+                "id": "4:8",
+                "label": "H4 lord Mercury · Hasta",
+                "labels": [
+                  "H4 lord Mercury · Hasta"
+                ],
+                "houses": [
+                  4
+                ]
+              },
+              {
+                "id": "3:2",
+                "label": "H11 Aries",
+                "labels": [
+                  "H11 Aries"
+                ],
+                "houses": [
+                  11
+                ]
+              },
+              {
+                "id": "0:5",
+                "label": "H11 lord Mars · Punarvasu",
+                "labels": [
+                  "H11 lord Mars · Punarvasu"
+                ],
+                "houses": [
+                  11
+                ]
+              },
+              {
+                "id": "2:3",
+                "label": "H12 Taurus",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ]
+              },
+              {
+                "id": "2:8",
+                "label": "H12 lord Venus · Purva Phalguni",
+                "labels": [
+                  "H12 lord Venus · Purva Phalguni"
+                ],
+                "houses": [
+                  12
+                ]
+              }
+            ],
+            "contacts": [
+              {
+                "planet": "Sun",
+                "target": "2:3",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Vama",
+                "kind": "Geometric Vedha",
+                "nature": "challenging",
+                "active": false
+              },
+              {
+                "planet": "Moon",
+                "target": "4:6",
+                "labels": [
+                  "H4 Virgo"
+                ],
+                "houses": [
+                  4
+                ],
+                "direction": "Dakshina",
+                "kind": "Geometric Vedha",
+                "nature": "supportive",
+                "active": true
+              },
+              {
+                "planet": "Venus",
+                "target": "2:8",
+                "labels": [
+                  "H12 lord Venus · Purva Phalguni"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Front",
+                "kind": "Geometric Vedha",
+                "nature": "supportive",
+                "active": false
+              },
+              {
+                "planet": "Sun",
+                "target": "2:3",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Sign occupancy",
+                "kind": "Special contact",
+                "nature": "challenging",
+                "active": false
+              },
+              {
+                "planet": "Mercury",
+                "target": "2:3",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Sign occupancy",
+                "kind": "Special contact",
+                "nature": "supportive",
+                "active": false
+              },
+              {
+                "planet": "Venus",
+                "target": "3:2",
+                "labels": [
+                  "H11 Aries"
+                ],
+                "houses": [
+                  11
+                ],
+                "direction": "Sign occupancy",
+                "kind": "Special contact",
+                "nature": "supportive",
+                "active": false
+              }
+            ],
+            "benefic": [
+              "Moon",
+              "Venus",
+              "Mercury"
+            ],
+            "malefic": [
+              "Sun"
+            ],
+            "challengingJanma": [
+              "Ketu"
+            ],
+            "convention": "Rau motion/nature · 28-star grid; personal Janma separate"
+          },
+          "annual": {
+            "year": 2026,
+            "start": 1791445114160,
+            "end": 1823003204590,
+            "rows": [
+              {
+                "role": "Mudda Dasha",
+                "lord": "Mercury",
+                "house": 11,
+                "start": 1809854000244.1667,
+                "end": 1814324729721.75,
+                "impact": {
+                  "status": "supportive",
+                  "core": [],
+                  "support": [
+                    11
+                  ],
+                  "competing": [],
+                  "relevant": true
+                }
+              },
+              {
+                "role": "Year lord",
+                "lord": "Saturn",
+                "house": 4,
+                "impact": {
+                  "status": "supportive",
+                  "core": [
+                    4
+                  ],
+                  "support": [],
+                  "competing": [],
+                  "relevant": true
+                }
+              },
+              {
+                "role": "Muntha",
+                "lord": "Moon",
+                "house": 8,
+                "impact": {
+                  "status": "challenging",
+                  "core": [],
+                  "support": [],
+                  "competing": [
+                    8
+                  ],
+                  "relevant": false
+                }
+              }
+            ],
+            "matched": true,
+            "status": "mixed",
+            "method": "heuristic contender score (not full Tajika Panchavargiya Bala)"
+          },
+          "combined": {
+            "label": "All checks match · competing links",
+            "tone": "mixed",
+            "qualified": true
+          },
+          "crossTone": "mixed"
+        },
+        {
+          "start": 1810674416766,
+          "end": 1810675191961,
+          "at": 1810674804363,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "transit": {
+            "status": "mixed",
+            "matched": true,
+            "hits": [
+              "Moon"
+            ],
+            "rows": [
+              {
+                "planet": "Sun",
+                "star": "Sun",
+                "sub": "Saturn",
+                "ssl": "Mercury",
+                "starHouses": [
+                  2,
+                  3,
+                  4
+                ],
+                "subHouses": [
+                  2,
+                  8,
+                  9,
+                  10
+                ],
+                "sslHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "active": [],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  3,
+                  8,
+                  10
+                ],
+                "status": "mixed",
+                "matched": false
+              },
+              {
+                "planet": "Moon",
+                "star": "Rahu",
+                "sub": "Ketu",
+                "ssl": "Rahu",
+                "starHouses": [
+                  2,
+                  4
+                ],
+                "subHouses": [
+                  1,
+                  4,
+                  10
+                ],
+                "sslHouses": [
+                  2,
+                  4
+                ],
+                "active": [
+                  "Ketu"
+                ],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  10
+                ],
+                "status": "mixed",
+                "matched": true
+              },
+              {
+                "planet": "Jupiter",
+                "star": "Mercury",
+                "sub": "Rahu",
+                "ssl": "Jupiter",
+                "starHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "subHouses": [
+                  2,
+                  4
+                ],
+                "sslHouses": [
+                  4,
+                  7,
+                  10,
+                  12
+                ],
+                "active": [],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  10
+                ],
+                "status": "mixed",
+                "matched": false
+              },
+              {
+                "planet": "Saturn",
+                "star": "Mercury",
+                "sub": "Saturn",
+                "ssl": "Mercury",
+                "starHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "subHouses": [
+                  2,
+                  8,
+                  9,
+                  10
+                ],
+                "sslHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "active": [],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  8,
+                  10
+                ],
+                "status": "mixed",
+                "matched": false
+              }
+            ]
+          },
+          "parentStatus": "mixed",
+          "sbc": {
+            "status": "mixed",
+            "targets": [
+              {
+                "id": "4:6",
+                "label": "H4 Virgo",
+                "labels": [
+                  "H4 Virgo"
+                ],
+                "houses": [
+                  4
+                ]
+              },
+              {
+                "id": "4:8",
+                "label": "H4 lord Mercury · Hasta",
+                "labels": [
+                  "H4 lord Mercury · Hasta"
+                ],
+                "houses": [
+                  4
+                ]
+              },
+              {
+                "id": "3:2",
+                "label": "H11 Aries",
+                "labels": [
+                  "H11 Aries"
+                ],
+                "houses": [
+                  11
+                ]
+              },
+              {
+                "id": "0:5",
+                "label": "H11 lord Mars · Punarvasu",
+                "labels": [
+                  "H11 lord Mars · Punarvasu"
+                ],
+                "houses": [
+                  11
+                ]
+              },
+              {
+                "id": "2:3",
+                "label": "H12 Taurus",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ]
+              },
+              {
+                "id": "2:8",
+                "label": "H12 lord Venus · Purva Phalguni",
+                "labels": [
+                  "H12 lord Venus · Purva Phalguni"
+                ],
+                "houses": [
+                  12
+                ]
+              }
+            ],
+            "contacts": [
+              {
+                "planet": "Sun",
+                "target": "2:3",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Vama",
+                "kind": "Geometric Vedha",
+                "nature": "challenging",
+                "active": false
+              },
+              {
+                "planet": "Moon",
+                "target": "4:6",
+                "labels": [
+                  "H4 Virgo"
+                ],
+                "houses": [
+                  4
+                ],
+                "direction": "Dakshina",
+                "kind": "Geometric Vedha",
+                "nature": "supportive",
+                "active": true
+              },
+              {
+                "planet": "Venus",
+                "target": "2:8",
+                "labels": [
+                  "H12 lord Venus · Purva Phalguni"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Front",
+                "kind": "Geometric Vedha",
+                "nature": "supportive",
+                "active": false
+              },
+              {
+                "planet": "Sun",
+                "target": "2:3",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Sign occupancy",
+                "kind": "Special contact",
+                "nature": "challenging",
+                "active": false
+              },
+              {
+                "planet": "Mercury",
+                "target": "2:3",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Sign occupancy",
+                "kind": "Special contact",
+                "nature": "supportive",
+                "active": false
+              },
+              {
+                "planet": "Venus",
+                "target": "3:2",
+                "labels": [
+                  "H11 Aries"
+                ],
+                "houses": [
+                  11
+                ],
+                "direction": "Sign occupancy",
+                "kind": "Special contact",
+                "nature": "supportive",
+                "active": false
+              }
+            ],
+            "benefic": [
+              "Moon",
+              "Venus",
+              "Mercury"
+            ],
+            "malefic": [
+              "Sun"
+            ],
+            "challengingJanma": [
+              "Ketu"
+            ],
+            "convention": "Rau motion/nature · 28-star grid; personal Janma separate"
+          },
+          "annual": {
+            "year": 2026,
+            "start": 1791445114160,
+            "end": 1823003204590,
+            "rows": [
+              {
+                "role": "Mudda Dasha",
+                "lord": "Mercury",
+                "house": 11,
+                "start": 1809854000244.1667,
+                "end": 1814324729721.75,
+                "impact": {
+                  "status": "supportive",
+                  "core": [],
+                  "support": [
+                    11
+                  ],
+                  "competing": [],
+                  "relevant": true
+                }
+              },
+              {
+                "role": "Year lord",
+                "lord": "Saturn",
+                "house": 4,
+                "impact": {
+                  "status": "supportive",
+                  "core": [
+                    4
+                  ],
+                  "support": [],
+                  "competing": [],
+                  "relevant": true
+                }
+              },
+              {
+                "role": "Muntha",
+                "lord": "Moon",
+                "house": 8,
+                "impact": {
+                  "status": "challenging",
+                  "core": [],
+                  "support": [],
+                  "competing": [
+                    8
+                  ],
+                  "relevant": false
+                }
+              }
+            ],
+            "matched": true,
+            "status": "mixed",
+            "method": "heuristic contender score (not full Tajika Panchavargiya Bala)"
+          },
+          "combined": {
+            "label": "All checks match · competing links",
+            "tone": "mixed",
+            "qualified": true
+          },
+          "crossTone": "mixed"
+        },
+        {
+          "start": 1810675192841,
+          "end": 1810675882781,
+          "at": 1810675537810,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "transit": {
+            "status": "mixed",
+            "matched": true,
+            "hits": [
+              "Moon"
+            ],
+            "rows": [
+              {
+                "planet": "Sun",
+                "star": "Sun",
+                "sub": "Saturn",
+                "ssl": "Mercury",
+                "starHouses": [
+                  2,
+                  3,
+                  4
+                ],
+                "subHouses": [
+                  2,
+                  8,
+                  9,
+                  10
+                ],
+                "sslHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "active": [],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  3,
+                  8,
+                  10
+                ],
+                "status": "mixed",
+                "matched": false
+              },
+              {
+                "planet": "Moon",
+                "star": "Rahu",
+                "sub": "Ketu",
+                "ssl": "Jupiter",
+                "starHouses": [
+                  2,
+                  4
+                ],
+                "subHouses": [
+                  1,
+                  4,
+                  10
+                ],
+                "sslHouses": [
+                  4,
+                  7,
+                  10,
+                  12
+                ],
+                "active": [
+                  "Ketu"
+                ],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  10
+                ],
+                "status": "mixed",
+                "matched": true
+              },
+              {
+                "planet": "Jupiter",
+                "star": "Mercury",
+                "sub": "Rahu",
+                "ssl": "Jupiter",
+                "starHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "subHouses": [
+                  2,
+                  4
+                ],
+                "sslHouses": [
+                  4,
+                  7,
+                  10,
+                  12
+                ],
+                "active": [],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  10
+                ],
+                "status": "mixed",
+                "matched": false
+              },
+              {
+                "planet": "Saturn",
+                "star": "Mercury",
+                "sub": "Saturn",
+                "ssl": "Mercury",
+                "starHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "subHouses": [
+                  2,
+                  8,
+                  9,
+                  10
+                ],
+                "sslHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "active": [],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  8,
+                  10
+                ],
+                "status": "mixed",
+                "matched": false
+              }
+            ]
+          },
+          "parentStatus": "mixed",
+          "sbc": {
+            "status": "mixed",
+            "targets": [
+              {
+                "id": "4:6",
+                "label": "H4 Virgo",
+                "labels": [
+                  "H4 Virgo"
+                ],
+                "houses": [
+                  4
+                ]
+              },
+              {
+                "id": "4:8",
+                "label": "H4 lord Mercury · Hasta",
+                "labels": [
+                  "H4 lord Mercury · Hasta"
+                ],
+                "houses": [
+                  4
+                ]
+              },
+              {
+                "id": "3:2",
+                "label": "H11 Aries",
+                "labels": [
+                  "H11 Aries"
+                ],
+                "houses": [
+                  11
+                ]
+              },
+              {
+                "id": "0:5",
+                "label": "H11 lord Mars · Punarvasu",
+                "labels": [
+                  "H11 lord Mars · Punarvasu"
+                ],
+                "houses": [
+                  11
+                ]
+              },
+              {
+                "id": "2:3",
+                "label": "H12 Taurus",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ]
+              },
+              {
+                "id": "2:8",
+                "label": "H12 lord Venus · Purva Phalguni",
+                "labels": [
+                  "H12 lord Venus · Purva Phalguni"
+                ],
+                "houses": [
+                  12
+                ]
+              }
+            ],
+            "contacts": [
+              {
+                "planet": "Sun",
+                "target": "2:3",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Vama",
+                "kind": "Geometric Vedha",
+                "nature": "challenging",
+                "active": false
+              },
+              {
+                "planet": "Moon",
+                "target": "4:6",
+                "labels": [
+                  "H4 Virgo"
+                ],
+                "houses": [
+                  4
+                ],
+                "direction": "Dakshina",
+                "kind": "Geometric Vedha",
+                "nature": "supportive",
+                "active": true
+              },
+              {
+                "planet": "Venus",
+                "target": "2:8",
+                "labels": [
+                  "H12 lord Venus · Purva Phalguni"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Front",
+                "kind": "Geometric Vedha",
+                "nature": "supportive",
+                "active": false
+              },
+              {
+                "planet": "Sun",
+                "target": "2:3",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Sign occupancy",
+                "kind": "Special contact",
+                "nature": "challenging",
+                "active": false
+              },
+              {
+                "planet": "Mercury",
+                "target": "2:3",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Sign occupancy",
+                "kind": "Special contact",
+                "nature": "supportive",
+                "active": false
+              },
+              {
+                "planet": "Venus",
+                "target": "3:2",
+                "labels": [
+                  "H11 Aries"
+                ],
+                "houses": [
+                  11
+                ],
+                "direction": "Sign occupancy",
+                "kind": "Special contact",
+                "nature": "supportive",
+                "active": false
+              }
+            ],
+            "benefic": [
+              "Moon",
+              "Venus",
+              "Mercury"
+            ],
+            "malefic": [
+              "Sun"
+            ],
+            "challengingJanma": [
+              "Ketu"
+            ],
+            "convention": "Rau motion/nature · 28-star grid; personal Janma separate"
+          },
+          "annual": {
+            "year": 2026,
+            "start": 1791445114160,
+            "end": 1823003204590,
+            "rows": [
+              {
+                "role": "Mudda Dasha",
+                "lord": "Mercury",
+                "house": 11,
+                "start": 1809854000244.1667,
+                "end": 1814324729721.75,
+                "impact": {
+                  "status": "supportive",
+                  "core": [],
+                  "support": [
+                    11
+                  ],
+                  "competing": [],
+                  "relevant": true
+                }
+              },
+              {
+                "role": "Year lord",
+                "lord": "Saturn",
+                "house": 4,
+                "impact": {
+                  "status": "supportive",
+                  "core": [
+                    4
+                  ],
+                  "support": [],
+                  "competing": [],
+                  "relevant": true
+                }
+              },
+              {
+                "role": "Muntha",
+                "lord": "Moon",
+                "house": 8,
+                "impact": {
+                  "status": "challenging",
+                  "core": [],
+                  "support": [],
+                  "competing": [
+                    8
+                  ],
+                  "relevant": false
+                }
+              }
+            ],
+            "matched": true,
+            "status": "mixed",
+            "method": "heuristic contender score (not full Tajika Panchavargiya Bala)"
+          },
+          "combined": {
+            "label": "All checks match · competing links",
+            "tone": "mixed",
+            "qualified": true
+          },
+          "crossTone": "mixed"
+        },
+        {
+          "start": 1810675883661,
+          "end": 1810676701921,
+          "at": 1810676292790,
+          "status": "mixed",
+          "md": "Moon",
+          "ad": "Moon",
+          "pd": "Ketu",
+          "fast": [
+            "Moon"
+          ],
+          "transit": {
+            "status": "mixed",
+            "matched": true,
+            "hits": [
+              "Moon"
+            ],
+            "rows": [
+              {
+                "planet": "Sun",
+                "star": "Sun",
+                "sub": "Saturn",
+                "ssl": "Mercury",
+                "starHouses": [
+                  2,
+                  3,
+                  4
+                ],
+                "subHouses": [
+                  2,
+                  8,
+                  9,
+                  10
+                ],
+                "sslHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "active": [],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  3,
+                  8,
+                  10
+                ],
+                "status": "mixed",
+                "matched": false
+              },
+              {
+                "planet": "Moon",
+                "star": "Rahu",
+                "sub": "Ketu",
+                "ssl": "Saturn",
+                "starHouses": [
+                  2,
+                  4
+                ],
+                "subHouses": [
+                  1,
+                  4,
+                  10
+                ],
+                "sslHouses": [
+                  2,
+                  8,
+                  9,
+                  10
+                ],
+                "active": [
+                  "Ketu"
+                ],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  8,
+                  10
+                ],
+                "status": "mixed",
+                "matched": true
+              },
+              {
+                "planet": "Jupiter",
+                "star": "Mercury",
+                "sub": "Rahu",
+                "ssl": "Jupiter",
+                "starHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "subHouses": [
+                  2,
+                  4
+                ],
+                "sslHouses": [
+                  4,
+                  7,
+                  10,
+                  12
+                ],
+                "active": [],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  10
+                ],
+                "status": "mixed",
+                "matched": false
+              },
+              {
+                "planet": "Saturn",
+                "star": "Mercury",
+                "sub": "Saturn",
+                "ssl": "Mercury",
+                "starHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "subHouses": [
+                  2,
+                  8,
+                  9,
+                  10
+                ],
+                "sslHouses": [
+                  1,
+                  2,
+                  4
+                ],
+                "active": [],
+                "core": [
+                  4
+                ],
+                "competing": [
+                  8,
+                  10
+                ],
+                "status": "mixed",
+                "matched": false
+              }
+            ]
+          },
+          "parentStatus": "mixed",
+          "sbc": {
+            "status": "mixed",
+            "targets": [
+              {
+                "id": "4:6",
+                "label": "H4 Virgo",
+                "labels": [
+                  "H4 Virgo"
+                ],
+                "houses": [
+                  4
+                ]
+              },
+              {
+                "id": "4:8",
+                "label": "H4 lord Mercury · Hasta",
+                "labels": [
+                  "H4 lord Mercury · Hasta"
+                ],
+                "houses": [
+                  4
+                ]
+              },
+              {
+                "id": "3:2",
+                "label": "H11 Aries",
+                "labels": [
+                  "H11 Aries"
+                ],
+                "houses": [
+                  11
+                ]
+              },
+              {
+                "id": "0:5",
+                "label": "H11 lord Mars · Punarvasu",
+                "labels": [
+                  "H11 lord Mars · Punarvasu"
+                ],
+                "houses": [
+                  11
+                ]
+              },
+              {
+                "id": "2:3",
+                "label": "H12 Taurus",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ]
+              },
+              {
+                "id": "2:8",
+                "label": "H12 lord Venus · Purva Phalguni",
+                "labels": [
+                  "H12 lord Venus · Purva Phalguni"
+                ],
+                "houses": [
+                  12
+                ]
+              }
+            ],
+            "contacts": [
+              {
+                "planet": "Sun",
+                "target": "2:3",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Vama",
+                "kind": "Geometric Vedha",
+                "nature": "challenging",
+                "active": false
+              },
+              {
+                "planet": "Moon",
+                "target": "4:6",
+                "labels": [
+                  "H4 Virgo"
+                ],
+                "houses": [
+                  4
+                ],
+                "direction": "Dakshina",
+                "kind": "Geometric Vedha",
+                "nature": "supportive",
+                "active": true
+              },
+              {
+                "planet": "Venus",
+                "target": "2:8",
+                "labels": [
+                  "H12 lord Venus · Purva Phalguni"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Front",
+                "kind": "Geometric Vedha",
+                "nature": "supportive",
+                "active": false
+              },
+              {
+                "planet": "Sun",
+                "target": "2:3",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Sign occupancy",
+                "kind": "Special contact",
+                "nature": "challenging",
+                "active": false
+              },
+              {
+                "planet": "Mercury",
+                "target": "2:3",
+                "labels": [
+                  "H12 Taurus"
+                ],
+                "houses": [
+                  12
+                ],
+                "direction": "Sign occupancy",
+                "kind": "Special contact",
+                "nature": "supportive",
+                "active": false
+              },
+              {
+                "planet": "Venus",
+                "target": "3:2",
+                "labels": [
+                  "H11 Aries"
+                ],
+                "houses": [
+                  11
+                ],
+                "direction": "Sign occupancy",
+                "kind": "Special contact",
+                "nature": "supportive",
+                "active": false
+              }
+            ],
+            "benefic": [
+              "Moon",
+              "Venus",
+              "Mercury"
+            ],
+            "malefic": [
+              "Sun"
+            ],
+            "challengingJanma": [
+              "Ketu"
+            ],
+            "convention": "Rau motion/nature · 28-star grid; personal Janma separate"
+          },
+          "annual": {
+            "year": 2026,
+            "start": 1791445114160,
+            "end": 1823003204590,
+            "rows": [
+              {
+                "role": "Mudda Dasha",
+                "lord": "Mercury",
+                "house": 11,
+                "start": 1809854000244.1667,
+                "end": 1814324729721.75,
+                "impact": {
+                  "status": "supportive",
+                  "core": [],
+                  "support": [
+                    11
+                  ],
+                  "competing": [],
+                  "relevant": true
+                }
+              },
+              {
+                "role": "Year lord",
+                "lord": "Saturn",
+                "house": 4,
+                "impact": {
+                  "status": "supportive",
+                  "core": [
+                    4
+                  ],
+                  "support": [],
+                  "competing": [],
+                  "relevant": true
+                }
+              },
+              {
+                "role": "Muntha",
+                "lord": "Moon",
+                "house": 8,
+                "impact": {
+                  "status": "challenging",
+                  "core": [],
+                  "support": [],
+                  "competing": [
+                    8
+                  ],
+                  "relevant": false
+                }
+              }
+            ],
+            "matched": true,
+            "status": "mixed",
+            "method": "heuristic contender score (not full Tajika Panchavargiya Bala)"
+          },
+          "combined": {
+            "label": "All checks match · competing links",
+            "tone": "mixed",
+            "qualified": true
+          },
+          "crossTone": "mixed"
+        }
+      ],
+      "checkedSegments": 84,
+      "missingSegments": 0
+    },
+    {
+      "id": 5,
+      "cusp": 5,
+      "name": "Creative or learning projects",
+      "promise": {
+        "cusp": {
+          "house": 5,
+          "sid": 193.3194955858462,
+          "rasLord": "Venus",
+          "nakLord": "Rahu",
+          "subLord": "Mercury",
+          "subSubLord": "Sun"
+        },
+        "stellar": {
+          "status": "neutral",
+          "core": [],
+          "support": [],
+          "competing": [],
+          "relevant": false
+        },
+        "sl": {
+          "status": "neutral",
+          "core": [],
+          "support": [],
+          "competing": [],
+          "relevant": false
+        },
+        "ss": {
+          "status": "supportive",
+          "core": [],
+          "support": [
+            3
+          ],
+          "competing": [],
+          "relevant": true
+        },
+        "starHouses": [
+          4
+        ],
+        "subHouses": [
+          1,
+          2,
+          4
+        ],
+        "sslHouses": [
+          2,
+          3,
+          4
+        ],
+        "guide": null,
+        "coreMatched": false,
+        "matched": false,
+        "status": "neutral"
+      },
+      "core": [
+        5
+      ],
+      "support": [
+        3,
+        9,
+        11
+      ],
+      "competing": [
+        8,
+        12
+      ],
+      "windows": [],
+      "matched": 0,
+      "intervals": [],
+      "details": [],
+      "checkedSegments": 0,
+      "missingSegments": 0
+    },
+    {
+      "id": 6,
+      "cusp": 6,
+      "name": "Service and work routine",
+      "promise": {
+        "cusp": {
+          "house": 6,
+          "sid": 226.33955543862976,
+          "rasLord": "Mars",
+          "nakLord": "Saturn",
+          "subLord": "Jupiter",
+          "subSubLord": "Mars"
+        },
+        "stellar": {
+          "status": "mixed",
+          "core": [],
+          "support": [
+            2
+          ],
+          "competing": [
+            9
+          ],
+          "relevant": true
+        },
+        "sl": {
+          "status": "supportive",
+          "core": [],
+          "support": [
+            10
+          ],
+          "competing": [],
+          "relevant": true
+        },
+        "ss": {
+          "status": "supportive",
+          "core": [
+            6
+          ],
+          "support": [
+            10,
+            11
+          ],
+          "competing": [],
+          "relevant": true
+        },
+        "starHouses": [
+          2,
+          8,
+          9
+        ],
+        "subHouses": [
+          4,
+          7,
+          10,
+          12
+        ],
+        "sslHouses": [
+          1,
+          6,
+          7,
+          10,
+          11,
+          12
+        ],
+        "guide": {
+          "label": "Employment / service",
+          "cusp": 10,
+          "csl": "Venus",
+          "passed": false,
+          "positive": [],
+          "negative": [
+            5
+          ],
+          "rule": "10th CSL → 6th supports service; 5th/9th are shown as the guide’s job-disruption factors."
+        },
+        "coreMatched": false,
+        "matched": false,
+        "status": "mixed"
+      },
+      "core": [
+        6
+      ],
+      "support": [
+        2,
+        10,
+        11
+      ],
+      "competing": [
+        5,
+        9
+      ],
+      "windows": [],
+      "matched": 0,
+      "intervals": [],
+      "details": [],
+      "checkedSegments": 0,
+      "missingSegments": 0
+    },
+    {
+      "id": 7,
+      "cusp": 7,
+      "name": "Marriage and partnership",
+      "promise": {
+        "cusp": {
+          "house": 7,
+          "sid": 256.8942378322945,
+          "rasLord": "Jupiter",
+          "nakLord": "Venus",
+          "subLord": "Moon",
+          "subSubLord": "Mercury"
+        },
+        "stellar": {
+          "status": "challenging",
+          "core": [],
+          "support": [],
+          "competing": [
+            12
+          ],
+          "relevant": false
+        },
+        "sl": {
+          "status": "mixed",
+          "core": [],
+          "support": [
+            2
+          ],
+          "competing": [
+            1
+          ],
+          "relevant": true
+        },
+        "ss": {
+          "status": "mixed",
+          "core": [],
+          "support": [
+            2
+          ],
+          "competing": [
+            1
+          ],
+          "relevant": true
+        },
+        "starHouses": [
+          3,
+          5,
+          12
+        ],
+        "subHouses": [
+          1,
+          2,
+          4
+        ],
+        "sslHouses": [
+          1,
+          2,
+          4
+        ],
+        "guide": {
+          "label": "Marriage",
+          "cusp": 7,
+          "csl": "Moon",
+          "passed": true,
+          "positive": [
+            2
+          ],
+          "negative": [
+            1
+          ],
+          "rule": "7th CSL should connect to 2, 7 or 11; negative links are shown separately, not treated as automatic denial."
+        },
+        "coreMatched": false,
+        "matched": true,
+        "status": "mixed"
+      },
+      "core": [
+        7
+      ],
+      "support": [
+        2,
+        11
+      ],
+      "competing": [
+        1,
+        6,
+        8,
+        9,
+        10,
+        12
+      ],
+      "windows": [],
+      "matched": 0,
+      "intervals": [],
+      "details": [],
+      "checkedSegments": 0,
+      "missingSegments": 0
+    },
+    {
+      "id": 8,
+      "cusp": 7,
+      "name": "Business and clients",
+      "promise": {
+        "cusp": {
+          "house": 7,
+          "sid": 256.8942378322945,
+          "rasLord": "Jupiter",
+          "nakLord": "Venus",
+          "subLord": "Moon",
+          "subSubLord": "Mercury"
+        },
+        "stellar": {
+          "status": "challenging",
+          "core": [],
+          "support": [],
+          "competing": [
+            5,
+            12
+          ],
+          "relevant": false
+        },
+        "sl": {
+          "status": "supportive",
+          "core": [],
+          "support": [
+            2
+          ],
+          "competing": [],
+          "relevant": true
+        },
+        "ss": {
+          "status": "supportive",
+          "core": [],
+          "support": [
+            2
+          ],
+          "competing": [],
+          "relevant": true
+        },
+        "starHouses": [
+          3,
+          5,
+          12
+        ],
+        "subHouses": [
+          1,
+          2,
+          4
+        ],
+        "sslHouses": [
+          1,
+          2,
+          4
+        ],
+        "guide": {
+          "label": "Independent business / commerce",
+          "cusp": 10,
+          "csl": "Venus",
+          "passed": false,
+          "positive": [],
+          "negative": [
+            5,
+            12
+          ],
+          "rule": "10th CSL → 7th supports trade; 6th is shown as the 12th-from-7th counter-factor."
+        },
+        "coreMatched": false,
+        "matched": false,
+        "status": "mixed"
+      },
+      "core": [
+        7
+      ],
+      "support": [
+        2,
+        10,
+        11
+      ],
+      "competing": [
+        5,
+        6,
+        8,
+        9,
+        12
+      ],
+      "windows": [],
+      "matched": 0,
+      "intervals": [],
+      "details": [],
+      "checkedSegments": 0,
+      "missingSegments": 0
+    },
+    {
+      "id": 9,
+      "cusp": 8,
+      "name": "Shared resources and administration",
+      "promise": {
+        "cusp": {
+          "house": 8,
+          "sid": 281.55980295301924,
+          "rasLord": "Saturn",
+          "nakLord": "Moon",
+          "subLord": "Mars",
+          "subSubLord": "Mercury"
+        },
+        "stellar": {
+          "status": "supportive",
+          "core": [],
+          "support": [
+            2
+          ],
+          "competing": [],
+          "relevant": true
+        },
+        "sl": {
+          "status": "mixed",
+          "core": [],
+          "support": [
+            11
+          ],
+          "competing": [
+            6,
+            12
+          ],
+          "relevant": true
+        },
+        "ss": {
+          "status": "supportive",
+          "core": [],
+          "support": [
+            2
+          ],
+          "competing": [],
+          "relevant": true
+        },
+        "starHouses": [
+          2
+        ],
+        "subHouses": [
+          1,
+          6,
+          7,
+          10,
+          11,
+          12
+        ],
+        "sslHouses": [
+          1,
+          2,
+          4
+        ],
+        "guide": null,
+        "coreMatched": false,
+        "matched": false,
+        "status": "mixed"
+      },
+      "core": [
+        8
+      ],
+      "support": [
+        2,
+        11
+      ],
+      "competing": [
+        6,
+        12
+      ],
+      "windows": [],
+      "matched": 0,
+      "intervals": [],
+      "details": [],
+      "checkedSegments": 0,
+      "missingSegments": 0
+    },
+    {
+      "id": 10,
+      "cusp": 9,
+      "name": "Study and distant journeys",
+      "promise": {
+        "cusp": {
+          "house": 9,
+          "sid": 308.61804623304397,
+          "rasLord": "Saturn",
+          "nakLord": "Rahu",
+          "subLord": "Rahu",
+          "subSubLord": "Mars"
+        },
+        "stellar": {
+          "status": "neutral",
+          "core": [],
+          "support": [],
+          "competing": [],
+          "relevant": false
+        },
+        "sl": {
+          "status": "neutral",
+          "core": [],
+          "support": [],
+          "competing": [],
+          "relevant": false
+        },
+        "ss": {
+          "status": "mixed",
+          "core": [],
+          "support": [
+            12
+          ],
+          "competing": [
+            6
+          ],
+          "relevant": true
+        },
+        "starHouses": [
+          4
+        ],
+        "subHouses": [
+          2,
+          4
+        ],
+        "sslHouses": [
+          1,
+          6,
+          7,
+          10,
+          11,
+          12
+        ],
+        "guide": null,
+        "coreMatched": false,
+        "matched": false,
+        "status": "challenging"
+      },
+      "core": [
+        9
+      ],
+      "support": [
+        3,
+        12
+      ],
+      "competing": [
+        6,
+        8
+      ],
+      "windows": [],
+      "matched": 0,
+      "intervals": [],
+      "details": [],
+      "checkedSegments": 0,
+      "missingSegments": 0
+    },
+    {
+      "id": 11,
+      "cusp": 10,
+      "name": "Career and professional role",
+      "promise": {
+        "cusp": {
+          "house": 10,
+          "sid": 339.6168705893214,
+          "rasLord": "Jupiter",
+          "nakLord": "Saturn",
+          "subLord": "Venus",
+          "subSubLord": "Saturn"
+        },
+        "stellar": {
+          "status": "mixed",
+          "core": [],
+          "support": [
+            2
+          ],
+          "competing": [
+            9
+          ],
+          "relevant": true
+        },
+        "sl": {
+          "status": "challenging",
+          "core": [],
+          "support": [],
+          "competing": [
+            5
+          ],
+          "relevant": false
+        },
+        "ss": {
+          "status": "mixed",
+          "core": [
+            10
+          ],
+          "support": [
+            2
+          ],
+          "competing": [
+            9
+          ],
+          "relevant": true
+        },
+        "starHouses": [
+          2,
+          8,
+          9
+        ],
+        "subHouses": [
+          3,
+          5,
+          12
+        ],
+        "sslHouses": [
+          2,
+          8,
+          9,
+          10
+        ],
+        "guide": {
+          "label": "Employment / service",
+          "cusp": 10,
+          "csl": "Venus",
+          "passed": false,
+          "positive": [],
+          "negative": [
+            5
+          ],
+          "rule": "10th CSL → 6th supports service; 5th/9th are shown as the guide’s job-disruption factors."
+        },
+        "coreMatched": false,
+        "matched": false,
+        "status": "challenging"
+      },
+      "core": [
+        10
+      ],
+      "support": [
+        2,
+        6,
+        11
+      ],
+      "competing": [
+        5,
+        9
+      ],
+      "windows": [],
+      "matched": 0,
+      "intervals": [],
+      "details": [],
+      "checkedSegments": 0,
+      "missingSegments": 0
+    },
+    {
+      "id": 12,
+      "cusp": 11,
+      "name": "Networks and fulfilment",
+      "promise": {
+        "cusp": {
+          "house": 11,
+          "sid": 13.319495585846141,
+          "rasLord": "Mars",
+          "nakLord": "Ketu",
+          "subLord": "Mercury",
+          "subSubLord": "Saturn"
+        },
+        "stellar": {
+          "status": "supportive",
+          "core": [],
+          "support": [
+            10
+          ],
+          "competing": [],
+          "relevant": true
+        },
+        "sl": {
+          "status": "supportive",
+          "core": [],
+          "support": [
+            2
+          ],
+          "competing": [],
+          "relevant": true
+        },
+        "ss": {
+          "status": "mixed",
+          "core": [],
+          "support": [
+            2,
+            10
+          ],
+          "competing": [
+            8
+          ],
+          "relevant": true
+        },
+        "starHouses": [
+          10
+        ],
+        "subHouses": [
+          1,
+          2,
+          4
+        ],
+        "sslHouses": [
+          2,
+          8,
+          9,
+          10
+        ],
+        "guide": null,
+        "coreMatched": false,
+        "matched": false,
+        "status": "mixed"
+      },
+      "core": [
+        11
+      ],
+      "support": [
+        2,
+        10
+      ],
+      "competing": [
+        8,
+        12
+      ],
+      "windows": [],
+      "matched": 0,
+      "intervals": [],
+      "details": [],
+      "checkedSegments": 0,
+      "missingSegments": 0
+    },
+    {
+      "id": 13,
+      "cusp": 12,
+      "name": "Foreign connections and completion",
+      "promise": {
+        "cusp": {
+          "house": 12,
+          "sid": 46.3395554386297,
+          "rasLord": "Venus",
+          "nakLord": "Moon",
+          "subLord": "Saturn",
+          "subSubLord": "Ketu"
+        },
+        "stellar": {
+          "status": "challenging",
+          "core": [],
+          "support": [],
+          "competing": [
+            2
+          ],
+          "relevant": false
+        },
+        "sl": {
+          "status": "mixed",
+          "core": [],
+          "support": [
+            9
+          ],
+          "competing": [
+            2
+          ],
+          "relevant": true
+        },
+        "ss": {
+          "status": "challenging",
+          "core": [],
+          "support": [],
+          "competing": [
+            4
+          ],
+          "relevant": false
+        },
+        "starHouses": [
+          2
+        ],
+        "subHouses": [
+          2,
+          8,
+          9,
+          10
+        ],
+        "sslHouses": [
+          1,
+          4,
+          10
+        ],
+        "guide": {
+          "label": "Foreign travel / away from home",
+          "cusp": 12,
+          "csl": "Saturn",
+          "passed": true,
+          "positive": [
+            9
+          ],
+          "negative": [
+            2
+          ],
+          "rule": "3 = departure, 9 = long travel, 12 = foreign land."
+        },
+        "coreMatched": false,
+        "matched": true,
+        "status": "mixed"
+      },
+      "core": [
+        12
+      ],
+      "support": [
+        3,
+        9
+      ],
+      "competing": [
+        2,
+        4,
+        11
+      ],
+      "windows": [],
+      "matched": 0,
+      "intervals": [],
+      "details": [],
+      "checkedSegments": 0,
+      "missingSegments": 0
+    }
+  ],
+  "chunks": [
+    {
+      "start": 1810636044598,
+      "end": 1810722444598,
+      "members": [
+        4
+      ],
+      "rootCount": 83,
+      "boundaryEvents": [
+        {
+          "planet": "Moon",
+          "level": 189.1851851851852,
+          "lo": 1810637386687,
+          "hi": 1810637387566
+        },
+        {
+          "planet": "Moon",
+          "level": 189.43703703703704,
+          "lo": 1810639051336,
+          "hi": 1810639052215
+        },
+        {
+          "planet": "Moon",
+          "level": 189.54074074074074,
+          "lo": 1810639737761,
+          "hi": 1810639738640
+        },
+        {
+          "planet": "Moon",
+          "level": 189.83703703703705,
+          "lo": 1810641696844,
+          "hi": 1810641697723
+        },
+        {
+          "planet": "Moon",
+          "level": 189.92592592592595,
+          "lo": 1810642284832,
+          "hi": 1810642285711
+        },
+        {
+          "planet": "Moon",
+          "level": 190.0740740740741,
+          "lo": 1810643264812,
+          "hi": 1810643265691
+        },
+        {
+          "planet": "Moon",
+          "level": 190.1777777777778,
+          "lo": 1810643951238,
+          "hi": 1810643952117
+        },
+        {
+          "planet": "Moon",
+          "level": 190.44444444444446,
+          "lo": 1810645716082,
+          "hi": 1810645716961
+        },
+        {
+          "planet": "Moon",
+          "level": 190.7787037037037,
+          "lo": 1810647929167,
+          "hi": 1810647930046
+        },
+        {
+          "planet": "Moon",
+          "level": 191.07777777777778,
+          "lo": 1810649910223,
+          "hi": 1810649911101
+        },
+        {
+          "planet": "Moon",
+          "level": 191.20092592592593,
+          "lo": 1810650726726,
+          "hi": 1810650727605
+        },
+        {
+          "planet": "Moon",
+          "level": 191.55277777777778,
+          "lo": 1810653058465,
+          "hi": 1810653059344
+        },
+        {
+          "planet": "Moon",
+          "level": 191.65833333333333,
+          "lo": 1810653758074,
+          "hi": 1810653758953
+        },
+        {
+          "planet": "Moon",
+          "level": 191.83425925925926,
+          "lo": 1810654924382,
+          "hi": 1810654925261
+        },
+        {
+          "planet": "Moon",
+          "level": 191.9574074074074,
+          "lo": 1810655740886,
+          "hi": 1810655741765
+        },
+        {
+          "planet": "Moon",
+          "level": 192.27407407407406,
+          "lo": 1810657841473,
+          "hi": 1810657842351
+        },
+        {
+          "planet": "Moon",
+          "level": 192.55555555555557,
+          "lo": 1810659709148,
+          "hi": 1810659710027
+        },
+        {
+          "planet": "Moon",
+          "level": 192.82314814814816,
+          "lo": 1810661485417,
+          "hi": 1810661486296
+        },
+        {
+          "planet": "Moon",
+          "level": 192.93333333333334,
+          "lo": 1810662216667,
+          "hi": 1810662217546
+        },
+        {
+          "planet": "Sun",
+          "level": 33.33425925925926,
+          "lo": 1810662476824,
+          "hi": 1810662477703
+        },
+        {
+          "planet": "Moon",
+          "level": 193.24814814814815,
+          "lo": 1810664307586,
+          "hi": 1810664308465
+        },
+        {
+          "planet": "Moon",
+          "level": 193.34259259259258,
+          "lo": 1810664935125,
+          "hi": 1810664936004
+        },
+        {
+          "planet": "Moon",
+          "level": 193.5,
+          "lo": 1810665981023,
+          "hi": 1810665981902
+        },
+        {
+          "planet": "Moon",
+          "level": 193.61018518518517,
+          "lo": 1810666713152,
+          "hi": 1810666714031
+        },
+        {
+          "planet": "Moon",
+          "level": 193.8935185185185,
+          "lo": 1810668595769,
+          "hi": 1810668596648
+        },
+        {
+          "planet": "Moon",
+          "level": 194.14537037037036,
+          "lo": 1810670270086,
+          "hi": 1810670270965
+        },
+        {
+          "planet": "Moon",
+          "level": 194.44444444444446,
+          "lo": 1810672259929,
+          "hi": 1810672260808
+        },
+        {
+          "planet": "Moon",
+          "level": 194.48981481481482,
+          "lo": 1810672561394,
+          "hi": 1810672562273
+        },
+        {
+          "planet": "Moon",
+          "level": 194.61944444444444,
+          "lo": 1810673423601,
+          "hi": 1810673424480
+        },
+        {
+          "planet": "Moon",
+          "level": 194.65833333333333,
+          "lo": 1810673682879,
+          "hi": 1810673683757
+        },
+        {
+          "planet": "Moon",
+          "level": 194.72314814814814,
+          "lo": 1810674113542,
+          "hi": 1810674114421
+        },
+        {
+          "planet": "Moon",
+          "level": 194.7685185185185,
+          "lo": 1810674415886,
+          "hi": 1810674416765
+        },
+        {
+          "planet": "Moon",
+          "level": 194.88518518518518,
+          "lo": 1810675191961,
+          "hi": 1810675192840
+        },
+        {
+          "planet": "Moon",
+          "level": 194.98888888888888,
+          "lo": 1810675882781,
+          "hi": 1810675883660
+        },
+        {
+          "planet": "Moon",
+          "level": 195.11203703703703,
+          "lo": 1810676701921,
+          "hi": 1810676702800
+        },
+        {
+          "planet": "Moon",
+          "level": 195.22222222222223,
+          "lo": 1810677435808,
+          "hi": 1810677436687
+        },
+        {
+          "planet": "Moon",
+          "level": 195.5925925925926,
+          "lo": 1810679902898,
+          "hi": 1810679903777
+        },
+        {
+          "planet": "Moon",
+          "level": 195.70370370370372,
+          "lo": 1810680642937,
+          "hi": 1810680643816
+        },
+        {
+          "planet": "Moon",
+          "level": 195.8888888888889,
+          "lo": 1810681876921,
+          "hi": 1810681877800
+        },
+        {
+          "planet": "Moon",
+          "level": 196.01851851851853,
+          "lo": 1810682740886,
+          "hi": 1810682741765
+        },
+        {
+          "planet": "Moon",
+          "level": 196.35185185185188,
+          "lo": 1810684962761,
+          "hi": 1810684963640
+        },
+        {
+          "planet": "Moon",
+          "level": 196.64814814814818,
+          "lo": 1810686938542,
+          "hi": 1810686939421
+        },
+        {
+          "planet": "Moon",
+          "level": 197.00000000000003,
+          "lo": 1810689286101,
+          "hi": 1810689286980
+        },
+        {
+          "planet": "Sun",
+          "level": 33.63333333333334,
+          "lo": 1810689315984,
+          "hi": 1810689316863
+        },
+        {
+          "planet": "Moon",
+          "level": 197.31481481481484,
+          "lo": 1810691387566,
+          "hi": 1810691388445
+        },
+        {
+          "planet": "Moon",
+          "level": 197.44444444444446,
+          "lo": 1810692253288,
+          "hi": 1810692254167
+        },
+        {
+          "planet": "Moon",
+          "level": 197.4777777777778,
+          "lo": 1810692475652,
+          "hi": 1810692476531
+        },
+        {
+          "planet": "Moon",
+          "level": 197.53333333333333,
+          "lo": 1810692846550,
+          "hi": 1810692847429
+        },
+        {
+          "planet": "Moon",
+          "level": 197.57222222222222,
+          "lo": 1810693105828,
+          "hi": 1810693106707
+        },
+        {
+          "planet": "Moon",
+          "level": 197.67222222222222,
+          "lo": 1810693773796,
+          "hi": 1810693774675
+        },
+        {
+          "planet": "Moon",
+          "level": 197.76111111111112,
+          "lo": 1810694367937,
+          "hi": 1810694368816
+        },
+        {
+          "planet": "Moon",
+          "level": 197.86666666666667,
+          "lo": 1810695072820,
+          "hi": 1810695073699
+        },
+        {
+          "planet": "Moon",
+          "level": 197.9611111111111,
+          "lo": 1810695703875,
+          "hi": 1810695704754
+        },
+        {
+          "planet": "Moon",
+          "level": 198,
+          "lo": 1810695964031,
+          "hi": 1810695964910
+        },
+        {
+          "planet": "Moon",
+          "level": 198.11111111111111,
+          "lo": 1810696705828,
+          "hi": 1810696706707
+        },
+        {
+          "planet": "Moon",
+          "level": 198.2037037037037,
+          "lo": 1810697324578,
+          "hi": 1810697325457
+        },
+        {
+          "planet": "Moon",
+          "level": 198.2685185185185,
+          "lo": 1810697757879,
+          "hi": 1810697758757
+        },
+        {
+          "planet": "Moon",
+          "level": 198.43518518518516,
+          "lo": 1810698872332,
+          "hi": 1810698873211
+        },
+        {
+          "planet": "Moon",
+          "level": 198.58333333333331,
+          "lo": 1810699862859,
+          "hi": 1810699863738
+        },
+        {
+          "planet": "Sun",
+          "level": 33.75648148148149,
+          "lo": 1810700368230,
+          "hi": 1810700369109
+        },
+        {
+          "planet": "Moon",
+          "level": 198.75925925925924,
+          "lo": 1810701039715,
+          "hi": 1810701040594
+        },
+        {
+          "planet": "Moon",
+          "level": 198.91666666666666,
+          "lo": 1810702091765,
+          "hi": 1810702092644
+        },
+        {
+          "planet": "Moon",
+          "level": 198.98148148148147,
+          "lo": 1810702525945,
+          "hi": 1810702526824
+        },
+        {
+          "planet": "Moon",
+          "level": 199.16666666666666,
+          "lo": 1810703765203,
+          "hi": 1810703766082
+        },
+        {
+          "planet": "Moon",
+          "level": 199.22222222222223,
+          "lo": 1810704136980,
+          "hi": 1810704137859
+        },
+        {
+          "planet": "Moon",
+          "level": 199.2675925925926,
+          "lo": 1810704440203,
+          "hi": 1810704441082
+        },
+        {
+          "planet": "Moon",
+          "level": 199.38425925925927,
+          "lo": 1810705220671,
+          "hi": 1810705221550
+        },
+        {
+          "planet": "Moon",
+          "level": 199.48796296296297,
+          "lo": 1810705915007,
+          "hi": 1810705915886
+        },
+        {
+          "planet": "Moon",
+          "level": 199.61111111111111,
+          "lo": 1810706739421,
+          "hi": 1810706740300
+        },
+        {
+          "planet": "Moon",
+          "level": 199.7212962962963,
+          "lo": 1810707477703,
+          "hi": 1810707478582
+        },
+        {
+          "planet": "Moon",
+          "level": 199.76666666666665,
+          "lo": 1810707780925,
+          "hi": 1810707781804
+        },
+        {
+          "planet": "Moon",
+          "level": 199.89629629629627,
+          "lo": 1810708649285,
+          "hi": 1810708650163
+        },
+        {
+          "planet": "Moon",
+          "level": 199.93518518518516,
+          "lo": 1810708910320,
+          "hi": 1810708911199
+        },
+        {
+          "planet": "Moon",
+          "level": 200,
+          "lo": 1810709344500,
+          "hi": 1810709345379
+        },
+        {
+          "planet": "Moon",
+          "level": 200.23703703703703,
+          "lo": 1810710932683,
+          "hi": 1810710933562
+        },
+        {
+          "planet": "Moon",
+          "level": 200.5185185185185,
+          "lo": 1810712818816,
+          "hi": 1810712819695
+        },
+        {
+          "planet": "Moon",
+          "level": 200.77037037037036,
+          "lo": 1810714507195,
+          "hi": 1810714508074
+        },
+        {
+          "planet": "Moon",
+          "level": 200.87407407407406,
+          "lo": 1810715202410,
+          "hi": 1810715203288
+        },
+        {
+          "planet": "Moon",
+          "level": 201.17037037037036,
+          "lo": 1810717190496,
+          "hi": 1810717191375
+        },
+        {
+          "planet": "Moon",
+          "level": 201.25925925925927,
+          "lo": 1810717786394,
+          "hi": 1810717787273
+        },
+        {
+          "planet": "Moon",
+          "level": 201.40740740740742,
+          "lo": 1810718780437,
+          "hi": 1810718781316
+        },
+        {
+          "planet": "Moon",
+          "level": 201.51111111111112,
+          "lo": 1810719476531,
+          "hi": 1810719477410
+        },
+        {
+          "planet": "Moon",
+          "level": 201.77777777777777,
+          "lo": 1810721266863,
+          "hi": 1810721267742
+        }
+      ],
+      "segmentCount": 84,
+      "excludedMs": 73034
+    }
+  ],
+  "calls": 983,
+  "roots": 83,
+  "coverageMs": 86400000,
+  "excludedMs": 73034,
+  "status": "calculated",
+  "eligibleMs": 12666870000,
+  "plannedMs": 86400000,
+  "groupCount": 6,
+  "truncated": true,
+  "notes": [
+    "Detailed transit coverage is limited to the earliest completed candidate intervals. Later eligible periods remain unrefined."
+  ],
+  "source": "Swiss Ephemeris",
+  "crossChecks": 8,
+  "annualCharts": 1,
+  "elapsedMs": 93
+}

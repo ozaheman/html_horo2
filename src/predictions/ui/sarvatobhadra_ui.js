@@ -89,6 +89,12 @@ function evaluateAt(date,ctx,options){
  if(keyFor(root.BIRTH)!==ctx.key)throw Error('Birth profile or ephemeris settings changed. Reopen SBC to recalculate.');
  return E.evaluate({natal:ctx.natal,asc:ctx.asc,transits:transitAt(date,ctx),dasha:getDasha(date,ctx.birth,ctx.tree),options});
 }
+const timelineNature=w=>M?.tone(w.nature)||'undetermined';
+function timelineSelection(wins,filter='all',limit=250){
+ const sorted=[...wins.filter(w=>w.dasha==='active'),...wins.filter(w=>w.dasha!=='active')];
+ const matches=sorted.filter(w=>filter==='all'||timelineNature(w)===filter);
+ return {total:matches.length,rows:matches.slice(0,limit)};
+}
 const table=(heads,rows)=>'<div class="sbc-table-wrap"><table class="sbc-table"><thead><tr>'+heads.map(x=>'<th scope="col">'+esc(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+((M&&D&&Object.hasOwn(M.PALETTE,x))?D.badge(x,false):esc(x))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
 const selectOptions=(type)=>'<option value="">Not specified</option>'+E.cells.filter(c=>c.type===type).map(c=>{const aliases=Object.entries(type==='swara'?R?.swaraMap||{}:R?.aksharaMap||{}).filter(([,id])=>id===c.id).map(([sound])=>sound).join('/');return `<option value="${c.id}">${esc(aliases?aliases+' · '+c.referenceLabel:c.referenceLabel)} (R${c.r+1}, C${c.c+1})</option>`;}).join('');
 function savedProfiles(){try{const p=root.getSavedProfiles?.();return Array.isArray(p)?p.filter(x=>x&&typeof x==='object'):[];}catch(_){return [];}}
@@ -339,15 +345,21 @@ function mount(container,{targetDate=new Date(),endDate=null,scope='',mode='pred
     return rows;
    }});
    if(!current())return;
-   const wins=scanned.intervals, active=wins.filter(w=>w.dasha==='active'),rows=[...active,...wins.filter(w=>w.dasha!=='active')].slice(0,250);
+   const wins=scanned.intervals,active=wins.filter(w=>w.dasha==='active');
    const bound=(b,clipped)=>b?fmt(b.lo)+' — '+fmt(b.hi):clipped;
    const duration=Math.max(1,scanned.end-scanned.start),pct=n=>Math.min(100,Math.max(0,100*(n-scanned.start)/duration));
-   const chartRows=rows.slice(0,60).map(w=>{const left=pct(w.ingress?.hi??scanned.start),right=pct(w.egress?.lo??scanned.end);return '<div class="sbc-timeline-row"><span title="'+esc(w.target)+'">'+esc(w.owner==='partner'?'P':'N')+' · '+esc(w.planet)+' · '+esc(w.mechanism)+'</span><div class="sbc-timeline-track"><i class="'+(w.owner==='partner'?'partner ':'')+(w.dasha==='active'?'active ':'')+'sbc-tone-'+(M?.tone(w.nature)||'undetermined')+'" style="left:'+left.toFixed(4)+'%;width:'+Math.max(.25,right-left).toFixed(4)+'%" title="'+esc(w.target)+' · '+esc(w.dasha)+'"></i></div></div>';}).join('');
-   const chart='<div class="sbc-timeline-chart"><div class="sbc-timeline-axis"><span>'+esc(fmt(scanned.start))+'</span><span>'+esc(fmt(scanned.end))+'</span></div>'+chartRows+'<p class="sbc-muted">N native · P partner · colour denotes traditional contact nature; bright Dasha-active, muted background. First '+Math.min(60,rows.length)+' displayed; narrow bars may be visually widened.</p></div>';
-
+   const tones=Object.keys(M.PALETTE),counts=Object.fromEntries(tones.map(t=>[t,wins.filter(w=>timelineNature(w)===t).length]));
+   const chartFor=rows=>{
+    const chartRows=rows.slice(0,60).map(w=>{const left=pct(w.ingress?.hi??scanned.start),right=pct(w.egress?.lo??scanned.end),nature=timelineNature(w);return '<div class="sbc-timeline-row"><span title="'+esc(w.target)+'">'+esc(w.owner==='partner'?'P':'N')+' · '+esc(w.planet)+' · '+esc(w.mechanism)+'</span><span class="sbc-timeline-nature">'+D.badge(nature,false)+'</span><div class="sbc-timeline-track"><i class="'+(w.owner==='partner'?'partner ':'')+(w.dasha==='active'?'active ':'')+'sbc-tone-'+nature+'" style="left:'+left.toFixed(4)+'%;width:'+Math.max(.25,right-left).toFixed(4)+'%" title="'+esc(w.target)+' · '+esc(M.PALETTE[nature].label)+' · '+esc(w.dasha)+'"></i></div></div>';}).join('');
+    return '<div class="sbc-timeline-chart"><div class="sbc-timeline-axis"><span>'+esc(fmt(scanned.start))+'</span><span>'+esc(fmt(scanned.end))+'</span></div>'+chartRows+'<p class="sbc-muted">N native · P partner · colour denotes traditional contact nature; bright Dasha-active, muted background. First '+Math.min(60,rows.length)+' displayed; narrow bars may be visually widened.</p></div>';
+   };
    const roots=scanned.boundaryEvents||[];
    const rootTable=boundaryMode?'<details class="sbc-details"><summary>Individual boundary evidence ('+roots.length+')</summary><p class="sbc-muted">'+scanned.angularCount+' angular · '+scanned.scalarCount+' speed · '+scanned.dashaCount+' stored tree boundaries; '+scanned.boundarySampleCount+' provider evaluations. Values use sidereal degrees or °/day; Dasha is the stored tree time. First '+Math.min(250,roots.length)+' displayed.</p>'+table(['Owner','Boundary','Value','Direction','UTC lower','UTC upper'],roots.slice(0,250).map(x=>[x.owner,x.key,x.level===null?'—':x.level.toFixed(6),x.direction,new Date(x.lo).toISOString(),new Date(x.hi).toISOString()]))+'</details>':'';
-   target.innerHTML='<p class="sbc-muted">'+scanned.sampleCount+' evaluated instants · '+wins.length+' refined observed intervals · '+active.length+' Dasha-active. Showing '+rows.length+'. Brackets ≤ '+(boundaryMode?'1 second':'1 minute')+'; times are browser-local. '+esc(scanned.limitations)+'</p>'+chart+table(['Native / partner','Planet / mechanism','Target','Dasha','Nature','Rule detail','Ingress bracket','Egress bracket'],rows.map(w=>[w.owner,w.planet+' · '+w.mechanism,w.target,w.dasha,M?.PALETTE[M.tone(w.nature)].label||w.nature,w.compound||'—',bound(w.ingress,'Present at scan start'),bound(w.egress,'Present at scan end')]))+rootTable+'<button type="button" class="btn" id="'+scope+'sbcExportTimeline">Export all intervals and boundaries (JSON)</button>';
+   target.innerHTML='<p class="sbc-muted">'+scanned.sampleCount+' evaluated instants · '+wins.length+' refined observed intervals · '+active.length+' Dasha-active. Brackets ≤ '+(boundaryMode?'1 second':'1 minute')+'; times are browser-local. '+esc(scanned.limitations)+'</p><div class="sbc-timeline-legend" aria-label="Transit contact nature totals">'+tones.map(t=>'<span>'+D.badge(t,false)+' <b>'+counts[t]+'</b></span>').join('')+'</div><div class="sbc-controls"><label>Contact nature<select id="'+scope+'sbcTimelineNatureFilter"><option value="all">All contacts</option>'+tones.map(t=>'<option value="'+t+'">'+esc(M.PALETTE[t].label)+' ('+counts[t]+')</option>').join('')+'</select></label></div><div id="'+scope+'sbcTimelineFiltered"></div>'+rootTable+'<button type="button" class="btn" id="'+scope+'sbcExportTimeline">Export all intervals and boundaries (JSON)</button>';
+   const draw=()=>{const {rows,total}=timelineSelection(wins,$('sbcTimelineNatureFilter').value);
+    $('sbcTimelineFiltered').innerHTML='<p class="sbc-muted">Showing '+rows.length+' of '+total+' matching intervals.</p>'+chartFor(rows)+table(['Native / partner','Planet / mechanism','Target','Dasha','Nature','Rule detail','Ingress bracket','Egress bracket'],rows.map(w=>[w.owner,w.planet+' · '+w.mechanism,w.target,w.dasha,timelineNature(w),w.compound||'—',bound(w.ingress,'Present at scan start'),bound(w.egress,'Present at scan end')]));
+   };
+   $('sbcTimelineNatureFilter').addEventListener('change',draw);draw();
    $('sbcExportTimeline').addEventListener('click',()=>{
     const blob=new Blob([JSON.stringify({method:boundaryMode?'boundary-assisted':'sampled',timeBasis:'UTC epoch milliseconds',native:context.birth.name,partner:pc?.birth.name||null,settings:opt,partnerSettings:pc?popt:null,...scanned},null,2)],{type:'application/json'});
     const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='sbc-timeline-'+new Date(scanned.start).toISOString().slice(0,10)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
@@ -359,5 +371,5 @@ function mount(container,{targetDate=new Date(),endDate=null,scope='',mode='pred
  ['sbcDateTime','sbcMotion','sbcAnchorBasis','sbcPartnerAnchorBasis','sbcSwara','sbcAkshara','sbcNature','sbcAbhijit','sbcPartnerSwara','sbcPartnerAkshara'].forEach(id=>$(id).addEventListener('change',stale));
  render();
 }
-root.SBC_UI=Object.freeze({mount,scopedIds,natalContext,partnerContext,transitAt,getDasha,evaluateAt,evaluatePartnerAt,compareReports,dateJD});
+root.SBC_UI=Object.freeze({timelineNature,timelineSelection,mount,scopedIds,natalContext,partnerContext,transitAt,getDasha,evaluateAt,evaluatePartnerAt,compareReports,dateJD});
 })(typeof window!=='undefined'?window:globalThis);

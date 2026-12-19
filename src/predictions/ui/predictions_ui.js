@@ -85,6 +85,7 @@ function initPredictionsUI() {
     PREDICTIONS_UI.requestId = (PREDICTIONS_UI.requestId || 0) + 1;
     clearProgress();
     predictionsPanel.classList.toggle('sbc-expanded',predictionMode.value==='sbc');
+    predictionsPanel.classList.toggle('lifeareas-expanded', ['lifeareas','kundli_report','integrated_events','boundary_timeline'].includes(predictionMode.value));
     const c = document.getElementById('predictionsContent');
     if (c) c.innerHTML = '<div class="pred-empty-state">Method changed. Select <strong>Analyze</strong> to generate this report for the chosen dates.</div>';
   });
@@ -383,6 +384,7 @@ async function updatePredictionsDisplay() {
   try {
     const mode = document.getElementById('predictionModeSel')?.value || 'default';
     document.getElementById('predictionsPanel')?.classList.toggle('sbc-expanded',mode==='sbc');
+    document.getElementById('predictionsPanel')?.classList.toggle('lifeareas-expanded',['lifeareas','kundli_report','integrated_events','boundary_timeline'].includes(mode));
     if (mode === 'sbc') {
       clearProgress();
       if (!window.SBC_UI) { content.textContent = 'SBC engine is not loaded.'; return; }
@@ -418,7 +420,73 @@ async function updatePredictionsDisplay() {
 
     let gocharChartConfigsToRender = null;
 
-    if (mode === 'lifeareas') {
+    if (mode==='boundary_timeline') {
+      const K=window.KUNDLI_REPORT,T=window.EVENT_BOUNDARY_TIMELINE;
+      if(!K||!T){html+='<p>Event boundary calculation module unavailable.</p>';}
+      else{
+        await showProgress('Checking all eligible Dasha intervals…');
+        if(!current())return;
+        const natal=K.selectedNatal(),at=K.birthInstant(),tree=K.dateTree(at,natal?.planets?.Moon?.sid);
+        // Interpret calendar dates in the selected profile's fixed UTC offset,
+        // independently of the browser timezone. The end day is inclusive.
+        const offset=Number(window.BIRTH?.utcOff),startDay=document.getElementById('pred-start')?.value,endDay=document.getElementById('pred-end')?.value;
+        const dayMs=d=>Date.parse(d+'T00:00:00Z')-offset*3600000;
+        const reference=dayMs(startDay),end=dayMs(endDay)+86400000;
+        const kp=K.kpPromiseReport(natal,{at,tree,reference,end,offset});
+        const result=await T.evaluate(kp,natal,tree,{live:current,onProgress:p=>{const el=document.getElementById('pred-progress');if(el)el.textContent='Solving Sun/Moon KP boundaries · '+p.calls+' snapshots · '+(p.coverageMs/86400000).toFixed(1)+' days completed…';}});
+        if(!current()||result.status==='cancelled')return;
+        html+=T.render(result);
+      }
+    } else if (mode==='integrated_events') {
+      const K=window.KUNDLI_REPORT,I=window.INTEGRATED_EVENT_TIMING;
+      if(!K||!I){html+='<p>Integrated calculation module unavailable.</p>';}
+      else{
+        await showProgress('Checking natal KP promise and eligible Dasha intervals…');
+        if(!current())return;
+        const natal=K.selectedNatal(),at=K.birthInstant(),tree=K.dateTree(at,natal?.planets?.Moon?.sid);
+        const kp=K.kpPromiseReport(natal,{at,tree,reference:+targetDate,end:+(PREDICTIONS_UI.currentEndDate||new Date(+targetDate+90*86400000))});
+        const dasha=kp.periods.map(x=>({level:x.level,lord:x.period.lord})),screen=K.narrative(natal,dasha);
+        const result=await I.evaluate(kp,natal,{screen,live:current,onProgress:(done,total)=>{const el=document.getElementById('pred-progress');if(el)el.textContent='Checking transit instants '+done+' / '+total+'…';}});
+        if(!current()||result.status==='cancelled')return;
+        html+=I.render(result);
+      }
+    } else if (['kundli_report','kp_dates','annual_report'].includes(mode)) {
+      const K=window.KUNDLI_REPORT;
+      if(!K){html+='<p>Report module unavailable.</p>';}
+      else if(mode==='annual_report'){
+        await showProgress('Calculating annual solar return and Dasha boundaries…');
+        if(!current())return;
+        // Use selected date year, not the last birthday heuristic.
+        const year=targetDate.getFullYear(),v=window.VARSHAPHALA?.castAnnualChart(year);
+        const next=v&&window.VARSHAPHALA.findSolarReturn(year+1,v.natalSunSid,window.BIRTH);
+        if(v){html+=renderVarshaphalaSection(v);html+=K.annualHTML(v,next?.jd,Number(window.BIRTH?.utcOff)||0,+targetDate);}
+        else html+='<p>Unable to bracket the selected year solar return. Verify birth details and year.</p>';
+      } else {
+        const natal=K.selectedNatal();
+        if(mode==='kp_dates')html+=K.kpHTML(K.kpReport(natal,{reference:+targetDate}));
+        else {
+          const at=K.birthInstant(),tree=K.dateTree(at,natal?.planets?.Moon?.sid);
+          const md=tree.find(m=>+targetDate>=m.start&&+targetDate<m.end);
+          const ad=md?.ads.find(a=>+targetDate>=a.start&&+targetDate<a.end),pd=ad?.pds.find(p=>+targetDate>=p.start&&+targetDate<p.end);
+          const dasha=[['MD',md],['AD',ad],['PD',pd]].filter(x=>x[1]).map(x=>({level:x[0],lord:x[1].lord,start:x[1].start,end:x[1].end}));
+          const kp=K.kpPromiseReport(natal,{at,tree,reference:+targetDate,end:+(PREDICTIONS_UI.currentEndDate||new Date(+targetDate+90*86400000))});
+          let phaladesh;
+          try{phaladesh=window.NATAL_PHALADESH?.evaluate(natal,{birth:window.BIRTH,dasha});}
+          catch(error){phaladesh={status:'unavailable',reason:'Phaladesh calculation unavailable: '+String(error.message||error)};}
+          const synthesis=K.narrative(natal,dasha);
+          let extended;
+          try{extended=window.PHALADESH_EXTENDED?.evaluate(natal,{phaladesh,synthesis,kp,dasha,reference:+targetDate,birth:window.BIRTH});}
+          catch(error){extended={status:"unavailable",reason:"Extended Phaladesh calculation unavailable: "+String(error.message||error)};}
+          let combined;
+          try{combined=window.PHALADESH_SYNTHESIS?.evaluate(natal,{phaladesh,extended,reference:+targetDate,birth:window.BIRTH,dasha});}
+          catch(error){combined={status:"unavailable",reason:"Combined Phaladesh calculation unavailable: "+String(error.message||error)};}
+          let inference;
+          try{inference=window.SHASTRA_INFERENCE?.evaluate(natal,{phaladesh,extended,combined,dasha,reference:+targetDate,birth:window.BIRTH});}
+          catch(error){inference={status:"unavailable",reason:"Shastra inference unavailable: "+String(error.message||error)};}
+          html+=K.narrativeHTML(synthesis,kp,phaladesh,extended,combined,inference);
+        }
+      }
+    } else if (mode === 'lifeareas') {
       if (!window.LIFE_AREA_ENGINE) {
         html += '<div class="pred-item"><div class="pred-title">Life-Area Engine is not loaded.</div></div>';
       } else if (!window.BIRTH_PLANETS || !window.BIRTH_ASC) {
@@ -913,6 +981,11 @@ async function updatePredictionsDisplay() {
       };
 
       html += window.AI_PREDICTION.generateHTMLReport(inputData);
+      if(window.NATAL_HOUSE_SYNTHESIS && window.BIRTH_PLANETS && window.BIRTH_ASC){
+        const n=window.NATAL_HOUSE_SYNTHESIS;
+        const dasha=[["Mahadasha",dashaInfo?.mahadasha],["Antardasha",dashaInfo?.antardasha],["Pratyantar",dashaInfo?.pratyantar]].filter(x=>x[1]).map(x=>({level:x[0],lord:x[1].lord||x[1]}));
+        html += n.render(n.evaluate({planets:window.BIRTH_PLANETS,asc:window.BIRTH_ASC},{dasha}));
+      }
     } else if (mode === 'step2step') {
       const d1 = window.CURRENT_PLANETARY_POSITIONS || {};
       const asc = window.CURRENT_ASCENDANT || 0;
@@ -1385,6 +1458,7 @@ async function updatePredictionsDisplay() {
     await showProgress('Rendering Prediction Dashboard...');
     if (!current()) return;
     content.innerHTML = window.I18N ? window.I18N.t(html) : html;
+    window.NATAL_HOUSE_SYNTHESIS?.bind?.(content);
     clearProgress();
     // Step-by-Step charts are rendered only AFTER their HTML is committed.
     // The older timer could expire during awaited report construction, leaving

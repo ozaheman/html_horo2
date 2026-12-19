@@ -879,3 +879,258 @@ div[id$="Panel"] > * {
 .sbc-ref-legend{display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:10px;margin:4px 0}
 .sbc-ref-legend strong{margin-right:4px}
 .sbc-ref-legend span{padding:2px 6px;border-radius:3px;color:#17251d;border:1px solid #70806b;font-weight:650}
+
+/* Agent 24: detailed event-time Muhurta; statuses describe symbolic rules only. */
+.sbc-election{padding:10px 0}.sbc-election h4,.sbc-election h5{margin:12px 0 6px;font-weight:650;color:var(--text)}
+.sbc-election-overview,.sbc-election-panchang{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:7px;margin:9px 0}
+.sbc-election-overview>div,.sbc-election-panchang>div{min-width:0;padding:8px 10px;border:1px solid var(--border2);border-radius:6px;background:var(--bg2);display:flex;flex-direction:column;gap:4px}
+.sbc-election-overview small,.sbc-election-panchang small{font-size:10px;color:var(--text);opacity:.75}.sbc-election-overview strong,.sbc-election-panchang strong{font-size:13px;color:var(--text)}
+.sbc-election-badge{display:inline-block;border:1px solid currentColor;border-radius:4px;padding:2px 5px;font-size:10px;font-weight:650;line-height:1.3;white-space:normal;width:fit-content}
+.sbc-election-clear,.sbc-election-supportive{background:#d3f2d2;color:#174d2d}
+.sbc-election-blocked,.sbc-election-challenging{background:#ffd9d5;color:#8b2526}
+.sbc-election-conditional,.sbc-election-mixed{background:#ffedb9;color:#794c06}
+.sbc-election-unknown,.sbc-election-undetermined,.sbc-election-neutral,.sbc-election-note{background:#e4eaf3;color:#344658}
+.sbc-election-star-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:5px;margin:8px 0 14px}
+.sbc-election-star{min-width:0;padding:7px;border:1px solid #738492;border-radius:5px;display:flex;flex-direction:column;gap:2px;overflow-wrap:anywhere;font-size:11px}
+.sbc-election-star-clear{background:#d3f2d2;color:#174d2d}.sbc-election-star-blocked{background:#ffd9d5;color:#8b2526}.sbc-election-star-unknown{background:#e4eaf3;color:#344658}
+.sbc-election-star.is-moon{outline:3px solid #d8a71f;outline-offset:-2px}
+.sbc-election-star small{font-size:10px;color:inherit}.sbc-election [data-election="samples"]>.sbc-table-wrap{max-height:520px;overflow:auto}
+.sbc-election [data-election="samples"] th{position:sticky;top:0;z-index:1;background:var(--bg3)}
+.sbc-election [data-election="status"]{font-size:12px;color:var(--text);padding:6px 0}
+.sbc-election-chart{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));grid-template-rows:repeat(9,minmax(0,1fr));min-width:790px;aspect-ratio:1/1;gap:1px;background:#566a64;border:1px solid #566a64}
+.sbc-election-chart-cell{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:2px;padding:12px 2px 3px;min-width:0;min-height:0;overflow:auto;text-align:center;font-size:10px;line-height:1.15;scrollbar-width:thin}
+.sbc-election-chart-cell>small{font-size:9px;font-weight:600}.sbc-election-chart-number{position:absolute;top:2px;left:3px;font-size:8px!important}
+.sbc-election-chart-clear{background:#d3f2d2;color:#174d2d}.sbc-election-chart-blocked{background:#ffd9d5;color:#8b2526}.sbc-election-chart-unknown{background:#e4eaf3;color:#344658}
+.sbc-election-chart-cell.is-role{box-shadow:inset 0 0 0 3px #2469b8}.sbc-election-chart-cell.is-moon{outline:3px solid #c69304;outline-offset:-4px}
+
+/* Agent 25 — date/event finder. Clear means no listed symbolic veto only. */
+.sbc-election-observation{background:#dbeaf6;color:#285676}
+.sbc-finder [data-finder="status"],.sbc-finder [data-finder="nameHint"]{padding:7px 0;font-size:12px;color:var(--text)}
+.sbc-finder [data-finder="rows"]>.sbc-table-wrap{max-height:560px;overflow:auto}
+.sbc-finder [data-finder="rows"] th{position:sticky;top:0;z-index:1;background:var(--bg3)}
+.sbc-find-result{border:1px solid currentColor;border-radius:4px;padding:5px 7px;min-width:76px;font:650 11px/1.25 system-ui,sans-serif;cursor:pointer;white-space:normal}
+.sbc-find-result:focus-visible{outline:2px solid #3296ea;outline-offset:2px}
+.sbc-finder-grid{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));grid-template-rows:repeat(9,minmax(0,1fr));aspect-ratio:1/1;min-width:800px;gap:1px;background:#65717b}
+.sbc-finder-cell{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:2px;padding:12px 2px 3px;text-align:center;font-size:10px;line-height:1.1;min-width:0;min-height:0;overflow:auto;scrollbar-width:thin}
+.sbc-finder-cell>small{font-size:9px;color:inherit}.sbc-finder-cell>strong{font-size:10px}
+.sbc-finder-neutral{background:#e4eaf3;color:#344658}.sbc-finder-clear{background:#d3f2d2;color:#174d2d}.sbc-finder-blocked{background:#ffd9d5;color:#8b2526}.sbc-finder-unknown{background:#cfd5dc;color:#343e4b}
+.sbc-finder-cell.is-protected{box-shadow:inset 0 0 0 3px #2469b8}.sbc-finder-cell.is-moon{outline:3px solid #c69304;outline-offset:-4px}
+
+/* Agent 26 — plain-language Muhurta verdicts + consistent timeline colors. */
+.sbc-verdict-legend,.sbc-timeline-legend{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:9px 0}
+.sbc-verdict-card{display:flex;flex-direction:column;gap:7px;border:1px solid currentColor;border-radius:9px;padding:12px;margin:8px 0}
+.sbc-verdict-card>strong{font-size:15px;line-height:1.35;color:inherit}
+.sbc-verdict-card>small,.sbc-verdict-card>div{color:inherit;font-size:12px}
+.sbc-verdict-badge{font-size:12px;padding:4px 8px;font-weight:750}
+.sbc-alternative-list{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:135px}
+.sbc-alternative-list small{font-size:10px;color:inherit}
+.sbc-timeline-legend>span{display:inline-flex;gap:4px;align-items:center}
+.sbc-timeline-row{grid-template-columns:minmax(115px,31%) minmax(90px,22%) minmax(100px,1fr)}
+.sbc-timeline-row .sbc-timeline-nature{white-space:normal;overflow:visible}
+.sbc-timeline-nature .sbc-tone{font-size:9px;white-space:normal}
+.sbc-panel .sbc-timeline-chart{min-width:0}
+.sbc-find-result{font-size:12px;font-weight:700}
+
+/* Agent 27 — house activity selector and auto-election shortlist. */
+.sbc-house-panel[hidden]{display:none!important}
+.sbc-house-grid,.sbc-house-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:8px;margin:10px 0}
+.sbc-house-group{margin:0;padding:9px;border:1px solid var(--border2);border-radius:7px;min-width:0}
+.sbc-house-group legend{font-weight:700;font-size:12px;color:var(--text);padding:0 3px;line-height:1.3}
+.sbc-house-group label{display:flex;gap:7px;align-items:flex-start;font-size:12px;margin:5px 0;color:var(--text)}
+.sbc-house-group input{flex:none;margin-top:2px}
+.sbc-house-result,.sbc-house-context{border:1px solid var(--border2);border-radius:8px;background:var(--bg2);padding:10px;color:var(--text);display:flex;flex-direction:column;gap:6px;min-width:0;margin:7px 0}
+.sbc-house-result .sbc-find-result{align-self:flex-start;white-space:normal;text-align:left;max-width:100%}
+.sbc-common-row{display:flex;flex-wrap:wrap;align-items:center;gap:5px}
+.sbc-house-context>div,.sbc-house-context>small{font-size:12px;line-height:1.4}
+
+/* Agent 31: Unified Life-Area Evidence. Scoped to the report, not global
+   planet colours or other Predictions modes. Semantic status and tone are
+   always labelled in text; colours describe the existing dignity screen. */
+#predictionsPanel.lifeareas-expanded { width:min(1220px,100vw);max-width:100vw;background:var(--bg);color:var(--text); }
+#predictionsPanel.lifeareas-expanded>.conj-hdr { background:var(--bg2); }
+.la-report {
+  --la-base:#101321;--la-surface:#171c2b;--la-header:#202638;--la-line:#374156;--la-text:#e7eaf1;--la-muted:#b2bed0;--la-accent:#a5b4fc;
+  --la-green-bg:#153c2d;--la-green-fg:#bbf7d0;--la-green-line:#4ade80;
+  --la-red-bg:#4a2228;--la-red-fg:#fecaca;--la-red-line:#fb7185;
+  --la-amber-bg:#493816;--la-amber-fg:#fde68a;--la-amber-line:#fbbf24;
+  --la-gray-bg:#293447;--la-gray-fg:#e2e8f0;--la-gray-line:#94a3b8;
+  --la-blue-bg:#1f3753;--la-blue-fg:#bfdbfe;--la-blue-line:#60a5fa;
+  --la-purple-bg:#392b55;--la-purple-fg:#e9d5ff;--la-purple-line:#c4b5fd;
+  color:var(--la-text);background:var(--la-base);border:1px solid var(--la-line);border-radius:12px;padding:16px;margin:0 0 14px;min-width:0;font:13px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+:root.readable .la-report {
+  --la-base:#ffffff;--la-surface:#f8fafc;--la-header:#e8edf4;--la-line:#c9d2df;--la-text:#182435;--la-muted:#4b5d73;--la-accent:#4338ca;
+  --la-green-bg:#dcfce7;--la-green-fg:#166534;--la-green-line:#22a34a;
+  --la-red-bg:#fee2e2;--la-red-fg:#991b1b;--la-red-line:#dc2626;
+  --la-amber-bg:#fef3c7;--la-amber-fg:#854d0e;--la-amber-line:#ca8a04;
+  --la-gray-bg:#f1f5f9;--la-gray-fg:#374151;--la-gray-line:#64748b;
+  --la-blue-bg:#dbeafe;--la-blue-fg:#1e40af;--la-blue-line:#3b82f6;
+  --la-purple-bg:#f3e8ff;--la-purple-fg:#6b21a8;--la-purple-line:#9333ea;
+}
+.la-report [data-la-tone="supportive"]{--la-tone-bg:var(--la-green-bg);--la-tone-fg:var(--la-green-fg);--la-tone-line:var(--la-green-line)}
+.la-report [data-la-tone="challenging"]{--la-tone-bg:var(--la-red-bg);--la-tone-fg:var(--la-red-fg);--la-tone-line:var(--la-red-line)}
+.la-report [data-la-tone="mixed"]{--la-tone-bg:var(--la-amber-bg);--la-tone-fg:var(--la-amber-fg);--la-tone-line:var(--la-amber-line)}
+.la-report [data-la-tone="neutral"]{--la-tone-bg:var(--la-gray-bg);--la-tone-fg:var(--la-gray-fg);--la-tone-line:var(--la-gray-line)}
+.la-report [data-la-tone="undetermined"]{--la-tone-bg:var(--la-blue-bg);--la-tone-fg:var(--la-blue-fg);--la-tone-line:var(--la-blue-line)}
+.la-report [data-la-tone="observation"]{--la-tone-bg:var(--la-purple-bg);--la-tone-fg:var(--la-purple-fg);--la-tone-line:var(--la-purple-line)}
+.la-report h2{font-size:20px;line-height:1.25;letter-spacing:-.035em;color:var(--la-text);margin:0 0 6px;font-weight:700}
+.la-report h3{font-size:15px;line-height:1.35;margin:0;color:var(--la-text)}
+.la-report h4{font-size:13px;margin:15px 0 8px;color:var(--la-text)}
+.la-report p{margin:6px 0 10px;color:var(--la-text);overflow-wrap:anywhere}
+.la-report small,.la-report .la-muted{color:var(--la-muted);font-size:11.5px;line-height:1.5}
+.la-report-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.la-report-head p{color:var(--la-muted);margin:4px 0 8px}
+.la-report .la-intro{max-width:90ch;color:var(--la-muted);margin:2px 0 14px}
+.la-report .la-coverage{color:var(--la-muted)}
+.la-report .la-badge{display:inline-flex;align-items:center;gap:5px;width:fit-content;max-width:100%;padding:3px 7px;border:1px solid var(--la-tone-line);border-radius:5px;background:var(--la-tone-bg);color:var(--la-tone-fg);font-size:11px;font-weight:650;line-height:1.25;white-space:normal;text-align:left;overflow-wrap:anywhere;vertical-align:middle}
+.la-report .la-badge::before{content:"";width:6px;height:6px;flex:0 0 6px;background:var(--la-tone-line);border-radius:50%}
+.la-report .la-legend{display:flex;flex-wrap:wrap;gap:6px;margin:9px 0 12px}
+.la-report .la-totals{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin:12px 0 4px}
+.la-report .la-total{display:flex;flex-direction:column;min-width:0;gap:2px;background:var(--la-tone-bg);color:var(--la-tone-fg);border:1px solid var(--la-tone-line);border-radius:8px;padding:9px 10px}
+.la-report .la-total strong{font-size:22px;line-height:1.05;font-variant-numeric:tabular-nums}
+.la-report .la-total span{font-size:11px;font-weight:650;overflow-wrap:anywhere}
+.la-report .la-section-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:20px 0 9px}
+.la-report .la-actions{display:flex;flex-wrap:wrap;gap:5px}
+.la-report .la-actions button{background:var(--la-surface);color:var(--la-text);border:1px solid var(--la-line);border-radius:5px;padding:6px 9px;font:inherit;font-size:11px;cursor:pointer}
+.la-report .la-actions button:hover,.la-report .la-house-link:hover{color:var(--la-accent)}
+.la-report :is(button,summary,.la-scroll):focus-visible{outline:2px solid var(--la-accent);outline-offset:2px}
+.la-report .la-scroll{max-width:100%;min-width:0;overflow-x:auto;overscroll-behavior-x:contain;border:1px solid var(--la-line);border-radius:8px;background:var(--la-base);scrollbar-width:thin;margin:8px 0 12px}
+.la-report .la-table{width:100%;border-collapse:separate;border-spacing:0;font-size:12px;line-height:1.4;text-align:left;color:var(--la-text);table-layout:auto}
+.la-report .la-table th,.la-report .la-table td{padding:9px 10px;vertical-align:top;text-align:left;border-right:1px solid var(--la-line);border-bottom:1px solid var(--la-line);overflow-wrap:break-word}
+.la-report .la-table th:last-child,.la-report .la-table td:last-child{border-right:0}
+.la-report .la-table tbody tr:last-child>*{border-bottom:0}
+.la-report .la-table thead th{background:var(--la-header);font-size:11px;font-weight:650;vertical-align:middle;color:var(--la-text)}
+.la-report .la-table tbody th{background:var(--la-surface);font-weight:650;color:var(--la-text)}
+.la-report .la-table tbody td{background:var(--la-base)}
+.la-report .la-matrix{min-width:1000px;table-layout:fixed}
+.la-report .la-matrix th:first-child{width:224px}
+.la-report .la-matrix th:nth-child(2){width:54px}
+.la-report .la-matrix th:not(:first-child):not(:nth-child(2)){width:auto}
+.la-report .la-matrix th,.la-report .la-matrix td{padding:6px;vertical-align:middle}
+.la-report .la-matrix thead th:not(:first-child){text-align:center}
+.la-report .la-matrix .la-sticky{position:sticky;left:0;z-index:1;background:var(--la-surface);box-shadow:2px 0 0 var(--la-line)}
+.la-report .la-matrix thead .la-sticky{background:var(--la-header);z-index:2}
+.la-report .la-matrix .la-bb{text-align:center;font-weight:650;color:var(--la-muted)}
+.la-report .la-matrix .la-status-cell{background:var(--la-tone-bg);color:var(--la-tone-fg);text-align:center;border-bottom:1px solid var(--la-line)}
+.la-report .la-matrix .la-status-cell .la-badge{border:0;background:transparent;color:inherit;padding:2px 0;justify-content:center;text-align:center}
+.la-report .la-house-link{display:flex;width:100%;align-items:center;gap:7px;text-align:left;color:var(--la-text);background:transparent;border:0;padding:5px 3px;cursor:pointer;font:inherit;font-weight:650;line-height:1.35}
+.la-report .la-house-link>span:nth-child(2){min-width:0;flex:1}
+.la-report .la-house-no{display:inline-flex;align-items:center;justify-content:center;min-width:30px;flex-shrink:0;font-size:11px;line-height:1.2;font-weight:750;letter-spacing:.02em;color:var(--la-accent);padding:6px 5px;border:1px solid var(--la-line);border-radius:6px;background:var(--la-header)}
+.la-report .la-link-arrow{color:var(--la-accent);font-size:19px}
+.la-report .la-house{border:1px solid var(--la-line);border-left:3px solid var(--la-tone-line);border-radius:8px;background:var(--la-surface);margin:7px 0;scroll-margin-top:70px;min-width:0;overflow:hidden}
+.la-report :is(.la-house,.la-topic,.la-method,.la-domain)>summary{list-style:none;cursor:pointer}
+.la-report :is(.la-house,.la-topic,.la-method,.la-domain)>summary::-webkit-details-marker{display:none}
+.la-report :is(.la-house,.la-topic,.la-method,.la-domain)>summary::after{content:"";width:7px;height:7px;flex:0 0 7px;border-right:2px solid var(--la-muted);border-bottom:2px solid var(--la-muted);transform:rotate(45deg);margin:0 2px 4px}
+.la-report :is(.la-house,.la-topic,.la-method,.la-domain)[open]>summary::after{transform:rotate(225deg);margin:4px 2px 0}
+.la-report .la-house>summary{display:flex;align-items:center;gap:10px;padding:11px;min-width:0}
+.la-report .la-summary-main{display:flex;flex-direction:column;min-width:0;flex:1;line-height:1.4;gap:3px}
+.la-report .la-summary-main b{font-size:13px;overflow-wrap:anywhere}
+.la-report .la-summary-main small{font-size:11px}
+.la-report .la-house[open]>summary,.la-report .la-topic[open]>summary,.la-report .la-domain[open]>summary{border-bottom:1px solid var(--la-line)}
+.la-report .la-house-body{padding:12px;background:var(--la-base);min-width:0}
+.la-report .la-house-overview{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:0 0 12px}
+.la-report .la-house-overview>div{display:flex;flex-direction:column;align-items:flex-start;gap:5px;min-width:0;background:var(--la-surface);border:1px solid var(--la-line);border-radius:7px;padding:9px}
+.la-report .la-house-overview>div>span:first-child{font-size:11px;color:var(--la-muted)}
+.la-report .la-house-overview b{font-size:13px;overflow-wrap:anywhere}
+.la-report .la-detail-table{min-width:590px}
+.la-report .la-detail-table th:first-child{width:132px}
+.la-report .la-detail-table th:last-child{width:110px}
+.la-report .la-position{display:flex;flex-direction:column;align-items:flex-start;gap:3px;line-height:1.4}
+.la-report .la-position .la-badge{margin:1px 0 4px}
+.la-report .la-facts{display:grid;gap:3px;margin:4px 0 0}
+.la-report .la-facts>div{display:flex;gap:6px;flex-wrap:wrap}
+.la-report .la-facts dt{font-size:11px;color:var(--la-muted);font-weight:600}
+.la-report .la-facts dd{margin:0;font-size:11.5px}
+.la-report .la-subline{display:block;font-size:11.5px;color:var(--la-muted);margin-top:4px}
+.la-report .la-topic{background:var(--la-surface);border:1px solid var(--la-line);border-left:2px solid var(--la-tone-line);border-radius:6px;margin:6px 0;min-width:0;overflow:hidden}
+.la-report .la-topic>summary,.la-report .la-domain>summary{display:flex;align-items:center;gap:8px;padding:9px 10px;font-size:12px;font-weight:650}
+.la-report .la-topic>summary>span:first-child,.la-report .la-domain>summary>b{flex:1;min-width:0;overflow-wrap:anywhere}
+.la-report .la-topic-body{background:var(--la-base);padding:10px;min-width:0}
+.la-report .la-karaka-table{min-width:510px}
+.la-report .la-dasha{display:flex;flex-direction:column;gap:5px;background:var(--la-surface);border:1px solid var(--la-line);border-radius:6px;padding:9px;margin-top:9px}
+.la-report .la-dasha-links{display:flex;flex-wrap:wrap;gap:5px}
+.la-report .la-dasha-links span{border:1px solid var(--la-line);border-radius:4px;background:var(--la-header);color:var(--la-text);padding:3px 7px;font-size:11px}
+.la-report .la-note{border-left:3px solid var(--la-purple-line);background:var(--la-purple-bg);color:var(--la-purple-fg);padding:8px 10px;border-radius:4px;font-size:12px}
+.la-report .la-method{border-top:1px solid var(--la-line);margin-top:16px;padding:12px 0 0;color:var(--la-muted)}
+.la-report .la-method>summary{display:flex;justify-content:space-between;align-items:center;font-weight:650;color:var(--la-muted)}
+.la-report .la-method p{font-size:11.5px;color:var(--la-muted);margin-top:8px}
+.la-report .la-domain{border:1px solid var(--la-line);border-radius:8px;background:var(--la-surface);margin:8px 0;overflow:hidden}
+.la-report .la-domain>summary small{text-align:right;max-width:44%}
+.la-report .la-domain-body{padding:11px;background:var(--la-base)}
+.la-report .la-domain-body .la-table{min-width:470px}
+.la-report .la-domain-body p{font-size:12px;line-height:1.55}
+.la-report .la-domain-body ul,.la-report>ul{padding-left:20px;margin:8px 0}
+.la-report.la-evidence h3{margin:17px 0 7px}
+@media(max-width:700px){
+  .la-report{padding:10px;border-radius:8px}
+  .la-report h2{font-size:18px}
+  .la-report .la-totals{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .la-report .la-total{padding:7px}
+  .la-report .la-house-overview{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .la-report .la-house>summary{gap:6px;padding:9px 7px}
+  .la-report .la-house-body,.la-report .la-topic-body{padding:8px}
+  .la-report .la-matrix{min-width:920px}
+  .la-report .la-matrix th:first-child{width:170px}
+  .la-report .la-house-link{gap:4px;font-size:11px}
+  .la-report .la-house-link .la-house-no{min-width:26px;padding:4px 3px}
+  .la-report .la-house-link .la-link-arrow{display:none}
+}
+@media(max-width:360px){
+  .la-report .la-house>summary{flex-wrap:wrap}
+  .la-report .la-house>summary .la-summary-main{flex-basis:70%}
+  .la-report .la-house>summary>.la-badge{margin-left:36px}
+}
+@media print{
+  .la-report{--la-base:#ffffff;--la-surface:#f8fafc;--la-header:#e8edf4;--la-line:#c9d2df;--la-text:#182435;--la-muted:#4b5d73;--la-accent:#4338ca;break-inside:auto}
+  .la-report .la-actions{display:none}
+  .la-report .la-scroll{overflow:visible}
+  .la-report .la-matrix .la-sticky{position:static}
+}
+/* Natal narrative KP extension uses the same readable report styles. */
+.la-report.la-kp h3{margin:16px 0 7px}
+.la-report .la-kp-table{min-width:650px}
+.la-report .la-kp-table th:first-child{min-width:120px}
+.la-report .la-narrative .la-domain-body,.la-report.la-narrative .la-domain-body{line-height:1.6}
+.la-report.la-narrative .la-domain-body>.la-domain{margin-top:12px}
+.la-report.la-narrative .la-domain-body>.la-domain .la-domain-body{padding:10px}
+.la-report .la-kp-results{padding:10px 12px;border:1px solid var(--la-line);border-radius:7px;background:var(--la-surface);margin:10px 0}
+.la-report .la-kp-results h4{margin:0 0 8px}
+.la-report .la-kp-results p:last-child{margin-bottom:0}
+
+/* Agent 32: integrated timing view reuses theme-aware semantic statuses. */
+.la-report.la-integrated h3{margin:16px 0 7px}
+.la-report.la-integrated .la-kp-table{min-width:790px}
+.la-report.la-integrated .la-kp-table th:first-child{min-width:128px}
+.la-report.la-integrated .la-domain-body>.la-domain{margin-top:8px}
+.la-report .la-active-chain{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:12px 0}
+.la-report .la-active-chain>div{display:flex;flex-direction:column;gap:3px;min-width:0;border:1px solid var(--la-line);border-radius:7px;background:var(--la-surface);padding:9px}
+.la-report .la-active-chain>div>span{font-size:11px;color:var(--la-muted)}
+.la-report .la-active-chain b{font-size:15px;color:var(--la-text)}
+@media(max-width:500px){.la-report .la-active-chain{grid-template-columns:1fr}}
+
+/* Agent 33: time-scaled Dasha eligibility and refined boundary tracks. */
+.la-report.la-boundary h3{margin:20px 0 7px}
+.la-report.la-boundary .la-domain-body>.la-domain{margin-top:8px}
+.la-report .et-scroll{overflow-x:auto;border:1px solid var(--la-line);border-radius:8px;background:var(--la-surface);margin:10px 0 18px}
+.la-report .et-timeline{min-width:780px;padding:14px 17px 12px;--et-label:228px}
+.la-report .et-axis{display:flex;justify-content:space-between;gap:4px;margin-left:var(--et-label);padding-bottom:6px;color:var(--la-muted);font-size:11px;font-variant-numeric:tabular-nums;border-bottom:1px solid var(--la-line)}
+.la-report .et-track-row{display:grid;grid-template-columns:var(--et-label) minmax(0,1fr);align-items:center;min-height:32px;border-bottom:1px solid var(--la-line)}
+.la-report .et-track-row:last-child{border-bottom:0}
+.la-report .et-track-row>span{font-size:12px;font-weight:600;padding:5px 10px 5px 0;color:var(--la-text)}
+.la-report .et-track{height:23px;position:relative;isolation:isolate;background:repeating-linear-gradient(90deg,transparent 0,transparent calc(25% - 1px),var(--la-line) calc(25% - 1px),var(--la-line) 25%)}
+.la-report .et-bar{position:absolute;top:5px;height:13px;background:var(--la-tone-line);border-radius:1px;min-width:0}
+.la-report .et-coverage{top:8px;height:7px;opacity:.9}
+.la-report .et-refined{top:3px;height:17px}
+.la-report.la-boundary .la-kp-table{min-width:700px}
+@media print{.la-report .et-scroll{overflow:visible}.la-report .et-timeline{min-width:0;--et-label:160px}.la-report .et-axis{font-size:9px}}
+.la-report .et-point{position:absolute;top:7px;width:8px;height:8px;transform:translateX(-50%);border-radius:50%;background:var(--la-tone-line);border:1px solid var(--la-surface)}
+
+/* Agent 34: source-linked natal Phaladesh, shared evidence palette. */
+.la-report.la-phala h3{margin:20px 0 8px}
+.la-report.la-phala .la-kp-table{min-width:800px}
+.la-report.la-phala .la-domain-body{line-height:1.6}
+.la-report.la-phala .ph-ref,.la-report.la-narrative .ph-ref{display:inline-block;color:var(--la-muted);font-size:11px;font-weight:600;white-space:normal}
+.la-report.la-phala .la-method a{color:var(--la-accent);text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
+.la-report .ph-house-evidence{padding:9px 12px;background:var(--la-surface);border:1px solid var(--la-line);border-radius:7px;margin:10px 0}
+.la-report .ph-house-evidence p{margin:0;line-height:1.55}
+.la-report.la-phala .ph-planet .la-table th:first-child{min-width:116px}

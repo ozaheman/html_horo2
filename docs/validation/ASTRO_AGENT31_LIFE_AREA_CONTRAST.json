@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "contrast": {
+    "dark": {
+      "green": 10.1,
+      "red": 9.36,
+      "amber": 9.06,
+      "gray": 10.16,
+      "blue": 8.54,
+      "purple": 9.35,
+      "base/text": 15.33,
+      "base/muted": 9.82,
+      "base/accent": 9.26,
+      "surface/text": 14.09,
+      "surface/muted": 9.03,
+      "surface/accent": 8.51,
+      "header/text": 12.49,
+      "header/muted": 8,
+      "header/accent": 7.55
+    },
+    "light": {
+      "green": 6.49,
+      "red": 6.8,
+      "amber": 6.15,
+      "gray": 9.41,
+      "blue": 7.15,
+      "purple": 7.39,
+      "base/text": 15.64,
+      "base/muted": 6.75,
+      "base/accent": 7.9,
+      "surface/text": 14.95,
+      "surface/muted": 6.45,
+      "surface/accent": 7.55,
+      "header/text": 13.3,
+      "header/muted": 5.74,
+      "header/accent": 6.72
+    }
+  },
+  "scope": "CSS colour-pair contrast and render contract; not browser layout verification."
+}

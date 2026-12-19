@@ -23,7 +23,7 @@ function block(source, marker) {
 const provider = block(main, 'function getChartPlanetsForDiv(div)');
 for (const div of [1, 7, 9, 10]) assert(provider.includes(`computeAll(BIRTH_JD, BIRTH.ayan, div)`) || provider.includes('computeAll(BIRTH_JD, BIRTH.ayan, div'), `Divisional provider no longer calls computeAll for D${div}`);
 assert(provider.includes('computeAsc(BIRTH_JD, BIRTH.lat, BIRTH.lon, BIRTH.utcOff, BIRTH.ayan, div)'), 'Divisional Ascendant provider missing');
-assert(provider.includes('divLon(tropLon, div)'), 'PDF fixture varga conversion missing');
+assert(provider.includes('divLon(sidLon, div)') && provider.includes('divLon(ascSidD1, div)'), 'PDF fixture varga conversion missing');
 assert(/function divLon\(siderealLon, div\)/.test(main), 'Production varga longitude function missing');
 assert(/div === 7/.test(main) && /div === 9/.test(main) && /div === 10/.test(main), 'Production D7/D9/D10 branches missing');
 assert(/function getCusps\(b\)/.test(kp12) && /placidusTropical\(jd, Number\(b\.lat\), Number\(b\.lon\)\)/.test(kp12), 'KP Part 12 must require real Placidus inputs');

@@ -1,0 +1,3475 @@
+{
+  "status": "calculated",
+  "asc": {
+    "sid": 76.89423415483219,
+    "sign": 2,
+    "signName": "Gemini",
+    "degree": 16.89423415483219,
+    "element": "Air",
+    "modality": "Dual",
+    "rashiTheme": "curiosity, exchange and adaptability",
+    "lord": "Mercury",
+    "star": {
+      "index": 5,
+      "name": "Ardra",
+      "pada": 4,
+      "lord": "Rahu",
+      "theme": "change and intensity"
+    },
+    "navamsa": "Pisces",
+    "avastha": "Yuva (mature)",
+    "avasthaIndex": 2,
+    "sandhi": false
+  },
+  "records": {
+    "Sun": {
+      "planet": "Sun",
+      "placement": {
+        "sid": 170.81648054867526,
+        "sign": 5,
+        "signName": "Virgo",
+        "degree": 20.81648054867526,
+        "element": "Earth",
+        "modality": "Dual",
+        "rashiTheme": "analysis, precision and service",
+        "lord": "Mercury",
+        "star": {
+          "index": 12,
+          "name": "Hasta",
+          "pada": 4,
+          "lord": "Moon",
+          "theme": "dexterity and practical skill"
+        },
+        "navamsa": "Cancer",
+        "avastha": "Kumara (developing)",
+        "avasthaIndex": 1,
+        "sandhi": false
+      },
+      "house": 4,
+      "housePhala": [
+        "8.2",
+        "public duty and domestic commitments may be competing themes"
+      ],
+      "owned": [
+        3
+      ],
+      "karaka": "purpose, authority, leadership and responsibility",
+      "nature": {
+        "label": "Natural malefic",
+        "tone": "challenging",
+        "reason": "Traditional natural class; not an adverse outcome."
+      },
+      "motion": {
+        "label": "Direct luminary motion",
+        "tone": "neutral",
+        "speed": 0.9872565362899959,
+        "source": "Swiss natal ecliptic speed"
+      },
+      "dignity": {
+        "label": "Enemy sign",
+        "tone": "challenging",
+        "exSign": false,
+        "debil": false,
+        "isMT": false,
+        "own": false,
+        "relation": {
+          "natural": "Neutral",
+          "temporary": "Enemy",
+          "compound": "Enemy",
+          "relative": 1,
+          "tone": "challenging"
+        },
+        "exPoint": 10,
+        "debPoint": 190,
+        "exDistance": 160.81648054867526,
+        "debDistance": 19.18351945132474
+      },
+      "combust": {
+        "label": "Not applicable",
+        "tone": "neutral",
+        "applicable": false
+      },
+      "functional": {
+        "support": [],
+        "challenge": [],
+        "context": [
+          3
+        ]
+      },
+      "strength": {
+        "uccha": 6.394506483774914,
+        "kendra": 60,
+        "oddEven": 0,
+        "drekkana": 0,
+        "sthanaPartial": 66.39450648377492,
+        "dig": 3.733203421567661,
+        "digFrom": 4,
+        "pakshaBase": 38.87691156243663,
+        "naisargika": 60,
+        "cheshta": null,
+        "drik": null,
+        "total": null,
+        "referenceRatio": null,
+        "coverage": "Partial classical Shadbala — no full total"
+      },
+      "starLordHouse": 2,
+      "rulerHouse": 4,
+      "activeDasha": [],
+      "latitude": -0.00015251189602576889,
+      "incoming": [
+        {
+          "planet": "Mars",
+          "from": 1,
+          "house": 4,
+          "sign": "Virgo",
+          "distance": 4,
+          "targets": [
+            "Sun",
+            "Mercury",
+            "Rahu"
+          ],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        }
+      ],
+      "outgoing": [
+        {
+          "planet": "Sun",
+          "from": 4,
+          "house": 10,
+          "sign": "Pisces",
+          "distance": 7,
+          "targets": [
+            "Ketu"
+          ],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        }
+      ],
+      "unions": [
+        {
+          "a": "Sun",
+          "b": "Mercury",
+          "angle": 8.382688179897286,
+          "same": true,
+          "close": false,
+          "war": false,
+          "ab": {
+            "natural": "Neutral",
+            "temporary": "Enemy",
+            "compound": "Enemy",
+            "relative": 1,
+            "tone": "challenging"
+          },
+          "ba": {
+            "natural": "Friend",
+            "temporary": "Enemy",
+            "compound": "Neutral",
+            "relative": 1,
+            "tone": "neutral"
+          },
+          "tone": "challenging",
+          "classicalRule": {
+            "verse": "18.1",
+            "theme": "intellectual and administrative skill"
+          },
+          "theme": "Shared-sign blend: purpose, authority, leadership and responsibility alongside reasoning, speech, learning and negotiation",
+          "warResult": null
+        },
+        {
+          "a": "Sun",
+          "b": "Rahu",
+          "angle": 0.7064588335942972,
+          "same": true,
+          "close": true,
+          "war": false,
+          "ab": {
+            "natural": "Not standardized",
+            "temporary": "—",
+            "compound": "Not standardized",
+            "tone": "neutral"
+          },
+          "ba": {
+            "natural": "Not standardized",
+            "temporary": "—",
+            "compound": "Not standardized",
+            "tone": "neutral"
+          },
+          "tone": "neutral",
+          "classicalRule": null,
+          "theme": "Shared-sign blend: purpose, authority, leadership and responsibility alongside novelty, ambition, unconventional interests and adaptation",
+          "warResult": null
+        }
+      ],
+      "tone": "challenging"
+    },
+    "Moon": {
+      "planet": "Moon",
+      "placement": {
+        "sid": 107.44721523598514,
+        "sign": 3,
+        "signName": "Cancer",
+        "degree": 17.44721523598514,
+        "element": "Water",
+        "modality": "Movable",
+        "rashiTheme": "care, belonging and preservation",
+        "lord": "Moon",
+        "star": {
+          "index": 8,
+          "name": "Ashlesha",
+          "pada": 1,
+          "lord": "Mercury",
+          "theme": "subtle observation and boundaries"
+        },
+        "navamsa": "Sagittarius",
+        "avastha": "Yuva (mature)",
+        "avasthaIndex": 2,
+        "sandhi": false
+      },
+      "house": 2,
+      "housePhala": [
+        "8.5",
+        "comfort and reserved speech as family/resource themes"
+      ],
+      "owned": [
+        2
+      ],
+      "karaka": "emotional habits, care, receptivity and belonging",
+      "nature": {
+        "label": "Waning/new Moon · malefic",
+        "tone": "challenging",
+        "elongation": 296.6307346873099,
+        "reason": "Simple waxing/waning phase convention."
+      },
+      "motion": {
+        "label": "Direct luminary motion",
+        "tone": "neutral",
+        "speed": 12.520813922599578,
+        "source": "Swiss natal ecliptic speed"
+      },
+      "dignity": {
+        "label": "Own sign",
+        "tone": "supportive",
+        "exSign": false,
+        "debil": false,
+        "isMT": false,
+        "own": true,
+        "relation": {
+          "natural": "Own",
+          "temporary": "—",
+          "compound": "Own",
+          "tone": "neutral"
+        },
+        "exPoint": 33,
+        "debPoint": 213,
+        "exDistance": 74.44721523598514,
+        "debDistance": 105.55278476401486
+      },
+      "combust": {
+        "label": "Outside combustion orb",
+        "tone": "neutral",
+        "applicable": true,
+        "active": false,
+        "angle": 63.36926531269012,
+        "orb": 12,
+        "rule": "Existing app fixed longitude orb; direct/retro-specific variants not applied"
+      },
+      "functional": {
+        "support": [],
+        "challenge": [],
+        "context": [
+          2
+        ]
+      },
+      "strength": {
+        "uccha": 35.18426158800495,
+        "kendra": 30,
+        "oddEven": 15,
+        "drekkana": 0,
+        "sthanaPartial": 80.18426158800494,
+        "dig": 42.61011498400429,
+        "digFrom": 10,
+        "pakshaBase": 21.12308843756337,
+        "naisargika": 51.42857142857143,
+        "cheshta": null,
+        "drik": null,
+        "total": null,
+        "referenceRatio": null,
+        "coverage": "Partial classical Shadbala — no full total"
+      },
+      "starLordHouse": 4,
+      "rulerHouse": 2,
+      "activeDasha": [
+        "MD",
+        "AD"
+      ],
+      "latitude": -4.767374476698988,
+      "incoming": [],
+      "outgoing": [
+        {
+          "planet": "Moon",
+          "from": 2,
+          "house": 8,
+          "sign": "Capricorn",
+          "distance": 7,
+          "targets": [],
+          "nature": "Waning/new Moon · malefic",
+          "tone": "challenging"
+        }
+      ],
+      "unions": [],
+      "tone": "supportive"
+    },
+    "Mars": {
+      "planet": "Mars",
+      "placement": {
+        "sid": 87.44971443009467,
+        "sign": 2,
+        "signName": "Gemini",
+        "degree": 27.449714430094673,
+        "element": "Air",
+        "modality": "Dual",
+        "rashiTheme": "curiosity, exchange and adaptability",
+        "lord": "Mercury",
+        "star": {
+          "index": 6,
+          "name": "Punarvasu",
+          "pada": 3,
+          "lord": "Jupiter",
+          "theme": "renewal and contentment"
+        },
+        "navamsa": "Gemini",
+        "avastha": "Mrita (inactive)",
+        "avasthaIndex": 4,
+        "sandhi": false
+      },
+      "house": 1,
+      "housePhala": [
+        "8.8",
+        "strong or intense assertion; channel effort with care"
+      ],
+      "owned": [
+        6,
+        11
+      ],
+      "karaka": "effort, initiative, assertiveness and technical action",
+      "nature": {
+        "label": "Natural malefic",
+        "tone": "challenging",
+        "reason": "Traditional natural class; not an adverse outcome."
+      },
+      "motion": {
+        "label": "Direct / slower",
+        "tone": "neutral",
+        "speed": 0.5142298252767431,
+        "source": "Swiss natal ecliptic speed",
+        "ratio": 0.9813546283907311,
+        "mean": 0.524,
+        "retro": false
+      },
+      "dignity": {
+        "label": "Neutral sign",
+        "tone": "neutral",
+        "exSign": false,
+        "debil": false,
+        "isMT": false,
+        "own": false,
+        "relation": {
+          "natural": "Enemy",
+          "temporary": "Friend",
+          "compound": "Neutral",
+          "relative": 4,
+          "tone": "neutral"
+        },
+        "exPoint": 298,
+        "debPoint": 118,
+        "exDistance": 149.44971443009467,
+        "debDistance": 30.550285569905327
+      },
+      "combust": {
+        "label": "Outside combustion orb",
+        "tone": "neutral",
+        "applicable": true,
+        "active": false,
+        "angle": 83.36676611858059,
+        "orb": 17,
+        "rule": "Existing app fixed longitude orb; direct/retro-specific variants not applied"
+      },
+      "functional": {
+        "support": [],
+        "challenge": [
+          6
+        ],
+        "context": [
+          11
+        ]
+      },
+      "strength": {
+        "uccha": 10.183428523301776,
+        "kendra": 60,
+        "oddEven": 30,
+        "drekkana": 0,
+        "sthanaPartial": 100.18342852330177,
+        "dig": 24.0557186179592,
+        "digFrom": 4,
+        "pakshaBase": 38.87691156243663,
+        "naisargika": 17.142857142857142,
+        "cheshta": null,
+        "drik": null,
+        "total": null,
+        "referenceRatio": null,
+        "coverage": "Partial classical Shadbala — no full total"
+      },
+      "starLordHouse": 1,
+      "rulerHouse": 4,
+      "activeDasha": [],
+      "latitude": 0.7914113430082688,
+      "incoming": [],
+      "outgoing": [
+        {
+          "planet": "Mars",
+          "from": 1,
+          "house": 4,
+          "sign": "Virgo",
+          "distance": 4,
+          "targets": [
+            "Sun",
+            "Mercury",
+            "Rahu"
+          ],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        },
+        {
+          "planet": "Mars",
+          "from": 1,
+          "house": 7,
+          "sign": "Sagittarius",
+          "distance": 7,
+          "targets": [],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        },
+        {
+          "planet": "Mars",
+          "from": 1,
+          "house": 8,
+          "sign": "Capricorn",
+          "distance": 8,
+          "targets": [],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        }
+      ],
+      "unions": [
+        {
+          "a": "Mars",
+          "b": "Jupiter",
+          "angle": 15.310847631486524,
+          "same": true,
+          "close": false,
+          "war": false,
+          "ab": {
+            "natural": "Friend",
+            "temporary": "Enemy",
+            "compound": "Neutral",
+            "relative": 1,
+            "tone": "neutral"
+          },
+          "ba": {
+            "natural": "Friend",
+            "temporary": "Enemy",
+            "compound": "Neutral",
+            "relative": 1,
+            "tone": "neutral"
+          },
+          "tone": "neutral",
+          "classicalRule": {
+            "verse": "18.3",
+            "theme": "administration and decisive organizing"
+          },
+          "theme": "Shared-sign blend: effort, initiative, assertiveness and technical action alongside guidance, judgment, learning and generous outlook",
+          "warResult": null
+        }
+      ],
+      "tone": "neutral"
+    },
+    "Mercury": {
+      "planet": "Mercury",
+      "placement": {
+        "sid": 162.43379236877797,
+        "sign": 5,
+        "signName": "Virgo",
+        "degree": 12.433792368777972,
+        "element": "Earth",
+        "modality": "Dual",
+        "rashiTheme": "analysis, precision and service",
+        "lord": "Mercury",
+        "star": {
+          "index": 12,
+          "name": "Hasta",
+          "pada": 1,
+          "lord": "Moon",
+          "theme": "dexterity and practical skill"
+        },
+        "navamsa": "Aries",
+        "avastha": "Yuva (mature)",
+        "avasthaIndex": 2,
+        "sandhi": false
+      },
+      "house": 4,
+      "housePhala": [
+        "8.11",
+        "learning, courteous exchange and domestic resources"
+      ],
+      "owned": [
+        1,
+        4
+      ],
+      "karaka": "reasoning, speech, learning and negotiation",
+      "nature": {
+        "label": "Mercury · malefic association",
+        "tone": "challenging",
+        "associations": [
+          "Sun",
+          "Rahu"
+        ],
+        "reason": "Conditional Mercury: app same-sign association convention, no degree-weighted affliction."
+      },
+      "motion": {
+        "label": "Atigami (very fast, app threshold)",
+        "tone": "neutral",
+        "speed": 1.775796879659239,
+        "source": "Swiss natal ecliptic speed",
+        "ratio": 1.8010110341371592,
+        "mean": 0.986,
+        "retro": false
+      },
+      "dignity": {
+        "label": "Exalted sign",
+        "tone": "supportive",
+        "exSign": true,
+        "debil": false,
+        "isMT": false,
+        "own": true,
+        "relation": {
+          "natural": "Own",
+          "temporary": "—",
+          "compound": "Own",
+          "tone": "neutral"
+        },
+        "exPoint": 165,
+        "debPoint": 345,
+        "exDistance": 2.566207631222028,
+        "debDistance": 177.43379236877797
+      },
+      "combust": {
+        "label": "Astangata (combust)",
+        "tone": "challenging",
+        "applicable": true,
+        "active": true,
+        "angle": 8.382688179897286,
+        "orb": 14,
+        "rule": "Existing app fixed longitude orb; direct/retro-specific variants not applied"
+      },
+      "functional": {
+        "support": [
+          1
+        ],
+        "challenge": [],
+        "context": [
+          4
+        ]
+      },
+      "strength": {
+        "uccha": 59.144597456259326,
+        "kendra": 60,
+        "oddEven": 15,
+        "drekkana": 15,
+        "sthanaPartial": 149.14459745625933,
+        "dig": 31.486813928705676,
+        "digFrom": 7,
+        "pakshaBase": 21.12308843756337,
+        "naisargika": 25.714285714285715,
+        "cheshta": null,
+        "drik": null,
+        "total": null,
+        "referenceRatio": null,
+        "coverage": "Partial classical Shadbala — no full total"
+      },
+      "starLordHouse": 2,
+      "rulerHouse": 4,
+      "activeDasha": [
+        "SD"
+      ],
+      "latitude": 1.7602315977256435,
+      "incoming": [
+        {
+          "planet": "Mars",
+          "from": 1,
+          "house": 4,
+          "sign": "Virgo",
+          "distance": 4,
+          "targets": [
+            "Sun",
+            "Mercury",
+            "Rahu"
+          ],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        }
+      ],
+      "outgoing": [
+        {
+          "planet": "Mercury",
+          "from": 4,
+          "house": 10,
+          "sign": "Pisces",
+          "distance": 7,
+          "targets": [
+            "Ketu"
+          ],
+          "nature": "Mercury · malefic association",
+          "tone": "challenging"
+        }
+      ],
+      "unions": [
+        {
+          "a": "Sun",
+          "b": "Mercury",
+          "angle": 8.382688179897286,
+          "same": true,
+          "close": false,
+          "war": false,
+          "ab": {
+            "natural": "Neutral",
+            "temporary": "Enemy",
+            "compound": "Enemy",
+            "relative": 1,
+            "tone": "challenging"
+          },
+          "ba": {
+            "natural": "Friend",
+            "temporary": "Enemy",
+            "compound": "Neutral",
+            "relative": 1,
+            "tone": "neutral"
+          },
+          "tone": "challenging",
+          "classicalRule": {
+            "verse": "18.1",
+            "theme": "intellectual and administrative skill"
+          },
+          "theme": "Shared-sign blend: purpose, authority, leadership and responsibility alongside reasoning, speech, learning and negotiation",
+          "warResult": null
+        },
+        {
+          "a": "Mercury",
+          "b": "Rahu",
+          "angle": 9.089147013491583,
+          "same": true,
+          "close": false,
+          "war": false,
+          "ab": {
+            "natural": "Not standardized",
+            "temporary": "—",
+            "compound": "Not standardized",
+            "tone": "neutral"
+          },
+          "ba": {
+            "natural": "Not standardized",
+            "temporary": "—",
+            "compound": "Not standardized",
+            "tone": "neutral"
+          },
+          "tone": "neutral",
+          "classicalRule": null,
+          "theme": "Shared-sign blend: reasoning, speech, learning and negotiation alongside novelty, ambition, unconventional interests and adaptation",
+          "warResult": null
+        }
+      ],
+      "tone": "mixed"
+    },
+    "Jupiter": {
+      "planet": "Jupiter",
+      "placement": {
+        "sid": 72.13886679860815,
+        "sign": 2,
+        "signName": "Gemini",
+        "degree": 12.138866798608149,
+        "element": "Air",
+        "modality": "Dual",
+        "rashiTheme": "curiosity, exchange and adaptability",
+        "lord": "Mercury",
+        "star": {
+          "index": 5,
+          "name": "Ardra",
+          "pada": 2,
+          "lord": "Rahu",
+          "theme": "change and intensity"
+        },
+        "navamsa": "Capricorn",
+        "avastha": "Yuva (mature)",
+        "avasthaIndex": 2,
+        "sandhi": false
+      },
+      "house": 1,
+      "housePhala": [
+        "8.14",
+        "values, generosity and personal confidence"
+      ],
+      "owned": [
+        7,
+        10
+      ],
+      "karaka": "guidance, judgment, learning and generous outlook",
+      "nature": {
+        "label": "Natural benefic",
+        "tone": "supportive",
+        "reason": "Traditional natural class; results depend on placement."
+      },
+      "motion": {
+        "label": "Direct / slower",
+        "tone": "neutral",
+        "speed": 0.05416162271489558,
+        "source": "Swiss natal ecliptic speed",
+        "ratio": 0.6517644129349649,
+        "mean": 0.0831,
+        "retro": false
+      },
+      "dignity": {
+        "label": "Neutral sign",
+        "tone": "neutral",
+        "exSign": false,
+        "debil": false,
+        "isMT": false,
+        "own": false,
+        "relation": {
+          "natural": "Enemy",
+          "temporary": "Friend",
+          "compound": "Neutral",
+          "relative": 4,
+          "tone": "neutral"
+        },
+        "exPoint": 95,
+        "debPoint": 275,
+        "exDistance": 22.86113320139185,
+        "debDistance": 157.13886679860815
+      },
+      "combust": {
+        "label": "Outside combustion orb",
+        "tone": "neutral",
+        "applicable": true,
+        "active": false,
+        "angle": 98.67761375006711,
+        "orb": 11,
+        "rule": "Existing app fixed longitude orb; direct/retro-specific variants not applied"
+      },
+      "functional": {
+        "support": [],
+        "challenge": [],
+        "context": [
+          7,
+          10
+        ]
+      },
+      "strength": {
+        "uccha": 52.379622266202716,
+        "kendra": 60,
+        "oddEven": 15,
+        "drekkana": 0,
+        "sthanaPartial": 127.37962226620272,
+        "dig": 58.41487754790438,
+        "digFrom": 7,
+        "pakshaBase": 21.12308843756337,
+        "naisargika": 34.285714285714285,
+        "cheshta": null,
+        "drik": null,
+        "total": null,
+        "referenceRatio": null,
+        "coverage": "Partial classical Shadbala — no full total"
+      },
+      "starLordHouse": 4,
+      "rulerHouse": 4,
+      "activeDasha": [],
+      "latitude": -0.37082828537262585,
+      "incoming": [],
+      "outgoing": [
+        {
+          "planet": "Jupiter",
+          "from": 1,
+          "house": 5,
+          "sign": "Libra",
+          "distance": 5,
+          "targets": [],
+          "nature": "Natural benefic",
+          "tone": "supportive"
+        },
+        {
+          "planet": "Jupiter",
+          "from": 1,
+          "house": 7,
+          "sign": "Sagittarius",
+          "distance": 7,
+          "targets": [],
+          "nature": "Natural benefic",
+          "tone": "supportive"
+        },
+        {
+          "planet": "Jupiter",
+          "from": 1,
+          "house": 9,
+          "sign": "Aquarius",
+          "distance": 9,
+          "targets": [],
+          "nature": "Natural benefic",
+          "tone": "supportive"
+        }
+      ],
+      "unions": [
+        {
+          "a": "Mars",
+          "b": "Jupiter",
+          "angle": 15.310847631486524,
+          "same": true,
+          "close": false,
+          "war": false,
+          "ab": {
+            "natural": "Friend",
+            "temporary": "Enemy",
+            "compound": "Neutral",
+            "relative": 1,
+            "tone": "neutral"
+          },
+          "ba": {
+            "natural": "Friend",
+            "temporary": "Enemy",
+            "compound": "Neutral",
+            "relative": 1,
+            "tone": "neutral"
+          },
+          "tone": "neutral",
+          "classicalRule": {
+            "verse": "18.3",
+            "theme": "administration and decisive organizing"
+          },
+          "theme": "Shared-sign blend: effort, initiative, assertiveness and technical action alongside guidance, judgment, learning and generous outlook",
+          "warResult": null
+        }
+      ],
+      "tone": "neutral"
+    },
+    "Venus": {
+      "planet": "Venus",
+      "placement": {
+        "sid": 144.96345237656715,
+        "sign": 4,
+        "signName": "Leo",
+        "degree": 24.963452376567147,
+        "element": "Fire",
+        "modality": "Fixed",
+        "rashiTheme": "expression, responsibility and recognition",
+        "lord": "Sun",
+        "star": {
+          "index": 10,
+          "name": "Purva Phalguni",
+          "pada": 4,
+          "lord": "Venus",
+          "theme": "creativity and enjoyment"
+        },
+        "navamsa": "Scorpio",
+        "avastha": "Mrita (inactive)",
+        "avasthaIndex": 4,
+        "sandhi": false
+      },
+      "house": 3,
+      "housePhala": [
+        "8.17",
+        "communication and initiative may compete with comfort and ease"
+      ],
+      "owned": [
+        5,
+        12
+      ],
+      "karaka": "art, enjoyment, agreements and relating",
+      "nature": {
+        "label": "Natural benefic",
+        "tone": "supportive",
+        "reason": "Traditional natural class; results depend on placement."
+      },
+      "motion": {
+        "label": "Fast direct",
+        "tone": "neutral",
+        "speed": 1.230741002898955,
+        "source": "Swiss natal ecliptic speed",
+        "ratio": 1.2482160272808873,
+        "mean": 0.986,
+        "retro": false
+      },
+      "dignity": {
+        "label": "Neutral sign",
+        "tone": "neutral",
+        "exSign": false,
+        "debil": false,
+        "isMT": false,
+        "own": false,
+        "relation": {
+          "natural": "Enemy",
+          "temporary": "Friend",
+          "compound": "Neutral",
+          "relative": 2,
+          "tone": "neutral"
+        },
+        "exPoint": 357,
+        "debPoint": 177,
+        "exDistance": 147.96345237656715,
+        "debDistance": 32.03654762343285
+      },
+      "combust": {
+        "label": "Outside combustion orb",
+        "tone": "neutral",
+        "applicable": true,
+        "active": false,
+        "angle": 25.85302817210811,
+        "orb": 10,
+        "rule": "Existing app fixed longitude orb; direct/retro-specific variants not applied"
+      },
+      "functional": {
+        "support": [
+          5
+        ],
+        "challenge": [
+          12
+        ],
+        "context": []
+      },
+      "strength": {
+        "uccha": 10.67884920781095,
+        "kendra": 15,
+        "oddEven": 15,
+        "drekkana": 15,
+        "sthanaPartial": 55.67884920781095,
+        "dig": 55.11552736419829,
+        "digFrom": 10,
+        "pakshaBase": 21.12308843756337,
+        "naisargika": 42.857142857142854,
+        "cheshta": null,
+        "drik": null,
+        "total": null,
+        "referenceRatio": null,
+        "coverage": "Partial classical Shadbala — no full total"
+      },
+      "starLordHouse": 3,
+      "rulerHouse": 4,
+      "activeDasha": [],
+      "latitude": 1.3532058875684088,
+      "incoming": [],
+      "outgoing": [
+        {
+          "planet": "Venus",
+          "from": 3,
+          "house": 9,
+          "sign": "Aquarius",
+          "distance": 7,
+          "targets": [],
+          "nature": "Natural benefic",
+          "tone": "supportive"
+        }
+      ],
+      "unions": [
+        {
+          "a": "Venus",
+          "b": "Saturn",
+          "angle": 21.520300023561276,
+          "same": true,
+          "close": false,
+          "war": false,
+          "ab": {
+            "natural": "Friend",
+            "temporary": "Enemy",
+            "compound": "Neutral",
+            "relative": 1,
+            "tone": "neutral"
+          },
+          "ba": {
+            "natural": "Friend",
+            "temporary": "Enemy",
+            "compound": "Neutral",
+            "relative": 1,
+            "tone": "neutral"
+          },
+          "tone": "neutral",
+          "classicalRule": {
+            "verse": "18.5",
+            "theme": "books, writing and visual craft"
+          },
+          "theme": "Shared-sign blend: art, enjoyment, agreements and relating alongside discipline, patience, structure and sustained work",
+          "warResult": null
+        }
+      ],
+      "tone": "neutral"
+    },
+    "Saturn": {
+      "planet": "Saturn",
+      "placement": {
+        "sid": 123.44315235300587,
+        "sign": 4,
+        "signName": "Leo",
+        "degree": 3.443152353005871,
+        "element": "Fire",
+        "modality": "Fixed",
+        "rashiTheme": "expression, responsibility and recognition",
+        "lord": "Sun",
+        "star": {
+          "index": 9,
+          "name": "Magha",
+          "pada": 2,
+          "lord": "Ketu",
+          "theme": "heritage and stewardship"
+        },
+        "navamsa": "Taurus",
+        "avastha": "Bala (early)",
+        "avasthaIndex": 0,
+        "sandhi": false
+      },
+      "house": 3,
+      "housePhala": [
+        "8.21",
+        "breadth of perspective, with slow or restrained initiative"
+      ],
+      "owned": [
+        8,
+        9
+      ],
+      "karaka": "discipline, patience, structure and sustained work",
+      "nature": {
+        "label": "Natural malefic",
+        "tone": "challenging",
+        "reason": "Traditional natural class; not an adverse outcome."
+      },
+      "motion": {
+        "label": "Atigami (very fast, app threshold)",
+        "tone": "neutral",
+        "speed": 0.10022303085092776,
+        "source": "Swiss natal ecliptic speed",
+        "ratio": 2.991732264206799,
+        "mean": 0.0335,
+        "retro": false
+      },
+      "dignity": {
+        "label": "Neutral sign",
+        "tone": "neutral",
+        "exSign": false,
+        "debil": false,
+        "isMT": false,
+        "own": false,
+        "relation": {
+          "natural": "Enemy",
+          "temporary": "Friend",
+          "compound": "Neutral",
+          "relative": 2,
+          "tone": "neutral"
+        },
+        "exPoint": 200,
+        "debPoint": 20,
+        "exDistance": 76.55684764699413,
+        "debDistance": 103.44315235300587
+      },
+      "combust": {
+        "label": "Outside combustion orb",
+        "tone": "neutral",
+        "applicable": true,
+        "active": false,
+        "angle": 47.37332819566939,
+        "orb": 15,
+        "rule": "Existing app fixed longitude orb; direct/retro-specific variants not applied"
+      },
+      "functional": {
+        "support": [
+          9
+        ],
+        "challenge": [
+          8
+        ],
+        "context": []
+      },
+      "strength": {
+        "uccha": 34.48105078433529,
+        "kendra": 15,
+        "oddEven": 15,
+        "drekkana": 0,
+        "sthanaPartial": 64.48105078433528,
+        "dig": 15.516306066036975,
+        "digFrom": 1,
+        "pakshaBase": 38.87691156243663,
+        "naisargika": 8.571428571428571,
+        "cheshta": null,
+        "drik": null,
+        "total": null,
+        "referenceRatio": null,
+        "coverage": "Partial classical Shadbala — no full total"
+      },
+      "starLordHouse": 10,
+      "rulerHouse": 4,
+      "activeDasha": [
+        "Prana"
+      ],
+      "latitude": 1.1237642903452179,
+      "incoming": [],
+      "outgoing": [
+        {
+          "planet": "Saturn",
+          "from": 3,
+          "house": 5,
+          "sign": "Libra",
+          "distance": 3,
+          "targets": [],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        },
+        {
+          "planet": "Saturn",
+          "from": 3,
+          "house": 9,
+          "sign": "Aquarius",
+          "distance": 7,
+          "targets": [],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        },
+        {
+          "planet": "Saturn",
+          "from": 3,
+          "house": 12,
+          "sign": "Taurus",
+          "distance": 10,
+          "targets": [],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        }
+      ],
+      "unions": [
+        {
+          "a": "Venus",
+          "b": "Saturn",
+          "angle": 21.520300023561276,
+          "same": true,
+          "close": false,
+          "war": false,
+          "ab": {
+            "natural": "Friend",
+            "temporary": "Enemy",
+            "compound": "Neutral",
+            "relative": 1,
+            "tone": "neutral"
+          },
+          "ba": {
+            "natural": "Friend",
+            "temporary": "Enemy",
+            "compound": "Neutral",
+            "relative": 1,
+            "tone": "neutral"
+          },
+          "tone": "neutral",
+          "classicalRule": {
+            "verse": "18.5",
+            "theme": "books, writing and visual craft"
+          },
+          "theme": "Shared-sign blend: art, enjoyment, agreements and relating alongside discipline, patience, structure and sustained work",
+          "warResult": null
+        }
+      ],
+      "tone": "neutral"
+    },
+    "Rahu": {
+      "planet": "Rahu",
+      "placement": {
+        "sid": 171.52293938226956,
+        "sign": 5,
+        "signName": "Virgo",
+        "degree": 21.522939382269556,
+        "element": "Earth",
+        "modality": "Dual",
+        "rashiTheme": "analysis, precision and service",
+        "lord": "Mercury",
+        "star": {
+          "index": 12,
+          "name": "Hasta",
+          "pada": 4,
+          "lord": "Moon",
+          "theme": "dexterity and practical skill"
+        },
+        "navamsa": "Cancer",
+        "avastha": "Kumara (developing)",
+        "avasthaIndex": 1,
+        "sandhi": false
+      },
+      "house": 4,
+      "housePhala": null,
+      "owned": [],
+      "karaka": "novelty, ambition, unconventional interests and adaptation",
+      "nature": {
+        "label": "Natural malefic",
+        "tone": "challenging",
+        "reason": "Traditional natural class; not an adverse outcome."
+      },
+      "motion": {
+        "label": "Retrograde node motion",
+        "tone": "neutral",
+        "speed": -0.05296913163642196,
+        "source": "Swiss natal ecliptic speed"
+      },
+      "dignity": {
+        "label": "Node dignity convention not assigned",
+        "tone": "neutral"
+      },
+      "combust": {
+        "label": "Not applicable",
+        "tone": "neutral",
+        "applicable": false
+      },
+      "functional": {
+        "support": [],
+        "challenge": [],
+        "context": []
+      },
+      "strength": null,
+      "starLordHouse": 2,
+      "rulerHouse": 4,
+      "activeDasha": [
+        "PD"
+      ],
+      "latitude": 0,
+      "incoming": [
+        {
+          "planet": "Mars",
+          "from": 1,
+          "house": 4,
+          "sign": "Virgo",
+          "distance": 4,
+          "targets": [
+            "Sun",
+            "Mercury",
+            "Rahu"
+          ],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        }
+      ],
+      "outgoing": [],
+      "unions": [
+        {
+          "a": "Sun",
+          "b": "Rahu",
+          "angle": 0.7064588335942972,
+          "same": true,
+          "close": true,
+          "war": false,
+          "ab": {
+            "natural": "Not standardized",
+            "temporary": "—",
+            "compound": "Not standardized",
+            "tone": "neutral"
+          },
+          "ba": {
+            "natural": "Not standardized",
+            "temporary": "—",
+            "compound": "Not standardized",
+            "tone": "neutral"
+          },
+          "tone": "neutral",
+          "classicalRule": null,
+          "theme": "Shared-sign blend: purpose, authority, leadership and responsibility alongside novelty, ambition, unconventional interests and adaptation",
+          "warResult": null
+        },
+        {
+          "a": "Mercury",
+          "b": "Rahu",
+          "angle": 9.089147013491583,
+          "same": true,
+          "close": false,
+          "war": false,
+          "ab": {
+            "natural": "Not standardized",
+            "temporary": "—",
+            "compound": "Not standardized",
+            "tone": "neutral"
+          },
+          "ba": {
+            "natural": "Not standardized",
+            "temporary": "—",
+            "compound": "Not standardized",
+            "tone": "neutral"
+          },
+          "tone": "neutral",
+          "classicalRule": null,
+          "theme": "Shared-sign blend: reasoning, speech, learning and negotiation alongside novelty, ambition, unconventional interests and adaptation",
+          "warResult": null
+        }
+      ],
+      "tone": "challenging"
+    },
+    "Ketu": {
+      "planet": "Ketu",
+      "placement": {
+        "sid": 351.5229393822695,
+        "sign": 11,
+        "signName": "Pisces",
+        "degree": 21.5229393822695,
+        "element": "Water",
+        "modality": "Dual",
+        "rashiTheme": "imagination, compassion and reflection",
+        "lord": "Jupiter",
+        "star": {
+          "index": 26,
+          "name": "Revati",
+          "pada": 2,
+          "lord": "Mercury",
+          "theme": "care and completion"
+        },
+        "navamsa": "Capricorn",
+        "avastha": "Kumara (developing)",
+        "avasthaIndex": 1,
+        "sandhi": false
+      },
+      "house": 10,
+      "housePhala": null,
+      "owned": [],
+      "karaka": "release, introspection, discrimination and simplification",
+      "nature": {
+        "label": "Natural malefic",
+        "tone": "challenging",
+        "reason": "Traditional natural class; not an adverse outcome."
+      },
+      "motion": {
+        "label": "Retrograde node motion",
+        "tone": "neutral",
+        "speed": -0.05296913163642196,
+        "source": "Swiss natal ecliptic speed"
+      },
+      "dignity": {
+        "label": "Node dignity convention not assigned",
+        "tone": "neutral"
+      },
+      "combust": {
+        "label": "Not applicable",
+        "tone": "neutral",
+        "applicable": false
+      },
+      "functional": {
+        "support": [],
+        "challenge": [],
+        "context": []
+      },
+      "strength": null,
+      "starLordHouse": 4,
+      "rulerHouse": 1,
+      "activeDasha": [],
+      "latitude": 0,
+      "incoming": [
+        {
+          "planet": "Sun",
+          "from": 4,
+          "house": 10,
+          "sign": "Pisces",
+          "distance": 7,
+          "targets": [
+            "Ketu"
+          ],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        },
+        {
+          "planet": "Mercury",
+          "from": 4,
+          "house": 10,
+          "sign": "Pisces",
+          "distance": 7,
+          "targets": [
+            "Ketu"
+          ],
+          "nature": "Mercury · malefic association",
+          "tone": "challenging"
+        }
+      ],
+      "outgoing": [],
+      "unions": [],
+      "tone": "challenging"
+    }
+  },
+  "planets": [
+    {
+      "planet": "Sun",
+      "placement": {
+        "sid": 170.81648054867526,
+        "sign": 5,
+        "signName": "Virgo",
+        "degree": 20.81648054867526,
+        "element": "Earth",
+        "modality": "Dual",
+        "rashiTheme": "analysis, precision and service",
+        "lord": "Mercury",
+        "star": {
+          "index": 12,
+          "name": "Hasta",
+          "pada": 4,
+          "lord": "Moon",
+          "theme": "dexterity and practical skill"
+        },
+        "navamsa": "Cancer",
+        "avastha": "Kumara (developing)",
+        "avasthaIndex": 1,
+        "sandhi": false
+      },
+      "house": 4,
+      "housePhala": [
+        "8.2",
+        "public duty and domestic commitments may be competing themes"
+      ],
+      "owned": [
+        3
+      ],
+      "karaka": "purpose, authority, leadership and responsibility",
+      "nature": {
+        "label": "Natural malefic",
+        "tone": "challenging",
+        "reason": "Traditional natural class; not an adverse outcome."
+      },
+      "motion": {
+        "label": "Direct luminary motion",
+        "tone": "neutral",
+        "speed": 0.9872565362899959,
+        "source": "Swiss natal ecliptic speed"
+      },
+      "dignity": {
+        "label": "Enemy sign",
+        "tone": "challenging",
+        "exSign": false,
+        "debil": false,
+        "isMT": false,
+        "own": false,
+        "relation": {
+          "natural": "Neutral",
+          "temporary": "Enemy",
+          "compound": "Enemy",
+          "relative": 1,
+          "tone": "challenging"
+        },
+        "exPoint": 10,
+        "debPoint": 190,
+        "exDistance": 160.81648054867526,
+        "debDistance": 19.18351945132474
+      },
+      "combust": {
+        "label": "Not applicable",
+        "tone": "neutral",
+        "applicable": false
+      },
+      "functional": {
+        "support": [],
+        "challenge": [],
+        "context": [
+          3
+        ]
+      },
+      "strength": {
+        "uccha": 6.394506483774914,
+        "kendra": 60,
+        "oddEven": 0,
+        "drekkana": 0,
+        "sthanaPartial": 66.39450648377492,
+        "dig": 3.733203421567661,
+        "digFrom": 4,
+        "pakshaBase": 38.87691156243663,
+        "naisargika": 60,
+        "cheshta": null,
+        "drik": null,
+        "total": null,
+        "referenceRatio": null,
+        "coverage": "Partial classical Shadbala — no full total"
+      },
+      "starLordHouse": 2,
+      "rulerHouse": 4,
+      "activeDasha": [],
+      "latitude": -0.00015251189602576889,
+      "incoming": [
+        {
+          "planet": "Mars",
+          "from": 1,
+          "house": 4,
+          "sign": "Virgo",
+          "distance": 4,
+          "targets": [
+            "Sun",
+            "Mercury",
+            "Rahu"
+          ],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        }
+      ],
+      "outgoing": [
+        {
+          "planet": "Sun",
+          "from": 4,
+          "house": 10,
+          "sign": "Pisces",
+          "distance": 7,
+          "targets": [
+            "Ketu"
+          ],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        }
+      ],
+      "unions": [
+        {
+          "a": "Sun",
+          "b": "Mercury",
+          "angle": 8.382688179897286,
+          "same": true,
+          "close": false,
+          "war": false,
+          "ab": {
+            "natural": "Neutral",
+            "temporary": "Enemy",
+            "compound": "Enemy",
+            "relative": 1,
+            "tone": "challenging"
+          },
+          "ba": {
+            "natural": "Friend",
+            "temporary": "Enemy",
+            "compound": "Neutral",
+            "relative": 1,
+            "tone": "neutral"
+          },
+          "tone": "challenging",
+          "classicalRule": {
+            "verse": "18.1",
+            "theme": "intellectual and administrative skill"
+          },
+          "theme": "Shared-sign blend: purpose, authority, leadership and responsibility alongside reasoning, speech, learning and negotiation",
+          "warResult": null
+        },
+        {
+          "a": "Sun",
+          "b": "Rahu",
+          "angle": 0.7064588335942972,
+          "same": true,
+          "close": true,
+          "war": false,
+          "ab": {
+            "natural": "Not standardized",
+            "temporary": "—",
+            "compound": "Not standardized",
+            "tone": "neutral"
+          },
+          "ba": {
+            "natural": "Not standardized",
+            "temporary": "—",
+            "compound": "Not standardized",
+            "tone": "neutral"
+          },
+          "tone": "neutral",
+          "classicalRule": null,
+          "theme": "Shared-sign blend: purpose, authority, leadership and responsibility alongside novelty, ambition, unconventional interests and adaptation",
+          "warResult": null
+        }
+      ],
+      "tone": "challenging"
+    },
+    {
+      "planet": "Moon",
+      "placement": {
+        "sid": 107.44721523598514,
+        "sign": 3,
+        "signName": "Cancer",
+        "degree": 17.44721523598514,
+        "element": "Water",
+        "modality": "Movable",
+        "rashiTheme": "care, belonging and preservation",
+        "lord": "Moon",
+        "star": {
+          "index": 8,
+          "name": "Ashlesha",
+          "pada": 1,
+          "lord": "Mercury",
+          "theme": "subtle observation and boundaries"
+        },
+        "navamsa": "Sagittarius",
+        "avastha": "Yuva (mature)",
+        "avasthaIndex": 2,
+        "sandhi": false
+      },
+      "house": 2,
+      "housePhala": [
+        "8.5",
+        "comfort and reserved speech as family/resource themes"
+      ],
+      "owned": [
+        2
+      ],
+      "karaka": "emotional habits, care, receptivity and belonging",
+      "nature": {
+        "label": "Waning/new Moon · malefic",
+        "tone": "challenging",
+        "elongation": 296.6307346873099,
+        "reason": "Simple waxing/waning phase convention."
+      },
+      "motion": {
+        "label": "Direct luminary motion",
+        "tone": "neutral",
+        "speed": 12.520813922599578,
+        "source": "Swiss natal ecliptic speed"
+      },
+      "dignity": {
+        "label": "Own sign",
+        "tone": "supportive",
+        "exSign": false,
+        "debil": false,
+        "isMT": false,
+        "own": true,
+        "relation": {
+          "natural": "Own",
+          "temporary": "—",
+          "compound": "Own",
+          "tone": "neutral"
+        },
+        "exPoint": 33,
+        "debPoint": 213,
+        "exDistance": 74.44721523598514,
+        "debDistance": 105.55278476401486
+      },
+      "combust": {
+        "label": "Outside combustion orb",
+        "tone": "neutral",
+        "applicable": true,
+        "active": false,
+        "angle": 63.36926531269012,
+        "orb": 12,
+        "rule": "Existing app fixed longitude orb; direct/retro-specific variants not applied"
+      },
+      "functional": {
+        "support": [],
+        "challenge": [],
+        "context": [
+          2
+        ]
+      },
+      "strength": {
+        "uccha": 35.18426158800495,
+        "kendra": 30,
+        "oddEven": 15,
+        "drekkana": 0,
+        "sthanaPartial": 80.18426158800494,
+        "dig": 42.61011498400429,
+        "digFrom": 10,
+        "pakshaBase": 21.12308843756337,
+        "naisargika": 51.42857142857143,
+        "cheshta": null,
+        "drik": null,
+        "total": null,
+        "referenceRatio": null,
+        "coverage": "Partial classical Shadbala — no full total"
+      },
+      "starLordHouse": 4,
+      "rulerHouse": 2,
+      "activeDasha": [
+        "MD",
+        "AD"
+      ],
+      "latitude": -4.767374476698988,
+      "incoming": [],
+      "outgoing": [
+        {
+          "planet": "Moon",
+          "from": 2,
+          "house": 8,
+          "sign": "Capricorn",
+          "distance": 7,
+          "targets": [],
+          "nature": "Waning/new Moon · malefic",
+          "tone": "challenging"
+        }
+      ],
+      "unions": [],
+      "tone": "supportive"
+    },
+    {
+      "planet": "Mars",
+      "placement": {
+        "sid": 87.44971443009467,
+        "sign": 2,
+        "signName": "Gemini",
+        "degree": 27.449714430094673,
+        "element": "Air",
+        "modality": "Dual",
+        "rashiTheme": "curiosity, exchange and adaptability",
+        "lord": "Mercury",
+        "star": {
+          "index": 6,
+          "name": "Punarvasu",
+          "pada": 3,
+          "lord": "Jupiter",
+          "theme": "renewal and contentment"
+        },
+        "navamsa": "Gemini",
+        "avastha": "Mrita (inactive)",
+        "avasthaIndex": 4,
+        "sandhi": false
+      },
+      "house": 1,
+      "housePhala": [
+        "8.8",
+        "strong or intense assertion; channel effort with care"
+      ],
+      "owned": [
+        6,
+        11
+      ],
+      "karaka": "effort, initiative, assertiveness and technical action",
+      "nature": {
+        "label": "Natural malefic",
+        "tone": "challenging",
+        "reason": "Traditional natural class; not an adverse outcome."
+      },
+      "motion": {
+        "label": "Direct / slower",
+        "tone": "neutral",
+        "speed": 0.5142298252767431,
+        "source": "Swiss natal ecliptic speed",
+        "ratio": 0.9813546283907311,
+        "mean": 0.524,
+        "retro": false
+      },
+      "dignity": {
+        "label": "Neutral sign",
+        "tone": "neutral",
+        "exSign": false,
+        "debil": false,
+        "isMT": false,
+        "own": false,
+        "relation": {
+          "natural": "Enemy",
+          "temporary": "Friend",
+          "compound": "Neutral",
+          "relative": 4,
+          "tone": "neutral"
+        },
+        "exPoint": 298,
+        "debPoint": 118,
+        "exDistance": 149.44971443009467,
+        "debDistance": 30.550285569905327
+      },
+      "combust": {
+        "label": "Outside combustion orb",
+        "tone": "neutral",
+        "applicable": true,
+        "active": false,
+        "angle": 83.36676611858059,
+        "orb": 17,
+        "rule": "Existing app fixed longitude orb; direct/retro-specific variants not applied"
+      },
+      "functional": {
+        "support": [],
+        "challenge": [
+          6
+        ],
+        "context": [
+          11
+        ]
+      },
+      "strength": {
+        "uccha": 10.183428523301776,
+        "kendra": 60,
+        "oddEven": 30,
+        "drekkana": 0,
+        "sthanaPartial": 100.18342852330177,
+        "dig": 24.0557186179592,
+        "digFrom": 4,
+        "pakshaBase": 38.87691156243663,
+        "naisargika": 17.142857142857142,
+        "cheshta": null,
+        "drik": null,
+        "total": null,
+        "referenceRatio": null,
+        "coverage": "Partial classical Shadbala — no full total"
+      },
+      "starLordHouse": 1,
+      "rulerHouse": 4,
+      "activeDasha": [],
+      "latitude": 0.7914113430082688,
+      "incoming": [],
+      "outgoing": [
+        {
+          "planet": "Mars",
+          "from": 1,
+          "house": 4,
+          "sign": "Virgo",
+          "distance": 4,
+          "targets": [
+            "Sun",
+            "Mercury",
+            "Rahu"
+          ],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        },
+        {
+          "planet": "Mars",
+          "from": 1,
+          "house": 7,
+          "sign": "Sagittarius",
+          "distance": 7,
+          "targets": [],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        },
+        {
+          "planet": "Mars",
+          "from": 1,
+          "house": 8,
+          "sign": "Capricorn",
+          "distance": 8,
+          "targets": [],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        }
+      ],
+      "unions": [
+        {
+          "a": "Mars",
+          "b": "Jupiter",
+          "angle": 15.310847631486524,
+          "same": true,
+          "close": false,
+          "war": false,
+          "ab": {
+            "natural": "Friend",
+            "temporary": "Enemy",
+            "compound": "Neutral",
+            "relative": 1,
+            "tone": "neutral"
+          },
+          "ba": {
+            "natural": "Friend",
+            "temporary": "Enemy",
+            "compound": "Neutral",
+            "relative": 1,
+            "tone": "neutral"
+          },
+          "tone": "neutral",
+          "classicalRule": {
+            "verse": "18.3",
+            "theme": "administration and decisive organizing"
+          },
+          "theme": "Shared-sign blend: effort, initiative, assertiveness and technical action alongside guidance, judgment, learning and generous outlook",
+          "warResult": null
+        }
+      ],
+      "tone": "neutral"
+    },
+    {
+      "planet": "Mercury",
+      "placement": {
+        "sid": 162.43379236877797,
+        "sign": 5,
+        "signName": "Virgo",
+        "degree": 12.433792368777972,
+        "element": "Earth",
+        "modality": "Dual",
+        "rashiTheme": "analysis, precision and service",
+        "lord": "Mercury",
+        "star": {
+          "index": 12,
+          "name": "Hasta",
+          "pada": 1,
+          "lord": "Moon",
+          "theme": "dexterity and practical skill"
+        },
+        "navamsa": "Aries",
+        "avastha": "Yuva (mature)",
+        "avasthaIndex": 2,
+        "sandhi": false
+      },
+      "house": 4,
+      "housePhala": [
+        "8.11",
+        "learning, courteous exchange and domestic resources"
+      ],
+      "owned": [
+        1,
+        4
+      ],
+      "karaka": "reasoning, speech, learning and negotiation",
+      "nature": {
+        "label": "Mercury · malefic association",
+        "tone": "challenging",
+        "associations": [
+          "Sun",
+          "Rahu"
+        ],
+        "reason": "Conditional Mercury: app same-sign association convention, no degree-weighted affliction."
+      },
+      "motion": {
+        "label": "Atigami (very fast, app threshold)",
+        "tone": "neutral",
+        "speed": 1.775796879659239,
+        "source": "Swiss natal ecliptic speed",
+        "ratio": 1.8010110341371592,
+        "mean": 0.986,
+        "retro": false
+      },
+      "dignity": {
+        "label": "Exalted sign",
+        "tone": "supportive",
+        "exSign": true,
+        "debil": false,
+        "isMT": false,
+        "own": true,
+        "relation": {
+          "natural": "Own",
+          "temporary": "—",
+          "compound": "Own",
+          "tone": "neutral"
+        },
+        "exPoint": 165,
+        "debPoint": 345,
+        "exDistance": 2.566207631222028,
+        "debDistance": 177.43379236877797
+      },
+      "combust": {
+        "label": "Astangata (combust)",
+        "tone": "challenging",
+        "applicable": true,
+        "active": true,
+        "angle": 8.382688179897286,
+        "orb": 14,
+        "rule": "Existing app fixed longitude orb; direct/retro-specific variants not applied"
+      },
+      "functional": {
+        "support": [
+          1
+        ],
+        "challenge": [],
+        "context": [
+          4
+        ]
+      },
+      "strength": {
+        "uccha": 59.144597456259326,
+        "kendra": 60,
+        "oddEven": 15,
+        "drekkana": 15,
+        "sthanaPartial": 149.14459745625933,
+        "dig": 31.486813928705676,
+        "digFrom": 7,
+        "pakshaBase": 21.12308843756337,
+        "naisargika": 25.714285714285715,
+        "cheshta": null,
+        "drik": null,
+        "total": null,
+        "referenceRatio": null,
+        "coverage": "Partial classical Shadbala — no full total"
+      },
+      "starLordHouse": 2,
+      "rulerHouse": 4,
+      "activeDasha": [
+        "SD"
+      ],
+      "latitude": 1.7602315977256435,
+      "incoming": [
+        {
+          "planet": "Mars",
+          "from": 1,
+          "house": 4,
+          "sign": "Virgo",
+          "distance": 4,
+          "targets": [
+            "Sun",
+            "Mercury",
+            "Rahu"
+          ],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        }
+      ],
+      "outgoing": [
+        {
+          "planet": "Mercury",
+          "from": 4,
+          "house": 10,
+          "sign": "Pisces",
+          "distance": 7,
+          "targets": [
+            "Ketu"
+          ],
+          "nature": "Mercury · malefic association",
+          "tone": "challenging"
+        }
+      ],
+      "unions": [
+        {
+          "a": "Sun",
+          "b": "Mercury",
+          "angle": 8.382688179897286,
+          "same": true,
+          "close": false,
+          "war": false,
+          "ab": {
+            "natural": "Neutral",
+            "temporary": "Enemy",
+            "compound": "Enemy",
+            "relative": 1,
+            "tone": "challenging"
+          },
+          "ba": {
+            "natural": "Friend",
+            "temporary": "Enemy",
+            "compound": "Neutral",
+            "relative": 1,
+            "tone": "neutral"
+          },
+          "tone": "challenging",
+          "classicalRule": {
+            "verse": "18.1",
+            "theme": "intellectual and administrative skill"
+          },
+          "theme": "Shared-sign blend: purpose, authority, leadership and responsibility alongside reasoning, speech, learning and negotiation",
+          "warResult": null
+        },
+        {
+          "a": "Mercury",
+          "b": "Rahu",
+          "angle": 9.089147013491583,
+          "same": true,
+          "close": false,
+          "war": false,
+          "ab": {
+            "natural": "Not standardized",
+            "temporary": "—",
+            "compound": "Not standardized",
+            "tone": "neutral"
+          },
+          "ba": {
+            "natural": "Not standardized",
+            "temporary": "—",
+            "compound": "Not standardized",
+            "tone": "neutral"
+          },
+          "tone": "neutral",
+          "classicalRule": null,
+          "theme": "Shared-sign blend: reasoning, speech, learning and negotiation alongside novelty, ambition, unconventional interests and adaptation",
+          "warResult": null
+        }
+      ],
+      "tone": "mixed"
+    },
+    {
+      "planet": "Jupiter",
+      "placement": {
+        "sid": 72.13886679860815,
+        "sign": 2,
+        "signName": "Gemini",
+        "degree": 12.138866798608149,
+        "element": "Air",
+        "modality": "Dual",
+        "rashiTheme": "curiosity, exchange and adaptability",
+        "lord": "Mercury",
+        "star": {
+          "index": 5,
+          "name": "Ardra",
+          "pada": 2,
+          "lord": "Rahu",
+          "theme": "change and intensity"
+        },
+        "navamsa": "Capricorn",
+        "avastha": "Yuva (mature)",
+        "avasthaIndex": 2,
+        "sandhi": false
+      },
+      "house": 1,
+      "housePhala": [
+        "8.14",
+        "values, generosity and personal confidence"
+      ],
+      "owned": [
+        7,
+        10
+      ],
+      "karaka": "guidance, judgment, learning and generous outlook",
+      "nature": {
+        "label": "Natural benefic",
+        "tone": "supportive",
+        "reason": "Traditional natural class; results depend on placement."
+      },
+      "motion": {
+        "label": "Direct / slower",
+        "tone": "neutral",
+        "speed": 0.05416162271489558,
+        "source": "Swiss natal ecliptic speed",
+        "ratio": 0.6517644129349649,
+        "mean": 0.0831,
+        "retro": false
+      },
+      "dignity": {
+        "label": "Neutral sign",
+        "tone": "neutral",
+        "exSign": false,
+        "debil": false,
+        "isMT": false,
+        "own": false,
+        "relation": {
+          "natural": "Enemy",
+          "temporary": "Friend",
+          "compound": "Neutral",
+          "relative": 4,
+          "tone": "neutral"
+        },
+        "exPoint": 95,
+        "debPoint": 275,
+        "exDistance": 22.86113320139185,
+        "debDistance": 157.13886679860815
+      },
+      "combust": {
+        "label": "Outside combustion orb",
+        "tone": "neutral",
+        "applicable": true,
+        "active": false,
+        "angle": 98.67761375006711,
+        "orb": 11,
+        "rule": "Existing app fixed longitude orb; direct/retro-specific variants not applied"
+      },
+      "functional": {
+        "support": [],
+        "challenge": [],
+        "context": [
+          7,
+          10
+        ]
+      },
+      "strength": {
+        "uccha": 52.379622266202716,
+        "kendra": 60,
+        "oddEven": 15,
+        "drekkana": 0,
+        "sthanaPartial": 127.37962226620272,
+        "dig": 58.41487754790438,
+        "digFrom": 7,
+        "pakshaBase": 21.12308843756337,
+        "naisargika": 34.285714285714285,
+        "cheshta": null,
+        "drik": null,
+        "total": null,
+        "referenceRatio": null,
+        "coverage": "Partial classical Shadbala — no full total"
+      },
+      "starLordHouse": 4,
+      "rulerHouse": 4,
+      "activeDasha": [],
+      "latitude": -0.37082828537262585,
+      "incoming": [],
+      "outgoing": [
+        {
+          "planet": "Jupiter",
+          "from": 1,
+          "house": 5,
+          "sign": "Libra",
+          "distance": 5,
+          "targets": [],
+          "nature": "Natural benefic",
+          "tone": "supportive"
+        },
+        {
+          "planet": "Jupiter",
+          "from": 1,
+          "house": 7,
+          "sign": "Sagittarius",
+          "distance": 7,
+          "targets": [],
+          "nature": "Natural benefic",
+          "tone": "supportive"
+        },
+        {
+          "planet": "Jupiter",
+          "from": 1,
+          "house": 9,
+          "sign": "Aquarius",
+          "distance": 9,
+          "targets": [],
+          "nature": "Natural benefic",
+          "tone": "supportive"
+        }
+      ],
+      "unions": [
+        {
+          "a": "Mars",
+          "b": "Jupiter",
+          "angle": 15.310847631486524,
+          "same": true,
+          "close": false,
+          "war": false,
+          "ab": {
+            "natural": "Friend",
+            "temporary": "Enemy",
+            "compound": "Neutral",
+            "relative": 1,
+            "tone": "neutral"
+          },
+          "ba": {
+            "natural": "Friend",
+            "temporary": "Enemy",
+            "compound": "Neutral",
+            "relative": 1,
+            "tone": "neutral"
+          },
+          "tone": "neutral",
+          "classicalRule": {
+            "verse": "18.3",
+            "theme": "administration and decisive organizing"
+          },
+          "theme": "Shared-sign blend: effort, initiative, assertiveness and technical action alongside guidance, judgment, learning and generous outlook",
+          "warResult": null
+        }
+      ],
+      "tone": "neutral"
+    },
+    {
+      "planet": "Venus",
+      "placement": {
+        "sid": 144.96345237656715,
+        "sign": 4,
+        "signName": "Leo",
+        "degree": 24.963452376567147,
+        "element": "Fire",
+        "modality": "Fixed",
+        "rashiTheme": "expression, responsibility and recognition",
+        "lord": "Sun",
+        "star": {
+          "index": 10,
+          "name": "Purva Phalguni",
+          "pada": 4,
+          "lord": "Venus",
+          "theme": "creativity and enjoyment"
+        },
+        "navamsa": "Scorpio",
+        "avastha": "Mrita (inactive)",
+        "avasthaIndex": 4,
+        "sandhi": false
+      },
+      "house": 3,
+      "housePhala": [
+        "8.17",
+        "communication and initiative may compete with comfort and ease"
+      ],
+      "owned": [
+        5,
+        12
+      ],
+      "karaka": "art, enjoyment, agreements and relating",
+      "nature": {
+        "label": "Natural benefic",
+        "tone": "supportive",
+        "reason": "Traditional natural class; results depend on placement."
+      },
+      "motion": {
+        "label": "Fast direct",
+        "tone": "neutral",
+        "speed": 1.230741002898955,
+        "source": "Swiss natal ecliptic speed",
+        "ratio": 1.2482160272808873,
+        "mean": 0.986,
+        "retro": false
+      },
+      "dignity": {
+        "label": "Neutral sign",
+        "tone": "neutral",
+        "exSign": false,
+        "debil": false,
+        "isMT": false,
+        "own": false,
+        "relation": {
+          "natural": "Enemy",
+          "temporary": "Friend",
+          "compound": "Neutral",
+          "relative": 2,
+          "tone": "neutral"
+        },
+        "exPoint": 357,
+        "debPoint": 177,
+        "exDistance": 147.96345237656715,
+        "debDistance": 32.03654762343285
+      },
+      "combust": {
+        "label": "Outside combustion orb",
+        "tone": "neutral",
+        "applicable": true,
+        "active": false,
+        "angle": 25.85302817210811,
+        "orb": 10,
+        "rule": "Existing app fixed longitude orb; direct/retro-specific variants not applied"
+      },
+      "functional": {
+        "support": [
+          5
+        ],
+        "challenge": [
+          12
+        ],
+        "context": []
+      },
+      "strength": {
+        "uccha": 10.67884920781095,
+        "kendra": 15,
+        "oddEven": 15,
+        "drekkana": 15,
+        "sthanaPartial": 55.67884920781095,
+        "dig": 55.11552736419829,
+        "digFrom": 10,
+        "pakshaBase": 21.12308843756337,
+        "naisargika": 42.857142857142854,
+        "cheshta": null,
+        "drik": null,
+        "total": null,
+        "referenceRatio": null,
+        "coverage": "Partial classical Shadbala — no full total"
+      },
+      "starLordHouse": 3,
+      "rulerHouse": 4,
+      "activeDasha": [],
+      "latitude": 1.3532058875684088,
+      "incoming": [],
+      "outgoing": [
+        {
+          "planet": "Venus",
+          "from": 3,
+          "house": 9,
+          "sign": "Aquarius",
+          "distance": 7,
+          "targets": [],
+          "nature": "Natural benefic",
+          "tone": "supportive"
+        }
+      ],
+      "unions": [
+        {
+          "a": "Venus",
+          "b": "Saturn",
+          "angle": 21.520300023561276,
+          "same": true,
+          "close": false,
+          "war": false,
+          "ab": {
+            "natural": "Friend",
+            "temporary": "Enemy",
+            "compound": "Neutral",
+            "relative": 1,
+            "tone": "neutral"
+          },
+          "ba": {
+            "natural": "Friend",
+            "temporary": "Enemy",
+            "compound": "Neutral",
+            "relative": 1,
+            "tone": "neutral"
+          },
+          "tone": "neutral",
+          "classicalRule": {
+            "verse": "18.5",
+            "theme": "books, writing and visual craft"
+          },
+          "theme": "Shared-sign blend: art, enjoyment, agreements and relating alongside discipline, patience, structure and sustained work",
+          "warResult": null
+        }
+      ],
+      "tone": "neutral"
+    },
+    {
+      "planet": "Saturn",
+      "placement": {
+        "sid": 123.44315235300587,
+        "sign": 4,
+        "signName": "Leo",
+        "degree": 3.443152353005871,
+        "element": "Fire",
+        "modality": "Fixed",
+        "rashiTheme": "expression, responsibility and recognition",
+        "lord": "Sun",
+        "star": {
+          "index": 9,
+          "name": "Magha",
+          "pada": 2,
+          "lord": "Ketu",
+          "theme": "heritage and stewardship"
+        },
+        "navamsa": "Taurus",
+        "avastha": "Bala (early)",
+        "avasthaIndex": 0,
+        "sandhi": false
+      },
+      "house": 3,
+      "housePhala": [
+        "8.21",
+        "breadth of perspective, with slow or restrained initiative"
+      ],
+      "owned": [
+        8,
+        9
+      ],
+      "karaka": "discipline, patience, structure and sustained work",
+      "nature": {
+        "label": "Natural malefic",
+        "tone": "challenging",
+        "reason": "Traditional natural class; not an adverse outcome."
+      },
+      "motion": {
+        "label": "Atigami (very fast, app threshold)",
+        "tone": "neutral",
+        "speed": 0.10022303085092776,
+        "source": "Swiss natal ecliptic speed",
+        "ratio": 2.991732264206799,
+        "mean": 0.0335,
+        "retro": false
+      },
+      "dignity": {
+        "label": "Neutral sign",
+        "tone": "neutral",
+        "exSign": false,
+        "debil": false,
+        "isMT": false,
+        "own": false,
+        "relation": {
+          "natural": "Enemy",
+          "temporary": "Friend",
+          "compound": "Neutral",
+          "relative": 2,
+          "tone": "neutral"
+        },
+        "exPoint": 200,
+        "debPoint": 20,
+        "exDistance": 76.55684764699413,
+        "debDistance": 103.44315235300587
+      },
+      "combust": {
+        "label": "Outside combustion orb",
+        "tone": "neutral",
+        "applicable": true,
+        "active": false,
+        "angle": 47.37332819566939,
+        "orb": 15,
+        "rule": "Existing app fixed longitude orb; direct/retro-specific variants not applied"
+      },
+      "functional": {
+        "support": [
+          9
+        ],
+        "challenge": [
+          8
+        ],
+        "context": []
+      },
+      "strength": {
+        "uccha": 34.48105078433529,
+        "kendra": 15,
+        "oddEven": 15,
+        "drekkana": 0,
+        "sthanaPartial": 64.48105078433528,
+        "dig": 15.516306066036975,
+        "digFrom": 1,
+        "pakshaBase": 38.87691156243663,
+        "naisargika": 8.571428571428571,
+        "cheshta": null,
+        "drik": null,
+        "total": null,
+        "referenceRatio": null,
+        "coverage": "Partial classical Shadbala — no full total"
+      },
+      "starLordHouse": 10,
+      "rulerHouse": 4,
+      "activeDasha": [
+        "Prana"
+      ],
+      "latitude": 1.1237642903452179,
+      "incoming": [],
+      "outgoing": [
+        {
+          "planet": "Saturn",
+          "from": 3,
+          "house": 5,
+          "sign": "Libra",
+          "distance": 3,
+          "targets": [],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        },
+        {
+          "planet": "Saturn",
+          "from": 3,
+          "house": 9,
+          "sign": "Aquarius",
+          "distance": 7,
+          "targets": [],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        },
+        {
+          "planet": "Saturn",
+          "from": 3,
+          "house": 12,
+          "sign": "Taurus",
+          "distance": 10,
+          "targets": [],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        }
+      ],
+      "unions": [
+        {
+          "a": "Venus",
+          "b": "Saturn",
+          "angle": 21.520300023561276,
+          "same": true,
+          "close": false,
+          "war": false,
+          "ab": {
+            "natural": "Friend",
+            "temporary": "Enemy",
+            "compound": "Neutral",
+            "relative": 1,
+            "tone": "neutral"
+          },
+          "ba": {
+            "natural": "Friend",
+            "temporary": "Enemy",
+            "compound": "Neutral",
+            "relative": 1,
+            "tone": "neutral"
+          },
+          "tone": "neutral",
+          "classicalRule": {
+            "verse": "18.5",
+            "theme": "books, writing and visual craft"
+          },
+          "theme": "Shared-sign blend: art, enjoyment, agreements and relating alongside discipline, patience, structure and sustained work",
+          "warResult": null
+        }
+      ],
+      "tone": "neutral"
+    },
+    {
+      "planet": "Rahu",
+      "placement": {
+        "sid": 171.52293938226956,
+        "sign": 5,
+        "signName": "Virgo",
+        "degree": 21.522939382269556,
+        "element": "Earth",
+        "modality": "Dual",
+        "rashiTheme": "analysis, precision and service",
+        "lord": "Mercury",
+        "star": {
+          "index": 12,
+          "name": "Hasta",
+          "pada": 4,
+          "lord": "Moon",
+          "theme": "dexterity and practical skill"
+        },
+        "navamsa": "Cancer",
+        "avastha": "Kumara (developing)",
+        "avasthaIndex": 1,
+        "sandhi": false
+      },
+      "house": 4,
+      "housePhala": null,
+      "owned": [],
+      "karaka": "novelty, ambition, unconventional interests and adaptation",
+      "nature": {
+        "label": "Natural malefic",
+        "tone": "challenging",
+        "reason": "Traditional natural class; not an adverse outcome."
+      },
+      "motion": {
+        "label": "Retrograde node motion",
+        "tone": "neutral",
+        "speed": -0.05296913163642196,
+        "source": "Swiss natal ecliptic speed"
+      },
+      "dignity": {
+        "label": "Node dignity convention not assigned",
+        "tone": "neutral"
+      },
+      "combust": {
+        "label": "Not applicable",
+        "tone": "neutral",
+        "applicable": false
+      },
+      "functional": {
+        "support": [],
+        "challenge": [],
+        "context": []
+      },
+      "strength": null,
+      "starLordHouse": 2,
+      "rulerHouse": 4,
+      "activeDasha": [
+        "PD"
+      ],
+      "latitude": 0,
+      "incoming": [
+        {
+          "planet": "Mars",
+          "from": 1,
+          "house": 4,
+          "sign": "Virgo",
+          "distance": 4,
+          "targets": [
+            "Sun",
+            "Mercury",
+            "Rahu"
+          ],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        }
+      ],
+      "outgoing": [],
+      "unions": [
+        {
+          "a": "Sun",
+          "b": "Rahu",
+          "angle": 0.7064588335942972,
+          "same": true,
+          "close": true,
+          "war": false,
+          "ab": {
+            "natural": "Not standardized",
+            "temporary": "—",
+            "compound": "Not standardized",
+            "tone": "neutral"
+          },
+          "ba": {
+            "natural": "Not standardized",
+            "temporary": "—",
+            "compound": "Not standardized",
+            "tone": "neutral"
+          },
+          "tone": "neutral",
+          "classicalRule": null,
+          "theme": "Shared-sign blend: purpose, authority, leadership and responsibility alongside novelty, ambition, unconventional interests and adaptation",
+          "warResult": null
+        },
+        {
+          "a": "Mercury",
+          "b": "Rahu",
+          "angle": 9.089147013491583,
+          "same": true,
+          "close": false,
+          "war": false,
+          "ab": {
+            "natural": "Not standardized",
+            "temporary": "—",
+            "compound": "Not standardized",
+            "tone": "neutral"
+          },
+          "ba": {
+            "natural": "Not standardized",
+            "temporary": "—",
+            "compound": "Not standardized",
+            "tone": "neutral"
+          },
+          "tone": "neutral",
+          "classicalRule": null,
+          "theme": "Shared-sign blend: reasoning, speech, learning and negotiation alongside novelty, ambition, unconventional interests and adaptation",
+          "warResult": null
+        }
+      ],
+      "tone": "challenging"
+    },
+    {
+      "planet": "Ketu",
+      "placement": {
+        "sid": 351.5229393822695,
+        "sign": 11,
+        "signName": "Pisces",
+        "degree": 21.5229393822695,
+        "element": "Water",
+        "modality": "Dual",
+        "rashiTheme": "imagination, compassion and reflection",
+        "lord": "Jupiter",
+        "star": {
+          "index": 26,
+          "name": "Revati",
+          "pada": 2,
+          "lord": "Mercury",
+          "theme": "care and completion"
+        },
+        "navamsa": "Capricorn",
+        "avastha": "Kumara (developing)",
+        "avasthaIndex": 1,
+        "sandhi": false
+      },
+      "house": 10,
+      "housePhala": null,
+      "owned": [],
+      "karaka": "release, introspection, discrimination and simplification",
+      "nature": {
+        "label": "Natural malefic",
+        "tone": "challenging",
+        "reason": "Traditional natural class; not an adverse outcome."
+      },
+      "motion": {
+        "label": "Retrograde node motion",
+        "tone": "neutral",
+        "speed": -0.05296913163642196,
+        "source": "Swiss natal ecliptic speed"
+      },
+      "dignity": {
+        "label": "Node dignity convention not assigned",
+        "tone": "neutral"
+      },
+      "combust": {
+        "label": "Not applicable",
+        "tone": "neutral",
+        "applicable": false
+      },
+      "functional": {
+        "support": [],
+        "challenge": [],
+        "context": []
+      },
+      "strength": null,
+      "starLordHouse": 4,
+      "rulerHouse": 1,
+      "activeDasha": [],
+      "latitude": 0,
+      "incoming": [
+        {
+          "planet": "Sun",
+          "from": 4,
+          "house": 10,
+          "sign": "Pisces",
+          "distance": 7,
+          "targets": [
+            "Ketu"
+          ],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        },
+        {
+          "planet": "Mercury",
+          "from": 4,
+          "house": 10,
+          "sign": "Pisces",
+          "distance": 7,
+          "targets": [
+            "Ketu"
+          ],
+          "nature": "Mercury · malefic association",
+          "tone": "challenging"
+        }
+      ],
+      "outgoing": [],
+      "unions": [],
+      "tone": "challenging"
+    }
+  ],
+  "houses": [
+    {
+      "house": 1,
+      "sign": "Gemini",
+      "theme": "identity and initiative",
+      "rashiTheme": "curiosity, exchange and adaptability",
+      "lord": "Mercury",
+      "lordHouse": 4,
+      "lordDignity": "Exalted sign",
+      "lordConditions": [
+        "combust"
+      ],
+      "occupants": [
+        "Mars",
+        "Jupiter"
+      ],
+      "incoming": [],
+      "tone": "mixed",
+      "complete": true
+    },
+    {
+      "house": 2,
+      "sign": "Cancer",
+      "theme": "family, speech and resources",
+      "rashiTheme": "care, belonging and preservation",
+      "lord": "Moon",
+      "lordHouse": 2,
+      "lordDignity": "Own sign",
+      "lordConditions": [],
+      "occupants": [
+        "Moon"
+      ],
+      "incoming": [],
+      "tone": "mixed",
+      "complete": true
+    },
+    {
+      "house": 3,
+      "sign": "Leo",
+      "theme": "communication, effort and short journeys",
+      "rashiTheme": "expression, responsibility and recognition",
+      "lord": "Sun",
+      "lordHouse": 4,
+      "lordDignity": "Enemy sign",
+      "lordConditions": [],
+      "occupants": [
+        "Venus",
+        "Saturn"
+      ],
+      "incoming": [],
+      "tone": "mixed",
+      "complete": true
+    },
+    {
+      "house": 4,
+      "sign": "Virgo",
+      "theme": "home, property and foundations",
+      "rashiTheme": "analysis, precision and service",
+      "lord": "Mercury",
+      "lordHouse": 4,
+      "lordDignity": "Exalted sign",
+      "lordConditions": [
+        "combust"
+      ],
+      "occupants": [
+        "Sun",
+        "Mercury",
+        "Rahu"
+      ],
+      "incoming": [
+        {
+          "planet": "Mars",
+          "from": 1,
+          "house": 4,
+          "sign": "Virgo",
+          "distance": 4,
+          "targets": [
+            "Sun",
+            "Mercury",
+            "Rahu"
+          ],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        }
+      ],
+      "tone": "mixed",
+      "complete": true
+    },
+    {
+      "house": 5,
+      "sign": "Libra",
+      "theme": "learning, creativity and affection",
+      "rashiTheme": "balance, negotiation and cooperation",
+      "lord": "Venus",
+      "lordHouse": 3,
+      "lordDignity": "Neutral sign",
+      "lordConditions": [],
+      "occupants": [],
+      "incoming": [
+        {
+          "planet": "Jupiter",
+          "from": 1,
+          "house": 5,
+          "sign": "Libra",
+          "distance": 5,
+          "targets": [],
+          "nature": "Natural benefic",
+          "tone": "supportive"
+        },
+        {
+          "planet": "Saturn",
+          "from": 3,
+          "house": 5,
+          "sign": "Libra",
+          "distance": 3,
+          "targets": [],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        }
+      ],
+      "tone": "mixed",
+      "complete": true
+    },
+    {
+      "house": 6,
+      "sign": "Scorpio",
+      "theme": "routine, service and competition",
+      "rashiTheme": "depth, investigation and transformation",
+      "lord": "Mars",
+      "lordHouse": 1,
+      "lordDignity": "Neutral sign",
+      "lordConditions": [],
+      "occupants": [],
+      "incoming": [],
+      "tone": "neutral",
+      "complete": true
+    },
+    {
+      "house": 7,
+      "sign": "Sagittarius",
+      "theme": "partnerships, clients and agreements",
+      "rashiTheme": "learning, ideals and exploration",
+      "lord": "Jupiter",
+      "lordHouse": 1,
+      "lordDignity": "Neutral sign",
+      "lordConditions": [],
+      "occupants": [],
+      "incoming": [
+        {
+          "planet": "Mars",
+          "from": 1,
+          "house": 7,
+          "sign": "Sagittarius",
+          "distance": 7,
+          "targets": [],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        },
+        {
+          "planet": "Jupiter",
+          "from": 1,
+          "house": 7,
+          "sign": "Sagittarius",
+          "distance": 7,
+          "targets": [],
+          "nature": "Natural benefic",
+          "tone": "supportive"
+        }
+      ],
+      "tone": "mixed",
+      "complete": true
+    },
+    {
+      "house": 8,
+      "sign": "Capricorn",
+      "theme": "shared resources and transition",
+      "rashiTheme": "organization, endurance and accountability",
+      "lord": "Saturn",
+      "lordHouse": 3,
+      "lordDignity": "Neutral sign",
+      "lordConditions": [],
+      "occupants": [],
+      "incoming": [
+        {
+          "planet": "Moon",
+          "from": 2,
+          "house": 8,
+          "sign": "Capricorn",
+          "distance": 7,
+          "targets": [],
+          "nature": "Waning/new Moon · malefic",
+          "tone": "challenging"
+        },
+        {
+          "planet": "Mars",
+          "from": 1,
+          "house": 8,
+          "sign": "Capricorn",
+          "distance": 8,
+          "targets": [],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        }
+      ],
+      "tone": "challenging",
+      "complete": true
+    },
+    {
+      "house": 9,
+      "sign": "Aquarius",
+      "theme": "values, study and distant connections",
+      "rashiTheme": "systems, networks and collective concerns",
+      "lord": "Saturn",
+      "lordHouse": 3,
+      "lordDignity": "Neutral sign",
+      "lordConditions": [],
+      "occupants": [],
+      "incoming": [
+        {
+          "planet": "Jupiter",
+          "from": 1,
+          "house": 9,
+          "sign": "Aquarius",
+          "distance": 9,
+          "targets": [],
+          "nature": "Natural benefic",
+          "tone": "supportive"
+        },
+        {
+          "planet": "Venus",
+          "from": 3,
+          "house": 9,
+          "sign": "Aquarius",
+          "distance": 7,
+          "targets": [],
+          "nature": "Natural benefic",
+          "tone": "supportive"
+        },
+        {
+          "planet": "Saturn",
+          "from": 3,
+          "house": 9,
+          "sign": "Aquarius",
+          "distance": 7,
+          "targets": [],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        }
+      ],
+      "tone": "mixed",
+      "complete": true
+    },
+    {
+      "house": 10,
+      "sign": "Pisces",
+      "theme": "profession, duties and public role",
+      "rashiTheme": "imagination, compassion and reflection",
+      "lord": "Jupiter",
+      "lordHouse": 1,
+      "lordDignity": "Neutral sign",
+      "lordConditions": [],
+      "occupants": [
+        "Ketu"
+      ],
+      "incoming": [
+        {
+          "planet": "Sun",
+          "from": 4,
+          "house": 10,
+          "sign": "Pisces",
+          "distance": 7,
+          "targets": [
+            "Ketu"
+          ],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        },
+        {
+          "planet": "Mercury",
+          "from": 4,
+          "house": 10,
+          "sign": "Pisces",
+          "distance": 7,
+          "targets": [
+            "Ketu"
+          ],
+          "nature": "Mercury · malefic association",
+          "tone": "challenging"
+        }
+      ],
+      "tone": "challenging",
+      "complete": true
+    },
+    {
+      "house": 11,
+      "sign": "Aries",
+      "theme": "networks, aspirations and gains",
+      "rashiTheme": "initiative, independence and prompt action",
+      "lord": "Mars",
+      "lordHouse": 1,
+      "lordDignity": "Neutral sign",
+      "lordConditions": [],
+      "occupants": [],
+      "incoming": [],
+      "tone": "neutral",
+      "complete": true
+    },
+    {
+      "house": 12,
+      "sign": "Taurus",
+      "theme": "rest, expenditure and completion",
+      "rashiTheme": "continuity, practical resources and persistence",
+      "lord": "Venus",
+      "lordHouse": 3,
+      "lordDignity": "Neutral sign",
+      "lordConditions": [],
+      "occupants": [],
+      "incoming": [
+        {
+          "planet": "Saturn",
+          "from": 3,
+          "house": 12,
+          "sign": "Taurus",
+          "distance": 10,
+          "targets": [],
+          "nature": "Natural malefic",
+          "tone": "challenging"
+        }
+      ],
+      "tone": "challenging",
+      "complete": true
+    }
+  ],
+  "pairs": [
+    {
+      "a": "Sun",
+      "b": "Mercury",
+      "angle": 8.382688179897286,
+      "same": true,
+      "close": false,
+      "war": false,
+      "ab": {
+        "natural": "Neutral",
+        "temporary": "Enemy",
+        "compound": "Enemy",
+        "relative": 1,
+        "tone": "challenging"
+      },
+      "ba": {
+        "natural": "Friend",
+        "temporary": "Enemy",
+        "compound": "Neutral",
+        "relative": 1,
+        "tone": "neutral"
+      },
+      "tone": "challenging",
+      "classicalRule": {
+        "verse": "18.1",
+        "theme": "intellectual and administrative skill"
+      },
+      "theme": "Shared-sign blend: purpose, authority, leadership and responsibility alongside reasoning, speech, learning and negotiation",
+      "warResult": null
+    },
+    {
+      "a": "Sun",
+      "b": "Rahu",
+      "angle": 0.7064588335942972,
+      "same": true,
+      "close": true,
+      "war": false,
+      "ab": {
+        "natural": "Not standardized",
+        "temporary": "—",
+        "compound": "Not standardized",
+        "tone": "neutral"
+      },
+      "ba": {
+        "natural": "Not standardized",
+        "temporary": "—",
+        "compound": "Not standardized",
+        "tone": "neutral"
+      },
+      "tone": "neutral",
+      "classicalRule": null,
+      "theme": "Shared-sign blend: purpose, authority, leadership and responsibility alongside novelty, ambition, unconventional interests and adaptation",
+      "warResult": null
+    },
+    {
+      "a": "Mars",
+      "b": "Jupiter",
+      "angle": 15.310847631486524,
+      "same": true,
+      "close": false,
+      "war": false,
+      "ab": {
+        "natural": "Friend",
+        "temporary": "Enemy",
+        "compound": "Neutral",
+        "relative": 1,
+        "tone": "neutral"
+      },
+      "ba": {
+        "natural": "Friend",
+        "temporary": "Enemy",
+        "compound": "Neutral",
+        "relative": 1,
+        "tone": "neutral"
+      },
+      "tone": "neutral",
+      "classicalRule": {
+        "verse": "18.3",
+        "theme": "administration and decisive organizing"
+      },
+      "theme": "Shared-sign blend: effort, initiative, assertiveness and technical action alongside guidance, judgment, learning and generous outlook",
+      "warResult": null
+    },
+    {
+      "a": "Mercury",
+      "b": "Rahu",
+      "angle": 9.089147013491583,
+      "same": true,
+      "close": false,
+      "war": false,
+      "ab": {
+        "natural": "Not standardized",
+        "temporary": "—",
+        "compound": "Not standardized",
+        "tone": "neutral"
+      },
+      "ba": {
+        "natural": "Not standardized",
+        "temporary": "—",
+        "compound": "Not standardized",
+        "tone": "neutral"
+      },
+      "tone": "neutral",
+      "classicalRule": null,
+      "theme": "Shared-sign blend: reasoning, speech, learning and negotiation alongside novelty, ambition, unconventional interests and adaptation",
+      "warResult": null
+    },
+    {
+      "a": "Venus",
+      "b": "Saturn",
+      "angle": 21.520300023561276,
+      "same": true,
+      "close": false,
+      "war": false,
+      "ab": {
+        "natural": "Friend",
+        "temporary": "Enemy",
+        "compound": "Neutral",
+        "relative": 1,
+        "tone": "neutral"
+      },
+      "ba": {
+        "natural": "Friend",
+        "temporary": "Enemy",
+        "compound": "Neutral",
+        "relative": 1,
+        "tone": "neutral"
+      },
+      "tone": "neutral",
+      "classicalRule": {
+        "verse": "18.5",
+        "theme": "books, writing and visual craft"
+      },
+      "theme": "Shared-sign blend: art, enjoyment, agreements and relating alongside discipline, patience, structure and sustained work",
+      "warResult": null
+    }
+  ],
+  "as": [
+    {
+      "planet": "Sun",
+      "from": 4,
+      "house": 10,
+      "sign": "Pisces",
+      "distance": 7,
+      "targets": [
+        "Ketu"
+      ],
+      "nature": "Natural malefic",
+      "tone": "challenging"
+    },
+    {
+      "planet": "Moon",
+      "from": 2,
+      "house": 8,
+      "sign": "Capricorn",
+      "distance": 7,
+      "targets": [],
+      "nature": "Waning/new Moon · malefic",
+      "tone": "challenging"
+    },
+    {
+      "planet": "Mars",
+      "from": 1,
+      "house": 4,
+      "sign": "Virgo",
+      "distance": 4,
+      "targets": [
+        "Sun",
+        "Mercury",
+        "Rahu"
+      ],
+      "nature": "Natural malefic",
+      "tone": "challenging"
+    },
+    {
+      "planet": "Mars",
+      "from": 1,
+      "house": 7,
+      "sign": "Sagittarius",
+      "distance": 7,
+      "targets": [],
+      "nature": "Natural malefic",
+      "tone": "challenging"
+    },
+    {
+      "planet": "Mars",
+      "from": 1,
+      "house": 8,
+      "sign": "Capricorn",
+      "distance": 8,
+      "targets": [],
+      "nature": "Natural malefic",
+      "tone": "challenging"
+    },
+    {
+      "planet": "Mercury",
+      "from": 4,
+      "house": 10,
+      "sign": "Pisces",
+      "distance": 7,
+      "targets": [
+        "Ketu"
+      ],
+      "nature": "Mercury · malefic association",
+      "tone": "challenging"
+    },
+    {
+      "planet": "Jupiter",
+      "from": 1,
+      "house": 5,
+      "sign": "Libra",
+      "distance": 5,
+      "targets": [],
+      "nature": "Natural benefic",
+      "tone": "supportive"
+    },
+    {
+      "planet": "Jupiter",
+      "from": 1,
+      "house": 7,
+      "sign": "Sagittarius",
+      "distance": 7,
+      "targets": [],
+      "nature": "Natural benefic",
+      "tone": "supportive"
+    },
+    {
+      "planet": "Jupiter",
+      "from": 1,
+      "house": 9,
+      "sign": "Aquarius",
+      "distance": 9,
+      "targets": [],
+      "nature": "Natural benefic",
+      "tone": "supportive"
+    },
+    {
+      "planet": "Venus",
+      "from": 3,
+      "house": 9,
+      "sign": "Aquarius",
+      "distance": 7,
+      "targets": [],
+      "nature": "Natural benefic",
+      "tone": "supportive"
+    },
+    {
+      "planet": "Saturn",
+      "from": 3,
+      "house": 5,
+      "sign": "Libra",
+      "distance": 3,
+      "targets": [],
+      "nature": "Natural malefic",
+      "tone": "challenging"
+    },
+    {
+      "planet": "Saturn",
+      "from": 3,
+      "house": 9,
+      "sign": "Aquarius",
+      "distance": 7,
+      "targets": [],
+      "nature": "Natural malefic",
+      "tone": "challenging"
+    },
+    {
+      "planet": "Saturn",
+      "from": 3,
+      "house": 12,
+      "sign": "Taurus",
+      "distance": 10,
+      "targets": [],
+      "nature": "Natural malefic",
+      "tone": "challenging"
+    }
+  ],
+  "missing": [],
+  "source": "Swiss computed profile (matched to D1 longitudes)",
+  "angles": {
+    "1": 76.89423415489495,
+    "4": 159.61687028397228,
+    "7": 256.894234154895,
+    "10": 339.6168702839723,
+    "source": "Computed sidereal Asc/IC/Desc/MC, confirmed against D1 Lagna"
+  },
+  "sources": [
+    [
+      "PD1",
+      "Phaladeepika · ch. 1",
+      "Signs, rulers and dignity",
+      "https://nithinpalal.com/granthalaya/jyotisha/phaladipika/1"
+    ],
+    [
+      "PD2",
+      "Phaladeepika · ch. 2",
+      "Planetary significations",
+      "https://nithinpalal.com/granthalaya/jyotisha/phaladipika/2"
+    ],
+    [
+      "PD4",
+      "Phaladeepika · ch. 4, vv. 2–7",
+      "Dignity, motion, obscured rays and strength",
+      "https://nithinpalal.com/granthalaya/jyotisha/phaladipika/4"
+    ],
+    [
+      "PD8",
+      "Phaladeepika · ch. 8",
+      "Selected house-placement themes",
+      "https://nithinpalal.com/granthalaya/jyotisha/phaladipika/8"
+    ],
+    [
+      "PD9",
+      "Phaladeepika · ch. 9",
+      "Rising sign; modern sign-theme vocabulary is an interpretation",
+      "https://nithinpalal.com/granthalaya/jyotisha/phaladipika/9"
+    ],
+    [
+      "PD15",
+      "Phaladeepika · ch. 15",
+      "House judgment in context",
+      "https://nithinpalal.com/granthalaya/jyotisha/phaladipika/15"
+    ],
+    [
+      "PD18",
+      "Phaladeepika · ch. 18",
+      "Two planets sharing a sign; selected pair themes are adapted; other pairs use original synthesis",
+      "https://nithinpalal.com/granthalaya/jyotisha/phaladipika/18"
+    ],
+    [
+      "BP3",
+      "BPHS · ch. 3, vv. 49–58",
+      "Exaltation, debility, moolatrikona and friendship",
+      "https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-3"
+    ],
+    [
+      "BP26",
+      "BPHS · ch. 26, v. 4",
+      "Full sign aspects; exact aspect strength is separate",
+      "https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-26"
+    ],
+    [
+      "BP27",
+      "BPHS · ch. 27, vv. 1–14, 19–22",
+      "Six strengths and selected component formulae",
+      "https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-27"
+    ],
+    [
+      "BP45",
+      "BPHS · ch. 45, v. 3",
+      "Baladi degree states",
+      "https://www.santkosh.com/library/books/brihat-parashara-hora-shastra/chapter-45"
+    ],
+    [
+      "BS101",
+      "Brihat Samhita · ch. 101 (Iyer 1884)",
+      "Traditional natal Moon star descriptions; themes adapted to other planets",
+      "https://www.wisdomlib.org/hinduism/book/brihat-samhita/d/doc229365.html"
+    ],
+    [
+      "BS17",
+      "Brihat Samhita · ch. 17, vv. 9–12 (Iyer 1884)",
+      "War resolution depends on more than longitude",
+      "https://www.wisdomlib.org/hinduism/book/brihat-samhita/d/doc228918.html"
+    ]
+  ]
+}

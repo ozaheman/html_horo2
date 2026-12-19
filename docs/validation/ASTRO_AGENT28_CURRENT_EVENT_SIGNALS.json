@@ -1,0 +1,2540 @@
+{
+  "status": "calculated",
+  "at": 1797667200000,
+  "asc": "Gemini",
+  "janma": "Ashlesha",
+  "moonSign": "Cancer",
+  "name": "he",
+  "nameStar": "Pushya",
+  "moon": "Revati",
+  "tara": {
+    "count": 19,
+    "cycle": 3,
+    "star": "Revati",
+    "name": "Janma",
+    "grade": "neutral",
+    "theme": "Personal priorities and adjustment"
+  },
+  "transit": [
+    {
+      "planet": "Sun",
+      "sid": 243.18605000306127,
+      "sign": "Sagittarius",
+      "house": 7,
+      "moonHouse": 6,
+      "star": "Mula",
+      "pada": 1,
+      "motion": "Forward · luminary",
+      "nature": "challenging"
+    },
+    {
+      "planet": "Moon",
+      "sid": 358.59575253256423,
+      "sign": "Pisces",
+      "house": 10,
+      "moonHouse": 9,
+      "star": "Revati",
+      "pada": 4,
+      "motion": "Forward · luminary",
+      "nature": "supportive"
+    },
+    {
+      "planet": "Mars",
+      "sid": 133.36742718199844,
+      "sign": "Leo",
+      "house": 3,
+      "moonHouse": 2,
+      "star": "Purva Phalguni",
+      "pada": 1,
+      "motion": "Direct",
+      "nature": "challenging"
+    },
+    {
+      "planet": "Mercury",
+      "sid": 235.70768412677387,
+      "sign": "Scorpio",
+      "house": 6,
+      "moonHouse": 5,
+      "star": "Jyeshtha",
+      "pada": 3,
+      "motion": "Direct",
+      "nature": "supportive"
+    },
+    {
+      "planet": "Jupiter",
+      "sid": 122.72580965673916,
+      "sign": "Leo",
+      "house": 3,
+      "moonHouse": 2,
+      "star": "Magha",
+      "pada": 1,
+      "motion": "Retrograde",
+      "nature": "supportive"
+    },
+    {
+      "planet": "Venus",
+      "sid": 197.29998459793524,
+      "sign": "Libra",
+      "house": 5,
+      "moonHouse": 4,
+      "star": "Swati",
+      "pada": 4,
+      "motion": "Direct",
+      "nature": "supportive"
+    },
+    {
+      "planet": "Saturn",
+      "sid": 343.7610336017822,
+      "sign": "Pisces",
+      "house": 10,
+      "moonHouse": 9,
+      "star": "Uttara Bhadrapada",
+      "pada": 4,
+      "motion": "Direct",
+      "nature": "challenging"
+    },
+    {
+      "planet": "Rahu",
+      "sid": 299.28074341196316,
+      "sign": "Capricorn",
+      "house": 8,
+      "moonHouse": 7,
+      "star": "Dhanishta",
+      "pada": 2,
+      "motion": "Right · node convention",
+      "nature": "challenging"
+    },
+    {
+      "planet": "Ketu",
+      "sid": 119.28074341196316,
+      "sign": "Cancer",
+      "house": 2,
+      "moonHouse": 1,
+      "star": "Ashlesha",
+      "pada": 4,
+      "motion": "Right · node convention",
+      "nature": "challenging"
+    }
+  ],
+  "dasha": [
+    {
+      "level": "MD",
+      "lord": "Moon"
+    },
+    {
+      "level": "AD",
+      "lord": "Moon"
+    },
+    {
+      "level": "PD",
+      "lord": "Rahu"
+    },
+    {
+      "level": "SD",
+      "lord": "Ketu"
+    },
+    {
+      "level": "Prana",
+      "lord": "Moon"
+    }
+  ],
+  "anchors": [
+    {
+      "name": "Janma Nakshatra",
+      "cell": "0:7",
+      "label": "Ashlesha",
+      "hits": [
+        {
+          "planet": "Jupiter",
+          "cellId": "0:7",
+          "direction": "Dakshina",
+          "nature": "supportive",
+          "mechanism": "Geometric Vedha"
+        }
+      ],
+      "occupants": [
+        {
+          "planet": "Ketu",
+          "nature": "challenging"
+        }
+      ]
+    },
+    {
+      "name": "Rashi (Moon sign)",
+      "cell": "2:5",
+      "label": "Cancer",
+      "hits": [
+        {
+          "planet": "Ketu",
+          "cellId": "2:5",
+          "direction": "Dakshina",
+          "nature": "challenging",
+          "mechanism": "Geometric Vedha"
+        }
+      ],
+      "occupants": []
+    },
+    {
+      "name": "Tithi",
+      "cell": "4:4",
+      "label": "Krishna 10 · Purna",
+      "hits": [],
+      "occupants": []
+    },
+    {
+      "name": "Lagna Nakshatra",
+      "cell": "0:4",
+      "label": "Ardra",
+      "hits": [],
+      "occupants": []
+    },
+    {
+      "name": "Name Nakshatra",
+      "cell": "0:6",
+      "label": "Pushya",
+      "hits": [
+        {
+          "planet": "Mercury",
+          "cellId": "0:6",
+          "direction": "Front",
+          "nature": "supportive",
+          "mechanism": "Geometric Vedha"
+        }
+      ],
+      "occupants": []
+    },
+    {
+      "name": "Name consonant",
+      "cell": "1:5",
+      "label": "he",
+      "hits": [],
+      "occupants": []
+    },
+    {
+      "name": "Name vowel",
+      "cell": "6:6",
+      "label": "he",
+      "hits": [],
+      "occupants": []
+    }
+  ],
+  "personal": {
+    "ben": [
+      "Jupiter",
+      "Mercury"
+    ],
+    "mal": [
+      "Ketu"
+    ],
+    "grade": "mixed"
+  },
+  "sensitive": [
+    {
+      "offset": 16,
+      "star": "Shatabhisha",
+      "hits": [
+        {
+          "planet": "Venus",
+          "cellId": "6:0",
+          "direction": "Front",
+          "nature": "supportive",
+          "mechanism": "Geometric Vedha"
+        }
+      ],
+      "latta": []
+    },
+    {
+      "offset": 23,
+      "star": "Rohini",
+      "hits": [],
+      "latta": []
+    }
+  ],
+  "houses": [
+    {
+      "house": 1,
+      "sign": "Gemini",
+      "lord": "Mercury",
+      "jupiter": {
+        "house": false,
+        "lord": false,
+        "lordName": "Mercury"
+      },
+      "saturn": {
+        "house": false,
+        "lord": true,
+        "lordName": "Mercury"
+      },
+      "double": false
+    },
+    {
+      "house": 2,
+      "sign": "Cancer",
+      "lord": "Moon",
+      "jupiter": {
+        "house": false,
+        "lord": false,
+        "lordName": "Moon"
+      },
+      "saturn": {
+        "house": false,
+        "lord": false,
+        "lordName": "Moon"
+      },
+      "double": false
+    },
+    {
+      "house": 3,
+      "sign": "Leo",
+      "lord": "Sun",
+      "jupiter": {
+        "house": true,
+        "lord": false,
+        "lordName": "Sun"
+      },
+      "saturn": {
+        "house": false,
+        "lord": true,
+        "lordName": "Sun"
+      },
+      "double": true
+    },
+    {
+      "house": 4,
+      "sign": "Virgo",
+      "lord": "Mercury",
+      "jupiter": {
+        "house": false,
+        "lord": false,
+        "lordName": "Mercury"
+      },
+      "saturn": {
+        "house": true,
+        "lord": true,
+        "lordName": "Mercury"
+      },
+      "double": false
+    },
+    {
+      "house": 5,
+      "sign": "Libra",
+      "lord": "Venus",
+      "jupiter": {
+        "house": false,
+        "lord": true,
+        "lordName": "Venus"
+      },
+      "saturn": {
+        "house": false,
+        "lord": false,
+        "lordName": "Venus"
+      },
+      "double": false
+    },
+    {
+      "house": 6,
+      "sign": "Scorpio",
+      "lord": "Mars",
+      "jupiter": {
+        "house": false,
+        "lord": false,
+        "lordName": "Mars"
+      },
+      "saturn": {
+        "house": false,
+        "lord": false,
+        "lordName": "Mars"
+      },
+      "double": false
+    },
+    {
+      "house": 7,
+      "sign": "Sagittarius",
+      "lord": "Jupiter",
+      "jupiter": {
+        "house": true,
+        "lord": false,
+        "lordName": "Jupiter"
+      },
+      "saturn": {
+        "house": true,
+        "lord": false,
+        "lordName": "Jupiter"
+      },
+      "double": true
+    },
+    {
+      "house": 8,
+      "sign": "Capricorn",
+      "lord": "Saturn",
+      "jupiter": {
+        "house": false,
+        "lord": true,
+        "lordName": "Saturn"
+      },
+      "saturn": {
+        "house": false,
+        "lord": false,
+        "lordName": "Saturn"
+      },
+      "double": false
+    },
+    {
+      "house": 9,
+      "sign": "Aquarius",
+      "lord": "Saturn",
+      "jupiter": {
+        "house": true,
+        "lord": true,
+        "lordName": "Saturn"
+      },
+      "saturn": {
+        "house": false,
+        "lord": false,
+        "lordName": "Saturn"
+      },
+      "double": false
+    },
+    {
+      "house": 10,
+      "sign": "Pisces",
+      "lord": "Jupiter",
+      "jupiter": {
+        "house": false,
+        "lord": false,
+        "lordName": "Jupiter"
+      },
+      "saturn": {
+        "house": true,
+        "lord": false,
+        "lordName": "Jupiter"
+      },
+      "double": false
+    },
+    {
+      "house": 11,
+      "sign": "Aries",
+      "lord": "Mars",
+      "jupiter": {
+        "house": true,
+        "lord": false,
+        "lordName": "Mars"
+      },
+      "saturn": {
+        "house": false,
+        "lord": false,
+        "lordName": "Mars"
+      },
+      "double": false
+    },
+    {
+      "house": 12,
+      "sign": "Taurus",
+      "lord": "Venus",
+      "jupiter": {
+        "house": false,
+        "lord": true,
+        "lordName": "Venus"
+      },
+      "saturn": {
+        "house": true,
+        "lord": false,
+        "lordName": "Venus"
+      },
+      "double": true
+    }
+  ],
+  "events": [
+    {
+      "id": "travel",
+      "area": "Travel",
+      "label": "Business travel / short journeys",
+      "houses": [
+        3,
+        9,
+        12
+      ],
+      "karakas": [
+        "Mercury",
+        "Moon",
+        "Jupiter"
+      ],
+      "lords": [
+        "Sun",
+        "Saturn",
+        "Venus"
+      ],
+      "jup": [
+        3,
+        9,
+        12
+      ],
+      "sat": [
+        3,
+        12
+      ],
+      "shared": [
+        3,
+        12
+      ],
+      "dashaMatches": [
+        {
+          "level": "MD",
+          "lord": "Moon"
+        },
+        {
+          "level": "AD",
+          "lord": "Moon"
+        },
+        {
+          "level": "Prana",
+          "lord": "Moon"
+        }
+      ],
+      "fast": [
+        {
+          "planet": "Moon",
+          "houses": [
+            3
+          ]
+        },
+        {
+          "planet": "Mercury",
+          "houses": [
+            12
+          ]
+        }
+      ],
+      "karaka": [],
+      "ben": [],
+      "mal": [
+        "Saturn",
+        "Ketu"
+      ],
+      "grade": "challenging",
+      "rank": 5,
+      "layers": [
+        {
+          "label": "Slow Jupiter/Saturn contact",
+          "present": true
+        },
+        {
+          "label": "Double transit same house/lord",
+          "present": true
+        },
+        {
+          "label": "Dasha lord / karaka match",
+          "present": true
+        },
+        {
+          "label": "House / lord SBC Vedha",
+          "present": true
+        },
+        {
+          "label": "Fast planet / Moon trigger",
+          "present": true
+        },
+        {
+          "label": "Karaka Vedha",
+          "present": false
+        }
+      ],
+      "targetContacts": [
+        {
+          "label": "Natal H3 Leo",
+          "id": "3:6",
+          "hits": []
+        },
+        {
+          "label": "Natal Sun star",
+          "id": "4:8",
+          "hits": [
+            {
+              "planet": "Saturn",
+              "cellId": "4:8",
+              "direction": "Front",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        },
+        {
+          "label": "Natal H9 Aquarius",
+          "id": "5:2",
+          "hits": [
+            {
+              "planet": "Ketu",
+              "cellId": "5:2",
+              "direction": "Dakshina",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        },
+        {
+          "label": "Natal Saturn star",
+          "id": "1:8",
+          "hits": []
+        },
+        {
+          "label": "Natal H12 Taurus",
+          "id": "2:3",
+          "hits": []
+        },
+        {
+          "label": "Natal Venus star",
+          "id": "2:8",
+          "hits": []
+        }
+      ]
+    },
+    {
+      "id": "relationship",
+      "area": "Relationships",
+      "label": "Marriage / engagement / partnership matters",
+      "houses": [
+        7,
+        4
+      ],
+      "karakas": [
+        "Venus",
+        "Jupiter",
+        "Moon"
+      ],
+      "lords": [
+        "Mercury",
+        "Jupiter"
+      ],
+      "jup": [
+        7
+      ],
+      "sat": [
+        4,
+        7
+      ],
+      "shared": [
+        7
+      ],
+      "dashaMatches": [
+        {
+          "level": "MD",
+          "lord": "Moon"
+        },
+        {
+          "level": "AD",
+          "lord": "Moon"
+        },
+        {
+          "level": "Prana",
+          "lord": "Moon"
+        }
+      ],
+      "fast": [
+        {
+          "planet": "Sun",
+          "houses": [
+            7
+          ]
+        },
+        {
+          "planet": "Moon",
+          "houses": [
+            4
+          ]
+        }
+      ],
+      "karaka": [],
+      "ben": [],
+      "mal": [
+        "Saturn"
+      ],
+      "grade": "challenging",
+      "rank": 5,
+      "layers": [
+        {
+          "label": "Slow Jupiter/Saturn contact",
+          "present": true
+        },
+        {
+          "label": "Double transit same house/lord",
+          "present": true
+        },
+        {
+          "label": "Dasha lord / karaka match",
+          "present": true
+        },
+        {
+          "label": "House / lord SBC Vedha",
+          "present": true
+        },
+        {
+          "label": "Fast planet / Moon trigger",
+          "present": true
+        },
+        {
+          "label": "Karaka Vedha",
+          "present": false
+        }
+      ],
+      "targetContacts": [
+        {
+          "label": "Natal H4 Virgo",
+          "id": "4:6",
+          "hits": []
+        },
+        {
+          "label": "Natal Mercury star",
+          "id": "4:8",
+          "hits": [
+            {
+              "planet": "Saturn",
+              "cellId": "4:8",
+              "direction": "Front",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        },
+        {
+          "label": "Natal H7 Sagittarius",
+          "id": "6:4",
+          "hits": []
+        },
+        {
+          "label": "Natal Jupiter star",
+          "id": "0:4",
+          "hits": []
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "area": "Business",
+      "label": "Business development / project launch",
+      "houses": [
+        7,
+        10,
+        11
+      ],
+      "karakas": [
+        "Sun",
+        "Mercury",
+        "Jupiter"
+      ],
+      "lords": [
+        "Jupiter",
+        "Mars"
+      ],
+      "jup": [
+        7,
+        11
+      ],
+      "sat": [
+        7,
+        10
+      ],
+      "shared": [
+        7
+      ],
+      "dashaMatches": [],
+      "fast": [
+        {
+          "planet": "Sun",
+          "houses": [
+            7,
+            10,
+            11
+          ]
+        },
+        {
+          "planet": "Moon",
+          "houses": [
+            10
+          ]
+        }
+      ],
+      "karaka": [
+        "Sun"
+      ],
+      "ben": [],
+      "mal": [
+        "Sun"
+      ],
+      "grade": "challenging",
+      "rank": 5,
+      "layers": [
+        {
+          "label": "Slow Jupiter/Saturn contact",
+          "present": true
+        },
+        {
+          "label": "Double transit same house/lord",
+          "present": true
+        },
+        {
+          "label": "Dasha lord / karaka match",
+          "present": false
+        },
+        {
+          "label": "House / lord SBC Vedha",
+          "present": true
+        },
+        {
+          "label": "Fast planet / Moon trigger",
+          "present": true
+        },
+        {
+          "label": "Karaka Vedha",
+          "present": true
+        }
+      ],
+      "targetContacts": [
+        {
+          "label": "Natal H7 Sagittarius",
+          "id": "6:4",
+          "hits": []
+        },
+        {
+          "label": "Natal Jupiter star",
+          "id": "0:4",
+          "hits": []
+        },
+        {
+          "label": "Natal H10 Pisces",
+          "id": "4:2",
+          "hits": []
+        },
+        {
+          "label": "Natal Jupiter star",
+          "id": "0:4",
+          "hits": []
+        },
+        {
+          "label": "Natal H11 Aries",
+          "id": "3:2",
+          "hits": []
+        },
+        {
+          "label": "Natal Mars star",
+          "id": "0:5",
+          "hits": [
+            {
+              "planet": "Sun",
+              "cellId": "0:5",
+              "direction": "Front",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "area": "Relationships",
+      "label": "Family / home / celebrations / pooja",
+      "houses": [
+        2,
+        4,
+        5
+      ],
+      "karakas": [
+        "Moon",
+        "Venus",
+        "Jupiter"
+      ],
+      "lords": [
+        "Moon",
+        "Mercury",
+        "Venus"
+      ],
+      "jup": [
+        5
+      ],
+      "sat": [
+        4
+      ],
+      "shared": [],
+      "dashaMatches": [
+        {
+          "level": "MD",
+          "lord": "Moon"
+        },
+        {
+          "level": "AD",
+          "lord": "Moon"
+        },
+        {
+          "level": "Prana",
+          "lord": "Moon"
+        }
+      ],
+      "fast": [
+        {
+          "planet": "Moon",
+          "houses": [
+            4
+          ]
+        },
+        {
+          "planet": "Venus",
+          "houses": [
+            5
+          ]
+        }
+      ],
+      "karaka": [
+        "Jupiter"
+      ],
+      "ben": [
+        "Jupiter"
+      ],
+      "mal": [
+        "Saturn",
+        "Ketu"
+      ],
+      "grade": "mixed",
+      "rank": 5,
+      "layers": [
+        {
+          "label": "Slow Jupiter/Saturn contact",
+          "present": true
+        },
+        {
+          "label": "Double transit same house/lord",
+          "present": false
+        },
+        {
+          "label": "Dasha lord / karaka match",
+          "present": true
+        },
+        {
+          "label": "House / lord SBC Vedha",
+          "present": true
+        },
+        {
+          "label": "Fast planet / Moon trigger",
+          "present": true
+        },
+        {
+          "label": "Karaka Vedha",
+          "present": true
+        }
+      ],
+      "targetContacts": [
+        {
+          "label": "Natal H2 Cancer",
+          "id": "2:5",
+          "hits": [
+            {
+              "planet": "Ketu",
+              "cellId": "2:5",
+              "direction": "Dakshina",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        },
+        {
+          "label": "Natal Moon star",
+          "id": "0:7",
+          "hits": [
+            {
+              "planet": "Jupiter",
+              "cellId": "0:7",
+              "direction": "Dakshina",
+              "nature": "supportive",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        },
+        {
+          "label": "Natal H4 Virgo",
+          "id": "4:6",
+          "hits": []
+        },
+        {
+          "label": "Natal Mercury star",
+          "id": "4:8",
+          "hits": [
+            {
+              "planet": "Saturn",
+              "cellId": "4:8",
+              "direction": "Front",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        },
+        {
+          "label": "Natal H5 Libra",
+          "id": "5:6",
+          "hits": []
+        },
+        {
+          "label": "Natal Venus star",
+          "id": "2:8",
+          "hits": []
+        }
+      ]
+    },
+    {
+      "id": "loan",
+      "area": "Finance",
+      "label": "Funding / loan paperwork / cash-flow planning",
+      "houses": [
+        2,
+        6,
+        8,
+        11
+      ],
+      "karakas": [
+        "Jupiter",
+        "Mercury",
+        "Saturn"
+      ],
+      "lords": [
+        "Moon",
+        "Mars",
+        "Saturn"
+      ],
+      "jup": [
+        8,
+        11
+      ],
+      "sat": [],
+      "shared": [],
+      "dashaMatches": [
+        {
+          "level": "MD",
+          "lord": "Moon"
+        },
+        {
+          "level": "AD",
+          "lord": "Moon"
+        },
+        {
+          "level": "Prana",
+          "lord": "Moon"
+        }
+      ],
+      "fast": [
+        {
+          "planet": "Sun",
+          "houses": [
+            6,
+            11
+          ]
+        },
+        {
+          "planet": "Mercury",
+          "houses": [
+            6
+          ]
+        }
+      ],
+      "karaka": [
+        "Jupiter"
+      ],
+      "ben": [
+        "Jupiter"
+      ],
+      "mal": [
+        "Sun",
+        "Ketu"
+      ],
+      "grade": "mixed",
+      "rank": 5,
+      "layers": [
+        {
+          "label": "Slow Jupiter/Saturn contact",
+          "present": true
+        },
+        {
+          "label": "Double transit same house/lord",
+          "present": false
+        },
+        {
+          "label": "Dasha lord / karaka match",
+          "present": true
+        },
+        {
+          "label": "House / lord SBC Vedha",
+          "present": true
+        },
+        {
+          "label": "Fast planet / Moon trigger",
+          "present": true
+        },
+        {
+          "label": "Karaka Vedha",
+          "present": true
+        }
+      ],
+      "targetContacts": [
+        {
+          "label": "Natal H2 Cancer",
+          "id": "2:5",
+          "hits": [
+            {
+              "planet": "Ketu",
+              "cellId": "2:5",
+              "direction": "Dakshina",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        },
+        {
+          "label": "Natal Moon star",
+          "id": "0:7",
+          "hits": [
+            {
+              "planet": "Jupiter",
+              "cellId": "0:7",
+              "direction": "Dakshina",
+              "nature": "supportive",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        },
+        {
+          "label": "Natal H6 Scorpio",
+          "id": "6:5",
+          "hits": []
+        },
+        {
+          "label": "Natal Mars star",
+          "id": "0:5",
+          "hits": [
+            {
+              "planet": "Sun",
+              "cellId": "0:5",
+              "direction": "Front",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        },
+        {
+          "label": "Natal H8 Capricorn",
+          "id": "6:3",
+          "hits": []
+        },
+        {
+          "label": "Natal Saturn star",
+          "id": "1:8",
+          "hits": []
+        },
+        {
+          "label": "Natal H11 Aries",
+          "id": "3:2",
+          "hits": []
+        },
+        {
+          "label": "Natal Mars star",
+          "id": "0:5",
+          "hits": [
+            {
+              "planet": "Sun",
+              "cellId": "0:5",
+              "direction": "Front",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "receivables",
+      "area": "Finance",
+      "label": "Invoices / receivables / payment follow-up",
+      "houses": [
+        2,
+        6,
+        11
+      ],
+      "karakas": [
+        "Mercury",
+        "Jupiter",
+        "Venus"
+      ],
+      "lords": [
+        "Moon",
+        "Mars"
+      ],
+      "jup": [
+        11
+      ],
+      "sat": [],
+      "shared": [],
+      "dashaMatches": [
+        {
+          "level": "MD",
+          "lord": "Moon"
+        },
+        {
+          "level": "AD",
+          "lord": "Moon"
+        },
+        {
+          "level": "Prana",
+          "lord": "Moon"
+        }
+      ],
+      "fast": [
+        {
+          "planet": "Sun",
+          "houses": [
+            6,
+            11
+          ]
+        },
+        {
+          "planet": "Mercury",
+          "houses": [
+            6
+          ]
+        },
+        {
+          "planet": "Venus",
+          "houses": [
+            11
+          ]
+        }
+      ],
+      "karaka": [
+        "Jupiter"
+      ],
+      "ben": [
+        "Jupiter"
+      ],
+      "mal": [
+        "Sun",
+        "Ketu"
+      ],
+      "grade": "mixed",
+      "rank": 5,
+      "layers": [
+        {
+          "label": "Slow Jupiter/Saturn contact",
+          "present": true
+        },
+        {
+          "label": "Double transit same house/lord",
+          "present": false
+        },
+        {
+          "label": "Dasha lord / karaka match",
+          "present": true
+        },
+        {
+          "label": "House / lord SBC Vedha",
+          "present": true
+        },
+        {
+          "label": "Fast planet / Moon trigger",
+          "present": true
+        },
+        {
+          "label": "Karaka Vedha",
+          "present": true
+        }
+      ],
+      "targetContacts": [
+        {
+          "label": "Natal H2 Cancer",
+          "id": "2:5",
+          "hits": [
+            {
+              "planet": "Ketu",
+              "cellId": "2:5",
+              "direction": "Dakshina",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        },
+        {
+          "label": "Natal Moon star",
+          "id": "0:7",
+          "hits": [
+            {
+              "planet": "Jupiter",
+              "cellId": "0:7",
+              "direction": "Dakshina",
+              "nature": "supportive",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        },
+        {
+          "label": "Natal H6 Scorpio",
+          "id": "6:5",
+          "hits": []
+        },
+        {
+          "label": "Natal Mars star",
+          "id": "0:5",
+          "hits": [
+            {
+              "planet": "Sun",
+              "cellId": "0:5",
+              "direction": "Front",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        },
+        {
+          "label": "Natal H11 Aries",
+          "id": "3:2",
+          "hits": []
+        },
+        {
+          "label": "Natal Mars star",
+          "id": "0:5",
+          "hits": [
+            {
+              "planet": "Sun",
+              "cellId": "0:5",
+              "direction": "Front",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "routine",
+      "area": "Caution",
+      "label": "Routine / workload / personal administration",
+      "houses": [
+        1,
+        6,
+        8
+      ],
+      "karakas": [
+        "Sun",
+        "Moon",
+        "Saturn"
+      ],
+      "lords": [
+        "Mercury",
+        "Mars",
+        "Saturn"
+      ],
+      "jup": [
+        8
+      ],
+      "sat": [
+        1
+      ],
+      "shared": [],
+      "dashaMatches": [
+        {
+          "level": "MD",
+          "lord": "Moon"
+        },
+        {
+          "level": "AD",
+          "lord": "Moon"
+        },
+        {
+          "level": "Prana",
+          "lord": "Moon"
+        }
+      ],
+      "fast": [
+        {
+          "planet": "Sun",
+          "houses": [
+            1,
+            6
+          ]
+        },
+        {
+          "planet": "Moon",
+          "houses": [
+            1
+          ]
+        }
+      ],
+      "karaka": [
+        "Sun",
+        "Saturn"
+      ],
+      "ben": [],
+      "mal": [
+        "Sun",
+        "Saturn"
+      ],
+      "grade": "challenging",
+      "rank": 5,
+      "layers": [
+        {
+          "label": "Slow Jupiter/Saturn contact",
+          "present": true
+        },
+        {
+          "label": "Double transit same house/lord",
+          "present": false
+        },
+        {
+          "label": "Dasha lord / karaka match",
+          "present": true
+        },
+        {
+          "label": "House / lord SBC Vedha",
+          "present": true
+        },
+        {
+          "label": "Fast planet / Moon trigger",
+          "present": true
+        },
+        {
+          "label": "Karaka Vedha",
+          "present": true
+        }
+      ],
+      "targetContacts": [
+        {
+          "label": "Natal H1 Gemini",
+          "id": "2:4",
+          "hits": []
+        },
+        {
+          "label": "Natal Mercury star",
+          "id": "4:8",
+          "hits": [
+            {
+              "planet": "Saturn",
+              "cellId": "4:8",
+              "direction": "Front",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        },
+        {
+          "label": "Natal H6 Scorpio",
+          "id": "6:5",
+          "hits": []
+        },
+        {
+          "label": "Natal Mars star",
+          "id": "0:5",
+          "hits": [
+            {
+              "planet": "Sun",
+              "cellId": "0:5",
+              "direction": "Front",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        },
+        {
+          "label": "Natal H8 Capricorn",
+          "id": "6:3",
+          "hits": []
+        },
+        {
+          "label": "Natal Saturn star",
+          "id": "1:8",
+          "hits": []
+        }
+      ]
+    },
+    {
+      "id": "pilgrimage",
+      "area": "Travel",
+      "label": "Pilgrimage / holiday / foreign tour",
+      "houses": [
+        9,
+        12
+      ],
+      "karakas": [
+        "Jupiter",
+        "Moon",
+        "Venus"
+      ],
+      "lords": [
+        "Saturn",
+        "Venus"
+      ],
+      "jup": [
+        9,
+        12
+      ],
+      "sat": [
+        12
+      ],
+      "shared": [
+        12
+      ],
+      "dashaMatches": [
+        {
+          "level": "MD",
+          "lord": "Moon"
+        },
+        {
+          "level": "AD",
+          "lord": "Moon"
+        },
+        {
+          "level": "Prana",
+          "lord": "Moon"
+        }
+      ],
+      "fast": [],
+      "karaka": [],
+      "ben": [],
+      "mal": [
+        "Ketu"
+      ],
+      "grade": "challenging",
+      "rank": 4,
+      "layers": [
+        {
+          "label": "Slow Jupiter/Saturn contact",
+          "present": true
+        },
+        {
+          "label": "Double transit same house/lord",
+          "present": true
+        },
+        {
+          "label": "Dasha lord / karaka match",
+          "present": true
+        },
+        {
+          "label": "House / lord SBC Vedha",
+          "present": true
+        },
+        {
+          "label": "Fast planet / Moon trigger",
+          "present": false
+        },
+        {
+          "label": "Karaka Vedha",
+          "present": false
+        }
+      ],
+      "targetContacts": [
+        {
+          "label": "Natal H9 Aquarius",
+          "id": "5:2",
+          "hits": [
+            {
+              "planet": "Ketu",
+              "cellId": "5:2",
+              "direction": "Dakshina",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        },
+        {
+          "label": "Natal Saturn star",
+          "id": "1:8",
+          "hits": []
+        },
+        {
+          "label": "Natal H12 Taurus",
+          "id": "2:3",
+          "hits": []
+        },
+        {
+          "label": "Natal Venus star",
+          "id": "2:8",
+          "hits": []
+        }
+      ]
+    },
+    {
+      "id": "closure",
+      "area": "Caution",
+      "label": "Agreement review / concluding commitments / administrative disputes",
+      "houses": [
+        6,
+        8,
+        12
+      ],
+      "karakas": [
+        "Mars",
+        "Saturn",
+        "Mercury"
+      ],
+      "lords": [
+        "Mars",
+        "Saturn",
+        "Venus"
+      ],
+      "jup": [
+        8,
+        12
+      ],
+      "sat": [
+        12
+      ],
+      "shared": [
+        12
+      ],
+      "dashaMatches": [],
+      "fast": [
+        {
+          "planet": "Sun",
+          "houses": [
+            6
+          ]
+        },
+        {
+          "planet": "Mars",
+          "houses": [
+            6,
+            8,
+            12
+          ]
+        },
+        {
+          "planet": "Mercury",
+          "houses": [
+            6,
+            12
+          ]
+        }
+      ],
+      "karaka": [],
+      "ben": [],
+      "mal": [
+        "Sun"
+      ],
+      "grade": "challenging",
+      "rank": 4,
+      "layers": [
+        {
+          "label": "Slow Jupiter/Saturn contact",
+          "present": true
+        },
+        {
+          "label": "Double transit same house/lord",
+          "present": true
+        },
+        {
+          "label": "Dasha lord / karaka match",
+          "present": false
+        },
+        {
+          "label": "House / lord SBC Vedha",
+          "present": true
+        },
+        {
+          "label": "Fast planet / Moon trigger",
+          "present": true
+        },
+        {
+          "label": "Karaka Vedha",
+          "present": false
+        }
+      ],
+      "targetContacts": [
+        {
+          "label": "Natal H6 Scorpio",
+          "id": "6:5",
+          "hits": []
+        },
+        {
+          "label": "Natal Mars star",
+          "id": "0:5",
+          "hits": [
+            {
+              "planet": "Sun",
+              "cellId": "0:5",
+              "direction": "Front",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        },
+        {
+          "label": "Natal H8 Capricorn",
+          "id": "6:3",
+          "hits": []
+        },
+        {
+          "label": "Natal Saturn star",
+          "id": "1:8",
+          "hits": []
+        },
+        {
+          "label": "Natal H12 Taurus",
+          "id": "2:3",
+          "hits": []
+        },
+        {
+          "label": "Natal Venus star",
+          "id": "2:8",
+          "hits": []
+        }
+      ]
+    },
+    {
+      "id": "contracts",
+      "area": "Business",
+      "label": "Proposals / agreements / partnership discussions",
+      "houses": [
+        7,
+        10,
+        11
+      ],
+      "karakas": [
+        "Mercury",
+        "Venus",
+        "Jupiter"
+      ],
+      "lords": [
+        "Jupiter",
+        "Mars"
+      ],
+      "jup": [
+        7,
+        11
+      ],
+      "sat": [
+        7,
+        10
+      ],
+      "shared": [
+        7
+      ],
+      "dashaMatches": [],
+      "fast": [
+        {
+          "planet": "Sun",
+          "houses": [
+            7,
+            10,
+            11
+          ]
+        },
+        {
+          "planet": "Moon",
+          "houses": [
+            10
+          ]
+        },
+        {
+          "planet": "Venus",
+          "houses": [
+            11
+          ]
+        }
+      ],
+      "karaka": [],
+      "ben": [],
+      "mal": [
+        "Sun"
+      ],
+      "grade": "challenging",
+      "rank": 4,
+      "layers": [
+        {
+          "label": "Slow Jupiter/Saturn contact",
+          "present": true
+        },
+        {
+          "label": "Double transit same house/lord",
+          "present": true
+        },
+        {
+          "label": "Dasha lord / karaka match",
+          "present": false
+        },
+        {
+          "label": "House / lord SBC Vedha",
+          "present": true
+        },
+        {
+          "label": "Fast planet / Moon trigger",
+          "present": true
+        },
+        {
+          "label": "Karaka Vedha",
+          "present": false
+        }
+      ],
+      "targetContacts": [
+        {
+          "label": "Natal H7 Sagittarius",
+          "id": "6:4",
+          "hits": []
+        },
+        {
+          "label": "Natal Jupiter star",
+          "id": "0:4",
+          "hits": []
+        },
+        {
+          "label": "Natal H10 Pisces",
+          "id": "4:2",
+          "hits": []
+        },
+        {
+          "label": "Natal Jupiter star",
+          "id": "0:4",
+          "hits": []
+        },
+        {
+          "label": "Natal H11 Aries",
+          "id": "3:2",
+          "hits": []
+        },
+        {
+          "label": "Natal Mars star",
+          "id": "0:5",
+          "hits": [
+            {
+              "planet": "Sun",
+              "cellId": "0:5",
+              "direction": "Front",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asset",
+      "area": "Finance",
+      "label": "Office assets / vehicle / sale paperwork",
+      "houses": [
+        2,
+        4,
+        11
+      ],
+      "karakas": [
+        "Venus",
+        "Mercury"
+      ],
+      "lords": [
+        "Moon",
+        "Mercury",
+        "Mars"
+      ],
+      "jup": [
+        11
+      ],
+      "sat": [
+        4
+      ],
+      "shared": [],
+      "dashaMatches": [
+        {
+          "level": "MD",
+          "lord": "Moon"
+        },
+        {
+          "level": "AD",
+          "lord": "Moon"
+        },
+        {
+          "level": "Prana",
+          "lord": "Moon"
+        }
+      ],
+      "fast": [
+        {
+          "planet": "Sun",
+          "houses": [
+            11
+          ]
+        },
+        {
+          "planet": "Moon",
+          "houses": [
+            4
+          ]
+        },
+        {
+          "planet": "Venus",
+          "houses": [
+            11
+          ]
+        }
+      ],
+      "karaka": [],
+      "ben": [
+        "Jupiter"
+      ],
+      "mal": [
+        "Sun",
+        "Saturn",
+        "Ketu"
+      ],
+      "grade": "mixed",
+      "rank": 4,
+      "layers": [
+        {
+          "label": "Slow Jupiter/Saturn contact",
+          "present": true
+        },
+        {
+          "label": "Double transit same house/lord",
+          "present": false
+        },
+        {
+          "label": "Dasha lord / karaka match",
+          "present": true
+        },
+        {
+          "label": "House / lord SBC Vedha",
+          "present": true
+        },
+        {
+          "label": "Fast planet / Moon trigger",
+          "present": true
+        },
+        {
+          "label": "Karaka Vedha",
+          "present": false
+        }
+      ],
+      "targetContacts": [
+        {
+          "label": "Natal H2 Cancer",
+          "id": "2:5",
+          "hits": [
+            {
+              "planet": "Ketu",
+              "cellId": "2:5",
+              "direction": "Dakshina",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        },
+        {
+          "label": "Natal Moon star",
+          "id": "0:7",
+          "hits": [
+            {
+              "planet": "Jupiter",
+              "cellId": "0:7",
+              "direction": "Dakshina",
+              "nature": "supportive",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        },
+        {
+          "label": "Natal H4 Virgo",
+          "id": "4:6",
+          "hits": []
+        },
+        {
+          "label": "Natal Mercury star",
+          "id": "4:8",
+          "hits": [
+            {
+              "planet": "Saturn",
+              "cellId": "4:8",
+              "direction": "Front",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        },
+        {
+          "label": "Natal H11 Aries",
+          "id": "3:2",
+          "hits": []
+        },
+        {
+          "label": "Natal Mars star",
+          "id": "0:5",
+          "hits": [
+            {
+              "planet": "Sun",
+              "cellId": "0:5",
+              "direction": "Front",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "area": "Business",
+      "label": "Authority meetings / approvals / tenders",
+      "houses": [
+        10,
+        6,
+        11
+      ],
+      "karakas": [
+        "Sun",
+        "Jupiter",
+        "Mercury"
+      ],
+      "lords": [
+        "Mars",
+        "Jupiter"
+      ],
+      "jup": [
+        11
+      ],
+      "sat": [
+        10
+      ],
+      "shared": [],
+      "dashaMatches": [],
+      "fast": [
+        {
+          "planet": "Sun",
+          "houses": [
+            6,
+            10,
+            11
+          ]
+        },
+        {
+          "planet": "Moon",
+          "houses": [
+            10
+          ]
+        },
+        {
+          "planet": "Mercury",
+          "houses": [
+            6
+          ]
+        }
+      ],
+      "karaka": [
+        "Sun"
+      ],
+      "ben": [],
+      "mal": [
+        "Sun"
+      ],
+      "grade": "challenging",
+      "rank": 4,
+      "layers": [
+        {
+          "label": "Slow Jupiter/Saturn contact",
+          "present": true
+        },
+        {
+          "label": "Double transit same house/lord",
+          "present": false
+        },
+        {
+          "label": "Dasha lord / karaka match",
+          "present": false
+        },
+        {
+          "label": "House / lord SBC Vedha",
+          "present": true
+        },
+        {
+          "label": "Fast planet / Moon trigger",
+          "present": true
+        },
+        {
+          "label": "Karaka Vedha",
+          "present": true
+        }
+      ],
+      "targetContacts": [
+        {
+          "label": "Natal H6 Scorpio",
+          "id": "6:5",
+          "hits": []
+        },
+        {
+          "label": "Natal Mars star",
+          "id": "0:5",
+          "hits": [
+            {
+              "planet": "Sun",
+              "cellId": "0:5",
+              "direction": "Front",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        },
+        {
+          "label": "Natal H10 Pisces",
+          "id": "4:2",
+          "hits": []
+        },
+        {
+          "label": "Natal Jupiter star",
+          "id": "0:4",
+          "hits": []
+        },
+        {
+          "label": "Natal H11 Aries",
+          "id": "3:2",
+          "hits": []
+        },
+        {
+          "label": "Natal Mars star",
+          "id": "0:5",
+          "hits": [
+            {
+              "planet": "Sun",
+              "cellId": "0:5",
+              "direction": "Front",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "area": "Career",
+      "label": "Career / professional duties / new responsibilities",
+      "houses": [
+        10,
+        6
+      ],
+      "karakas": [
+        "Sun",
+        "Saturn",
+        "Mercury"
+      ],
+      "lords": [
+        "Mars",
+        "Jupiter"
+      ],
+      "jup": [],
+      "sat": [
+        10
+      ],
+      "shared": [],
+      "dashaMatches": [],
+      "fast": [
+        {
+          "planet": "Sun",
+          "houses": [
+            6,
+            10
+          ]
+        },
+        {
+          "planet": "Moon",
+          "houses": [
+            10
+          ]
+        },
+        {
+          "planet": "Mercury",
+          "houses": [
+            6
+          ]
+        }
+      ],
+      "karaka": [
+        "Sun"
+      ],
+      "ben": [],
+      "mal": [
+        "Sun"
+      ],
+      "grade": "challenging",
+      "rank": 4,
+      "layers": [
+        {
+          "label": "Slow Jupiter/Saturn contact",
+          "present": true
+        },
+        {
+          "label": "Double transit same house/lord",
+          "present": false
+        },
+        {
+          "label": "Dasha lord / karaka match",
+          "present": false
+        },
+        {
+          "label": "House / lord SBC Vedha",
+          "present": true
+        },
+        {
+          "label": "Fast planet / Moon trigger",
+          "present": true
+        },
+        {
+          "label": "Karaka Vedha",
+          "present": true
+        }
+      ],
+      "targetContacts": [
+        {
+          "label": "Natal H6 Scorpio",
+          "id": "6:5",
+          "hits": []
+        },
+        {
+          "label": "Natal Mars star",
+          "id": "0:5",
+          "hits": [
+            {
+              "planet": "Sun",
+              "cellId": "0:5",
+              "direction": "Front",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        },
+        {
+          "label": "Natal H10 Pisces",
+          "id": "4:2",
+          "hits": []
+        },
+        {
+          "label": "Natal Jupiter star",
+          "id": "0:4",
+          "hits": []
+        }
+      ]
+    },
+    {
+      "id": "construction",
+      "area": "Property",
+      "label": "Construction / interiors / renovation / demolition planning",
+      "houses": [
+        4,
+        10
+      ],
+      "karakas": [
+        "Mars",
+        "Venus",
+        "Saturn"
+      ],
+      "lords": [
+        "Mercury",
+        "Jupiter"
+      ],
+      "jup": [],
+      "sat": [
+        4,
+        10
+      ],
+      "shared": [],
+      "dashaMatches": [],
+      "fast": [
+        {
+          "planet": "Sun",
+          "houses": [
+            10
+          ]
+        },
+        {
+          "planet": "Moon",
+          "houses": [
+            4,
+            10
+          ]
+        },
+        {
+          "planet": "Mars",
+          "houses": [
+            10
+          ]
+        }
+      ],
+      "karaka": [
+        "Saturn"
+      ],
+      "ben": [],
+      "mal": [
+        "Saturn"
+      ],
+      "grade": "challenging",
+      "rank": 4,
+      "layers": [
+        {
+          "label": "Slow Jupiter/Saturn contact",
+          "present": true
+        },
+        {
+          "label": "Double transit same house/lord",
+          "present": false
+        },
+        {
+          "label": "Dasha lord / karaka match",
+          "present": false
+        },
+        {
+          "label": "House / lord SBC Vedha",
+          "present": true
+        },
+        {
+          "label": "Fast planet / Moon trigger",
+          "present": true
+        },
+        {
+          "label": "Karaka Vedha",
+          "present": true
+        }
+      ],
+      "targetContacts": [
+        {
+          "label": "Natal H4 Virgo",
+          "id": "4:6",
+          "hits": []
+        },
+        {
+          "label": "Natal Mercury star",
+          "id": "4:8",
+          "hits": [
+            {
+              "planet": "Saturn",
+              "cellId": "4:8",
+              "direction": "Front",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        },
+        {
+          "label": "Natal H10 Pisces",
+          "id": "4:2",
+          "hits": []
+        },
+        {
+          "label": "Natal Jupiter star",
+          "id": "0:4",
+          "hits": []
+        }
+      ]
+    },
+    {
+      "id": "staff",
+      "area": "Business",
+      "label": "Recruitment / staff / service contracts",
+      "houses": [
+        6,
+        10,
+        11
+      ],
+      "karakas": [
+        "Mercury",
+        "Saturn",
+        "Sun"
+      ],
+      "lords": [
+        "Mars",
+        "Jupiter"
+      ],
+      "jup": [
+        11
+      ],
+      "sat": [
+        10
+      ],
+      "shared": [],
+      "dashaMatches": [],
+      "fast": [
+        {
+          "planet": "Sun",
+          "houses": [
+            6,
+            10,
+            11
+          ]
+        },
+        {
+          "planet": "Moon",
+          "houses": [
+            10
+          ]
+        },
+        {
+          "planet": "Mercury",
+          "houses": [
+            6
+          ]
+        }
+      ],
+      "karaka": [
+        "Sun"
+      ],
+      "ben": [],
+      "mal": [
+        "Sun"
+      ],
+      "grade": "challenging",
+      "rank": 4,
+      "layers": [
+        {
+          "label": "Slow Jupiter/Saturn contact",
+          "present": true
+        },
+        {
+          "label": "Double transit same house/lord",
+          "present": false
+        },
+        {
+          "label": "Dasha lord / karaka match",
+          "present": false
+        },
+        {
+          "label": "House / lord SBC Vedha",
+          "present": true
+        },
+        {
+          "label": "Fast planet / Moon trigger",
+          "present": true
+        },
+        {
+          "label": "Karaka Vedha",
+          "present": true
+        }
+      ],
+      "targetContacts": [
+        {
+          "label": "Natal H6 Scorpio",
+          "id": "6:5",
+          "hits": []
+        },
+        {
+          "label": "Natal Mars star",
+          "id": "0:5",
+          "hits": [
+            {
+              "planet": "Sun",
+              "cellId": "0:5",
+              "direction": "Front",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        },
+        {
+          "label": "Natal H10 Pisces",
+          "id": "4:2",
+          "hits": []
+        },
+        {
+          "label": "Natal Jupiter star",
+          "id": "0:4",
+          "hits": []
+        },
+        {
+          "label": "Natal H11 Aries",
+          "id": "3:2",
+          "hits": []
+        },
+        {
+          "label": "Natal Mars star",
+          "id": "0:5",
+          "hits": [
+            {
+              "planet": "Sun",
+              "cellId": "0:5",
+              "direction": "Front",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "property",
+      "area": "Property",
+      "label": "Property / home / office arrangements",
+      "houses": [
+        4
+      ],
+      "karakas": [
+        "Mars",
+        "Venus"
+      ],
+      "lords": [
+        "Mercury"
+      ],
+      "jup": [],
+      "sat": [
+        4
+      ],
+      "shared": [],
+      "dashaMatches": [],
+      "fast": [
+        {
+          "planet": "Moon",
+          "houses": [
+            4
+          ]
+        }
+      ],
+      "karaka": [],
+      "ben": [],
+      "mal": [
+        "Saturn"
+      ],
+      "grade": "challenging",
+      "rank": 3,
+      "layers": [
+        {
+          "label": "Slow Jupiter/Saturn contact",
+          "present": true
+        },
+        {
+          "label": "Double transit same house/lord",
+          "present": false
+        },
+        {
+          "label": "Dasha lord / karaka match",
+          "present": false
+        },
+        {
+          "label": "House / lord SBC Vedha",
+          "present": true
+        },
+        {
+          "label": "Fast planet / Moon trigger",
+          "present": true
+        },
+        {
+          "label": "Karaka Vedha",
+          "present": false
+        }
+      ],
+      "targetContacts": [
+        {
+          "label": "Natal H4 Virgo",
+          "id": "4:6",
+          "hits": []
+        },
+        {
+          "label": "Natal Mercury star",
+          "id": "4:8",
+          "hits": [
+            {
+              "planet": "Saturn",
+              "cellId": "4:8",
+              "direction": "Front",
+              "nature": "challenging",
+              "mechanism": "Geometric Vedha"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "limitation": "Signal matches are traditional symbolic observations, not probabilities, diagnoses, legal outcomes or financial forecasts. Check practical evidence independently."
+}

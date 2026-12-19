@@ -1,0 +1,438 @@
+{
+  "tests": [
+    {
+      "test": "ASTRO_AGENT10_REGRESSION_BOUNDARIES_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.11
+    },
+    {
+      "test": "ASTRO_AGENT11_BROWSER_CONTRACT_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.09
+    },
+    {
+      "test": "ASTRO_AGENT11_SWISSEPH_REFERENCE_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.18
+    },
+    {
+      "test": "ASTRO_AGENT12_APP_CONTRACT_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.07
+    },
+    {
+      "test": "ASTRO_AGENT12_MULTICHART_KP_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.18
+    },
+    {
+      "test": "ASTRO_AGENT13_BROWSER_ASSET_SMOKE_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.32
+    },
+    {
+      "test": "ASTRO_AGENT13_REFERENCE_FIXTURE_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.05
+    },
+    {
+      "test": "ASTRO_AGENT14_REFERENCE_GATES_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.06
+    },
+    {
+      "test": "ASTRO_AGENT15_EXTERNAL_VARGA_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.14
+    },
+    {
+      "test": "ASTRO_AGENT15_SBC_SWISS_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.15
+    },
+    {
+      "test": "ASTRO_AGENT15_SBC_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.09
+    },
+    {
+      "test": "ASTRO_AGENT16_SBC_PARTNER_SWISS_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.49
+    },
+    {
+      "test": "ASTRO_AGENT16_SBC_REFINEMENT_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.08
+    },
+    {
+      "test": "ASTRO_AGENT17_SBC_BOUNDARIES_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.08
+    },
+    {
+      "test": "ASTRO_AGENT17_SBC_SWISS_KP_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 1.87
+    },
+    {
+      "test": "ASTRO_AGENT18_SBC_DAILY_MARKET_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.14
+    },
+    {
+      "test": "ASTRO_AGENT18_SBC_SWISS_DAILY_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.96
+    },
+    {
+      "test": "ASTRO_AGENT19_HIT_PREDICTION_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.1
+    },
+    {
+      "test": "ASTRO_AGENT19_HIT_SWISS_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.12
+    },
+    {
+      "test": "ASTRO_AGENT20_KNOWLEDGE_LOADER_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.28
+    },
+    {
+      "test": "ASTRO_AGENT20_PERFORMANCE_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.97
+    },
+    {
+      "test": "ASTRO_AGENT8_TIMING_CHARTS_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.11
+    },
+    {
+      "test": "ASTRO_AGENT9_LIFE_AREA_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.06
+    },
+    {
+      "test": "ASTRO_AGENT9_METHOD_INTEGRATION_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.08
+    },
+    {
+      "test": "AYURDAYA_METHOD_REFERENCE_AGENT6_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.06
+    },
+    {
+      "test": "AYURDAYA_REFERENCE_INVENTORY_AGENT5_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.11
+    },
+    {
+      "test": "CHECK_PREDICTIONS.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.33
+    },
+    {
+      "test": "HOROSCOPE_EXTENSIONS_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.06
+    },
+    {
+      "test": "JH_ARGALA_YOGA_COVERAGE_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.09
+    },
+    {
+      "test": "JYOTISH_ARUDHA_ADVANCED_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.07
+    },
+    {
+      "test": "JYOTISH_RULE_REGISTRY_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.14
+    },
+    {
+      "test": "JYOTISH_RULE_REGISTRY_WORKER_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.65
+    },
+    {
+      "test": "JYOTISH_SHARED_ENGINE_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.07
+    },
+    {
+      "test": "KP_PREDICTION_15_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.08
+    },
+    {
+      "test": "KP_PREDICTION_RELATIONSHIPS_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.08
+    },
+    {
+      "test": "MUHURTA_LIVE_CLOCK_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.07
+    },
+    {
+      "test": "UPAGRAHA_ENGINE_AGENT7_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.07
+    },
+    {
+      "test": "YOGA_DOSHA_CONSOLIDATION_AGENT4_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 5.54
+    },
+    {
+      "test": "agent3_reference_chart_validation.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.08
+    },
+    {
+      "test": "business_hiring_akshara.test.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.08
+    },
+    {
+      "test": "celebrity_place_selection.test.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.08
+    },
+    {
+      "test": "chhidra_varga_consistency_test.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 1.21
+    },
+    {
+      "test": "deity_test.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.06
+    },
+    {
+      "test": "disease_navamsha_panel_smoke_test.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.07
+    },
+    {
+      "test": "integration_smoke_test.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.09
+    },
+    {
+      "test": "partner_comparison_analysis.test.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.06
+    },
+    {
+      "test": "partner_comparison_muhurta_heatmap.test.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.06
+    },
+    {
+      "test": "partner_comparison_muhurta_ui.test.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.08
+    },
+    {
+      "test": "spouse_name_akshara.test.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.07
+    },
+    {
+      "test": "spouse_name_test.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.07
+    },
+    {
+      "test": "step_by_step_test.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.06
+    },
+    {
+      "test": "test.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.09
+    },
+    {
+      "test": "test_asc.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.05
+    },
+    {
+      "test": "test_navamsa.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.05
+    },
+    {
+      "test": "test_structure_validation.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.07
+    },
+    {
+      "test": "ASTRO_AGENT21_SBC_REFERENCE_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.07
+    },
+    {
+      "test": "ASTRO_AGENT22_SBC_EXTENDED_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.13
+    },
+    {
+      "test": "ASTRO_AGENT23_SBC_CHART_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.08
+    },
+    {
+      "test": "ASTRO_AGENT24_SBC_MUHURTA_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.1
+    },
+    {
+      "test": "ASTRO_AGENT25_SBC_FINDER_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.22
+    },
+    {
+      "test": "ASTRO_AGENT26_SBC_SIMPLE_RESULTS_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.11
+    },
+    {
+      "test": "ASTRO_AGENT27_HOUSE_MUHURTA_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.08
+    },
+    {
+      "test": "ASTRO_AGENT28_EVENT_SIGNALS_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.15
+    },
+    {
+      "test": "ASTRO_AGENT29_NATAL_HOUSE_SYNTHESIS_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.08
+    },
+    {
+      "test": "ASTRO_AGENT30_KUNDLI_REPORT_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.08
+    },
+    {
+      "test": "ASTRO_AGENT31_LIFE_AREA_FORMAT_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.07
+    },
+    {
+      "test": "ASTRO_AGENT31_KP_PROMISE_TIMING_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.08
+    },
+    {
+      "test": "ASTRO_AGENT32_INTEGRATED_TIMING_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.06
+    },
+    {
+      "test": "ASTRO_AGENT33_EVENT_BOUNDARY_TIMELINE_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.08
+    },
+    {
+      "test": "ASTRO_AGENT34_NATAL_PHALADESH_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.07
+    },
+    {
+      "test": "ASTRO_AGENT35_EXTENDED_PHALADESH_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.08
+    },
+    {
+      "test": "ASTRO_AGENT36_PHALADESH_SYNTHESIS_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 0.09
+    }
+  ],
+  "pass": 72,
+  "total": 72
+}

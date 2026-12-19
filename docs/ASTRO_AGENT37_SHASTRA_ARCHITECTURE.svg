@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="660" viewBox="0 0 1140 660">
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9Z" fill="#64748b"/></marker><style>text{font-family:Arial,sans-serif;fill:#172132} .title{font-size:30px;font-weight:bold}.heading{font-size:19px;font-weight:bold}.label{font-size:16px;font-weight:bold}.small{font-size:14px;fill:#475569}.arrow{stroke:#64748b;stroke-width:2;fill:none;marker-end:url(#arr)}</style></defs>
+<rect width="1140" height="660" fill="#f8fafc"/>
+<text x="36" y="45" class="title">Jyotish prediction engine · Agent37</text>
+<text x="36" y="72" class="small">One chart provider • declarative rules • auditable synthesis</text>
+<rect x="36" y="102" width="1068" height="182" rx="12" fill="#e8f0fc" stroke="#9dbbea"/>
+<text x="56" y="132" class="heading">01 | Astronomical calculation layer (retained)</text>
+<g fill="white" stroke="#9dbbea"><rect x="56" y="154" width="280" height="104" rx="8"/><rect x="424" y="154" width="280" height="104" rx="8"/><rect x="792" y="154" width="292" height="104" rx="8"/></g>
+<text x="76" y="180" class="label">Birth inputs</text><text x="76" y="204" class="small">Date, time, location, ayanamsa</text><text x="76" y="228" class="small">Selected prediction date</text>
+<text x="444" y="180" class="label">Swiss Ephemeris WASM</text><text x="444" y="204" class="small">Sidereal longitudes, ascendant</text><text x="444" y="228" class="small">Existing D9/D10, KP and Dasha</text>
+<text x="812" y="180" class="label">Normalized chart facts</text><text x="812" y="204" class="small">House, dignity, drishti, ownership</text><text x="812" y="228" class="small">Unknowns remain unavailable</text>
+<path class="arrow" d="M336 206H418"/><path class="arrow" d="M704 206H786"/><path class="arrow" d="M937 258V294H554V356"/>
+<rect x="36" y="308" width="1068" height="210" rx="12" fill="#e7f4ef" stroke="#a0c9b7"/>
+<text x="56" y="338" class="heading">02 | Rule-based inference layer (new)</text>
+<g fill="white" stroke="#a0c9b7"><rect x="56" y="363" width="314" height="126" rx="8"/><rect x="414" y="363" width="280" height="126" rx="8"/><rect x="738" y="363" width="346" height="126" rx="8"/></g>
+<text x="76" y="391" class="label">Declarative JSON rule registry</text><text x="76" y="414" class="small">481 rules · BPHS, Phaladeepika</text><text x="76" y="436" class="small">360 placement motifs + screens</text><text x="76" y="458" class="small">Selected ISC-library cross-checks</text>
+<text x="434" y="391" class="label">Condition evaluator</text><text x="434" y="414" class="small">Matched / unmatched / unknown</text><text x="434" y="436" class="small">Source and observed facts</text><text x="434" y="458" class="small">No fabricated values</text>
+<text x="758" y="391" class="label">Evidence weighting and timing</text><text x="758" y="414" class="small">Support / challenge / mixed</text><text x="758" y="436" class="small">Mitigation and duplicate checks</text><text x="758" y="458" class="small">MD / AD / PD; partial strength only</text>
+<path class="arrow" d="M370 426H408"/><path class="arrow" d="M694 426H732"/><path class="arrow" d="M909 489V550"/>
+<rect x="36" y="550" width="1068" height="82" rx="12" fill="#fff" stroke="#cbd5e1"/>
+<text x="56" y="580" class="heading">Output: Predictions → Natal Kundli → Shastra rule inference</text><text x="56" y="606" class="small">12-house assessment, traceable conditions, existing Phaladesh, KP, Bhavat Bhavam, Tulya, SBC and divisional evidence retained.</text>
+</svg>

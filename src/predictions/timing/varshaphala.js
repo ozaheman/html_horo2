@@ -5,6 +5,8 @@
  */
 
 window.VARSHAPHALA = {
+  signName: function(n) { return window.ASTRO_CONSTANTS?.SIGNS?.[n] || ['Aries','Taurus','Gemini','Cancer','Leo','Virgo','Libra','Scorpio','Sagittarius','Capricorn','Aquarius','Pisces'][n] || 'Unavailable'; },
+
   // Tajika Deeptamsha (Orbs of influence)
   deeptamsha: {
     Sun: 15, Moon: 12, Mars: 8, Mercury: 7, Jupiter: 9, Venus: 7, Saturn: 9
@@ -39,6 +41,26 @@ window.VARSHAPHALA = {
     return { year: dateObj.getUTCFullYear(), month: dateObj.getUTCMonth() + 1, day: dateObj.getUTCDate() };
   },
 
+  // Shared solar-return root, also used by the report for its exact next-year endpoint.
+  findSolarReturn: function(targetYear, natalSunSid, birth=window.BIRTH) {
+    if (!Number.isInteger(targetYear) || !birth?.date || !Number.isFinite(natalSunSid) || typeof window.computeAll !== 'function' || typeof window.jd !== 'function') return null;
+    const date=birth.date;
+    if (!(date instanceof Date) || !Number.isFinite(+date) || targetYear<date.getFullYear()) return null;
+    let lo=window.jd(targetYear,date.getMonth()+1,date.getDate()-4,0),
+        hi=window.jd(targetYear,date.getMonth()+1,date.getDate()+4,0);
+    const residual=j=>{const sid=window.computeAll(j,birth.ayan,1)?.Sun?.sid;return Number.isFinite(sid)?((sid-natalSunSid+540)%360)-180:NaN;};
+    let a=residual(lo),b=residual(hi);
+    if(!Number.isFinite(a)||!Number.isFinite(b)||a>0||b<0)return null;
+    for(let i=0;i<60;i++){
+      const mid=(lo+hi)/2,d=residual(mid);
+      if(!Number.isFinite(d))return null;
+      if(Math.abs(d)<0.00001)return {jd:mid,residual:d};
+      if(d>0)hi=mid;else lo=mid;
+    }
+    const mid=(lo+hi)/2,d=residual(mid);
+    return Number.isFinite(d)&&Math.abs(d)<0.00001?{jd:mid,residual:d}:null;
+  },
+
   /**
    * Casts the Varshaphala chart for a given target year.
    */
@@ -51,35 +73,20 @@ window.VARSHAPHALA = {
     // Always derive natal D1 positions from the birth instant: the user may
     // currently be viewing D9/D24 or another division when opening Step 2 Step.
     const originalJD = (typeof window.birthJD === 'function') ? window.birthJD() : window.BIRTH_JD;
-    const natalD1 = Number.isFinite(originalJD) && typeof window.computeAll === 'function'
-      ? window.computeAll(originalJD, window.BIRTH.ayan, 1) : window.BIRTH_PLANETS;
-    const natalD1Asc = Number.isFinite(originalJD) && typeof window.computeAsc === 'function'
-      ? window.computeAsc(originalJD, window.BIRTH.lat, window.BIRTH.lon, window.BIRTH.utcOff, window.BIRTH.ayan, 1) : window.BIRTH_ASC;
+    const selected = typeof window.getChartPlanetsForDiv === 'function' ? window.getChartPlanetsForDiv(1) : null;
+    const natalD1 = selected?.planets || (Number.isFinite(originalJD) && typeof window.computeAll === 'function' ? window.computeAll(originalJD, window.BIRTH.ayan, 1) : window.BIRTH_PLANETS);
+    const natalD1Asc = selected?.asc || (Number.isFinite(originalJD) && typeof window.computeAsc === 'function' ? window.computeAsc(originalJD, window.BIRTH.lat, window.BIRTH.lon, window.BIRTH.utcOff, window.BIRTH.ayan, 1) : window.BIRTH_ASC);
     if (!natalD1 || !natalD1.Sun || !natalD1Asc) return null;
     const natalSunSid = natalD1.Sun.sid;
     const natalAscSn = natalD1Asc.sn;
     const bDate = window.BIRTH.date;
     const age = targetYear - bDate.getFullYear();
 
-    // 1. Binary Search for Varshapravesha
-    let searchStartJD = window.jd(targetYear, bDate.getMonth() + 1, bDate.getDate() - 2, 0);
-    let searchEndJD = window.jd(targetYear, bDate.getMonth() + 1, bDate.getDate() + 2, 0);
-    const ayan = window.BIRTH.ayan;
-    const tolerance = 0.00001; 
-    let midJD, diff;
-    let iteration = 0;
-
-    while (iteration < 50) {
-      midJD = (searchStartJD + searchEndJD) / 2;
-      const pos = window.computeAll(midJD, ayan, 1);
-      diff = window.norm360(pos.Sun.sid - natalSunSid);
-      if (diff > 180) diff -= 360;
-      if (Math.abs(diff) < tolerance) break;
-      if (diff > 0) searchEndJD = midJD;
-      else searchStartJD = midJD;
-      iteration++;
-    }
-
+    // 1. Solve a bracketed sidereal solar return; do not publish non-root.
+    const ayan = window.BIRTH.ayan, tolerance = 0.00001;
+    const found=this.findSolarReturn(targetYear,natalSunSid,window.BIRTH);
+    if(!found)return null;
+    const midJD=found.jd;
     // 2. Cast Chart
     const varshaAsc = window.computeAsc(midJD, window.BIRTH.lat, window.BIRTH.lon, window.BIRTH.utcOff, ayan, 1);
     const rawPos = window.computeAll(midJD, ayan, 1);
@@ -105,7 +112,7 @@ window.VARSHAPHALA = {
         // house: window.s2h(d.sn, varshaAsc.sn),
         house: varshaS2H(d.sn, varshaAsc.sn),
         
-        sign: (window.ASTRO_CONSTANTS && window.ASTRO_CONSTANTS.SIGNS) ? window.ASTRO_CONSTANTS.SIGNS[d.sn] : "Sign" + d.sn
+        sign: this.signName(d.sn)
       };
     }
 
@@ -113,7 +120,7 @@ window.VARSHAPHALA = {
 
     // 3. Muntha
     const munthaSn = (natalAscSn + age) % 12;
-    const munthaSign = (window.ASTRO_CONSTANTS && window.ASTRO_CONSTANTS.SIGNS) ? window.ASTRO_CONSTANTS.SIGNS[munthaSn] : "Sign"+munthaSn;
+    const munthaSign = this.signName(munthaSn);
     // const munthaHouse = window.s2h(munthaSn, varshaAsc.sn);
 const munthaHouse = varshaS2H(munthaSn, varshaAsc.sn);    const lords = {0:"Mars",1:"Venus",2:"Mercury",3:"Moon",4:"Sun",5:"Mercury",6:"Venus",7:"Mars",8:"Jupiter",9:"Saturn",10:"Saturn",11:"Jupiter"};
     const munthesh = lords[munthaSn];
@@ -194,7 +201,7 @@ const munthaHouse = varshaS2H(munthaSn, varshaAsc.sn);    const lords = {0:"Mars
 
     // 6. Double Janma Check (Dwijanma)
     let doubleJanma = false;
-    if(varshaAsc.sn === natalAscSn || varshaPlanets.Moon.sn === window.BIRTH_PLANETS.Moon.sn){
+    if(varshaAsc.sn === natalAscSn || varshaPlanets.Moon.sn === natalD1.Moon?.sn){
       doubleJanma = true;
     }
 
@@ -231,7 +238,7 @@ const munthaHouse = varshaS2H(munthaSn, varshaAsc.sn);    const lords = {0:"Mars
       const quality = this.classifyHouse(sHouse);
       sahamData[sName] = {
         lon: sLon, sn: sn,
-        sign: (window.ASTRO_CONSTANTS && window.ASTRO_CONSTANTS.SIGNS) ? window.ASTRO_CONSTANTS.SIGNS[sn] : "Sign"+sn,
+        sign: this.signName(sn),
         house: sHouse, quality: quality.quality, qualityLabel: quality.label, qualityColor: quality.color
       };
     }
@@ -278,7 +285,7 @@ const munthaHouse = varshaS2H(munthaSn, varshaAsc.sn);    const lords = {0:"Mars
             monthIndex: m,
             lord: maasesh,
             startDate: mDate.day + "/" + mDate.month + "/" + mDate.year,
-            ascSign: (window.ASTRO_CONSTANTS && window.ASTRO_CONSTANTS.SIGNS) ? window.ASTRO_CONSTANTS.SIGNS[mAsc.sn] : "Sign"+mAsc.sn,
+            ascSign: this.signName(mAsc.sn),
             houseFromVarsha: maasaHouse,
             quality: mQuality.quality, qualityLabel: mQuality.label, qualityColor: mQuality.color
         });
@@ -318,6 +325,10 @@ const munthaHouse = varshaS2H(munthaSn, varshaAsc.sn);    const lords = {0:"Mars
       year: targetYear,
       age: age,
       varshapraveshJD: midJD,
+      natalSunSid,
+      natalMoonSid: natalD1.Moon?.sid,
+      natalAscSid: natalD1Asc.sid,
+      solarResidual: found.residual,
       asc: varshaAsc,
       planets: varshaPlanets,
       yearLord: yearLord,

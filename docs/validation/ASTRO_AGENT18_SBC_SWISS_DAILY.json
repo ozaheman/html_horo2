@@ -1,4 +1,8 @@
 {
+  "eventThemes": 16,
+  "houseActivitySamples": 96,
+  "finderSamples": 192,
+  "muhurtaSamples": 48,
   "nationalSamples": 24,
   "nationalProfiles": 2,
   "rauDailyObservations": 48,

@@ -941,7 +941,12 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
         <option value="ai">BNN + Jaimini + Arudha · AI interpretation</option>
         <option value="gochar">Gochar · Live transits</option>
         <option value="sbc">SBC · Sarvatobhadra Chakra &amp; current transit</option>
-        <option value="lifeareas">Unified Life-Area Evidence</option>
+        <option value="kundli_report">Natal Kundli · narrative &amp; how calculated</option>
+        <option value="integrated_events">Integrated Event Timing · KP + Transit + Varshaphal</option>
+        <option value="boundary_timeline">Event Timeline · KP boundaries + SBC</option>
+        <option value="kp_dates">KP · MD/AD/PD date tables</option>
+        <option value="annual_report">Varshaphal · annual Dasha report</option>
+        <option value="lifeareas">Unified Life-Area Evidence / 12 Houses</option>
         <option value="step2step">Step-by-Step · Panchang & rotated chart</option>
         <option value="hora">Hora · D2/D9/D3/D12</option>
         <option value="default">Forecast dashboard · Dasha and chart analysis</option>
@@ -1281,6 +1286,16 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
 <!-- Core ASTRO Constants -->
 <script src="./src/core/constant.js"></script>
 <script src="./src/core/jyotish_shared_engine.js"></script>
+<script src="./src/predictions/analysis/natal_house_synthesis.js"></script>
+<script src="./src/predictions/analysis/natal_phaladesh.js"></script>
+<script src="./src/predictions/analysis/phaladesh_extended.js"></script>
+<script src="./src/predictions/analysis/phaladesh_synthesis.js"></script>
+<script src="./src/data/shastra_rules.js"></script>
+<script src="./src/core/shastra_chart_facts.js"></script>
+<script src="./src/core/shastra_inference.js"></script>
+<script src="./src/predictions/analysis/kundli_report.js"></script>
+<script src="./src/predictions/analysis/integrated_event_timing.js"></script>
+<script src="./src/predictions/analysis/event_boundary_timeline.js"></script>
 <script src="./src/predictions/analysis/life_area_engine.js"></script>
 <script src="./src/predictions/divisional/navamsa88.js"></script>
 <!-- Yoga Analysis Files -->
@@ -1433,6 +1448,12 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
 <script src="./src/predictions/ui/sarvatobhadra_daily_ui.js"></script>
 <script src="./src/core/sarvatobhadra_extended.js"></script>
 <script src="./src/predictions/ui/sarvatobhadra_chart_ui.js"></script>
+<script src="./src/core/sarvatobhadra_muhurta.js"></script>
+<script src="./src/predictions/ui/sarvatobhadra_muhurta_ui.js"></script>
+<script src="./src/core/sarvatobhadra_finder.js"></script>
+<script src="./src/predictions/ui/sarvatobhadra_finder_ui.js"></script>
+<script src="./src/core/sarvatobhadra_event_signals.js"></script>
+<script src="./src/predictions/ui/sarvatobhadra_event_signals_ui.js"></script>
 <script src="./src/predictions/ui/sarvatobhadra_extended_ui.js"></script>
 <script src="./src/predictions/ui/sarvatobhadra_ui.js"></script>
 <script src="./src/predictions/ui/hit_astrology_ui.js"></script>

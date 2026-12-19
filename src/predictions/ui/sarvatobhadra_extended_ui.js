@@ -20,14 +20,20 @@ const contactRows=rows=>gradeTable(['Graha','Target cell','Direction','Nature'],
 function themeTable(rows){return gradeTable(['Theme','Houses','Grahas','Nature','Support / caution / total','Dasha active'],rows.map(r=>[r.name,list(r.houses),list(r.planets),r.grade,counts(r),r.active]),3)+detail('Individual theme evidence',t(['Theme','Graha','Contact','Houses','Dasha','Nature'],rows.flatMap(r=>r.rows.map(x=>[r.name,x.planet,x.target,list(x.houses),x.dasha,x.nature]))));}
 function mountPersonal(container,{date,contexts,reports,evaluate}){
  if(!container||!contexts?.native||!reports?.native)return;
- const methods=[['themes','Detailed life themes'],['tara','Tara & 120-year star progression'],['nadi','Sapta Nadi'],['saham','Punya / Lakshmi Saham'],['muhurta','Muhurta contact screening'],['prasna','Prasna / horary'],['commodity','Commodity & sector significators']];
- container.innerHTML='<details class="sbc-details" data-ext="panel"><summary>Extended SBC predictions · Agarwal / Part II</summary>'+p('Traditional symbolic observations from supplied references; no guaranteed outcomes, health diagnoses, financial directions or safety decisions.')+'<div class="sbc-controls"><label>Profile<select data-ext="owner">'+Object.keys(contexts).map(id=>'<option value="'+id+'">'+esc(contexts[id].birth.name||id)+'</option>').join('')+'</select></label><label>Method<select data-ext="method">'+methods.map(([id,label])=>'<option value="'+id+'">'+esc(label)+'</option>').join('')+'</select></label></div><div data-ext="body" aria-live="polite"></div></details>';
+ const methods=[['themes','Detailed life themes'],['signals','Transit event themes · Double transit + SBC'],['tara','Tara & 120-year star progression'],['nadi','Sapta Nadi'],['saham','Punya / Lakshmi Saham'],['muhurta','Muhurta contact screening (Agarwal)'],['election','Detailed Muhurta · SBC & business Panchanga'],['finder','SBC Muhurta Finder · by event or by date'],['prasna','Prasna / horary'],['commodity','Commodity & sector significators']];
+ container.innerHTML='<div class="sbc-actions"><button type="button" class="btn" data-ext="quickSignals">Current transit event themes</button><button type="button" class="btn" data-ext="quickFinder">Find Muhurta · by event / date</button><button type="button" class="btn" data-ext="quickElection">Detailed Muhurta · activity, place &amp; time</button></div><details class="sbc-details" data-ext="panel"><summary>Extended SBC predictions · Agarwal / Part II</summary>'+p('Traditional symbolic observations from supplied references; no guaranteed outcomes, health diagnoses, financial directions or safety decisions.')+'<div class="sbc-controls"><label>Profile<select data-ext="owner">'+Object.keys(contexts).map(id=>'<option value="'+id+'">'+esc(contexts[id].birth.name||id)+'</option>').join('')+'</select></label><label>Method<select data-ext="method">'+methods.map(([id,label])=>'<option value="'+id+'">'+esc(label)+'</option>').join('')+'</select></label></div><div data-ext="body" aria-live="polite"></div></details>';
  const $=id=>container.querySelector('[data-ext="'+id+'"]'),body=$('body');let seq=0;
  const current=()=>{const id=$('owner').value;return {id,ctx:contexts[id],report:reports[id]};};
  function render(){
   seq++;if(!$('panel').open)return;
   const {id,ctx,report}=current(),method=$('method').value;
   try{
+   if(method==='signals'){
+    if(!root.SBC_EVENT_SIGNALS_UI)throw Error('Event themes module unavailable.');
+    const ownerToken=seq;
+    root.SBC_EVENT_SIGNALS_UI.mount(body,{date,ctx,report,evaluate,owner:id,isLive:()=>ownerToken===seq&&$('panel').open&&$('method').value==='signals'});
+    return;
+   }
    if(method==='themes'){body.innerHTML=p('App-defined house and graha intersections with observed Panchka Vedha; not a separate classical probability score. Dasha active shown independently.')+themeTable(X.personal(report));return;}
    if(method==='tara'||method==='nadi'){
     const r=X.taraReport(report,Math.round((ctx.birthJD-2440587.5)*86400000),ctx.birth.utcOff,+date);
@@ -52,11 +58,23 @@ function mountPersonal(container,{date,contexts,reports,evaluate}){
     function draw(){const s=X.punyaSaham(ctx.natal,ctx.asc,report,$('phase').value);$('saham').innerHTML=s.status!=='calculated'?p(s.reason||'Missing birth longitudes.'):'<div class="sbc-meta">'+esc(s.phase+' · '+s.longitude.toFixed(4)+'° · '+s.sign+' · '+s.star+' P'+s.pada)+'</div>'+t(['Lord','Natal house','Angle / trine'],[[s.lord,s.lordHouse??'—',s.lordInAngleTrine===null?'Unknown':s.lordInAngleTrine?'Yes':'No']])+gradeTable(['Transit graha','Target','Distance °','Nature'],s.contacts.map(c=>[c.planet,c.target,c.orb.toFixed(4),c.nature]),3)+'<div>'+badge(s.grade)+'</div>'+p('Geometric above/below sample, no atmospheric refraction. Contact orb ≤1° is a working convention. Contact with the point and natal lord longitude are shown separately. Not a wealth prediction.');}
     $('phase').addEventListener('change',draw);draw();return;
    }
+   if(method==='finder'){
+    if(!root.SBC_MUHURTA_FINDER_UI)throw Error('Muhurta Finder module unavailable.');
+    const ownerToken=seq;
+    root.SBC_MUHURTA_FINDER_UI.mount(body,{date,ctx,report,evaluate,owner:id,isLive:()=>ownerToken===seq&&$('panel').open&&$('method').value==='finder'});
+    return;
+   }
+   if(method==='election'){
+    if(!root.SBC_MUHURTA_UI)throw Error('Detailed Muhurta module not loaded.');
+    const ownerToken=seq;
+    root.SBC_MUHURTA_UI.mount(body,{date,ctx,report,evaluate,owner:id,isLive:()=>ownerToken===seq&&$('panel').open&&$('method').value==='election'});
+    return;
+   }
    if(method==='muhurta'){
     const m=X.muhurta(report);if(!m){body.textContent='Insufficient data.';return;}
     body.innerHTML='<div class="sbc-meta">At '+esc(dateTime(+date))+' · '+badge(m.grade)+' · Moon Tara '+esc(m.lunarTara?.name||'—')+'</div>'+p(m.limitation)+gradeTable(['Panchka','Mapped value','Cell','Nature','Support / caution / total'],m.anchorRows.map(a=>[a.anchor,a.label||'Unspecified',cnum(a.cell),a.grade,counts(a)]),3)+
       t(['Check','Observation'],[['Moon star contacts',counts(m.moonRows)],['Birth star Latta',list(m.lattaJanma.map(x=>x.planet))],['Current Moon Latta',list(m.lattaMoon.map(x=>x.planet))],['Birth star Upagrahas · 27-star variant',list(m.upaJanma.map(x=>x.name))],['Moon Upagrahas · 27-star variant',list(m.upaMoon.map(x=>x.name))],['Jupiter support on birth star',m.jupiter?'Present':'Not observed'],['Exact front-pada contacts',ids(m.exactPada)],['Solar zone anchors',list(m.solar.filter(x=>x.affected).map(x=>x.anchor))]])+
-      p('Agarwal pp.53–55 uses 27-star solar Upagraha counting, distinct from the Rau 28-star main chart. Latta uses graha-derived count without retrograde reversal. Other activity-specific checks are not implemented.')+
+      p('Agarwal pp.53–55 uses 27-star solar Upagraha counting, distinct from the Rau 28-star main chart. Latta uses graha-derived count without retrograde reversal. For the separate supplied activity/location/Panchanga rules, choose Detailed Muhurta.')+
       '<div class="sbc-actions"><button type="button" class="btn" data-ext="scan">Sample next 24 hours</button><button type="button" class="btn" data-ext="cancel" disabled>Cancel</button></div><div data-ext="scanResult"></div>';
     $('cancel').addEventListener('click',()=>{seq++;$('scan').disabled=false;$('cancel').disabled=true;$('scanResult').textContent='Cancelled.';});
     $('scan').addEventListener('click',async()=>{const token=++seq,target=$('scanResult'),run=$('scan'),cancel=$('cancel'),rows=[];run.disabled=true;cancel.disabled=false;const live=()=>token===seq&&target.isConnected;
@@ -77,6 +95,9 @@ function mountPersonal(container,{date,contexts,reports,evaluate}){
    }
   }catch(e){body.textContent='Extended SBC unavailable: '+e.message;}
  }
+ $('quickSignals').addEventListener('click',()=>{$('method').value='signals';if($('panel').open)render();else $('panel').open=true;});
+ $('quickFinder').addEventListener('click',()=>{$('method').value='finder';if($('panel').open)render();else $('panel').open=true;});
+ $('quickElection').addEventListener('click',()=>{$('method').value='election';if($('panel').open)render();else $('panel').open=true;});
  $('panel').addEventListener('toggle',render);$('owner').addEventListener('change',render);$('method').addEventListener('change',render);
 }
 function nationalContext(chart){

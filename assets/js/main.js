@@ -1521,14 +1521,14 @@ function divLon(siderealLon, div) {
     return norm360(targetSign * 30 + (lonInSign * 9) % 30);
   } else if (div === 10) { // Dasamsa (D10)
     const p10 = Math.floor(lonInSign / (30 / 10));
-    targetSign = (signNum % 2 === 0) ? (signNum + p10) % 12 : (signNum + p10 + 9) % 12;
+    targetSign = (signNum % 2 === 0) ? (signNum + p10) % 12 : (signNum + p10 + 8) % 12;
     return norm360(targetSign * 30 + (lonInSign * 10) % 30);
   } else if (div === 12) { // Dvadasamsa (D12)
     targetSign = (signNum + Math.floor(lonInSign / (30 / 12))) % 12;
     return norm360(targetSign * 30 + (lonInSign * 12) % 30);
   } else if (div === 16) { // Shodasamsa (D16)
     const p16 = Math.floor(lonInSign / (30 / 16));
-    targetSign = (signNum % 4 === 0 || signNum % 4 === 3) ? p16 % 12 : (p16 + 4) % 12;
+    targetSign = ([0, 4, 8][signNum % 3] + p16) % 12;
     return norm360(targetSign * 30 + (lonInSign * 16) % 30);
   } else if (div === 20) { // Vimshamsa (D20)
     const p20 = Math.floor(lonInSign / (30 / 20));
@@ -1537,7 +1537,7 @@ function divLon(siderealLon, div) {
     return norm360(targetSign * 30 + (lonInSign * 20) % 30);
   } else if (div === 24) { // Chaturvimshamsa (D24)
     const p24 = Math.floor(lonInSign / (30 / 24));
-    targetSign = (signNum % 2 === 0) ? (p24) % 12 : (p24 + 9) % 12;
+    targetSign = (signNum % 2 === 0) ? (4 + p24) % 12 : (3 + p24) % 12;
     return norm360(targetSign * 30 + (lonInSign * 24) % 30);
   } else if (div === 27) { // Saptavimshamsa (D27)
     targetSign = Math.floor(siderealLon / (360 / 27)) % 12;
@@ -1546,9 +1546,10 @@ function divLon(siderealLon, div) {
     const p = lonInSign;
     let tsign;
     if (signNum % 2 === 0) { // Odd sign
-      if (p < 5) tsign = 0; else if (p < 10) tsign = 6; else if (p < 18) tsign = 8; else if (p < 25) tsign = 4; else tsign = 2;
-    } else { // Even sign
-      if (p < 5) tsign = 2; else if (p < 12) tsign = 4; else if (p < 20) tsign = 8; else if (p < 25) tsign = 6; else tsign = 0;
+      // BPHS 6.27: Mars, Saturn, Jupiter, Mercury, Venus; odd signs of their rulership.
+      if (p < 5) tsign = 0; else if (p < 10) tsign = 10; else if (p < 18) tsign = 8; else if (p < 25) tsign = 2; else tsign = 6;
+    } else { // Even sign: reverse ruler order, even signs of their rulership.
+      if (p < 5) tsign = 1; else if (p < 12) tsign = 5; else if (p < 20) tsign = 11; else if (p < 25) tsign = 9; else tsign = 7;
     }
     return norm360(tsign * 30 + (p * 30 / 30) % 30);
   } else if (div === 40) { // Khavedamsa (D40)
@@ -1828,8 +1829,7 @@ function recalcBirth() {
     if (sourceData) {
       for (const [p, d] of Object.entries(sourceData)) {
         const sidLon = d.sn * 30 + d.deg;
-        const tropLon = norm360(sidLon + ayam);
-        const dvLon = toSid(divLon(tropLon, actualDiv), BIRTH_JD, BIRTH.ayan);
+        const dvLon = divLon(sidLon, actualDiv);
         const dvSn = Math.floor(dvLon / 30);
         divPlanets[p] = {
           sid: sidLon, dlon: dvLon, sn: dvSn, sign: SIGNS[dvSn], deg: (dvLon % 30).toFixed(2),
@@ -1838,9 +1838,9 @@ function recalcBirth() {
         };
       }
       const ascSidD1 = PDF_ASC_SN * 30 + dms(16, 51, 27);
-      const ascTrop = norm360(ascSidD1 + ayam);
-      const dvAscLon = toSid(divLon(ascTrop, actualDiv), BIRTH_JD, BIRTH.ayan);
+      const dvAscLon = divLon(ascSidD1, actualDiv);
       const dvAscSn = Math.floor(dvAscLon / 30);
+      for (const p of Object.values(divPlanets)) p.house = ((p.sn - dvAscSn + 12) % 12) + 1;
       BIRTH_ASC = { sid: ascSidD1, dlon: dvAscLon, sn: dvAscSn, sign: SIGNS[dvAscSn], deg: (dvAscLon % 30).toFixed(2), house: 1, nak: 'Ardra', pada: 4, rl: 'Me', nl: 'Ra', sl: 'Ve', ss: 'Sa' };
     } else {
       // Custom native divisional
@@ -8344,8 +8344,7 @@ function getChartPlanetsForDiv(div) {
   if (usePdf) {
     for (const [p, d] of Object.entries(PDF_DATA)) {
       const sidLon = d.sn * 30 + d.deg;
-      const tropLon = norm360(sidLon + ayam);
-      const dvLon = toSid(divLon(tropLon, div), BIRTH_JD, BIRTH.ayan);
+      const dvLon = divLon(sidLon, div);
       const dvSn = Math.floor(dvLon / 30);
       divPlanets[p] = {
         sid: sidLon, dlon: dvLon, sn: dvSn, sign: SIGNS[dvSn], deg: (dvLon % 30).toFixed(2),
@@ -8360,9 +8359,9 @@ function getChartPlanetsForDiv(div) {
   }
   if (usePdf) {
     const ascSidD1 = PDF_ASC_SN * 30 + dms(16, 51, 27);
-    const ascTrop = norm360(ascSidD1 + ayam);
-    const dvAscLon = toSid(divLon(ascTrop, div), BIRTH_JD, BIRTH.ayan);
+    const dvAscLon = divLon(ascSidD1, div);
     const dvAscSn = Math.floor(dvAscLon / 30);
+    for (const p of Object.values(divPlanets)) p.house = ((p.sn - dvAscSn + 12) % 12) + 1;
     return { planets: divPlanets, asc: { sn: dvAscSn, sign: SIGNS[dvAscSn], dlon: dvAscLon, deg: (dvAscLon % 30).toFixed(2) } };
   }
   return { planets: divPlanets, asc: calcAsc };

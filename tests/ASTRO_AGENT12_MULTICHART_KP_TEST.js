@@ -43,7 +43,7 @@ function oracleVarga(sid, div) {
   if (div === 1) return norm(sid);
   if (div === 7) start = s % 2 === 0 ? s : (s + 6) % 12;
   else if (div === 9) start = [0,9,6,3,0,9,6,3,0,9,6,3][s];
-  else if (div === 10) start = s % 2 === 0 ? s : (s + 9) % 12;
+  else if (div === 10) start = s % 2 === 0 ? s : (s + 8) % 12;
   else throw new Error(`Unsupported oracle division ${div}`);
   const part = Math.min(div - 1, Math.floor(p / (30 / div)));
   return norm(((start + part) % 12) * 30 + (p * div) % 30);

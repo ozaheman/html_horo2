@@ -75,14 +75,14 @@
     return out;
   }
   function render(chart,opts){
-    const r=analyze(chart); if(!r.domains.length)return `<section class="pred-item"><h3>Life-Area Analysis unavailable</h3><p>${esc(r.reason)}</p></section>`;
+    const r=analyze(chart); if(!r.domains.length)return `<section class="la-report la-evidence"><h3>Life-Area Analysis unavailable</h3><p>${esc(r.reason)}</p></section>`;
     const methods=collectMethodEvidence(chart,opts);
-    let html=`<section class="pred-item"><h2>Unified Life-Area Evidence</h2><p><b>Coverage:</b> Partial · Natal Rasi evidence only · Ascendant ${esc(r.ascendantSignName)}</p><p>This is a consolidated evidence map, not a prediction score. Open each area to review its house lords, occupants and natural significators.</p>`;
+    let html=`<section class="la-report la-evidence"><h2>Unified Life-Area Evidence</h2><p><b>Coverage:</b> <span class="la-badge" data-la-tone="undetermined">Partial</span> · Natal Rasi evidence · Ascendant ${esc(r.ascendantSignName)}</p><p class="la-intro">Open each area to review its house lords, occupants, significators and separate supporting methods. This evidence map is not a prediction score.</p>`;
     r.domains.forEach(d=>{
-      html+=`<details class="pred-item" style="margin:8px 0;padding:10px;border:1px solid var(--border3);border-radius:8px"><summary><b>${esc(d.name)}</b> <small>Houses ${d.houses.join(', ')} · ${d.coverage}</small></summary>`;
-      html+=`<p>${esc(d.note)}</p><table class="pred-table"><thead><tr><th>House</th><th>Sign</th><th>Lord</th><th>Lord placed</th><th>Occupants</th></tr></thead><tbody>`;
-      d.evidence.forEach(e=>{html+=`<tr><td>${e.house}</td><td>${esc(e.signName)}</td><td>${esc(e.lord||'Unavailable')}</td><td>${e.lordHouse?`H${e.lordHouse}`:'—'}</td><td>${esc(e.occupants.join(', ')||'None recorded')}</td></tr>`;});
-      html+='</tbody></table><p><b>Natural significators:</b> '+d.karakas.map(k=>`${esc(k.planet)} (${k.house?'H'+k.house:'position unavailable'})`).join(' · ')+'</p>';
+      html+=`<details class="la-domain"><summary><b>${esc(d.name)}</b> <small>Houses ${d.houses.join(', ')} · ${d.coverage}</small></summary><div class="la-domain-body">`;
+      html+=`<p>${esc(d.note)}</p><div class="la-scroll" role="region" aria-label="Life-area house evidence" tabindex="0"><table class="la-table"><thead><tr><th scope="col">House</th><th scope="col">Sign</th><th scope="col">Lord</th><th scope="col">Lord placed</th><th scope="col">Occupants</th></tr></thead><tbody>`;
+      d.evidence.forEach(e=>{html+=`<tr><th scope="row">H${e.house}</th><td>${esc(e.signName)}</td><td>${esc(e.lord||'Unavailable')}</td><td>${e.lordHouse?`H${e.lordHouse}`:'—'}</td><td>${esc(e.occupants.join(', ')||'None recorded')}</td></tr>`;});
+      html+='</tbody></table></div><p><b>Natural significators:</b> '+d.karakas.map(k=>`${esc(k.planet)} (${k.house?'H'+k.house:'position unavailable'})`).join(' · ')+'</p>';
       html+=`<p><b>Bhavat Bhavam references:</b> ${d.derived.map(x=>`H${x.house} from H${x.fromHouse}`).join(', ')}</p>`;
       html+=`<p><b>Arudha:</b> ${d.arudha?.status==='calculated'?`${esc(d.arudha.signName)} (chart H${d.arudha.chartHouse})`:'Not evaluated — '+esc(d.arudha?.reason||'Unavailable')}</p>`;
       const savRows=methods.ashtakavarga.status==='calculated'?d.houses.map(h=>{const x=methods.ashtakavarga.houseValues[h-1];return `H${h}: ${x.value} bindus`;}).join(' · '):'Not evaluated — '+esc(methods.ashtakavarga.reason||'Unavailable');
@@ -96,15 +96,16 @@
       html+=`<p><b>Current Dasha × KP house links:</b> ${dashaLinks.length?dashaLinks.map(x=>`${esc(x.level)} ${esc(x.lord)} → H${x.houses.join(', H')}`).join(' · '):'No matching current-period KP house links available'}</p>`;
       const v=({marriage:9,career:10,children:7})[d.id]; const vr=v&&methods.vargas.find(x=>x.division===v);
       if(vr)html+=`<p><b>D${v} placement evidence:</b> ${vr.status==='calculated'?vr.planets.map(x=>`${esc(x.planet)} ${esc(x.signName)}`).join(' · '):'Not evaluated — '+esc(vr.reason||'No placements available')}</p>`;
-      html+=`<p><small>${esc(d.coverageNote)}</small></p></details>`;
+      html+=`<p><small>${esc(d.coverageNote)}</small></p></div></details>`;
     });
     html+='<h3>Cross-method evidence (kept separate)</h3>';
-    html+='<details class="pred-item"><summary><b>Divisional charts — D7 / D9 / D10</b></summary>'+methods.vargas.map(v=>`<p><b>D${v.division}:</b> ${esc(v.status)}${v.ascendant?' · Ascendant '+esc(v.ascendant):''} · ${v.planets?v.planets.map(x=>esc(x.planet)+' '+esc(x.signName)).join(' · '):esc(v.reason||'Unavailable')}</p>`).join('')+'</details>';
-    html+='<details class="pred-item"><summary><b>Jaimini Chara Karakas</b></summary><p>'+ (methods.jaimini.status==='calculated'?methods.jaimini.karakas.map(x=>`${esc(x.role)}: ${esc(x.planet)} (${x.degree.toFixed(2)}°)`).join(' · '):esc(methods.jaimini.reason))+'</p><small>'+esc(methods.jaimini.method||'')+'</small></details>';
-    html+='<details class="pred-item"><summary><b>KP Part 13 house significators</b></summary><p>'+ (methods.kp.status==='partial'?methods.kp.rows.map(x=>`${esc(x.planet)}: H${x.houses.join(', ')}`).join(' · '):esc(methods.kp.reason||'Unavailable'))+'</p><small>'+esc(methods.kp.method||'')+'</small></details>';
-    html+='<details class="pred-item"><summary><b>Current Vimshottari period</b></summary><p>'+ (methods.dasha.status==='partial'?methods.dasha.periods.map(x=>`${esc(x.level)}: ${esc(x.lord)}`).join(' · '):esc(methods.dasha.reason||'Unavailable'))+'</p><small>'+esc(methods.dasha.method||'')+'</small></details>';
+    html+='<details class="la-domain"><summary><b>Divisional charts — D7 / D9 / D10</b></summary><div class="la-domain-body">'+methods.vargas.map(v=>`<p><b>D${v.division}:</b> ${esc(v.status)}${v.ascendant?' · Ascendant '+esc(v.ascendant):''} · ${v.planets?v.planets.map(x=>esc(x.planet)+' '+esc(x.signName)).join(' · '):esc(v.reason||'Unavailable')}</p>`).join('')+'</div></details>';
+    html+='<details class="la-domain"><summary><b>Jaimini Chara Karakas</b></summary><div class="la-domain-body"><p>'+ (methods.jaimini.status==='calculated'?methods.jaimini.karakas.map(x=>`${esc(x.role)}: ${esc(x.planet)} (${x.degree.toFixed(2)}°)`).join(' · '):esc(methods.jaimini.reason))+'</p><small>'+esc(methods.jaimini.method||'')+'</small></div></details>';
+    html+='<details class="la-domain"><summary><b>KP Part 13 house significators</b></summary><div class="la-domain-body"><p>'+ (methods.kp.status==='partial'?methods.kp.rows.map(x=>`${esc(x.planet)}: H${x.houses.join(', ')}`).join(' · '):esc(methods.kp.reason||'Unavailable'))+'</p><small>'+esc(methods.kp.method||'')+'</small></div></details>';
+    html+='<details class="la-domain"><summary><b>Current Vimshottari period</b></summary><div class="la-domain-body"><p>'+ (methods.dasha.status==='partial'?methods.dasha.periods.map(x=>`${esc(x.level)}: ${esc(x.lord)}`).join(' · '):esc(methods.dasha.reason||'Unavailable'))+'</p><small>'+esc(methods.dasha.method||'')+'</small></div></details>';
     html+='<p><b>Ashtakavarga:</b> '+(methods.ashtakavarga.status==='calculated'?`SAV total ${methods.ashtakavarga.grandTotal}; per-sign and domain-house bindus shown above.`:esc(methods.ashtakavarga.reason))+'</p>';
     html+='<h3>Coverage limits</h3><ul>'+r.limitations.concat(['Varga, KP, Jaimini, Ashtakavarga and Dasha evidence are displayed as separate methods; no cross-system vote or averaged score is calculated.','Transit activation and dated event timing remain separate workflows.']).map(x=>`<li>${esc(x)}</li>`).join('')+'</ul></section>';
+    if(root.NATAL_HOUSE_SYNTHESIS){const n=root.NATAL_HOUSE_SYNTHESIS;html=n.render(n.evaluate(chart,{dasha:methods.dasha.periods||[]}))+html;}
     return html;
   }
   root.LIFE_AREA_ENGINE={version:'1.1.0',DOMAINS,analyze,collectMethodEvidence,render};

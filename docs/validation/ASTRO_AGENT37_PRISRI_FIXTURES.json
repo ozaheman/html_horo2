@@ -1,0 +1,23 @@
+[
+  {
+    "date": "1998-05-15T09:00:00+00:00",
+    "maxPlanetError": 1.0231815394945443e-12,
+    "ascendantError": 0,
+    "maxCuspError": 0,
+    "ayanamsaError": 0
+  },
+  {
+    "date": "2000-01-01T12:00:00+00:00",
+    "maxPlanetError": 0,
+    "ascendantError": 0,
+    "maxCuspError": 0,
+    "ayanamsaError": 0
+  },
+  {
+    "date": "2026-11-04T00:00:00+00:00",
+    "maxPlanetError": 0,
+    "ascendantError": 0,
+    "maxCuspError": 0,
+    "ayanamsaError": 0
+  }
+]

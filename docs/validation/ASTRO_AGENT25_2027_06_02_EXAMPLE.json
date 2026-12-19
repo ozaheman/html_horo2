@@ -1,0 +1,4146 @@
+{
+  "date": "2027-06-02",
+  "location": "Dubai, UTC+04:00",
+  "ayanamsa": "Lahiri",
+  "ephemeris": "Bundled Swiss WASM, app mean-node mode",
+  "sampleMinutes": 30,
+  "instants": 48,
+  "eventRows": 192,
+  "natalJanma": "Ashlesha",
+  "name": {
+    "key": "7:2",
+    "index": 7,
+    "pada": 2,
+    "star": "Pushya",
+    "rashi": "Cancer",
+    "cell": "0:6",
+    "syllable": "he",
+    "swara": "6:6",
+    "akshara": "1:5"
+  },
+  "noon": {
+    "local": "2027-06-02T12:00",
+    "moon": {
+      "name": "Bharani",
+      "ordinary": "Bharani",
+      "pada": 1,
+      "rashi": "Aries",
+      "navamsa": "Leo"
+    },
+    "panchanga": {
+      "tithi": {
+        "number": 28,
+        "withinPaksha": 13,
+        "paksha": "Krishna",
+        "group": "Jaya",
+        "weekday": "Thu",
+        "cell": "5:4"
+      },
+      "vara": {
+        "index": 3,
+        "name": "Wednesday",
+        "sunrise": 1811899714912,
+        "beforeSunrise": false,
+        "localDate": "2027-06-02"
+      },
+      "karana": {
+        "index": 54,
+        "name": "Gara",
+        "info": "Cultivating land, sowing seeds, building houses.",
+        "favorable": true
+      },
+      "yoga": {
+        "index": 4,
+        "name": "Shobhana",
+        "nature": "good"
+      },
+      "yogaFraction": 0.6041939391070041
+    },
+    "birthTara": {
+      "count": 21,
+      "cycle": 3,
+      "star": "Bharani",
+      "name": "Vipat",
+      "grade": "challenging",
+      "theme": "Obstacles and extra review"
+    },
+    "nameTara": {
+      "count": 22,
+      "cycle": 3,
+      "star": "Bharani",
+      "name": "Kshema",
+      "grade": "supportive",
+      "theme": "Stability and family support"
+    },
+    "planets": [
+      {
+        "planet": "Sun",
+        "sid": 47.34918413007978,
+        "speed": 0.9586008456117272,
+        "name": "Rohini",
+        "pada": 3,
+        "motion": "Forward · luminary",
+        "nature": "challenging"
+      },
+      {
+        "planet": "Moon",
+        "sid": 14.04006839134695,
+        "speed": 13.88621467400167,
+        "name": "Bharani",
+        "pada": 1,
+        "motion": "Forward · luminary",
+        "nature": "challenging"
+      },
+      {
+        "planet": "Mars",
+        "sid": 133.51853055363716,
+        "speed": 0.4539249241933221,
+        "name": "Purva Phalguni",
+        "pada": 1,
+        "motion": "Direct",
+        "nature": "challenging"
+      },
+      {
+        "planet": "Mercury",
+        "sid": 69.42568224151893,
+        "speed": 0.633073438602915,
+        "name": "Ardra",
+        "pada": 1,
+        "motion": "Direct",
+        "nature": "supportive"
+      },
+      {
+        "planet": "Jupiter",
+        "sid": 116.35055702330112,
+        "speed": 0.1332250051894835,
+        "name": "Ashlesha",
+        "pada": 3,
+        "motion": "Direct",
+        "nature": "supportive"
+      },
+      {
+        "planet": "Venus",
+        "sid": 28.216928117978682,
+        "speed": 1.218247702645242,
+        "name": "Krittika",
+        "pada": 1,
+        "motion": "Direct",
+        "nature": "supportive"
+      },
+      {
+        "planet": "Saturn",
+        "sid": 359.9374687143704,
+        "speed": 0.09894947168279515,
+        "name": "Revati",
+        "pada": 4,
+        "motion": "Direct",
+        "nature": "challenging"
+      },
+      {
+        "planet": "Rahu",
+        "sid": 290.5374533212665,
+        "speed": -0.052944684175394004,
+        "name": "Shravana",
+        "pada": 4,
+        "motion": "Right · node convention",
+        "nature": "challenging"
+      },
+      {
+        "planet": "Ketu",
+        "sid": 110.53745332126653,
+        "speed": -0.052944684175394004,
+        "name": "Ashlesha",
+        "pada": 2,
+        "motion": "Right · node convention",
+        "nature": "challenging"
+      }
+    ],
+    "pillars": [
+      {
+        "role": "Event Nakshatra",
+        "value": "Bharani",
+        "cell": "1:0",
+        "hits": [],
+        "malefics": [],
+        "benefics": [],
+        "status": "clear"
+      },
+      {
+        "role": "Event Tithi",
+        "value": "Krishna 13 · Jaya",
+        "cell": "5:4",
+        "hits": [
+          {
+            "planet": "Rahu",
+            "cellId": "5:4",
+            "direction": "Dakshina",
+            "nature": "challenging",
+            "mechanism": "Geometric Vedha",
+            "weight": 2
+          }
+        ],
+        "malefics": [
+          "Rahu"
+        ],
+        "benefics": [],
+        "status": "blocked"
+      },
+      {
+        "role": "Event Vara",
+        "value": "Wednesday · Bhadra",
+        "cell": "4:5",
+        "hits": [
+          {
+            "planet": "Rahu",
+            "cellId": "4:5",
+            "direction": "Dakshina",
+            "nature": "challenging",
+            "mechanism": "Geometric Vedha",
+            "weight": 2
+          }
+        ],
+        "malefics": [
+          "Rahu"
+        ],
+        "benefics": [],
+        "status": "blocked"
+      },
+      {
+        "role": "Event Rashi",
+        "value": "Aries",
+        "cell": "3:2",
+        "hits": [],
+        "malefics": [],
+        "benefics": [],
+        "status": "clear"
+      },
+      {
+        "role": "Event Navamsa",
+        "value": "Leo",
+        "cell": "3:6",
+        "hits": [
+          {
+            "planet": "Rahu",
+            "cellId": "3:6",
+            "direction": "Dakshina",
+            "nature": "challenging",
+            "mechanism": "Geometric Vedha",
+            "weight": 2
+          }
+        ],
+        "malefics": [
+          "Rahu"
+        ],
+        "benefics": [],
+        "status": "blocked"
+      },
+      {
+        "role": "Birth Janma Nakshatra",
+        "value": "Ashlesha",
+        "cell": "0:7",
+        "hits": [],
+        "malefics": [],
+        "benefics": [],
+        "status": "clear"
+      },
+      {
+        "role": "Name Nakshatra",
+        "value": "Pushya P2",
+        "cell": "0:6",
+        "hits": [],
+        "malefics": [],
+        "benefics": [],
+        "status": "clear"
+      },
+      {
+        "role": "Name Rashi (mapped)",
+        "value": "Cancer",
+        "cell": "2:5",
+        "hits": [
+          {
+            "planet": "Ketu",
+            "cellId": "2:5",
+            "direction": "Dakshina",
+            "nature": "challenging",
+            "mechanism": "Geometric Vedha",
+            "weight": 2
+          }
+        ],
+        "malefics": [
+          "Ketu"
+        ],
+        "benefics": [],
+        "status": "blocked"
+      },
+      {
+        "role": "Name consonant",
+        "value": "Ha",
+        "cell": "1:5",
+        "hits": [],
+        "malefics": [],
+        "benefics": [],
+        "status": "clear"
+      },
+      {
+        "role": "Name vowel",
+        "value": "e (ए)",
+        "cell": "6:6",
+        "hits": [],
+        "malefics": [],
+        "benefics": [],
+        "status": "clear"
+      }
+    ],
+    "sensitive": [
+      {
+        "role": "Janma (1)",
+        "value": "Ashlesha",
+        "cell": "0:7",
+        "hits": [],
+        "malefics": [],
+        "benefics": [],
+        "status": "clear",
+        "offset": 1
+      },
+      {
+        "role": "Karma (10)",
+        "value": "Jyeshtha",
+        "cell": "8:6",
+        "hits": [],
+        "malefics": [],
+        "benefics": [],
+        "status": "clear",
+        "offset": 10
+      },
+      {
+        "role": "Sanghatika (16)",
+        "value": "Shatabhisha",
+        "cell": "6:0",
+        "hits": [],
+        "malefics": [],
+        "benefics": [],
+        "status": "clear",
+        "offset": 16
+      },
+      {
+        "role": "Samudayika (18)",
+        "value": "Uttara Bhadrapada",
+        "cell": "4:0",
+        "hits": [],
+        "malefics": [],
+        "benefics": [],
+        "status": "clear",
+        "offset": 18
+      },
+      {
+        "role": "Vainashika (23)",
+        "value": "Rohini",
+        "cell": "0:2",
+        "hits": [],
+        "malefics": [],
+        "benefics": [],
+        "status": "clear",
+        "offset": 23
+      },
+      {
+        "role": "Manas (25)",
+        "value": "Ardra",
+        "cell": "0:4",
+        "hits": [],
+        "malefics": [],
+        "benefics": [],
+        "status": "clear",
+        "offset": 25
+      }
+    ],
+    "latta": [
+      {
+        "planet": "Sun",
+        "offset": 12,
+        "direction": "forward",
+        "from": "Rohini",
+        "index": 14,
+        "name": "Swati",
+        "cellId": "6:8",
+        "targets": []
+      },
+      {
+        "planet": "Moon",
+        "offset": 22,
+        "direction": "backward",
+        "from": "Bharani",
+        "index": 7,
+        "name": "Pushya",
+        "cellId": "0:6",
+        "targets": [
+          "Name"
+        ]
+      },
+      {
+        "planet": "Mars",
+        "offset": 3,
+        "direction": "forward",
+        "from": "Purva Phalguni",
+        "index": 12,
+        "name": "Hasta",
+        "cellId": "4:8",
+        "targets": []
+      },
+      {
+        "planet": "Mercury",
+        "offset": 7,
+        "direction": "backward",
+        "from": "Ardra",
+        "index": 26,
+        "name": "Revati",
+        "cellId": "3:0",
+        "targets": []
+      },
+      {
+        "planet": "Jupiter",
+        "offset": 6,
+        "direction": "forward",
+        "from": "Ashlesha",
+        "index": 13,
+        "name": "Chitra",
+        "cellId": "5:8",
+        "targets": []
+      },
+      {
+        "planet": "Venus",
+        "offset": 5,
+        "direction": "backward",
+        "from": "Krittika",
+        "index": 25,
+        "name": "Uttara Bhadrapada",
+        "cellId": "4:0",
+        "targets": []
+      },
+      {
+        "planet": "Saturn",
+        "offset": 8,
+        "direction": "forward",
+        "from": "Revati",
+        "index": 6,
+        "name": "Punarvasu",
+        "cellId": "0:5",
+        "targets": []
+      },
+      {
+        "planet": "Rahu",
+        "offset": 9,
+        "direction": "backward",
+        "from": "Shravana",
+        "index": 13,
+        "name": "Chitra",
+        "cellId": "5:8",
+        "targets": []
+      },
+      {
+        "planet": "Ketu",
+        "offset": 9,
+        "direction": "backward",
+        "from": "Ashlesha",
+        "index": 0,
+        "name": "Ashwini",
+        "cellId": "2:0",
+        "targets": []
+      }
+    ],
+    "solar": [
+      {
+        "name": "Vidyumukha",
+        "offset": 5,
+        "star": "Pushya",
+        "targets": [
+          "Name"
+        ]
+      },
+      {
+        "name": "Shula",
+        "offset": 8,
+        "star": "Purva Phalguni",
+        "targets": []
+      },
+      {
+        "name": "Sannipata",
+        "offset": 14,
+        "star": "Anuradha",
+        "targets": []
+      },
+      {
+        "name": "Ketu (Upagraha)",
+        "offset": 18,
+        "star": "Uttara Ashadha",
+        "targets": []
+      },
+      {
+        "name": "Ulka",
+        "offset": 21,
+        "star": "Shatabhisha",
+        "targets": []
+      },
+      {
+        "name": "Kampa",
+        "offset": 22,
+        "star": "Purva Bhadrapada",
+        "targets": []
+      },
+      {
+        "name": "Vajra",
+        "offset": 23,
+        "star": "Uttara Bhadrapada",
+        "targets": []
+      },
+      {
+        "name": "Nirghata",
+        "offset": 24,
+        "star": "Revati",
+        "targets": []
+      }
+    ],
+    "timed": {
+      "status": "calculated",
+      "points": [
+        {
+          "name": "Gulika",
+          "at": 1811918088778.75,
+          "method": "Saturn eighth start",
+          "selected": true,
+          "sid": 115.08258153791712,
+          "star": "Ashlesha",
+          "ordinary": "Ashlesha",
+          "pada": 3,
+          "targets": [
+            "Janma"
+          ]
+        },
+        {
+          "name": "Mandi (midpoint)",
+          "at": 1811921151089.875,
+          "method": "Saturn eighth midpoint",
+          "selected": false,
+          "sid": 126.35477298758536,
+          "star": "Magha",
+          "ordinary": "Magha",
+          "pada": 2,
+          "targets": []
+        },
+        {
+          "name": "Mandi (Phaladeepika)",
+          "at": 1811922580168.4,
+          "method": "Scaled ghati table",
+          "selected": true,
+          "sid": 131.66647497927795,
+          "star": "Magha",
+          "ordinary": "Magha",
+          "pada": 4,
+          "targets": []
+        }
+      ],
+      "day": true,
+      "weekday": 3,
+      "start": 1811899714912,
+      "end": 1811948711890,
+      "reason": "Event-local day/night segments; selected Mandi convention is separate from Gulika."
+    },
+    "checks": [
+      {
+        "group": "Protected pillars",
+        "label": "Event Nakshatra",
+        "status": "clear",
+        "evidence": "Bharani · adverse: — · supportive: —"
+      },
+      {
+        "group": "Protected pillars",
+        "label": "Event Tithi",
+        "status": "blocked",
+        "evidence": "Krishna 13 · Jaya · adverse: Rahu · supportive: —"
+      },
+      {
+        "group": "Protected pillars",
+        "label": "Event Vara",
+        "status": "blocked",
+        "evidence": "Wednesday · Bhadra · adverse: Rahu · supportive: —"
+      },
+      {
+        "group": "Protected pillars",
+        "label": "Event Rashi",
+        "status": "clear",
+        "evidence": "Aries · adverse: — · supportive: —"
+      },
+      {
+        "group": "Protected pillars",
+        "label": "Event Navamsa",
+        "status": "blocked",
+        "evidence": "Leo · adverse: Rahu · supportive: —"
+      },
+      {
+        "group": "Protected pillars",
+        "label": "Birth Janma Nakshatra",
+        "status": "clear",
+        "evidence": "Ashlesha · adverse: — · supportive: —"
+      },
+      {
+        "group": "Protected pillars",
+        "label": "Name Nakshatra",
+        "status": "clear",
+        "evidence": "Pushya P2 · adverse: — · supportive: —"
+      },
+      {
+        "group": "Protected pillars",
+        "label": "Name Rashi (mapped)",
+        "status": "blocked",
+        "evidence": "Cancer · adverse: Ketu · supportive: —"
+      },
+      {
+        "group": "Protected pillars",
+        "label": "Name consonant",
+        "status": "clear",
+        "evidence": "Ha · adverse: — · supportive: —"
+      },
+      {
+        "group": "Protected pillars",
+        "label": "Name vowel",
+        "status": "clear",
+        "evidence": "e (ए) · adverse: — · supportive: —"
+      },
+      {
+        "group": "Sensitive stars",
+        "label": "Janma (1)",
+        "status": "clear",
+        "evidence": "Ashlesha · adverse: — · supportive: —"
+      },
+      {
+        "group": "Sensitive stars",
+        "label": "Karma (10)",
+        "status": "clear",
+        "evidence": "Jyeshtha · adverse: — · supportive: —"
+      },
+      {
+        "group": "Sensitive stars",
+        "label": "Sanghatika (16)",
+        "status": "clear",
+        "evidence": "Shatabhisha · adverse: — · supportive: —"
+      },
+      {
+        "group": "Sensitive stars",
+        "label": "Samudayika (18)",
+        "status": "clear",
+        "evidence": "Uttara Bhadrapada · adverse: — · supportive: —"
+      },
+      {
+        "group": "Sensitive stars",
+        "label": "Vainashika (23)",
+        "status": "clear",
+        "evidence": "Rohini · adverse: — · supportive: —"
+      },
+      {
+        "group": "Sensitive stars",
+        "label": "Manas (25)",
+        "status": "clear",
+        "evidence": "Ardra · adverse: — · supportive: —"
+      },
+      {
+        "group": "Tara",
+        "label": "Birth → event Moon",
+        "status": "blocked",
+        "evidence": "Vipat · count 21"
+      },
+      {
+        "group": "Tara",
+        "label": "Name → event Moon (secondary, not Janma)",
+        "status": "clear",
+        "evidence": "Kshema · count 22"
+      },
+      {
+        "group": "Latta",
+        "label": "Directional graha Latta (27 stars)",
+        "status": "blocked",
+        "evidence": "Moon → Pushya (Name)"
+      },
+      {
+        "group": "Upagraha",
+        "label": "Solar sensitive offsets (27 stars)",
+        "status": "blocked",
+        "evidence": "Vidyumukha → Pushya (Name)"
+      },
+      {
+        "group": "Upagraha",
+        "label": "Event Gulika and selected Mandi star occupancy",
+        "status": "blocked",
+        "evidence": "Gulika → Ashlesha (Janma)"
+      },
+      {
+        "group": "Lagna",
+        "label": "Aquarius ascendant excluded",
+        "status": "clear",
+        "evidence": "Leo"
+      },
+      {
+        "group": "Lagna",
+        "label": "No planets in houses 6, 8 or 12",
+        "status": "blocked",
+        "evidence": "Jupiter H12, Saturn H8, Rahu H6, Ketu H12"
+      },
+      {
+        "group": "Lagna",
+        "label": "Venus influence on ascendant",
+        "status": "conditional",
+        "evidence": "Venus H9 · supportive; occupancy, seventh aspect or ascendant lordship"
+      },
+      {
+        "group": "Lagna",
+        "label": "Supportive Moon in ascendant",
+        "status": "note",
+        "evidence": "Moon H9 · challenging · preference only"
+      },
+      {
+        "group": "Lagna",
+        "label": "Other natural benefics in angles/trines/H11",
+        "status": "conditional",
+        "evidence": "Jupiter H12 supportive"
+      },
+      {
+        "group": "Lagna",
+        "label": "Natural malefics ideally H3/H6/H11",
+        "status": "conditional",
+        "evidence": "Sun H10, Moon H9, Mars H1, Saturn H8, Ketu H12"
+      },
+      {
+        "group": "Nakshatra",
+        "label": "Permitted Mitra / fixed / light star",
+        "status": "blocked",
+        "evidence": "Bharani · outside supplied list"
+      },
+      {
+        "group": "Vara",
+        "label": "Tuesday excluded unless explicit Triyodashi exception",
+        "status": "clear",
+        "evidence": "Wednesday"
+      },
+      {
+        "group": "Yoga",
+        "label": "Adverse yoga excluded",
+        "status": "clear",
+        "evidence": "Shobhana · 60.4% complete"
+      },
+      {
+        "group": "Tithi",
+        "label": "Rikta tithi excluded",
+        "status": "clear",
+        "evidence": "Krishna 13 · Jaya"
+      },
+      {
+        "group": "Karana",
+        "label": "Vishti and four fixed Karanas excluded",
+        "status": "clear",
+        "evidence": "Gara"
+      },
+      {
+        "group": "SBC",
+        "label": "Akrant / Bhukta / Bhogya & adverse star Vedha",
+        "status": "clear",
+        "evidence": "Bharani · —"
+      }
+    ]
+  },
+  "byEvent": [
+    {
+      "event": "marriage",
+      "counts": {
+        "clear": 0,
+        "conditional": 0,
+        "blocked": 48,
+        "unknown": 0,
+        "observation": 0
+      },
+      "firstSampledObservations": [
+        {
+          "key": "Ashwini|27",
+          "at": 1811880000000,
+          "star": "Ashwini",
+          "tithi": 27,
+          "local": "2027-06-02T00:00"
+        },
+        {
+          "key": "Ashwini|28",
+          "at": 1811905200000,
+          "star": "Ashwini",
+          "tithi": 28,
+          "local": "2027-06-02T07:00"
+        },
+        {
+          "key": "Bharani|28",
+          "at": 1811919600000,
+          "star": "Bharani",
+          "tithi": 28,
+          "local": "2027-06-02T11:00"
+        }
+      ],
+      "sampleVerdicts": [
+        {
+          "local": "2027-06-02T00:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T00:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T01:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T01:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T02:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T02:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T03:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T03:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T04:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T04:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T05:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T05:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T06:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T06:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T07:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 28,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T07:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 28,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T08:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 28,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T08:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 28,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T09:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 28,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T09:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 28,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T10:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 28,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T10:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 28,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T11:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T11:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T12:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T12:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T13:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T13:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T14:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T14:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T15:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T15:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T16:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T16:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T17:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T17:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T18:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T18:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T19:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T19:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T20:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T20:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T21:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T21:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T22:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T22:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T23:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        },
+        {
+          "local": "2027-06-02T23:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Waxing Moon preference (supplied example)"
+          ]
+        }
+      ]
+    },
+    {
+      "event": "business",
+      "counts": {
+        "clear": 0,
+        "conditional": 0,
+        "blocked": 48,
+        "unknown": 0,
+        "observation": 0
+      },
+      "firstSampledObservations": [
+        {
+          "key": "Ashwini|27",
+          "at": 1811880000000,
+          "star": "Ashwini",
+          "tithi": 27,
+          "local": "2027-06-02T00:00"
+        },
+        {
+          "key": "Ashwini|28",
+          "at": 1811905200000,
+          "star": "Ashwini",
+          "tithi": 28,
+          "local": "2027-06-02T07:00"
+        },
+        {
+          "key": "Bharani|28",
+          "at": 1811919600000,
+          "star": "Bharani",
+          "tithi": 28,
+          "local": "2027-06-02T11:00"
+        }
+      ],
+      "sampleVerdicts": [
+        {
+          "local": "2027-06-02T00:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Aquarius ascendant excluded",
+            "No planets in houses 6, 8 or 12",
+            "Tuesday excluded unless explicit Triyodashi exception",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T00:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Aquarius ascendant excluded",
+            "No planets in houses 6, 8 or 12",
+            "Tuesday excluded unless explicit Triyodashi exception",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T01:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Aquarius ascendant excluded",
+            "No planets in houses 6, 8 or 12",
+            "Tuesday excluded unless explicit Triyodashi exception",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T01:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "No planets in houses 6, 8 or 12",
+            "Tuesday excluded unless explicit Triyodashi exception",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T02:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "No planets in houses 6, 8 or 12",
+            "Tuesday excluded unless explicit Triyodashi exception",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T02:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "No planets in houses 6, 8 or 12",
+            "Tuesday excluded unless explicit Triyodashi exception",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T03:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "No planets in houses 6, 8 or 12",
+            "Tuesday excluded unless explicit Triyodashi exception",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T03:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "No planets in houses 6, 8 or 12",
+            "Tuesday excluded unless explicit Triyodashi exception",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T04:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "No planets in houses 6, 8 or 12",
+            "Tuesday excluded unless explicit Triyodashi exception",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T04:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "No planets in houses 6, 8 or 12",
+            "Tuesday excluded unless explicit Triyodashi exception",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T05:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "No planets in houses 6, 8 or 12",
+            "Tuesday excluded unless explicit Triyodashi exception",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T05:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T06:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T06:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T07:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 28,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T07:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 28,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T08:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 28,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T08:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 28,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T09:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 28,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T09:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 28,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T10:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 28,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T10:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 28,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T11:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T11:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T12:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T12:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T13:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T13:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T14:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T14:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T15:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T15:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star"
+          ],
+          "conditional": [
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T16:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star"
+          ],
+          "conditional": [
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T16:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star"
+          ],
+          "conditional": [
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T17:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star"
+          ],
+          "conditional": [
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T17:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star"
+          ],
+          "conditional": [
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T18:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T18:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T19:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T19:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T20:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T20:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star",
+            "Adverse yoga excluded"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T21:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star",
+            "Adverse yoga excluded"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T21:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star",
+            "Adverse yoga excluded"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T22:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star",
+            "Adverse yoga excluded"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T22:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star",
+            "Adverse yoga excluded"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T23:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star",
+            "Adverse yoga excluded"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        },
+        {
+          "local": "2027-06-02T23:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "No planets in houses 6, 8 or 12",
+            "Permitted Mitra / fixed / light star",
+            "Adverse yoga excluded"
+          ],
+          "conditional": [
+            "Venus influence on ascendant",
+            "Other natural benefics in angles/trines/H11",
+            "Natural malefics ideally H3/H6/H11"
+          ]
+        }
+      ]
+    },
+    {
+      "event": "travel",
+      "counts": {
+        "clear": 0,
+        "conditional": 0,
+        "blocked": 48,
+        "unknown": 0,
+        "observation": 0
+      },
+      "firstSampledObservations": [
+        {
+          "key": "Ashwini|27",
+          "at": 1811880000000,
+          "star": "Ashwini",
+          "tithi": 27,
+          "local": "2027-06-02T00:00"
+        },
+        {
+          "key": "Ashwini|28",
+          "at": 1811905200000,
+          "star": "Ashwini",
+          "tithi": 28,
+          "local": "2027-06-02T07:00"
+        },
+        {
+          "key": "Bharani|28",
+          "at": 1811919600000,
+          "star": "Bharani",
+          "tithi": 28,
+          "local": "2027-06-02T11:00"
+        }
+      ],
+      "sampleVerdicts": [
+        {
+          "local": "2027-06-02T00:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T00:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T01:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T01:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T02:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T02:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T03:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T03:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T04:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T04:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T05:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T05:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T06:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T06:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 27,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T07:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 28,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T07:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 28,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T08:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 28,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T08:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 28,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T09:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 28,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T09:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 28,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T10:00",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 28,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T10:30",
+          "status": "blocked",
+          "moon": "Ashwini",
+          "tithi": 28,
+          "blocked": [
+            "Event Nakshatra",
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Name → event Moon (secondary, not Janma)",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Akrant / Bhukta / Bhogya & adverse star Vedha"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T11:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T11:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T12:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T12:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T13:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T13:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T14:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T14:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T15:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T15:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T16:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T16:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Event Navamsa",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T17:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T17:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T18:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T18:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T19:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T19:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T20:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T20:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T21:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T21:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T22:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T22:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T23:00",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        },
+        {
+          "local": "2027-06-02T23:30",
+          "status": "blocked",
+          "moon": "Bharani",
+          "tithi": 28,
+          "blocked": [
+            "Event Tithi",
+            "Event Vara",
+            "Name Rashi (mapped)",
+            "Birth → event Moon",
+            "Directional graha Latta (27 stars)",
+            "Solar sensitive offsets (27 stars)",
+            "Event Gulika and selected Mandi star occupancy",
+            "Bharani exclusion (supplied example)"
+          ],
+          "conditional": [
+            "Traditional Dishashoola direction (local table)"
+          ]
+        }
+      ]
+    },
+    {
+      "event": "medical",
+      "counts": {
+        "clear": 0,
+        "conditional": 0,
+        "blocked": 0,
+        "unknown": 0,
+        "observation": 48
+      },
+      "firstSampledObservations": [
+        {
+          "key": "Ashwini|27",
+          "at": 1811880000000,
+          "star": "Ashwini",
+          "tithi": 27,
+          "local": "2027-06-02T00:00"
+        },
+        {
+          "key": "Ashwini|28",
+          "at": 1811905200000,
+          "star": "Ashwini",
+          "tithi": 28,
+          "local": "2027-06-02T07:00"
+        },
+        {
+          "key": "Bharani|28",
+          "at": 1811919600000,
+          "star": "Bharani",
+          "tithi": 28,
+          "local": "2027-06-02T11:00"
+        }
+      ],
+      "sampleVerdicts": [
+        {
+          "local": "2027-06-02T00:00",
+          "status": "observation",
+          "moon": "Ashwini",
+          "tithi": 27
+        },
+        {
+          "local": "2027-06-02T00:30",
+          "status": "observation",
+          "moon": "Ashwini",
+          "tithi": 27
+        },
+        {
+          "local": "2027-06-02T01:00",
+          "status": "observation",
+          "moon": "Ashwini",
+          "tithi": 27
+        },
+        {
+          "local": "2027-06-02T01:30",
+          "status": "observation",
+          "moon": "Ashwini",
+          "tithi": 27
+        },
+        {
+          "local": "2027-06-02T02:00",
+          "status": "observation",
+          "moon": "Ashwini",
+          "tithi": 27
+        },
+        {
+          "local": "2027-06-02T02:30",
+          "status": "observation",
+          "moon": "Ashwini",
+          "tithi": 27
+        },
+        {
+          "local": "2027-06-02T03:00",
+          "status": "observation",
+          "moon": "Ashwini",
+          "tithi": 27
+        },
+        {
+          "local": "2027-06-02T03:30",
+          "status": "observation",
+          "moon": "Ashwini",
+          "tithi": 27
+        },
+        {
+          "local": "2027-06-02T04:00",
+          "status": "observation",
+          "moon": "Ashwini",
+          "tithi": 27
+        },
+        {
+          "local": "2027-06-02T04:30",
+          "status": "observation",
+          "moon": "Ashwini",
+          "tithi": 27
+        },
+        {
+          "local": "2027-06-02T05:00",
+          "status": "observation",
+          "moon": "Ashwini",
+          "tithi": 27
+        },
+        {
+          "local": "2027-06-02T05:30",
+          "status": "observation",
+          "moon": "Ashwini",
+          "tithi": 27
+        },
+        {
+          "local": "2027-06-02T06:00",
+          "status": "observation",
+          "moon": "Ashwini",
+          "tithi": 27
+        },
+        {
+          "local": "2027-06-02T06:30",
+          "status": "observation",
+          "moon": "Ashwini",
+          "tithi": 27
+        },
+        {
+          "local": "2027-06-02T07:00",
+          "status": "observation",
+          "moon": "Ashwini",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T07:30",
+          "status": "observation",
+          "moon": "Ashwini",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T08:00",
+          "status": "observation",
+          "moon": "Ashwini",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T08:30",
+          "status": "observation",
+          "moon": "Ashwini",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T09:00",
+          "status": "observation",
+          "moon": "Ashwini",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T09:30",
+          "status": "observation",
+          "moon": "Ashwini",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T10:00",
+          "status": "observation",
+          "moon": "Ashwini",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T10:30",
+          "status": "observation",
+          "moon": "Ashwini",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T11:00",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T11:30",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T12:00",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T12:30",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T13:00",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T13:30",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T14:00",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T14:30",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T15:00",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T15:30",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T16:00",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T16:30",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T17:00",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T17:30",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T18:00",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T18:30",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T19:00",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T19:30",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T20:00",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T20:30",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T21:00",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T21:30",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T22:00",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T22:30",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T23:00",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        },
+        {
+          "local": "2027-06-02T23:30",
+          "status": "observation",
+          "moon": "Bharani",
+          "tithi": 28
+        }
+      ]
+    }
+  ],
+  "scope": "Traditional symbolic rule matching only, not outcome prediction. Medical is astronomical observation only. Changes first observed on the sampling grid, not exact transition times."
+}

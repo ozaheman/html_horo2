@@ -189,3 +189,16 @@ No live browser session with a real birth chart was completed. Automated tests a
 
 ## Agent 23 — reference-style SBC chart and Navamsa
 - Four external D1/D9/pada/sound bands, reference lord/Tara/contact palettes, Tara matrix, bilingual chart, transcript comparisons, shared personal/business/mundane chart and standalone preview. See ASTRO_AGENT23_SBC_REFERENCE_CHART_NAVAMSA.md.
+
+## Agent 24 — detailed SBC Muhurta
+- Source-specific Vedha, Akrant/Bhukta/Bhogya, same-pada and Moon phase nature, event-place Lagna/Panchanga business rules, explicit exceptions, symbolic scan and 81-cell exclusions. See ASTRO_AGENT24_SBC_MUHURTA_RULES.md.
+
+## Agent 33 — Event boundary timeline and SBC evidence
+- Full selected-range natal promise/MD/AD/PD eligibility; root-assisted Sun/Moon KP Star/Sub/SSL search within seven-day/12,000-snapshot budget.
+- Time-scaled broad and narrow tracks, distinct SBC color-coded representative points, evidence details and annual Mudda cross-check.
+- 69/69 tests pass; actual seven-day Swiss validation, 565 roots, 6,739 snapshots, 173 symbolic matching intervals. Browser interaction still unverified (missing Chromium binary).
+
+## Agent 34 — classical natal Phaladesh
+- Extended Natal Kundli narrative with nine planetary condition reports, 12-house drishti and house paragraphs, selected source-linked Phaladeepika themes, BPHS dignity/friendship/degree/audited partial Shadbala and Brihat Samhita yuti context.
+- Added distinct support/challenge/mixed indicators, measured natal speed, conditional Mercury, degree-based combustion, classical five-planet war candidate screening and source/limitation notes.
+- 70/70 regression programs passed. Actual Swiss natal verification covers all nine speeds and seven strength traces. Full Shadbala, definitive Graha Yuddha resolution and interactive browser verification remain incomplete.

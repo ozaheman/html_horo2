@@ -1,0 +1,83 @@
+{
+  "period": "2–3 June 2027",
+  "location": "Dubai UTC+4",
+  "selected": [
+    "h4_property",
+    "h7_business",
+    "h10_career",
+    "h6_medical"
+  ],
+  "step": 120,
+  "instantCount": 24,
+  "activityRows": 96,
+  "byActivity": [
+    {
+      "activity": "h4_property",
+      "house": 4,
+      "counts": {
+        "clear": 0,
+        "conditional": 0,
+        "blocked": 24,
+        "unknown": 0,
+        "observation": 0
+      },
+      "natalLord": "Mercury",
+      "natalSign": "Virgo",
+      "firstSample": {
+        "eventLord": "Venus",
+        "eventSign": "Taurus",
+        "score": -2
+      }
+    },
+    {
+      "activity": "h7_business",
+      "house": 7,
+      "counts": {
+        "clear": 0,
+        "conditional": 0,
+        "blocked": 24,
+        "unknown": 0,
+        "observation": 0
+      },
+      "natalLord": "Jupiter",
+      "natalSign": "Sagittarius",
+      "firstSample": {
+        "eventLord": "Sun",
+        "eventSign": "Leo",
+        "score": -3
+      }
+    },
+    {
+      "activity": "h10_career",
+      "house": 10,
+      "counts": {
+        "clear": 0,
+        "conditional": 0,
+        "blocked": 24,
+        "unknown": 0,
+        "observation": 0
+      },
+      "natalLord": "Jupiter",
+      "natalSign": "Pisces",
+      "firstSample": {
+        "eventLord": "Mars",
+        "eventSign": "Scorpio",
+        "score": -1
+      }
+    },
+    {
+      "activity": "h6_medical",
+      "house": 6,
+      "counts": {
+        "clear": 0,
+        "conditional": 0,
+        "blocked": 0,
+        "unknown": 0,
+        "observation": 24
+      },
+      "firstSample": null
+    }
+  ],
+  "commonCount": 0,
+  "scope": "Sampled traditional checklist only; not real-world forecasts or medical/financial advice."
+}

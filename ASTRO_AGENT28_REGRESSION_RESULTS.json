@@ -1,0 +1,324 @@
+{
+  "tests": [
+    {
+      "test": "ASTRO_AGENT10_REGRESSION_BOUNDARIES_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT11_BROWSER_CONTRACT_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT11_SWISSEPH_REFERENCE_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT12_APP_CONTRACT_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT12_MULTICHART_KP_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT13_BROWSER_ASSET_SMOKE_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "output": "ASTRO AGENT 13 BROWSER ASSET SMOKE: PASS (152 local script/style assets returned HTTP 200)\nEager assets: 142 Deferred assets: 10\nScope: HTTP asset delivery only; not DOM boot, chart calculation or interactive E2E."
+    },
+    {
+      "test": "ASTRO_AGENT13_REFERENCE_FIXTURE_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT14_REFERENCE_GATES_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT15_EXTERNAL_VARGA_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT15_SBC_SWISS_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT15_SBC_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT16_SBC_PARTNER_SWISS_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT16_SBC_REFINEMENT_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT17_SBC_BOUNDARIES_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT17_SBC_SWISS_KP_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT18_SBC_DAILY_MARKET_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT18_SBC_SWISS_DAILY_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "output": "AGENT25 SWISS EXAMPLE PASS: {\"instants\":48,\"eventRows\":192,\"janma\":\"Ashlesha\",\"name\":\"he\",\"star\":\"Pushya\",\"counts\":[[\"marriage\",{\"clear\":0,\"conditional\":0,\"blocked\":48,\"unknown\":0,\"observation\":0}],[\"business\",{\"clear\":0,\"conditional\":0,\"blocked\":48,\"unknown\":0,\"observation\":0}],[\"travel\",{\"clear\":0,\"conditional\":0,\"blocked\":48,\"unknown\":0,\"observation\":0}],[\"medical\",{\"clear\":0,\"conditional\":0,\"blocked\":0,\"unknown\":0,\"observation\":48}]],\"changes\":[{\"key\":\"Ashwini|27\",\"at\":1811880000000,\"star\":\"Ashwini\",\"tithi\":27,\"local\":\"2027-06-02T00:00\"},{\"key\":\"Ashwini|28\",\"at\":1811905200000,\"star\":\"Ashwini\",\"tithi\":28,\"local\":\"2027-06-02T07:00\"},{\"key\":\"Bharani|28\",\"at\":1811919600000,\"star\":\"Bharani\",\"tithi\":28,\"local\":\"2027-06-02T11:00\"}]}\nAGENT27 SWISS HOUSE SEARCH PASS: {\"period\":\"2\u20133 June 2027\",\"location\":\"Dubai UTC+4\",\"selected\":[\"h4_property\",\"h7_business\",\"h10_career\",\"h6_medical\"],\"step\":120,\"instantCount\":24,\"activityRows\":96,\"byActivity\":[{\"activity\":\"h4_property\",\"house\":4,\"counts\":{\"clear\":0,\"conditional\":0,\"blocked\":24,\"unknown\":0,\"observation\":0},\"natalLord\":\"Mercury\",\"natalSign\":\"Virgo\",\"firstSample\":{\"eventLord\":\"Venus\",\"eventSign\":\"Taurus\",\"score\":-2}},{\"activity\":\"h7_business\",\"house\":7,\"counts\":{\"clear\":0,\"conditional\":0,\"blocked\":24,\"unknown\":0,\"observation\":0},\"natalLord\":\"Jupiter\",\"natalSign\":\"Sagittarius\",\"firstSample\":{\"eventLord\":\"Sun\",\"eventSign\":\"Leo\",\"score\":-3}},{\"activity\":\"h10_career\",\"house\":10,\"counts\":{\"clear\":0,\"conditional\":0,\"blocked\":24,\"unknown\":0,\"observation\":0},\"natalLord\":\"Jupiter\",\"natalSign\":\"Pisces\",\"firstSample\":{\"eventLord\":\"Mars\",\"eventSign\":\"Scorpio\",\"score\":-1}},{\"activity\":\"h6_medical\",\"house\":6,\"counts\":{\"clear\":0,\"conditional\":0,\"blocked\":0,\"unknown\":0,\"observation\":24},\"firstSample\":null}],\"commonCount\":0,\"scope\":\"Sampled traditional checklist only; not real-world forecasts or medical/financial advice.\"}\nAGENT28 CURRENT SIGNALS PASS: {\"asc\":\"Gemini\",\"janma\":\"Ashlesha\",\"moon\":\"Revati\",\"tara\":{\"count\":19,\"cycle\":3,\"star\":\"Revati\",\"name\":\"Janma\",\"grade\":\"neutral\",\"theme\":\"Personal priorities and adjustment\"},\"dasha\":[{\"level\":\"MD\",\"lord\":\"Moon\"},{\"level\":\"AD\",\"lord\":\"Moon\"},{\"level\":\"PD\",\"lord\":\"Rahu\"},{\"level\":\"SD\",\"lord\":\"Ketu\"},{\"level\":\"Prana\",\"lord\":\"Moon\"}],\"top\":[{\"label\":\"Business travel / short journeys\",\"rank\":5,\"grade\":\"challenging\",\"double\":[3,12],\"ben\":[],\"mal\":[\"Saturn\",\"Ketu\"]},{\"label\":\"Marriage / engagement / partnership matters\",\"rank\":5,\"grade\":\"challenging\",\"double\":[7],\"ben\":[],\"mal\":[\"Saturn\"]},{\"label\":\"Business development / project launch\",\"rank\":5,\"grade\":\"challenging\",\"double\":[7],\"ben\":[],\"mal\":[\"Sun\"]},{\"label\":\"Family / home / celebrations / pooja\",\"rank\":5,\"grade\":\"mixed\",\"double\":[],\"ben\":[\"Jupiter\"],\"mal\":[\"Saturn\",\"Ketu\"]},{\"label\":\"Funding / loan paperwork / cash-flow planning\",\"rank\":5,\"grade\":\"mixed\",\"double\":[],\"ben\":[\"Jupiter\"],\"mal\":[\"Sun\",\"Ketu\"]},{\"label\":\"Invoices / receivables / payment follow-up\",\"rank\":5,\"grade\":\"mixed\",\"double\":[],\"ben\":[\"Jupiter\"],\"mal\":[\"Sun\",\"Ketu\"]}],\"slow\":[{\"planet\":\"Jupiter\",\"sid\":122.72580965673916,\"sign\":\"Leo\",\"house\":3,\"moonHouse\":2,\"star\":\"Magha\",\"pada\":1,\"motion\":\"Retrograde\",\"nature\":\"supportive\"},{\"planet\":\"Saturn\",\"sid\":343.7610336017822,\"sign\":\"Pisces\",\"house\":10,\"moonHouse\":9,\"star\":\"Uttara Bhadrapada\",\"pada\":4,\"motion\":\"Direct\",\"nature\":\"challenging\"},{\"planet\":\"Rahu\",\"sid\":299.28074341196316,\"sign\":\"Capricorn\",\"house\":8,\"moonHouse\":7,\"star\":\"Dhanishta\",\"pada\":2,\"motion\":\"Right \u00b7 node convention\",\"nature\":\"challenging\"},{\"planet\":\"Ketu\",\"sid\":119.28074341196316,\"sign\":\"Cancer\",\"house\":2,\"moonHouse\":1,\"star\":\"Ashlesha\",\"pada\":4,\"motion\":\"Right \u00b7 node convention\",\"nature\":\"challenging\"}]}\nAGENT 18 SWISS DAILY PASS: {\"eventThemes\":16,\"houseActivitySamples\":96,\"finderSamples\":192,\"muhurtaSamples\":48,\"nationalSamples\":24,\"nationalProfiles\":2,\"rauDailyObservations\":48,\"rauCommodityObservations\":24,\"status\":\"PASS\",\"kpSubMidpoints\":243,\"kpSubSubMidpoints\":2187,\"actualKpSubSubRoots\":28,\"angularRoots\":30,\"providerEvaluations\":306,\"toleranceMs\":1000,\"dailyObservations\":48,\"owners\":[{\"owner\":\"native\",\"areas\":8,\"samples\":24},{\"owner\":\"partner\",\"areas\":8,\"samples\":24}],\"commodityHourlyObservations\":24,\"commodityMappingCount\":11,\"scope\":\"Swiss/WASM, app D1/Vimshottari/KP production calculations, traditional observations; not financial or event-forecast validation.\"}\n\n(node:288) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///workspace/scratch/74a22c11ebc3/agent28/src/core/swisseph.js is not specified and it doesn't parse as CommonJS.\nReparsing as ES module because module syntax was detected. This incurs a performance overhead.\nTo eliminate this warning, add \"type\": \"module\" to /workspace/scratch/74a22c11ebc3/agent28/package.json.\n(Use `node --trace-warnings ...` to show where the warning was created)"
+    },
+    {
+      "test": "ASTRO_AGENT19_HIT_PREDICTION_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT19_HIT_SWISS_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT20_KNOWLEDGE_LOADER_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT20_PERFORMANCE_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT8_TIMING_CHARTS_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT9_LIFE_AREA_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT9_METHOD_INTEGRATION_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "AYURDAYA_METHOD_REFERENCE_AGENT6_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "AYURDAYA_REFERENCE_INVENTORY_AGENT5_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "CHECK_PREDICTIONS.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "HOROSCOPE_EXTENSIONS_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "JH_ARGALA_YOGA_COVERAGE_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "JYOTISH_ARUDHA_ADVANCED_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "JYOTISH_RULE_REGISTRY_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "JYOTISH_RULE_REGISTRY_WORKER_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "JYOTISH_SHARED_ENGINE_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "KP_PREDICTION_15_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "KP_PREDICTION_RELATIONSHIPS_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "MUHURTA_LIVE_CLOCK_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "UPAGRAHA_ENGINE_AGENT7_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "YOGA_DOSHA_CONSOLIDATION_AGENT4_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "agent3_reference_chart_validation.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "business_hiring_akshara.test.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "celebrity_place_selection.test.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "chhidra_varga_consistency_test.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "deity_test.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "disease_navamsha_panel_smoke_test.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "integration_smoke_test.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "partner_comparison_analysis.test.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "partner_comparison_muhurta_heatmap.test.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "partner_comparison_muhurta_ui.test.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "spouse_name_akshara.test.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "spouse_name_test.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "step_by_step_test.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "test.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "test_asc.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "test_navamsa.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "test_structure_validation.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT21_SBC_REFERENCE_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT22_SBC_EXTENDED_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT23_SBC_CHART_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT24_SBC_MUHURTA_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT25_SBC_FINDER_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT26_SBC_SIMPLE_RESULTS_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT27_HOUSE_MUHURTA_TEST.js",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "ASTRO_AGENT28_EVENT_SIGNALS_TEST.js",
+      "exit": 0,
+      "status": "PASS",
+      "output": "AGENT28 PASS \u2014 classical sign aspect conventions, same-house double transit, partial inputs, six descriptive checks, name & lagna anchors, sensitive contacts, color-coded evidence and filter.\nAGENT28 UI CONTRACT PASS \u2014 rendered signals, life filter, name reference, seven daily samples, cancel."
+    }
+  ],
+  "pass": 63,
+  "total": 63
+}

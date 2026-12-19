@@ -217,8 +217,8 @@ function getVargaData(lon, v) {
       targetSign = signNum;
       break;
     case 2:
-      if (signNum % 2 === 0) targetSign = degInSign <= 15 ? 4 : 3;
-      else targetSign = degInSign <= 15 ? 3 : 4;
+      if (signNum % 2 === 0) targetSign = degInSign < 15 ? 4 : 3;
+      else targetSign = degInSign < 15 ? 3 : 4;
       break;
     case 3:
       targetSign = (signNum + (part * 4)) % 12;
