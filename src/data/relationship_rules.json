@@ -1,0 +1,767 @@
+{
+  "version": "1.0.0",
+  "sources": {
+    "marriage": {
+      "label": "Supplied @prisri/jyotish v1.1.15 · src/predictions/marriage.ts",
+      "kind": "Adapted structural conditions only; not a verified verse"
+    },
+    "app": {
+      "label": "Agent40 · traditional divisional dignity and house-link screening",
+      "kind": "App-defined interpretive convention, not a verified verse"
+    },
+    "jaimini": {
+      "label": "Existing app Arudha / seven-karaka conventions",
+      "kind": "Configured traditional method; no independent confirmation"
+    }
+  },
+  "rules": [
+    {
+      "id": "R_D1H7_GOOD",
+      "source": "app",
+      "domain": "commitment",
+      "group": "D1H7",
+      "weight": 1,
+      "title": "D1H7 lord own or exalted",
+      "condition": {
+        "fact": "d1.h7.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Traditional dignity support in this chart frame."
+    },
+    {
+      "id": "R_D1H7_LOW",
+      "source": "app",
+      "domain": "commitment",
+      "group": "D1H7",
+      "weight": -1,
+      "title": "D1H7 lord debilitated",
+      "condition": {
+        "fact": "d1.h7.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Traditional dignity caution; other indications remain separate."
+    },
+    {
+      "id": "R_D9H7_GOOD",
+      "source": "app",
+      "domain": "commitment",
+      "group": "D9H7",
+      "weight": 1,
+      "title": "D9H7 lord own or exalted",
+      "condition": {
+        "fact": "d9.h7.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Traditional dignity support in this chart frame."
+    },
+    {
+      "id": "R_D9H7_LOW",
+      "source": "app",
+      "domain": "commitment",
+      "group": "D9H7",
+      "weight": -1,
+      "title": "D9H7 lord debilitated",
+      "condition": {
+        "fact": "d9.h7.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Traditional dignity caution; other indications remain separate."
+    },
+    {
+      "id": "R_D1H2_GOOD",
+      "source": "app",
+      "domain": "family",
+      "group": "D1H2",
+      "weight": 1,
+      "title": "D1H2 lord own or exalted",
+      "condition": {
+        "fact": "d1.h2.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Traditional dignity support in this chart frame."
+    },
+    {
+      "id": "R_D1H2_LOW",
+      "source": "app",
+      "domain": "family",
+      "group": "D1H2",
+      "weight": -1,
+      "title": "D1H2 lord debilitated",
+      "condition": {
+        "fact": "d1.h2.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Traditional dignity caution; other indications remain separate."
+    },
+    {
+      "id": "R_D1H4_GOOD",
+      "source": "app",
+      "domain": "home",
+      "group": "D1H4",
+      "weight": 1,
+      "title": "D1H4 lord own or exalted",
+      "condition": {
+        "fact": "d1.h4.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Traditional dignity support in this chart frame."
+    },
+    {
+      "id": "R_D1H4_LOW",
+      "source": "app",
+      "domain": "home",
+      "group": "D1H4",
+      "weight": -1,
+      "title": "D1H4 lord debilitated",
+      "condition": {
+        "fact": "d1.h4.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Traditional dignity caution; other indications remain separate."
+    },
+    {
+      "id": "R_D9H4_GOOD",
+      "source": "app",
+      "domain": "home",
+      "group": "D9H4",
+      "weight": 1,
+      "title": "D9H4 lord own or exalted",
+      "condition": {
+        "fact": "d9.h4.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Traditional dignity support in this chart frame."
+    },
+    {
+      "id": "R_D9H4_LOW",
+      "source": "app",
+      "domain": "home",
+      "group": "D9H4",
+      "weight": -1,
+      "title": "D9H4 lord debilitated",
+      "condition": {
+        "fact": "d9.h4.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Traditional dignity caution; other indications remain separate."
+    },
+    {
+      "id": "R_D1H5_GOOD",
+      "source": "app",
+      "domain": "children",
+      "group": "D1H5",
+      "weight": 1,
+      "title": "D1H5 lord own or exalted",
+      "condition": {
+        "fact": "d1.h5.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Traditional dignity support in this chart frame."
+    },
+    {
+      "id": "R_D1H5_LOW",
+      "source": "app",
+      "domain": "children",
+      "group": "D1H5",
+      "weight": -1,
+      "title": "D1H5 lord debilitated",
+      "condition": {
+        "fact": "d1.h5.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Traditional dignity caution; other indications remain separate."
+    },
+    {
+      "id": "R_D7H5_GOOD",
+      "source": "app",
+      "domain": "children",
+      "group": "D7H5",
+      "weight": 1,
+      "title": "D7H5 lord own or exalted",
+      "condition": {
+        "fact": "d7.h5.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Traditional dignity support in this chart frame."
+    },
+    {
+      "id": "R_D7H5_LOW",
+      "source": "app",
+      "domain": "children",
+      "group": "D7H5",
+      "weight": -1,
+      "title": "D7H5 lord debilitated",
+      "condition": {
+        "fact": "d7.h5.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Traditional dignity caution; other indications remain separate."
+    },
+    {
+      "id": "R_D12H4_GOOD",
+      "source": "app",
+      "domain": "parents",
+      "group": "D12H4",
+      "weight": 1,
+      "title": "D12H4 lord own or exalted",
+      "condition": {
+        "fact": "d12.h4.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Traditional dignity support in this chart frame."
+    },
+    {
+      "id": "R_D12H4_LOW",
+      "source": "app",
+      "domain": "parents",
+      "group": "D12H4",
+      "weight": -1,
+      "title": "D12H4 lord debilitated",
+      "condition": {
+        "fact": "d12.h4.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Traditional dignity caution; other indications remain separate."
+    },
+    {
+      "id": "R_D12H9_GOOD",
+      "source": "app",
+      "domain": "parents",
+      "group": "D12H9",
+      "weight": 1,
+      "title": "D12H9 lord own or exalted",
+      "condition": {
+        "fact": "d12.h9.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Traditional dignity support in this chart frame."
+    },
+    {
+      "id": "R_D12H9_LOW",
+      "source": "app",
+      "domain": "parents",
+      "group": "D12H9",
+      "weight": -1,
+      "title": "D12H9 lord debilitated",
+      "condition": {
+        "fact": "d12.h9.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Traditional dignity caution; other indications remain separate."
+    },
+    {
+      "id": "R_D9_Venus_GOOD",
+      "source": "app",
+      "domain": "commitment",
+      "group": "d9_Venus",
+      "weight": 1,
+      "title": "Venus own or exalted in D9",
+      "condition": {
+        "fact": "d9.planets.Venus.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Karaka dignity, not proof of a relationship outcome."
+    },
+    {
+      "id": "R_D9_Venus_LOW",
+      "source": "app",
+      "domain": "commitment",
+      "group": "d9_Venus",
+      "weight": -1,
+      "title": "Venus debilitated in D9",
+      "condition": {
+        "fact": "d9.planets.Venus.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Karaka dignity caution, not a diagnosis or personality judgment."
+    },
+    {
+      "id": "R_D9_Jupiter_GOOD",
+      "source": "app",
+      "domain": "commitment",
+      "group": "d9_Jupiter",
+      "weight": 1,
+      "title": "Jupiter own or exalted in D9",
+      "condition": {
+        "fact": "d9.planets.Jupiter.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Karaka dignity, not proof of a relationship outcome."
+    },
+    {
+      "id": "R_D9_Jupiter_LOW",
+      "source": "app",
+      "domain": "commitment",
+      "group": "d9_Jupiter",
+      "weight": -1,
+      "title": "Jupiter debilitated in D9",
+      "condition": {
+        "fact": "d9.planets.Jupiter.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Karaka dignity caution, not a diagnosis or personality judgment."
+    },
+    {
+      "id": "R_D9_Moon_GOOD",
+      "source": "app",
+      "domain": "home",
+      "group": "d9_Moon",
+      "weight": 1,
+      "title": "Moon own or exalted in D9",
+      "condition": {
+        "fact": "d9.planets.Moon.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Karaka dignity, not proof of a relationship outcome."
+    },
+    {
+      "id": "R_D9_Moon_LOW",
+      "source": "app",
+      "domain": "home",
+      "group": "d9_Moon",
+      "weight": -1,
+      "title": "Moon debilitated in D9",
+      "condition": {
+        "fact": "d9.planets.Moon.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Karaka dignity caution, not a diagnosis or personality judgment."
+    },
+    {
+      "id": "R_D1L7_D9_GOOD",
+      "source": "app",
+      "domain": "commitment",
+      "group": "d1l7_d9",
+      "weight": 1,
+      "title": "D1 H7 lord own/exalted in D9",
+      "condition": {
+        "fact": "d9.d1Lord7Dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Cross-chart dignity evidence from the same natal longitude."
+    },
+    {
+      "id": "R_D1L7_D9_LOW",
+      "source": "app",
+      "domain": "commitment",
+      "group": "d1l7_d9",
+      "weight": -1,
+      "title": "D1 H7 lord debilitated in D9",
+      "condition": {
+        "fact": "d9.d1Lord7Dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Competing strength context."
+    },
+    {
+      "id": "R_H7_Jupiter",
+      "source": "marriage",
+      "domain": "commitment",
+      "group": "h7_Jupiter",
+      "weight": 1,
+      "title": "Jupiter occupies D1 H7",
+      "condition": {
+        "fact": "d1.planets.Jupiter.house",
+        "op": "eq",
+        "value": 7
+      },
+      "text": "Traditional occupation motif; no marriage age, spouse traits, divorce or outcome inferred."
+    },
+    {
+      "id": "R_H7_Venus",
+      "source": "marriage",
+      "domain": "commitment",
+      "group": "h7_Venus",
+      "weight": 1,
+      "title": "Venus occupies D1 H7",
+      "condition": {
+        "fact": "d1.planets.Venus.house",
+        "op": "eq",
+        "value": 7
+      },
+      "text": "Traditional occupation motif; no marriage age, spouse traits, divorce or outcome inferred."
+    },
+    {
+      "id": "R_H7_Saturn",
+      "source": "marriage",
+      "domain": "commitment",
+      "group": "h7_Saturn",
+      "weight": -1,
+      "title": "Saturn occupies D1 H7",
+      "condition": {
+        "fact": "d1.planets.Saturn.house",
+        "op": "eq",
+        "value": 7
+      },
+      "text": "Traditional occupation motif; no marriage age, spouse traits, divorce or outcome inferred."
+    },
+    {
+      "id": "R_H7_Mars",
+      "source": "marriage",
+      "domain": "commitment",
+      "group": "h7_Mars",
+      "weight": -1,
+      "title": "Mars occupies D1 H7",
+      "condition": {
+        "fact": "d1.planets.Mars.house",
+        "op": "eq",
+        "value": 7
+      },
+      "text": "Traditional occupation motif; no marriage age, spouse traits, divorce or outcome inferred."
+    },
+    {
+      "id": "R_H7_Rahu",
+      "source": "marriage",
+      "domain": "commitment",
+      "group": "h7_Rahu",
+      "weight": 0,
+      "title": "Rahu occupies D1 H7",
+      "condition": {
+        "fact": "d1.planets.Rahu.house",
+        "op": "eq",
+        "value": 7
+      },
+      "text": "Traditional occupation motif; no marriage age, spouse traits, divorce or outcome inferred."
+    },
+    {
+      "id": "R_H7_Sun",
+      "source": "marriage",
+      "domain": "commitment",
+      "group": "h7_Sun",
+      "weight": 0,
+      "title": "Sun occupies D1 H7",
+      "condition": {
+        "fact": "d1.planets.Sun.house",
+        "op": "eq",
+        "value": 7
+      },
+      "text": "Traditional occupation motif; no marriage age, spouse traits, divorce or outcome inferred."
+    },
+    {
+      "id": "R_H7_JUP_ASP",
+      "source": "marriage",
+      "domain": "commitment",
+      "group": "h7_Jupiter",
+      "weight": 1,
+      "title": "Jupiter full aspect on D1 H7",
+      "condition": {
+        "fact": "d1.h7.JupiterAspect",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Jupiter sign-based 5th/7th/9th aspect, not a guarantee."
+    },
+    {
+      "id": "R_H7_SAT_ASP",
+      "source": "marriage",
+      "domain": "commitment",
+      "group": "h7_Saturn",
+      "weight": -1,
+      "title": "Saturn full aspect on D1 H7",
+      "condition": {
+        "fact": "d1.h7.SaturnAspect",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Saturn sign-based 3rd/7th/10th aspect, not a delay prediction."
+    },
+    {
+      "id": "R_LINK_5_7",
+      "source": "marriage",
+      "domain": "romance",
+      "group": "link_5_7",
+      "weight": 0,
+      "title": "H5 and H7 lord placement link",
+      "condition": {
+        "any": [
+          {
+            "fact": "d1.h5.lordHouse",
+            "op": "eq",
+            "value": 7
+          },
+          {
+            "fact": "d1.h7.lordHouse",
+            "op": "eq",
+            "value": 5
+          }
+        ]
+      },
+      "text": "House theme link only; not a claim about marriage type or family consent."
+    },
+    {
+      "id": "R_LINK_9_7",
+      "source": "marriage",
+      "domain": "family",
+      "group": "link_9_7",
+      "weight": 0,
+      "title": "H9 and H7 lord placement link",
+      "condition": {
+        "any": [
+          {
+            "fact": "d1.h9.lordHouse",
+            "op": "eq",
+            "value": 7
+          },
+          {
+            "fact": "d1.h7.lordHouse",
+            "op": "eq",
+            "value": 9
+          }
+        ]
+      },
+      "text": "House theme link only; not a claim about marriage type or family consent."
+    },
+    {
+      "id": "R_LINK_2_7",
+      "source": "marriage",
+      "domain": "family",
+      "group": "link_2_7",
+      "weight": 0,
+      "title": "H2 and H7 lord placement link",
+      "condition": {
+        "any": [
+          {
+            "fact": "d1.h2.lordHouse",
+            "op": "eq",
+            "value": 7
+          },
+          {
+            "fact": "d1.h7.lordHouse",
+            "op": "eq",
+            "value": 2
+          }
+        ]
+      },
+      "text": "House theme link only; not a claim about marriage type or family consent."
+    },
+    {
+      "id": "R_LINK_7_11",
+      "source": "app",
+      "domain": "commitment",
+      "group": "link_7_11",
+      "weight": 0,
+      "title": "H7 and H11 lord placement link",
+      "condition": {
+        "any": [
+          {
+            "fact": "d1.h7.lordHouse",
+            "op": "eq",
+            "value": 11
+          },
+          {
+            "fact": "d1.h11.lordHouse",
+            "op": "eq",
+            "value": 7
+          }
+        ]
+      },
+      "text": "House theme link only; not a claim about marriage type or family consent."
+    },
+    {
+      "id": "R_LINK_4_7",
+      "source": "app",
+      "domain": "home",
+      "group": "link_4_7",
+      "weight": 0,
+      "title": "H4 and H7 lord placement link",
+      "condition": {
+        "any": [
+          {
+            "fact": "d1.h4.lordHouse",
+            "op": "eq",
+            "value": 7
+          },
+          {
+            "fact": "d1.h7.lordHouse",
+            "op": "eq",
+            "value": 4
+          }
+        ]
+      },
+      "text": "House theme link only; not a claim about marriage type or family consent."
+    },
+    {
+      "id": "R_VEN_MARS",
+      "source": "marriage",
+      "domain": "romance",
+      "group": "venus_mars",
+      "weight": 0,
+      "title": "Venus–Mars same or opposite sign",
+      "condition": {
+        "fact": "d1.venusMarsRelative",
+        "op": "in",
+        "value": [
+          1,
+          7
+        ]
+      },
+      "text": "One structural contact; not a prediction of attraction or behavior."
+    },
+    {
+      "id": "R_RAHU_VEN",
+      "source": "marriage",
+      "domain": "romance",
+      "group": "rahu_venus",
+      "weight": 0,
+      "title": "Rahu and Venus share a sign",
+      "condition": {
+        "fact": "d1.rahuVenus",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Context only; no caste, culture or personal attribute inferred."
+    },
+    {
+      "id": "R_SAV7_LOW",
+      "source": "marriage",
+      "domain": "commitment",
+      "group": "sav7",
+      "weight": -1,
+      "title": "D1 H7 SAV below 24",
+      "condition": {
+        "fact": "sav.low7",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Adapted numerical bindu band, not a compatibility or harmony rating."
+    },
+    {
+      "id": "R_SAV7_HIGH",
+      "source": "marriage",
+      "domain": "commitment",
+      "group": "sav7",
+      "weight": 1,
+      "title": "D1 H7 SAV at least 28",
+      "condition": {
+        "fact": "sav.high7",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Adapted bindu band, not a harmony rating."
+    },
+    {
+      "id": "R_UL2_JV",
+      "source": "jaimini",
+      "domain": "commitment",
+      "group": "ul2",
+      "weight": 0,
+      "title": "Jupiter or Venus in second from Upapada",
+      "condition": {
+        "fact": "ul.secondJV",
+        "op": "eq",
+        "value": true
+      },
+      "text": "UL context only; examine occupants, lord and full aspects, not duration of marriage."
+    },
+    {
+      "id": "R_DK_GOOD",
+      "source": "jaimini",
+      "domain": "commitment",
+      "group": "dkd9",
+      "weight": 0,
+      "title": "Darakaraka own/exalted in D9",
+      "condition": {
+        "fact": "dk.d9Dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Seven-karaka convention; context only."
+    },
+    {
+      "id": "R_DK_LOW",
+      "source": "jaimini",
+      "domain": "commitment",
+      "group": "dkd9",
+      "weight": 0,
+      "title": "Darakaraka debilitated in D9",
+      "condition": {
+        "fact": "dk.d9Dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Context only; no spouse evaluation."
+    },
+    {
+      "id": "R_MANGAL",
+      "source": "app",
+      "domain": "commitment",
+      "group": "mangal",
+      "weight": 0,
+      "title": "Mars in H1/2/4/7/8/12 from any of Lagna, Moon, Venus",
+      "condition": {
+        "fact": "mangal.any",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Explicit placement screen; not a Mangal Dosha verdict or cancellation assessment."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 /**
  * Shadbala (Six-fold Strength) Engine
- * Calculates simplified but effective planetary strengths for Vedic predictions.
+ * Legacy heuristic index (four approximate components), not classical Shadbala.
  */
 
 window.SHADBALA = {
@@ -11,7 +11,8 @@ window.SHADBALA = {
             if (planets[pName]) {
                 const res = this.calculate(pName, planets, ascLon);
                 results[pName] = {
-                    totalRupas: res.total, // Emitting 'totalRupas' as consumed by UI
+                    totalRupas: res.total, // Legacy compatibility alias, NOT rupas
+                    legacyIndex: res.total,
                     details: res
                 };
             }
@@ -45,6 +46,7 @@ window.SHADBALA = {
         
         return {
             total: total,
+            method: 'legacy four-component heuristic index; not virupas or rupas',
             sthana: sthana,
             dig: dig,
             naisargika: naisargika,

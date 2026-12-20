@@ -1,0 +1,58 @@
+'use strict';
+const assert=require('assert/strict'),fs=require('fs'),path=require('path');global.window=global;
+const P=require('../src/predictions/analysis/natal_phaladesh.js'),E=require('../src/predictions/analysis/phaladesh_extended.js');
+require('../src/data/shastra_rules.js');require('../src/core/shastra_chart_facts.js');require('../src/core/shastra_inference.js');
+require('../src/predictions/analysis/graha_maitri.js');
+const S=require('../src/predictions/analysis/strength_profile.js'),near=(a,b)=>assert.ok(Math.abs(a-b)<1e-8,a+' != '+b);
+const C=['Sun','Moon','Mars','Mercury','Jupiter','Venus','Saturn'];
+for(const g of C){near(S.ayana(g,0).base,30);near(S.ayana(g,180).base,30);}
+near(S.ayana('Sun',90).base,60);near(S.ayana('Sun',270).base,0);
+near(S.ayana('Moon',90).base,0);near(S.ayana('Moon',270).base,60);near(S.ayana('Mercury',270).base,60);near(S.ayana('Sun',30).base,45);near(S.ayana('Sun',60).base,56);
+assert.equal(S.ayana('Rahu',90),null);assert.equal(S.ayana('Sun',null),null);
+near(S.classicalKendra(359,1,180),180);near(S.classicalKendra(359,1,0),0);assert.equal(S.classicalKendra(0,180,20),null);
+for(const [u,k,v] of [[0,0,0],[60,180,60],[12,90,21]]){const r=S.ishtaKashta(u,k);near(r.ishta,v);near(r.ishta+r.kashta,60);near(r.shubha+r.ashubha,8);}
+assert.equal(S.ishtaKashta(61,90),null);assert.equal(S.ishtaKashta(12,null),null);near(S.geometric(60,30).ishta,Math.sqrt(1800));assert.equal(S.geometric(61,31),null);
+const birth={ayan:'lahiri',utcOff:0,lat:0,lon:0},base=Date.UTC(2000,0,2),hr=3600000;
+const provider=(d)=>{const b=Date.UTC(d.getFullYear(),d.getMonth(),d.getDate());return {sunrise:new Date(b+6*hr),sunset:new Date(b+18*hr)};};
+for(const [hours,third,vara,hora,nata] of [[0,'Venus','Saturn','Venus',60],[6,'Mercury','Sun','Sun',30],[10,'Sun','Sun','Saturn',10],[14,'Saturn','Sun','Venus',10],[18,'Moon','Sun','Jupiter',30],[22,'Venus','Sun','Mercury',50]]){
+ const t=S.localTimeContext(base+hours*hr,birth,provider);assert.equal(t.solar.thirdLord,third);assert.equal(t.solar.dayLord,vara);assert.equal(t.solar.horaLord,hora);near(t.nata,nata);
+}
+assert.equal(S.localTimeContext(base,birth,()=>({sunrise:null,sunset:null})).solar,null);
+const anchor=S.calendarLords(Date.UTC(1860,0,1,6),0);
+assert.equal(anchor.ahargana,714404108573);assert.equal(anchor.dayLord,'Sun');assert.equal(anchor.varshaLord,'Jupiter');assert.equal(anchor.maasaLord,'Saturn');
+const month=S.calendarLords(Date.UTC(1860,0,1,6)+30*86400000,0);assert.equal(month.maasaLord,'Moon');
+const year=S.calendarLords(Date.UTC(1860,0,1,6)+360*86400000,0);assert.equal(year.varshaLord,'Sun');
+assert.equal(S.localTimeContext(base,{...birth,utcOff:null},provider),null);
+const chart={asc:{sid:1},planets:{Sun:{sid:191},Moon:{sid:215},Mars:{sid:280},Mercury:{sid:359.6},Jupiter:{sid:90},Venus:{sid:.2},Saturn:{sid:121},Rahu:{sid:65},Ketu:{sid:245}}};
+const m=global.GRAHA_MAITRI.calculateRelationships(chart.planets);assert.ok(m.Venus.Sun&&m.Sun.Venus);assert.equal(m.Venus.Sun.temporary,'Enemy');assert.equal(m.Sun.Venus.temporary,'Enemy');
+assert.equal(Object.keys(global.GRAHA_MAITRI.calculateRelationships({Sun:{sid:0},Moon:{sid:30},Mars:{sid:NaN}})).length,2);
+const measured={angles:{1:1,4:90,7:181,10:270},latitude:{Mercury:.5,Venus:1},motion:{Mercury:{speed:-.2,source:'test'},Venus:{speed:.6,source:'test'}}};
+const dasha=[{level:'MD',lord:'Mars',start:0,end:100},{level:'MD',lord:'Jupiter',start:100,end:200}];
+const ph=P.evaluate(chart,{birth,measured,dasha}),e=E.evaluate(chart,{phaladesh:ph,dasha,birth});
+const args={birth,phaladesh:ph,extended:e,dasha,reference:100,at:base};
+const r=S.evaluate(chart,args);assert.equal(r.rows.length,7);assert.equal(r.houses.length,12);assert.deepEqual(r.houses.map(x=>x.bb),[1,3,5,7,9,11,1,3,5,7,9,11]);assert.equal(r.houses[3].bbLord,'Venus');assert.ok(r.houses.every(x=>x.fullBhavaBala===null));assert.equal(r.periods.length,1);assert.equal(r.periods[0].lord,'Jupiter');assert.equal(r.wars.length,1);assert.equal(r.wars[0].northern,'Venus');assert.equal(r.wars[0].winner,null);assert.ok(r.wars[0].angularSeparation>.5);assert.ok(r.rows.every(x=>x.fullTotal===null&&x.fullRatio===null));
+near(r.rows.find(x=>x.planet==='Mars').dig,170/3);
+assert.equal(r.rows.find(x=>x.planet==='Moon').ray!==null,true);
+assert.equal(r.rows.find(x=>x.planet==='Mars').ray,null);
+assert.equal(r.rows.find(x=>x.planet==='Mercury').kala.yuddha,null);
+assert.ok(r.cancellation.find(x=>x.planet==='Sun'));assert.ok(r.cancellation.every(x=>x.dignityRetained==='Debilitated sign'));
+assert.ok(r.patterns.find(x=>x.id==='MAHAPURUSHA_Mars').status==='matched');
+const manual=S.evaluate(chart,{...args,kendra:{Mars:{arc:120,source:'Reference <sample>'},Venus:{arc:181,source:'invalid'},Mercury:{arc:80,source:''}}});
+near(manual.rows.find(x=>x.planet==='Mars').cheshta,40);assert.ok(manual.rows.find(x=>x.planet==='Mars').ray);assert.equal(manual.rows.find(x=>x.planet==='Venus').cheshta,null);assert.equal(manual.rows.find(x=>x.planet==='Mercury').cheshta,null);
+assert.ok(S.render(manual).includes('Reference &lt;sample&gt;')&&!S.render(manual).includes('Reference <sample>'));
+const missing=S.evaluate({asc:{sid:0},planets:{Sun:{sid:180}}},{birth:{ayan:'lahiri',useComputed:false}});assert.equal(missing.rows.filter(x=>x.status==='unavailable').length,6);assert.equal(missing.warComplete,false);assert.equal(missing.time,null);
+assert.equal(S.evaluate(chart,{birth:{ayan:'tropical'}}).status,'unavailable');
+const html=S.render(r);for(const s of ['Six-fold strength','Ishta / Kashta','Panchadha Maitri','Graha Yuddha','Neechabhanga','Ruchaka Yoga','Rashi Tulya','Full strength'])assert.ok(html.includes(s),s);
+assert.ok(S.inputHTML(r).includes('name="Mars"'));assert.ok(S.summaryHTML(r).includes('Planetary strength audit'));
+let submit;const fields=Object.fromEntries(['Mars','Mercury','Jupiter','Venus','Saturn','source'].map(x=>[x,{value:''}])),status={textContent:''},target={innerHTML:''};
+const form={elements:{namedItem:k=>fields[k]},querySelector:()=>status,addEventListener:(name,fn)=>{assert.equal(name,'submit');submit=fn;}};
+const container={querySelector:s=>s==='[data-strength-input]'?form:target,contains:()=>true};let current=true;S.bindInputs(container,chart,args,()=>current);
+fields.Mars.value='120';submit({preventDefault(){}});assert.match(status.textContent,/Enter a calculation source/);assert.equal(target.innerHTML,'');
+fields.source.value='<import>';submit({preventDefault(){}});assert.match(status.textContent,/Applied 1/);assert.ok(target.innerHTML.includes('&lt;import&gt;'));
+const retained=target.innerHTML;current=false;fields.Mars.value='60';submit({preventDefault(){}});assert.equal(target.innerHTML,retained);
+current=true;fields.Mars.value='';submit({preventDefault(){}});assert.match(status.textContent,/Cleared/);
+const read=p=>fs.readFileSync(path.join(__dirname,'..',p),'utf8'),ui=read('src/predictions/ui/predictions_ui.js');
+assert.ok(read('index.html').includes('value="strength_profile"')&&read('index.html').includes('strength_profile.js'));
+assert.ok(ui.includes('strengthMount=()=>S.bindInputs')&&ui.includes('S.summaryHTML(strength)'));
+assert.ok(!read('src/core/step2step_panchang.js').includes('Manifests fully'));
+console.log('AGENT42 STRENGTH PASS · classical components, attributed motional inputs, ray formula, time boundaries, direction, Aries Maitri, war candidates, yoga activation, incomplete totals and UI contracts');

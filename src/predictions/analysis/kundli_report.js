@@ -123,7 +123,7 @@ function cuspPromise(event,d,profiles){
  const stellar=kpImpact(star?.direct??null,event),sl=kpImpact(sub?.combined??null,event),ss=kpImpact(ssl?.combined??null,event);
  const guideModule=root.KP_PREDICTION_15,guideRule=event.guideKey&&guideModule?.EVENTS?.[event.guideKey];
  let guide=null;if(guideRule&&typeof guideModule.getPromise==='function'){const g=guideModule.getPromise(d,guideRule);guide={label:guideRule.label,cusp:guideRule.cusp,csl:g.csl,passed:g.passed===true,positive:g.positive||[],negative:g.negative||[],rule:guideRule.note};}
- const incomplete=[stellar,sl,ss].some(x=>x.status==='undetermined'),coreMatched=sl.core.length>0,matched=!incomplete&&(guide?guide.passed:coreMatched);
+ const incomplete=[stellar,sl,ss].some(x=>x.status==='undetermined')||(event.requireGuide===true&&!guide),coreMatched=sl.core.length>0,matched=!incomplete&&(guide?guide.passed:coreMatched);
  const competing=[stellar,sl,ss].some(x=>x.competing.length)||!!guide?.negative?.length||!!(guide&&guide.passed&&!coreMatched);
  return {cusp:c,stellar,sl,ss,starHouses:star?.direct??null,subHouses:sub?.combined??null,sslHouses:ssl?.combined??null,guide,coreMatched,
   matched,status:incomplete?'undetermined':matched?(competing?'mixed':'supportive'):sl.relevant?'mixed':competing?'challenging':'neutral'};
@@ -139,14 +139,18 @@ function kpTiming(event,promise,profiles,periods){
  const status=incomplete?'undetermined':qualifies?(competing.length||promise.status==='mixed'?'mixed':'supportive'):promise.matched&&md?.check.matched?'mixed':competing.length?'challenging':'neutral';
  return {levels,mdMatched:!!md?.check.matched,qualifies,status,core,support,competing};
 }
-function kpPromiseReport(natal,{at=birthInstant(),reference=Date.now(),end=reference+90*DAY,offset=Number(root.BIRTH?.utcOff),data=kpData(natal),tree=dateTree(at,natal?.planets?.Moon?.sid),lordFn=root.KP_PREDICTION_13?.kplords}={}){
+function kpPromiseReport(natal,{at=birthInstant(),reference=Date.now(),end=reference+90*DAY,offset=Number(root.BIRTH?.utcOff),data=kpData(natal),tree=dateTree(at,natal?.planets?.Moon?.sid),lordFn=root.KP_PREDICTION_13?.kplords,extraEvents=[]}={}){
  const base={reference,end,offset:fin(offset)?offset:0,warning:data?.warning,events:[],periods:[],profiles:{}};
  if(data?.error||!data?.cuspLords||!data?.byPlanet||typeof lordFn!=='function')return {...base,status:'unavailable',error:data?.error||'KP Placidus data unavailable.'};
  const profiles=Object.fromEntries(G.map(g=>[g,planetKpProfile(g,data,lordFn)]));
  const active=tree.find(m=>reference>=m.start&&reference<m.end),ad=active?.ads.find(a=>reference>=a.start&&reference<a.end),pd=ad?.pds.find(p=>reference>=p.start&&reference<p.end);
  const periods=[['MD',active],['AD',ad],['PD',pd]].filter(x=>x[1]).map(([level,period])=>({level,period:{lord:period.lord,start:period.start,end:period.end}}));
  const validRange=fin(reference)&&fin(end)&&end>reference;
- const events=KP_EVENTS.map(event=>{
+ // Opt-in domain screens. The existing thirteen events and IDs remain unchanged.
+ const seen=new Set(KP_EVENTS.map(e=>e.id)),validHouse=h=>Number.isInteger(h)&&h>=1&&h<=12;
+ if(!Array.isArray(extraEvents)||extraEvents.length>12)throw Error('Invalid extra KP event definitions');
+ for(const e of extraEvents){if(!e||typeof e.id!=='string'||seen.has(e.id)||typeof e.name!=='string'||!validHouse(e.cusp)||!['core','support','competing'].every(k=>Array.isArray(e[k])&&e[k].every(validHouse))||!e.core.length)throw Error('Invalid extra KP event definition');seen.add(e.id);}
+ const events=[...KP_EVENTS,...extraEvents].map(event=>{
    const promise=cuspPromise(event,data,profiles),timing=kpTiming(event,promise,profiles,periods),windows=[],mdWindows=[];
    // Only dates inside the user's selected range are searched; no arbitrary
    // age assumptions. Use exact parent/child boundaries, cap the display at 3.

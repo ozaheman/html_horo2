@@ -7769,6 +7769,24 @@ function renderPartnerComparison() {
   renderPartnerChartGrid(people, transitInstant);
   renderPartnerDetailTables(people, transitInstant);
   window.SPOUSE_NAME_ANALYSIS?.render(people);
+  // Explicit button: avoids expensive per-profile inference on chart redraws.
+  const compareButton = document.getElementById('btnCompareRelationship');
+  const relationshipReport = document.getElementById('partnerRelationshipReport');
+  if (compareButton && relationshipReport) {
+    compareButton.disabled = !selected;
+    relationshipReport.textContent = selected ? 'Compare both profiles for the selected transit date and following 90 days.' : 'Select a valid partner profile first.';
+    compareButton.onclick = () => {
+      const R = window.RELATIONSHIP_PROFILE;
+      if (!R || !selected) return;
+      try {
+        const ref = +transitInstant, end = ref + 90 * 86400000;
+        const a = R.forPerson(people[0], ref, end), b = R.forPerson(selected, ref, end);
+        relationshipReport.innerHTML = R.renderPair(a,b,[people[0].birth.name,selected.birth.name]);
+      } catch (error) {
+        relationshipReport.textContent = 'Relationship comparison unavailable: ' + String(error.message || error);
+      }
+    };
+  }
 }
 
 function renderPartnerChartGrid(people, transitInstant) {

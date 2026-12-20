@@ -48,7 +48,7 @@ window.VARSHAPHALA = {
     if (!(date instanceof Date) || !Number.isFinite(+date) || targetYear<date.getFullYear()) return null;
     let lo=window.jd(targetYear,date.getMonth()+1,date.getDate()-4,0),
         hi=window.jd(targetYear,date.getMonth()+1,date.getDate()+4,0);
-    const residual=j=>{const sid=window.computeAll(j,birth.ayan,1)?.Sun?.sid;return Number.isFinite(sid)?((sid-natalSunSid+540)%360)-180:NaN;};
+    const residual=j=>{const sid=window.computeAll(j,birth.ayan,1,birth.ephem)?.Sun?.sid;return Number.isFinite(sid)?((sid-natalSunSid+540)%360)-180:NaN;};
     let a=residual(lo),b=residual(hi);
     if(!Number.isFinite(a)||!Number.isFinite(b)||a>0||b<0)return null;
     for(let i=0;i<60;i++){
@@ -64,32 +64,34 @@ window.VARSHAPHALA = {
   /**
    * Casts the Varshaphala chart for a given target year.
    */
-  castAnnualChart: function(targetYear) {
-    if (!window.BIRTH_PLANETS || !window.BIRTH_PLANETS.Sun || !window.BIRTH) {
+  castAnnualChart: function(targetYear, context=null) {
+    // Explicit profile context permits partner solar-return calculation
+    // without swapping any of the selected native's global state.
+    const birth = context?.birth ?? window.BIRTH;
+    if (!birth || !(birth.date instanceof Date) || !Number.isFinite(+birth.date)) return null;
+    if (context && (!context.natal?.planets?.Sun || !context.natal?.asc)) return null;
+    if (!context && !window.BIRTH_PLANETS?.Sun) {
       console.warn("Natal chart not loaded for Varshaphala.");
       return null;
     }
-
-    // Always derive natal D1 positions from the birth instant: the user may
-    // currently be viewing D9/D24 or another division when opening Step 2 Step.
-    const originalJD = (typeof window.birthJD === 'function') ? window.birthJD() : window.BIRTH_JD;
-    const selected = typeof window.getChartPlanetsForDiv === 'function' ? window.getChartPlanetsForDiv(1) : null;
-    const natalD1 = selected?.planets || (Number.isFinite(originalJD) && typeof window.computeAll === 'function' ? window.computeAll(originalJD, window.BIRTH.ayan, 1) : window.BIRTH_PLANETS);
-    const natalD1Asc = selected?.asc || (Number.isFinite(originalJD) && typeof window.computeAsc === 'function' ? window.computeAsc(originalJD, window.BIRTH.lat, window.BIRTH.lon, window.BIRTH.utcOff, window.BIRTH.ayan, 1) : window.BIRTH_ASC);
+    const originalJD = context?.birthJD ?? ((typeof window.birthJD === 'function') ? window.birthJD() : window.BIRTH_JD);
+    const selected = context?.natal ?? (typeof window.getChartPlanetsForDiv === 'function' ? window.getChartPlanetsForDiv(1) : null);
+    const natalD1 = selected?.planets || (Number.isFinite(originalJD) && typeof window.computeAll === 'function' ? window.computeAll(originalJD, birth.ayan, 1,birth.ephem) : window.BIRTH_PLANETS);
+    const natalD1Asc = selected?.asc || (Number.isFinite(originalJD) && typeof window.computeAsc === 'function' ? window.computeAsc(originalJD, birth.lat, birth.lon, birth.utcOff, birth.ayan, 1) : window.BIRTH_ASC);
     if (!natalD1 || !natalD1.Sun || !natalD1Asc) return null;
     const natalSunSid = natalD1.Sun.sid;
     const natalAscSn = natalD1Asc.sn;
-    const bDate = window.BIRTH.date;
+    const bDate = birth.date;
     const age = targetYear - bDate.getFullYear();
 
     // 1. Solve a bracketed sidereal solar return; do not publish non-root.
-    const ayan = window.BIRTH.ayan, tolerance = 0.00001;
-    const found=this.findSolarReturn(targetYear,natalSunSid,window.BIRTH);
+    const ayan = birth.ayan, tolerance = 0.00001;
+    const found=this.findSolarReturn(targetYear,natalSunSid,birth);
     if(!found)return null;
     const midJD=found.jd;
     // 2. Cast Chart
-    const varshaAsc = window.computeAsc(midJD, window.BIRTH.lat, window.BIRTH.lon, window.BIRTH.utcOff, ayan, 1);
-    const rawPos = window.computeAll(midJD, ayan, 1);
+    const varshaAsc = window.computeAsc(midJD, birth.lat, birth.lon, birth.utcOff, ayan, 1);
+    const rawPos = window.computeAll(midJD, ayan, 1,birth.ephem);
     // BUGFIX: houses here MUST always be counted from the Varsha (annual)
     // Ascendant, per Tajika/Varshaphala rules — never from the natal D1
     // chart's own house-focus setting. The previous code called the
@@ -249,13 +251,13 @@ const munthaHouse = varshaS2H(munthaSn, varshaAsc.sn);    const lords = {0:"Mars
     // Calculate twelve 30° solar-longitude steps. The old monthly search
     // bracket [29.5*(m-1), +2d] did NOT contain the actual return for
     // many months, silently returning the bracket boundary instead.
-    for(let m=1; m<=12; m++) {
+    for(let m=1; m<=(context?.summaryOnly?0:12); m++) {
         const approximateJD = midJD + (m-1) * (365.2422/12);
         let mStartJD = approximateJD - 10;
         let mEndJD = approximateJD + 10;
         let targetSid = window.norm360(natalSunSid + (m-1)*30);
         const residual = (j) => {
-            let x = window.norm360(window.computeAll(j, ayan, 1).Sun.sid - targetSid);
+            let x = window.norm360(window.computeAll(j, ayan, 1,birth.ephem).Sun.sid - targetSid);
             return x > 180 ? x - 360 : x;
         };
         let left=residual(mStartJD),right=residual(mEndJD);
@@ -274,7 +276,7 @@ const munthaHouse = varshaS2H(munthaSn, varshaAsc.sn);    const lords = {0:"Mars
             else mStartJD=mMidJD;
         }
         
-        const mAsc = window.computeAsc(mMidJD, window.BIRTH.lat, window.BIRTH.lon, window.BIRTH.utcOff, ayan, 1);
+        const mAsc = window.computeAsc(mMidJD, birth.lat, birth.lon, birth.utcOff, ayan, 1);
         const maasesh = lords[mAsc.sn];
         const mDate = (window.sweLoaded && window.swe && window.swe.revjul) ? window.swe.revjul(mMidJD, 1) : this.jdToDate(mMidJD);
 

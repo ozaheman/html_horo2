@@ -67,18 +67,18 @@ window.GRAHA_MAITRI = {
         let signs = {};
         this.PLANETS.forEach(p => {
             if (planets[p]) {
-                const lon = planets[p].longitude !== undefined ? planets[p].longitude : planets[p].sid;
-                signs[p] = Math.floor(lon / 30);
+                const lon = Number.isFinite(planets[p].sid) ? planets[p].sid : planets[p].longitude;
+                if (Number.isFinite(lon)) signs[p] = Math.floor(((lon % 360 + 360) % 360) / 30);
             }
         });
 
         let results = {};
         
         this.PLANETS.forEach(p1 => {
-            if (!signs[p1]) return;
+            if (!Number.isInteger(signs[p1])) return;
             results[p1] = {};
             this.PLANETS.forEach(p2 => {
-                if (p1 === p2 || !signs[p2]) return;
+                if (p1 === p2 || !Number.isInteger(signs[p2])) return;
                 
                 const perm = this.PERMANENT_FRIENDSHIP[p1][p2];
                 const temp = this.getTemporaryFriendship(p1, p2, signs[p1], signs[p2]);

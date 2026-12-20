@@ -771,7 +771,7 @@
       if (inv.aspectsHouses.length) connLabel += (connLabel ? ' &amp; ' : '') + 'aspects H' + inv.aspectsHouses.join(',H') + ' (drishti)';
       if (!connected) connLabel = 'not connected to this combination';
       var strength = planetStrength(pl, natalPlanets, natalAsc);
-      var strengthLabel = strength ? (strength.level + ' \u2014 ' + Math.round(strength.total) + ' rupas') : 'strength unavailable';
+      var strengthLabel = strength ? (strength.level + ' \u2014 ' + Math.round(strength.total) + ' legacy index points') : 'strength unavailable';
 
       var isPrimaryMaraka = maraka.primary.indexOf(pl) !== -1;
       var isSecondaryMaraka = !isPrimaryMaraka && maraka.secondary.indexOf(pl) !== -1;
@@ -814,7 +814,7 @@
     return '<div class="kpdx8-combo-block">' +
       '<div class="kpdx8-verdict ' + verdictClass + '">Combination &amp; strength check: ' + verdictLabel + '</div>' +
       rows + signHtml +
-      '<div class="kpdx8-lib-note">Checked against the planet(s) this combination names in the source reference \u2014 occupation/aspect and affliction from the natal chart, strength via Shadbala. Maraka lords are this chart\u2019s 2nd/7th-house lords (primary rule), plus the classical movable/fixed/dual-lagna alternate shown above when different; Badhaka lord follows the same modality-based rule (movable\u219211th, fixed\u21929th, dual\u21927th).</div>' +
+      '<div class="kpdx8-lib-note">Checked against the planet(s) this combination names in the source reference \u2014 occupation/aspect and affliction from the natal chart, strength via the legacy four-component heuristic index (not classical Shadbala). Maraka lords are this chart\u2019s 2nd/7th-house lords (primary rule), plus the classical movable/fixed/dual-lagna alternate shown above when different; Badhaka lord follows the same modality-based rule (movable\u219211th, fixed\u21929th, dual\u21927th).</div>' +
       '</div>';
   }
 

@@ -209,7 +209,7 @@ const getPlanetSafe = (name) => {
       try {
         const sb = window.SHADBALA.calculateAll(planets, ascendant.longitude);
         sbHtml = `<div style="margin-top:15px; border-top:1px solid var(--border2); padding-top:10px;">
-          <strong style="color:var(--cyan); font-size:12px; margin-bottom:8px; display:block;">Shadbala (Planetary Strength) - Achieved vs Required</strong>
+          <strong style="color:var(--cyan); font-size:12px; margin-bottom:8px; display:block;">Legacy planetary strength index · approximate, not classical Shadbala</strong>
           <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap:10px;">`;
         
         const reqMap = { Sun: 110, Moon: 130, Mars: 100, Mercury: 140, Jupiter: 130, Venus: 110, Saturn: 100 };
@@ -219,7 +219,7 @@ const getPlanetSafe = (name) => {
           const req = reqMap[p] || 100;
           const pct = Math.min(100, Math.round((ach / req) * 100));
           const color = ach >= req ? 'var(--green)' : (ach >= req * 0.75 ? 'var(--gold)' : 'var(--rose)');
-          const effectLabel = ach >= req ? 'Manifests fully' : 'Requires support';
+          const effectLabel = ach >= req ? 'Above legacy threshold' : 'Below legacy threshold';
           
           sbHtml += `
             <div style="background:rgba(0,0,0,0.2); padding:8px; border-radius:4px; font-size:10px; color:var(--text); border:1px solid rgba(255,255,255,0.05);">

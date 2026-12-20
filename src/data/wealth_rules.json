@@ -1,0 +1,841 @@
+{
+  "version": "1.0.0",
+  "sources": {
+    "wealth": {
+      "label": "@prisri/jyotish v1.1.15 · src/predictions/wealth.ts",
+      "kind": "Imported heuristic, adapted; not a verified classical verse"
+    },
+    "growth": {
+      "label": "@prisri/jyotish v1.1.15 · src/predictions/growth.ts",
+      "kind": "Imported heuristic, adapted; not a verified classical verse"
+    },
+    "shastra": {
+      "label": "Agent37 Shastra registry · structural candidate checks",
+      "kind": "Existing traditional screening convention; not an independent confirmation"
+    },
+    "app": {
+      "label": "Agent39 · house / divisional cross-check",
+      "kind": "App-defined traditional evidence convention"
+    }
+  },
+  "rules": [
+    {
+      "id": "W_SAV_high11",
+      "source": "wealth",
+      "domain": "income",
+      "group": "sav11",
+      "weight": 2,
+      "title": "H11 SAV ≥35",
+      "condition": {
+        "fact": "sav.high11",
+        "op": "eq",
+        "value": true
+      },
+      "text": "H11 bindu band only; no monetary magnitude inferred."
+    },
+    {
+      "id": "W_SAV_mid11",
+      "source": "wealth",
+      "domain": "income",
+      "group": "sav11",
+      "weight": 1,
+      "title": "H11 SAV 30–34",
+      "condition": {
+        "fact": "sav.mid11",
+        "op": "eq",
+        "value": true
+      },
+      "text": "H11 bindu band only; no monetary magnitude inferred."
+    },
+    {
+      "id": "W_SAV_base11",
+      "source": "wealth",
+      "domain": "income",
+      "group": "sav11",
+      "weight": 1,
+      "title": "H11 SAV 28–29",
+      "condition": {
+        "fact": "sav.base11",
+        "op": "eq",
+        "value": true
+      },
+      "text": "H11 bindu band only; no monetary magnitude inferred."
+    },
+    {
+      "id": "W_SAV_low11",
+      "source": "wealth",
+      "domain": "income",
+      "group": "sav11",
+      "weight": -1,
+      "title": "H11 SAV below 28",
+      "condition": {
+        "fact": "sav.low11",
+        "op": "eq",
+        "value": true
+      },
+      "text": "H11 bindu band only; no monetary magnitude inferred."
+    },
+    {
+      "id": "W_SAV_BIG",
+      "source": "wealth",
+      "domain": "retention",
+      "group": "sav_gap",
+      "weight": 2,
+      "title": "H11 − H12 ≥5 and H11 ≥32",
+      "condition": {
+        "fact": "sav.bigGap",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Source Mahadhan numerical screen; not an established Dhana Yoga or real cash surplus."
+    },
+    {
+      "id": "W_SAV_POS",
+      "source": "wealth",
+      "domain": "retention",
+      "group": "sav_gap",
+      "weight": 1,
+      "title": "H11 exceeds H12",
+      "condition": {
+        "fact": "sav.positiveGap",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Positive traditional bindu difference only."
+    },
+    {
+      "id": "W_SAV_NEG",
+      "source": "wealth",
+      "domain": "retention",
+      "group": "sav_gap",
+      "weight": -1,
+      "title": "H11 below H12",
+      "condition": {
+        "fact": "sav.negativeGap",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Negative bindu difference only; not actual expenditure."
+    },
+    {
+      "id": "W_SAV_SAVE",
+      "source": "wealth",
+      "domain": "retention",
+      "group": "sav_gap",
+      "weight": 1,
+      "title": "H11 − H12 ≥4 and H2 ≥25",
+      "condition": {
+        "fact": "sav.savingScreen",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Source retention screen overlaps other gap rules and is not added twice."
+    },
+    {
+      "id": "W_SAV_H2_LOW",
+      "source": "wealth",
+      "domain": "retention",
+      "group": "sav2",
+      "weight": -1,
+      "title": "H2 SAV below 26",
+      "condition": {
+        "fact": "sav.low2",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Traditional H2 resource caution."
+    },
+    {
+      "id": "G_H2_HIGH",
+      "source": "growth",
+      "domain": "retention",
+      "group": "sav2",
+      "weight": 1,
+      "title": "H2 SAV at least 30",
+      "condition": {
+        "fact": "sav.high2",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Traditional resource emphasis."
+    },
+    {
+      "id": "W_EXALTED_H2",
+      "source": "wealth",
+      "domain": "retention",
+      "group": "h2_exalt",
+      "weight": 2,
+      "title": "Classical exalted planet occupies H2",
+      "condition": {
+        "fact": "d1.exalted2",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Structural exaltation/occupation candidate."
+    },
+    {
+      "id": "W_L11_ANG_TRI",
+      "source": "wealth",
+      "domain": "income",
+      "group": "lord11_route",
+      "weight": 2,
+      "title": "H11 lord in H1, H4, H5, H7, H9, H10 or H11",
+      "condition": {
+        "fact": "d1.h11.lordHouse",
+        "op": "in",
+        "value": [
+          1,
+          4,
+          5,
+          7,
+          9,
+          10,
+          11
+        ]
+      },
+      "text": "Network and gain symbolism linked to angular or trinal roles."
+    },
+    {
+      "id": "G_L2L11",
+      "source": "growth",
+      "domain": "income",
+      "group": "resource_link",
+      "weight": 2,
+      "title": "H2 lord in H11 or H11 lord in H2",
+      "condition": {
+        "any": [
+          {
+            "fact": "d1.h2.lordHouse",
+            "op": "eq",
+            "value": 11
+          },
+          {
+            "fact": "d1.h11.lordHouse",
+            "op": "eq",
+            "value": 2
+          }
+        ]
+      },
+      "text": "Resource/network linkage; exchange shown independently if both hold."
+    },
+    {
+      "id": "G_L10L11",
+      "source": "growth",
+      "domain": "business",
+      "group": "profession_link",
+      "weight": 2,
+      "title": "H10 lord in H11 or H11 lord in H10",
+      "condition": {
+        "any": [
+          {
+            "fact": "d1.h10.lordHouse",
+            "op": "eq",
+            "value": 11
+          },
+          {
+            "fact": "d1.h11.lordHouse",
+            "op": "eq",
+            "value": 10
+          }
+        ]
+      },
+      "text": "Vocation/network linkage; not a revenue prediction."
+    },
+    {
+      "id": "G_L11_OCC",
+      "source": "growth",
+      "domain": "income",
+      "group": "h11_occupation",
+      "weight": 1,
+      "title": "Planet occupies H11",
+      "condition": {
+        "fact": "d1.occupied11",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Occupancy is a motif without a universal benefic classification."
+    },
+    {
+      "id": "G_L7_SERVICE",
+      "source": "app",
+      "domain": "business",
+      "group": "client_route",
+      "weight": 1,
+      "title": "H7 lord in H2, H10 or H11",
+      "condition": {
+        "fact": "d1.h7.lordHouse",
+        "op": "in",
+        "value": [
+          2,
+          10,
+          11
+        ]
+      },
+      "text": "Client, resources and professional-network connection."
+    },
+    {
+      "id": "G_L2_VOCATION",
+      "source": "app",
+      "domain": "business",
+      "group": "resource_vocation",
+      "weight": 1,
+      "title": "H2 lord in H6, H7 or H10",
+      "condition": {
+        "fact": "d1.h2.lordHouse",
+        "op": "in",
+        "value": [
+          6,
+          7,
+          10
+        ]
+      },
+      "text": "Resource themes linked with work, clients or profession."
+    },
+    {
+      "id": "W_MARS_PROP",
+      "source": "wealth",
+      "domain": "property",
+      "group": "mars_place",
+      "weight": 1,
+      "title": "Mars occupies H1, H4, H9, H10 or H11",
+      "condition": {
+        "fact": "d1.planetHouse.Mars",
+        "op": "in",
+        "value": [
+          1,
+          4,
+          9,
+          10,
+          11
+        ]
+      },
+      "text": "Traditional Mars/property motif, not property value or purchase timing."
+    },
+    {
+      "id": "W_SAT_PROP",
+      "source": "wealth",
+      "domain": "property",
+      "group": "sat_place",
+      "weight": 1,
+      "title": "Saturn occupies H1, H4, H10 or H11",
+      "condition": {
+        "fact": "d1.planetHouse.Saturn",
+        "op": "in",
+        "value": [
+          1,
+          4,
+          10,
+          11
+        ]
+      },
+      "text": "Traditional maintenance, structure and responsibility motif."
+    },
+    {
+      "id": "W_MARS_VENUS4",
+      "source": "wealth",
+      "domain": "property",
+      "group": "occupancy4",
+      "weight": 1,
+      "title": "Mars or Venus in H4",
+      "condition": {
+        "fact": "d1.marsVenus4",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Property and built-environment symbolism."
+    },
+    {
+      "id": "A_D1_H2_GOOD",
+      "source": "app",
+      "domain": "retention",
+      "group": "d1 lord2",
+      "weight": 1,
+      "title": "D1 H2 lord own or exalted",
+      "condition": {
+        "fact": "d1.h2.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Divisional lord-dignity support; symbolic only."
+    },
+    {
+      "id": "A_D1_H2_LOW",
+      "source": "app",
+      "domain": "retention",
+      "group": "d1 lord2",
+      "weight": -1,
+      "title": "D1 H2 lord debilitated",
+      "condition": {
+        "fact": "d1.h2.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Divisional caution; check other evidence and mitigation."
+    },
+    {
+      "id": "A_D1_H11_GOOD",
+      "source": "app",
+      "domain": "income",
+      "group": "d1 lord11",
+      "weight": 1,
+      "title": "D1 H11 lord own or exalted",
+      "condition": {
+        "fact": "d1.h11.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Divisional lord-dignity support; symbolic only."
+    },
+    {
+      "id": "A_D1_H11_LOW",
+      "source": "app",
+      "domain": "income",
+      "group": "d1 lord11",
+      "weight": -1,
+      "title": "D1 H11 lord debilitated",
+      "condition": {
+        "fact": "d1.h11.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Divisional caution; check other evidence and mitigation."
+    },
+    {
+      "id": "A_D1_H7_GOOD",
+      "source": "app",
+      "domain": "business",
+      "group": "d1 lord7",
+      "weight": 1,
+      "title": "D1 H7 lord own or exalted",
+      "condition": {
+        "fact": "d1.h7.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Divisional lord-dignity support; symbolic only."
+    },
+    {
+      "id": "A_D1_H7_LOW",
+      "source": "app",
+      "domain": "business",
+      "group": "d1 lord7",
+      "weight": -1,
+      "title": "D1 H7 lord debilitated",
+      "condition": {
+        "fact": "d1.h7.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Divisional caution; check other evidence and mitigation."
+    },
+    {
+      "id": "A_D1_H4_GOOD",
+      "source": "app",
+      "domain": "property",
+      "group": "d1 lord4",
+      "weight": 1,
+      "title": "D1 H4 lord own or exalted",
+      "condition": {
+        "fact": "d1.h4.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Divisional lord-dignity support; symbolic only."
+    },
+    {
+      "id": "A_D1_H4_LOW",
+      "source": "app",
+      "domain": "property",
+      "group": "d1 lord4",
+      "weight": -1,
+      "title": "D1 H4 lord debilitated",
+      "condition": {
+        "fact": "d1.h4.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Divisional caution; check other evidence and mitigation."
+    },
+    {
+      "id": "A_D4_H4_GOOD",
+      "source": "app",
+      "domain": "property",
+      "group": "d4 lord4",
+      "weight": 1,
+      "title": "D4 H4 lord own or exalted",
+      "condition": {
+        "fact": "d4.h4.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Divisional lord-dignity support; symbolic only."
+    },
+    {
+      "id": "A_D4_H4_LOW",
+      "source": "app",
+      "domain": "property",
+      "group": "d4 lord4",
+      "weight": -1,
+      "title": "D4 H4 lord debilitated",
+      "condition": {
+        "fact": "d4.h4.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Divisional caution; check other evidence and mitigation."
+    },
+    {
+      "id": "A_D10_H10_GOOD",
+      "source": "app",
+      "domain": "business",
+      "group": "d10 lord10",
+      "weight": 1,
+      "title": "D10 H10 lord own or exalted",
+      "condition": {
+        "fact": "d10.h10.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Divisional lord-dignity support; symbolic only."
+    },
+    {
+      "id": "A_D10_H10_LOW",
+      "source": "app",
+      "domain": "business",
+      "group": "d10 lord10",
+      "weight": -1,
+      "title": "D10 H10 lord debilitated",
+      "condition": {
+        "fact": "d10.h10.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Divisional caution; check other evidence and mitigation."
+    },
+    {
+      "id": "A_D10_H11_GOOD",
+      "source": "app",
+      "domain": "business",
+      "group": "d10 lord11",
+      "weight": 1,
+      "title": "D10 H11 lord own or exalted",
+      "condition": {
+        "fact": "d10.h11.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Divisional lord-dignity support; symbolic only."
+    },
+    {
+      "id": "A_D10_H11_LOW",
+      "source": "app",
+      "domain": "business",
+      "group": "d10 lord11",
+      "weight": -1,
+      "title": "D10 H11 lord debilitated",
+      "condition": {
+        "fact": "d10.h11.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Divisional caution; check other evidence and mitigation."
+    },
+    {
+      "id": "A_D9_H2_GOOD",
+      "source": "app",
+      "domain": "retention",
+      "group": "d9 lord2",
+      "weight": 1,
+      "title": "D9 H2 lord own or exalted",
+      "condition": {
+        "fact": "d9.h2.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Divisional lord-dignity support; symbolic only."
+    },
+    {
+      "id": "A_D9_H2_LOW",
+      "source": "app",
+      "domain": "retention",
+      "group": "d9 lord2",
+      "weight": -1,
+      "title": "D9 H2 lord debilitated",
+      "condition": {
+        "fact": "d9.h2.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Divisional caution; check other evidence and mitigation."
+    },
+    {
+      "id": "A_D9_H11_GOOD",
+      "source": "app",
+      "domain": "income",
+      "group": "d9 lord11",
+      "weight": 1,
+      "title": "D9 H11 lord own or exalted",
+      "condition": {
+        "fact": "d9.h11.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Divisional lord-dignity support; symbolic only."
+    },
+    {
+      "id": "A_D9_H11_LOW",
+      "source": "app",
+      "domain": "income",
+      "group": "d9 lord11",
+      "weight": -1,
+      "title": "D9 H11 lord debilitated",
+      "condition": {
+        "fact": "d9.h11.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Divisional caution; check other evidence and mitigation."
+    },
+    {
+      "id": "A_D9_D1L2_GOOD",
+      "source": "app",
+      "domain": "retention",
+      "group": "d9 natal lord2",
+      "weight": 1,
+      "title": "D1 H2 lord own or exalted in D9",
+      "condition": {
+        "fact": "d9.d1Lord2Dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Independent sign-dignity comparison, not an independent validation."
+    },
+    {
+      "id": "A_D9_D1L2_LOW",
+      "source": "app",
+      "domain": "retention",
+      "group": "d9 natal lord2",
+      "weight": -1,
+      "title": "D1 H2 lord debilitated in D9",
+      "condition": {
+        "fact": "d9.d1Lord2Dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Competing sign-dignity indication."
+    },
+    {
+      "id": "A_D9_D1L11_GOOD",
+      "source": "app",
+      "domain": "income",
+      "group": "d9 natal lord11",
+      "weight": 1,
+      "title": "D1 H11 lord own or exalted in D9",
+      "condition": {
+        "fact": "d9.d1Lord11Dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Independent sign-dignity comparison, not an independent validation."
+    },
+    {
+      "id": "A_D9_D1L11_LOW",
+      "source": "app",
+      "domain": "income",
+      "group": "d9 natal lord11",
+      "weight": -1,
+      "title": "D1 H11 lord debilitated in D9",
+      "condition": {
+        "fact": "d9.d1Lord11Dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Competing sign-dignity indication."
+    },
+    {
+      "id": "W_DUSTHANA_6",
+      "source": "shastra",
+      "domain": "obligations",
+      "group": "dusthana6",
+      "weight": 0,
+      "title": "H6 lord placed in H6, H8 or H12",
+      "condition": {
+        "fact": "d1.h6.lordHouse",
+        "op": "in",
+        "value": [
+          6,
+          8,
+          12
+        ]
+      },
+      "text": "Placement-only Viparita candidate. No cancellation or protection against losses established."
+    },
+    {
+      "id": "W_DUSTHANA_8",
+      "source": "shastra",
+      "domain": "obligations",
+      "group": "dusthana8",
+      "weight": 0,
+      "title": "H8 lord placed in H6, H8 or H12",
+      "condition": {
+        "fact": "d1.h8.lordHouse",
+        "op": "in",
+        "value": [
+          6,
+          8,
+          12
+        ]
+      },
+      "text": "Placement-only Viparita candidate. No cancellation or protection against losses established."
+    },
+    {
+      "id": "W_DUSTHANA_12",
+      "source": "shastra",
+      "domain": "obligations",
+      "group": "dusthana12",
+      "weight": 0,
+      "title": "H12 lord placed in H6, H8 or H12",
+      "condition": {
+        "fact": "d1.h12.lordHouse",
+        "op": "in",
+        "value": [
+          6,
+          8,
+          12
+        ]
+      },
+      "text": "Placement-only Viparita candidate. No cancellation or protection against losses established."
+    },
+    {
+      "id": "W_GAJA",
+      "source": "shastra",
+      "domain": "income",
+      "group": "yoga_gaja",
+      "weight": 0,
+      "title": "Jupiter angular from Moon",
+      "condition": {
+        "fact": "d1.jupiterFromMoon",
+        "op": "in",
+        "value": [
+          1,
+          4,
+          7,
+          10
+        ]
+      },
+      "text": "Angular candidate; stricter Gajakesari formation is evaluated in Agent37, not assumed here."
+    },
+    {
+      "id": "W_CHANDRA_MANGALA",
+      "source": "wealth",
+      "domain": "business",
+      "group": "yoga_moonmars",
+      "weight": 0,
+      "title": "Moon–Mars conjunction or opposition (sign-based)",
+      "condition": {
+        "fact": "d1.marsFromMoon",
+        "op": "in",
+        "value": [
+          1,
+          7
+        ]
+      },
+      "text": "Variant from source; not a claim of full classical yoga or financial acumen."
+    },
+    {
+      "id": "W_BUDHADITYA",
+      "source": "wealth",
+      "domain": "business",
+      "group": "yoga_sunmercury",
+      "weight": 0,
+      "title": "Sun and Mercury share a sign",
+      "condition": {
+        "fact": "d1.sunMercury",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Structural candidate; combustion, degree and dignity require separate verification."
+    },
+    {
+      "id": "A_INDU_BENEFIC",
+      "source": "wealth",
+      "domain": "income",
+      "group": "indu_occupancy",
+      "weight": 0,
+      "title": "Jupiter or Venus occupies Indu Lagna",
+      "condition": {
+        "fact": "indu.jupiterVenus",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Indu Lagna occupation context only. No claim of wealth magnitude."
+    },
+    {
+      "id": "A_D11_H11",
+      "source": "app",
+      "domain": "income",
+      "group": "d11_context",
+      "weight": 0,
+      "title": "D11 H11 lord own or exalted",
+      "condition": {
+        "fact": "d11.h11.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Imported reverse-start D11 convention shown descriptively; variants differ, not scored."
+    },
+    {
+      "id": "A_D2_LORD2",
+      "source": "app",
+      "domain": "retention",
+      "group": "d2_context",
+      "weight": 0,
+      "title": "D1 H2 lord own or exalted in D2",
+      "condition": {
+        "fact": "d2.d1Lord2Dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Parashari Cancer/Leo Hora context; not a full twelve-sign wealth chart."
+    }
+  ]
+}

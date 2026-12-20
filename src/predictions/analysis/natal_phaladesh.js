@@ -146,11 +146,11 @@ function drishti(p,a){
 // Use the selected D1. Never mix ephemeris times with stored reference
 // positions. Swiss speed and ecliptic latitude are accepted only for
 // matching longitudes, on computed profiles.
-function measurements(natal,birth=root.BIRTH){
+function measurements(natal,birth=root.BIRTH,explicitJD=null){
  const p=natal?.planets||{},out={motion:{},latitude:{},angles:null,source:'Natal placements only',notes:[]};
  for(const g of G)if(F(p[g]?.speed))out.motion[g]={speed:p[g].speed,source:'Stored natal chart speed'};
- if(!birth||birth.useComputed===false||birth.ayan==='tropical'||!root.birthJD)return out;
- let jd;try{jd=root.birthJD();}catch{return out;}
+ if(!birth||birth.useComputed===false||birth.ayan==='tropical'||(!F(explicitJD)&&!root.birthJD))return out;
+ let jd;try{jd=F(explicitJD)?explicitJD:root.birthJD();}catch{return out;}
  if(!F(jd))return out;
  const ids={Sun:0,Moon:1,Mercury:2,Venus:3,Mars:4,Jupiter:5,Saturn:6,Rahu:root.NODE_MODE==='true'?11:10,Ketu:root.NODE_MODE==='true'?11:10};
  const ayan=root.getAyanamsa?.(jd,birth.ayan);

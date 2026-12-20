@@ -1,0 +1,1208 @@
+{
+  "version": "1.0.0",
+  "sources": {
+    "edu": {
+      "label": "Supplied @prisri/jyotish v1.1.15 · src/predictions/education.ts",
+      "kind": "Adapted structural condition; no imported aptitude/success estimates"
+    },
+    "app": {
+      "label": "Agent41 · traditional divisional and house-link screens",
+      "kind": "App-defined interpretive convention, not a verified classical verse"
+    },
+    "yoga": {
+      "label": "Existing Agent37 Shastra registry / local yoga data",
+      "kind": "Traditional placement/condition screen, not a newly verified Sanskrit verse"
+    },
+    "varga": {
+      "label": "Supplied @prisri/jyotish v1.1.15 · src/kundli/vargas.ts",
+      "kind": "Imported D5 and D20 conventions, contextual only"
+    }
+  },
+  "rules": [
+    {
+      "id": "E_L4_ROUTE",
+      "source": "edu",
+      "domain": "foundations",
+      "group": "d1L4",
+      "weight": 1,
+      "title": "D1 H4 lord in H1/4/5/9/10/11",
+      "condition": {
+        "fact": "d1.h4.lordHouse",
+        "op": "in",
+        "value": [
+          1,
+          4,
+          5,
+          9,
+          10,
+          11
+        ]
+      },
+      "text": "Imported symbolic house placement screen; not academic attainment."
+    },
+    {
+      "id": "E_L4_DUSTHANA",
+      "source": "edu",
+      "domain": "foundations",
+      "group": "d1L4",
+      "weight": -1,
+      "title": "D1 H4 lord in H6/8/12",
+      "condition": {
+        "fact": "d1.h4.lordHouse",
+        "op": "in",
+        "value": [
+          6,
+          8,
+          12
+        ]
+      },
+      "text": "Competing house placement theme, not educational failure."
+    },
+    {
+      "id": "E_L5_ROUTE",
+      "source": "edu",
+      "domain": "learning",
+      "group": "d1L5",
+      "weight": 1,
+      "title": "D1 H5 lord in H1/4/5/9/10/11",
+      "condition": {
+        "fact": "d1.h5.lordHouse",
+        "op": "in",
+        "value": [
+          1,
+          4,
+          5,
+          9,
+          10,
+          11
+        ]
+      },
+      "text": "Imported symbolic house placement screen; not academic attainment."
+    },
+    {
+      "id": "E_L5_DUSTHANA",
+      "source": "edu",
+      "domain": "learning",
+      "group": "d1L5",
+      "weight": -1,
+      "title": "D1 H5 lord in H6/8/12",
+      "condition": {
+        "fact": "d1.h5.lordHouse",
+        "op": "in",
+        "value": [
+          6,
+          8,
+          12
+        ]
+      },
+      "text": "Competing house placement theme, not educational failure."
+    },
+    {
+      "id": "E_L9_ROUTE",
+      "source": "edu",
+      "domain": "higher",
+      "group": "d1L9",
+      "weight": 1,
+      "title": "D1 H9 lord in H1/4/5/9/10/11",
+      "condition": {
+        "fact": "d1.h9.lordHouse",
+        "op": "in",
+        "value": [
+          1,
+          4,
+          5,
+          9,
+          10,
+          11
+        ]
+      },
+      "text": "Imported symbolic house placement screen; not academic attainment."
+    },
+    {
+      "id": "E_d1h4dignity_GOOD",
+      "source": "app",
+      "domain": "foundations",
+      "group": "d1h4dignity",
+      "weight": 1,
+      "title": "D1 H4 lord own/exalted",
+      "condition": {
+        "fact": "d1.h4.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Traditional lord dignity support in this frame; no ability or outcome inferred."
+    },
+    {
+      "id": "E_d1h4dignity_LOW",
+      "source": "app",
+      "domain": "foundations",
+      "group": "d1h4dignity",
+      "weight": -1,
+      "title": "D1 H4 lord debilitated",
+      "condition": {
+        "fact": "d1.h4.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Traditional lord dignity caution, not a limitation on real potential."
+    },
+    {
+      "id": "E_d1h5dignity_GOOD",
+      "source": "app",
+      "domain": "learning",
+      "group": "d1h5dignity",
+      "weight": 1,
+      "title": "D1 H5 lord own/exalted",
+      "condition": {
+        "fact": "d1.h5.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Traditional lord dignity support in this frame; no ability or outcome inferred."
+    },
+    {
+      "id": "E_d1h5dignity_LOW",
+      "source": "app",
+      "domain": "learning",
+      "group": "d1h5dignity",
+      "weight": -1,
+      "title": "D1 H5 lord debilitated",
+      "condition": {
+        "fact": "d1.h5.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Traditional lord dignity caution, not a limitation on real potential."
+    },
+    {
+      "id": "E_d1h9dignity_GOOD",
+      "source": "app",
+      "domain": "higher",
+      "group": "d1h9dignity",
+      "weight": 1,
+      "title": "D1 H9 lord own/exalted",
+      "condition": {
+        "fact": "d1.h9.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Traditional lord dignity support in this frame; no ability or outcome inferred."
+    },
+    {
+      "id": "E_d1h9dignity_LOW",
+      "source": "app",
+      "domain": "higher",
+      "group": "d1h9dignity",
+      "weight": -1,
+      "title": "D1 H9 lord debilitated",
+      "condition": {
+        "fact": "d1.h9.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Traditional lord dignity caution, not a limitation on real potential."
+    },
+    {
+      "id": "E_d1h3dignity_GOOD",
+      "source": "app",
+      "domain": "creative",
+      "group": "d1h3dignity",
+      "weight": 1,
+      "title": "D1 H3 lord own/exalted",
+      "condition": {
+        "fact": "d1.h3.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Traditional lord dignity support in this frame; no ability or outcome inferred."
+    },
+    {
+      "id": "E_d1h3dignity_LOW",
+      "source": "app",
+      "domain": "creative",
+      "group": "d1h3dignity",
+      "weight": -1,
+      "title": "D1 H3 lord debilitated",
+      "condition": {
+        "fact": "d1.h3.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Traditional lord dignity caution, not a limitation on real potential."
+    },
+    {
+      "id": "E_d9h5dignity_GOOD",
+      "source": "app",
+      "domain": "learning",
+      "group": "d9h5dignity",
+      "weight": 1,
+      "title": "D9 H5 lord own/exalted",
+      "condition": {
+        "fact": "d9.h5.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Traditional lord dignity support in this frame; no ability or outcome inferred."
+    },
+    {
+      "id": "E_d9h5dignity_LOW",
+      "source": "app",
+      "domain": "learning",
+      "group": "d9h5dignity",
+      "weight": -1,
+      "title": "D9 H5 lord debilitated",
+      "condition": {
+        "fact": "d9.h5.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Traditional lord dignity caution, not a limitation on real potential."
+    },
+    {
+      "id": "E_d9h9dignity_GOOD",
+      "source": "app",
+      "domain": "higher",
+      "group": "d9h9dignity",
+      "weight": 1,
+      "title": "D9 H9 lord own/exalted",
+      "condition": {
+        "fact": "d9.h9.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Traditional lord dignity support in this frame; no ability or outcome inferred."
+    },
+    {
+      "id": "E_d9h9dignity_LOW",
+      "source": "app",
+      "domain": "higher",
+      "group": "d9h9dignity",
+      "weight": -1,
+      "title": "D9 H9 lord debilitated",
+      "condition": {
+        "fact": "d9.h9.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Traditional lord dignity caution, not a limitation on real potential."
+    },
+    {
+      "id": "E_d24h1dignity_GOOD",
+      "source": "app",
+      "domain": "foundations",
+      "group": "d24h1dignity",
+      "weight": 1,
+      "title": "D24 H1 lord own/exalted",
+      "condition": {
+        "fact": "d24.h1.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Traditional lord dignity support in this frame; no ability or outcome inferred."
+    },
+    {
+      "id": "E_d24h1dignity_LOW",
+      "source": "app",
+      "domain": "foundations",
+      "group": "d24h1dignity",
+      "weight": -1,
+      "title": "D24 H1 lord debilitated",
+      "condition": {
+        "fact": "d24.h1.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Traditional lord dignity caution, not a limitation on real potential."
+    },
+    {
+      "id": "E_d24h4dignity_GOOD",
+      "source": "app",
+      "domain": "foundations",
+      "group": "d24h4dignity",
+      "weight": 1,
+      "title": "D24 H4 lord own/exalted",
+      "condition": {
+        "fact": "d24.h4.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Traditional lord dignity support in this frame; no ability or outcome inferred."
+    },
+    {
+      "id": "E_d24h4dignity_LOW",
+      "source": "app",
+      "domain": "foundations",
+      "group": "d24h4dignity",
+      "weight": -1,
+      "title": "D24 H4 lord debilitated",
+      "condition": {
+        "fact": "d24.h4.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Traditional lord dignity caution, not a limitation on real potential."
+    },
+    {
+      "id": "E_d24h5dignity_GOOD",
+      "source": "app",
+      "domain": "learning",
+      "group": "d24h5dignity",
+      "weight": 1,
+      "title": "D24 H5 lord own/exalted",
+      "condition": {
+        "fact": "d24.h5.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Traditional lord dignity support in this frame; no ability or outcome inferred."
+    },
+    {
+      "id": "E_d24h5dignity_LOW",
+      "source": "app",
+      "domain": "learning",
+      "group": "d24h5dignity",
+      "weight": -1,
+      "title": "D24 H5 lord debilitated",
+      "condition": {
+        "fact": "d24.h5.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Traditional lord dignity caution, not a limitation on real potential."
+    },
+    {
+      "id": "E_d24h9dignity_GOOD",
+      "source": "app",
+      "domain": "higher",
+      "group": "d24h9dignity",
+      "weight": 1,
+      "title": "D24 H9 lord own/exalted",
+      "condition": {
+        "fact": "d24.h9.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Traditional lord dignity support in this frame; no ability or outcome inferred."
+    },
+    {
+      "id": "E_d24h9dignity_LOW",
+      "source": "app",
+      "domain": "higher",
+      "group": "d24h9dignity",
+      "weight": -1,
+      "title": "D24 H9 lord debilitated",
+      "condition": {
+        "fact": "d24.h9.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Traditional lord dignity caution, not a limitation on real potential."
+    },
+    {
+      "id": "E_d10h10dignity_GOOD",
+      "source": "app",
+      "domain": "specialization",
+      "group": "d10h10dignity",
+      "weight": 1,
+      "title": "D10 H10 lord own/exalted",
+      "condition": {
+        "fact": "d10.h10.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Traditional lord dignity support in this frame; no ability or outcome inferred."
+    },
+    {
+      "id": "E_d10h10dignity_LOW",
+      "source": "app",
+      "domain": "specialization",
+      "group": "d10h10dignity",
+      "weight": -1,
+      "title": "D10 H10 lord debilitated",
+      "condition": {
+        "fact": "d10.h10.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Traditional lord dignity caution, not a limitation on real potential."
+    },
+    {
+      "id": "E_d1h12dignity_GOOD",
+      "source": "app",
+      "domain": "spiritual",
+      "group": "d1h12dignity",
+      "weight": 1,
+      "title": "D1 H12 lord own/exalted",
+      "condition": {
+        "fact": "d1.h12.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Traditional lord dignity support in this frame; no ability or outcome inferred."
+    },
+    {
+      "id": "E_d1h12dignity_LOW",
+      "source": "app",
+      "domain": "spiritual",
+      "group": "d1h12dignity",
+      "weight": -1,
+      "title": "D1 H12 lord debilitated",
+      "condition": {
+        "fact": "d1.h12.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Traditional lord dignity caution, not a limitation on real potential."
+    },
+    {
+      "id": "E_Mercury_ROUTE",
+      "source": "edu",
+      "domain": "learning",
+      "group": "routeMercury",
+      "weight": 1,
+      "title": "Mercury in D1 H1/4/5/9/10/11",
+      "condition": {
+        "fact": "d1.planets.Mercury.house",
+        "op": "in",
+        "value": [
+          1,
+          4,
+          5,
+          9,
+          10,
+          11
+        ]
+      },
+      "text": "Traditional significator placement."
+    },
+    {
+      "id": "E_d1Mercury_GOOD",
+      "source": "app",
+      "domain": "learning",
+      "group": "d1Mercury",
+      "weight": 1,
+      "title": "Mercury own/exalted in D1",
+      "condition": {
+        "fact": "d1.planets.Mercury.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Sign dignity from the same natal longitudes."
+    },
+    {
+      "id": "E_d1Mercury_LOW",
+      "source": "app",
+      "domain": "learning",
+      "group": "d1Mercury",
+      "weight": -1,
+      "title": "Mercury debilitated in D1",
+      "condition": {
+        "fact": "d1.planets.Mercury.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Dignity caution; not a cognitive or educational rating."
+    },
+    {
+      "id": "E_d9Mercury_GOOD",
+      "source": "app",
+      "domain": "learning",
+      "group": "d9Mercury",
+      "weight": 1,
+      "title": "Mercury own/exalted in D9",
+      "condition": {
+        "fact": "d9.planets.Mercury.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Sign dignity from the same natal longitudes."
+    },
+    {
+      "id": "E_d9Mercury_LOW",
+      "source": "app",
+      "domain": "learning",
+      "group": "d9Mercury",
+      "weight": -1,
+      "title": "Mercury debilitated in D9",
+      "condition": {
+        "fact": "d9.planets.Mercury.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Dignity caution; not a cognitive or educational rating."
+    },
+    {
+      "id": "E_d24Mercury_GOOD",
+      "source": "app",
+      "domain": "learning",
+      "group": "d24Mercury",
+      "weight": 1,
+      "title": "Mercury own/exalted in D24",
+      "condition": {
+        "fact": "d24.planets.Mercury.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Sign dignity from the same natal longitudes."
+    },
+    {
+      "id": "E_d24Mercury_LOW",
+      "source": "app",
+      "domain": "learning",
+      "group": "d24Mercury",
+      "weight": -1,
+      "title": "Mercury debilitated in D24",
+      "condition": {
+        "fact": "d24.planets.Mercury.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Dignity caution; not a cognitive or educational rating."
+    },
+    {
+      "id": "E_Jupiter_ROUTE",
+      "source": "edu",
+      "domain": "higher",
+      "group": "routeJupiter",
+      "weight": 1,
+      "title": "Jupiter in D1 H1/4/5/9/10/11",
+      "condition": {
+        "fact": "d1.planets.Jupiter.house",
+        "op": "in",
+        "value": [
+          1,
+          4,
+          5,
+          9,
+          10,
+          11
+        ]
+      },
+      "text": "Traditional significator placement."
+    },
+    {
+      "id": "E_d1Jupiter_GOOD",
+      "source": "app",
+      "domain": "higher",
+      "group": "d1Jupiter",
+      "weight": 1,
+      "title": "Jupiter own/exalted in D1",
+      "condition": {
+        "fact": "d1.planets.Jupiter.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Sign dignity from the same natal longitudes."
+    },
+    {
+      "id": "E_d1Jupiter_LOW",
+      "source": "app",
+      "domain": "higher",
+      "group": "d1Jupiter",
+      "weight": -1,
+      "title": "Jupiter debilitated in D1",
+      "condition": {
+        "fact": "d1.planets.Jupiter.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Dignity caution; not a cognitive or educational rating."
+    },
+    {
+      "id": "E_d9Jupiter_GOOD",
+      "source": "app",
+      "domain": "higher",
+      "group": "d9Jupiter",
+      "weight": 1,
+      "title": "Jupiter own/exalted in D9",
+      "condition": {
+        "fact": "d9.planets.Jupiter.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Sign dignity from the same natal longitudes."
+    },
+    {
+      "id": "E_d9Jupiter_LOW",
+      "source": "app",
+      "domain": "higher",
+      "group": "d9Jupiter",
+      "weight": -1,
+      "title": "Jupiter debilitated in D9",
+      "condition": {
+        "fact": "d9.planets.Jupiter.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Dignity caution; not a cognitive or educational rating."
+    },
+    {
+      "id": "E_d24Jupiter_GOOD",
+      "source": "app",
+      "domain": "higher",
+      "group": "d24Jupiter",
+      "weight": 1,
+      "title": "Jupiter own/exalted in D24",
+      "condition": {
+        "fact": "d24.planets.Jupiter.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Sign dignity from the same natal longitudes."
+    },
+    {
+      "id": "E_d24Jupiter_LOW",
+      "source": "app",
+      "domain": "higher",
+      "group": "d24Jupiter",
+      "weight": -1,
+      "title": "Jupiter debilitated in D24",
+      "condition": {
+        "fact": "d24.planets.Jupiter.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Dignity caution; not a cognitive or educational rating."
+    },
+    {
+      "id": "E_SAV4",
+      "source": "edu",
+      "domain": "foundations",
+      "group": "sav4",
+      "weight": 1,
+      "title": "D1 H4 SAV at least 30",
+      "condition": {
+        "fact": "sav.high4",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Adapted bindu threshold; no default or success estimate."
+    },
+    {
+      "id": "E_SAV5",
+      "source": "edu",
+      "domain": "learning",
+      "group": "sav5",
+      "weight": 1,
+      "title": "D1 H5 SAV at least 30",
+      "condition": {
+        "fact": "sav.high5",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Adapted bindu threshold; no default or success estimate."
+    },
+    {
+      "id": "E_H5_JUP",
+      "source": "app",
+      "domain": "higher",
+      "group": "jup5contact",
+      "weight": 1,
+      "title": "Jupiter occupies or fully aspects D1 H5",
+      "condition": {
+        "fact": "d1.h5.JupiterContact",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Sign-based full aspect or occupation; grouped contact, not a guaranteed result."
+    },
+    {
+      "id": "E_H5_MER",
+      "source": "app",
+      "domain": "learning",
+      "group": "mer5contact",
+      "weight": 1,
+      "title": "Mercury occupies or fully aspects D1 H5",
+      "condition": {
+        "fact": "d1.h5.MercuryContact",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Sign-based full aspect or occupation."
+    },
+    {
+      "id": "E_H5_VEN",
+      "source": "edu",
+      "domain": "creative",
+      "group": "creative",
+      "weight": 0,
+      "title": "Venus or Moon in D1 H5, or Venus in H4",
+      "condition": {
+        "any": [
+          {
+            "fact": "d1.planets.Venus.house",
+            "op": "in",
+            "value": [
+              4,
+              5
+            ]
+          },
+          {
+            "fact": "d1.planets.Moon.house",
+            "op": "eq",
+            "value": 5
+          }
+        ]
+      },
+      "text": "Creative/artistic symbolism; no talent assessment."
+    },
+    {
+      "id": "E_H5_TECH",
+      "source": "edu",
+      "domain": "specialization",
+      "group": "tech",
+      "weight": 0,
+      "title": "Mars, Mercury or Rahu in D1 H5",
+      "condition": {
+        "any": [
+          {
+            "fact": "d1.planets.Mars.house",
+            "op": "eq",
+            "value": 5
+          },
+          {
+            "fact": "d1.planets.Mercury.house",
+            "op": "eq",
+            "value": 5
+          },
+          {
+            "fact": "d1.planets.Rahu.house",
+            "op": "eq",
+            "value": 5
+          }
+        ]
+      },
+      "text": "Technical, analytical or unconventional study theme only."
+    },
+    {
+      "id": "E_TECH_LINK",
+      "source": "edu",
+      "domain": "specialization",
+      "group": "tech",
+      "weight": 0,
+      "title": "Mars and Mercury in listed technical houses",
+      "condition": {
+        "all": [
+          {
+            "fact": "d1.planets.Mars.house",
+            "op": "in",
+            "value": [
+              1,
+              4,
+              5,
+              10
+            ]
+          },
+          {
+            "fact": "d1.planets.Mercury.house",
+            "op": "in",
+            "value": [
+              1,
+              5,
+              10
+            ]
+          }
+        ]
+      },
+      "text": "Source technical theme; not a career recommendation."
+    },
+    {
+      "id": "E_COMMERCE",
+      "source": "edu",
+      "domain": "specialization",
+      "group": "commerce",
+      "weight": 0,
+      "title": "Mercury or Jupiter connects to H2/H5",
+      "condition": {
+        "any": [
+          {
+            "fact": "d1.planets.Mercury.house",
+            "op": "in",
+            "value": [
+              2,
+              5
+            ]
+          },
+          {
+            "fact": "d1.planets.Jupiter.house",
+            "op": "eq",
+            "value": 5
+          }
+        ]
+      },
+      "text": "Commercial and analytical study motif; not a suitability rank."
+    },
+    {
+      "id": "E_GOV",
+      "source": "edu",
+      "domain": "specialization",
+      "group": "governance",
+      "weight": 0,
+      "title": "Sun or Jupiter in H5 or Sun in H10",
+      "condition": {
+        "any": [
+          {
+            "fact": "d1.planets.Sun.house",
+            "op": "in",
+            "value": [
+              5,
+              10
+            ]
+          },
+          {
+            "fact": "d1.planets.Jupiter.house",
+            "op": "eq",
+            "value": 5
+          }
+        ]
+      },
+      "text": "Law/public administration study motif only."
+    },
+    {
+      "id": "E_LIFE_SCI",
+      "source": "edu",
+      "domain": "specialization",
+      "group": "life_science",
+      "weight": 0,
+      "title": "Sun or Mars in H5 or Sun in H6",
+      "condition": {
+        "any": [
+          {
+            "fact": "d1.planets.Sun.house",
+            "op": "in",
+            "value": [
+              5,
+              6
+            ]
+          },
+          {
+            "fact": "d1.planets.Mars.house",
+            "op": "eq",
+            "value": 5
+          }
+        ]
+      },
+      "text": "Life science study motif; not medical or career advice."
+    },
+    {
+      "id": "E_EXAM_H6",
+      "source": "edu",
+      "domain": "exams",
+      "group": "exam6",
+      "weight": 0,
+      "title": "Mars, Sun or Saturn in D1 H6",
+      "condition": {
+        "any": [
+          {
+            "fact": "d1.planets.Mars.house",
+            "op": "eq",
+            "value": 6
+          },
+          {
+            "fact": "d1.planets.Sun.house",
+            "op": "eq",
+            "value": 6
+          },
+          {
+            "fact": "d1.planets.Saturn.house",
+            "op": "eq",
+            "value": 6
+          }
+        ]
+      },
+      "text": "Traditional competition theme; no exam result or likelihood."
+    },
+    {
+      "id": "E_EXAM_MARS",
+      "source": "edu",
+      "domain": "exams",
+      "group": "examMars",
+      "weight": 0,
+      "title": "Mars in H1/6/10/11",
+      "condition": {
+        "fact": "d1.planets.Mars.house",
+        "op": "in",
+        "value": [
+          1,
+          6,
+          10,
+          11
+        ]
+      },
+      "text": "Source preparation/effort theme."
+    },
+    {
+      "id": "E_EXAM_SUN",
+      "source": "edu",
+      "domain": "exams",
+      "group": "examSun",
+      "weight": 0,
+      "title": "Sun in H1/10",
+      "condition": {
+        "fact": "d1.planets.Sun.house",
+        "op": "in",
+        "value": [
+          1,
+          10
+        ]
+      },
+      "text": "Source authority and activity theme."
+    },
+    {
+      "id": "E_FOREIGN_RAHU",
+      "source": "edu",
+      "domain": "overseas",
+      "group": "foreignRahu",
+      "weight": 0,
+      "title": "Rahu in H9/H12",
+      "condition": {
+        "fact": "d1.planets.Rahu.house",
+        "op": "in",
+        "value": [
+          9,
+          12
+        ]
+      },
+      "text": "Travel or unfamiliar settings symbolism; no visa, admission or relocation prediction."
+    },
+    {
+      "id": "E_FOREIGN_LORD",
+      "source": "edu",
+      "domain": "overseas",
+      "group": "foreignLord",
+      "weight": 0,
+      "title": "H9 or H12 lord in H9/H12",
+      "condition": {
+        "any": [
+          {
+            "fact": "d1.h9.lordHouse",
+            "op": "in",
+            "value": [
+              9,
+              12
+            ]
+          },
+          {
+            "fact": "d1.h12.lordHouse",
+            "op": "in",
+            "value": [
+              9,
+              12
+            ]
+          }
+        ]
+      },
+      "text": "Higher study / distant settings house connection."
+    },
+    {
+      "id": "E_FOREIGN_MOVABLE",
+      "source": "edu",
+      "domain": "overseas",
+      "group": "foreignMovable",
+      "weight": 0,
+      "title": "D1 H9 or H12 in movable sign",
+      "condition": {
+        "any": [
+          {
+            "fact": "d1.h9.sign",
+            "op": "in",
+            "value": [
+              0,
+              3,
+              6,
+              9
+            ]
+          },
+          {
+            "fact": "d1.h12.sign",
+            "op": "in",
+            "value": [
+              0,
+              3,
+              6,
+              9
+            ]
+          }
+        ]
+      },
+      "text": "Source mobility motif, not actual travel."
+    },
+    {
+      "id": "E_SPIRIT_LINK",
+      "source": "app",
+      "domain": "spiritual",
+      "group": "spiritlink",
+      "weight": 0,
+      "title": "H9 lord in H12 or H12 lord in H9",
+      "condition": {
+        "any": [
+          {
+            "fact": "d1.h9.lordHouse",
+            "op": "eq",
+            "value": 12
+          },
+          {
+            "fact": "d1.h12.lordHouse",
+            "op": "eq",
+            "value": 9
+          }
+        ]
+      },
+      "text": "Philosophy, retreat and contemplative themes; no spiritual attainment claim."
+    },
+    {
+      "id": "E_D20_H9",
+      "source": "varga",
+      "domain": "spiritual",
+      "group": "d20context",
+      "weight": 0,
+      "title": "Imported D20 H9 lord own/exalted",
+      "condition": {
+        "fact": "d20s.h9.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Source modality mapping only; shown beside host D20, never counted as independent proof."
+    },
+    {
+      "id": "E_D5_H5",
+      "source": "varga",
+      "domain": "creative",
+      "group": "d5context",
+      "weight": 0,
+      "title": "Imported D5 H5 lord own/exalted",
+      "condition": {
+        "fact": "d5s.h5.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Source Panchamsha authority/creative symbolism only; not an education chart or success score."
+    },
+    {
+      "id": "E_SARASWATI_CONTEXT",
+      "source": "yoga",
+      "domain": "learning",
+      "group": "saraswati",
+      "weight": 0,
+      "title": "Jupiter, Venus and Mercury in angular/trinal/second houses",
+      "condition": {
+        "all": [
+          {
+            "fact": "d1.planets.Jupiter.house",
+            "op": "in",
+            "value": [
+              1,
+              2,
+              4,
+              5,
+              7,
+              9,
+              10
+            ]
+          },
+          {
+            "fact": "d1.planets.Venus.house",
+            "op": "in",
+            "value": [
+              1,
+              2,
+              4,
+              5,
+              7,
+              9,
+              10
+            ]
+          },
+          {
+            "fact": "d1.planets.Mercury.house",
+            "op": "in",
+            "value": [
+              1,
+              2,
+              4,
+              5,
+              7,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "text": "Saraswati placement candidate, strength conditions checked separately."
+    },
+    {
+      "id": "E_BUDHA_CONTEXT",
+      "source": "yoga",
+      "domain": "learning",
+      "group": "budha",
+      "weight": 0,
+      "title": "Sun and Mercury same sign",
+      "condition": {
+        "fact": "d1.sunMercury",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Budha-Aditya candidate; combustion condition distinct."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+# Agent43 — Unified yoga activation timeline
+
+## Entry point
+Predictions → Analysis method → **Yoga activation · Dasha, KP, Gochar, SBC & Varshaphala**. Choose the From/To dates and Analyze. Dates use the selected horoscope's fixed birth-profile UTC offset, not the browser's current time zone. The To day is inclusive. All internal intervals are half-open UTC; CSV uses UTC.
+
+## What's implemented
+- Reuse Agent37–42 classical registry: five Mahapurusha yogas, Gajakesari (angular candidate and strict variant shown once), Chandra-Mangala, Saraswati, Viparita placement screens, local Budha-Aditya screen and Agent42 Neechabhanga mitigation checks when applicable. This is not a complete catalogue of classical yogas. No newly verified Sanskrit verse is claimed.
+- Formation, rule-condition/source trace, D1 participants, target/owned houses, D9/D10 placements and Rashi Tulya houses, available Sthana strength, combustion, motion and unresolved war status. No full Shadbala or yoga fruition is inferred from a partial calculation. Gajakesari angular candidate is explicitly distinguished from strict registry conditions.
+- Every exact clipped MD/AD/PD interval from the shared 120-year Vimshottari tree; the interval is eligible for a matched screen only when at least one primary participant is the actual active lord. A mitigating lord alone does not activate Neechabhanga. Outside computed lifetime coverage is explicitly marked. Fractional tree endpoints are ceiled to integer milliseconds at both boundaries.
+- KP star, sub and SSL house links for each period lord, using shared Placidus data. Absent/mismatched KP data remains unknown. Direct participant's period KP screen is separate from Sun/Moon transit trigger evidence; Jupiter/Saturn slow context is shown. This is not a new yoga-specific cusp promise.
+- Gochara: seven classical planets, natural nature, sign occupancy and full aspects, with relevant natal participant contacts; no node aspects in this layer. The shared nature convention distinguishes Moon phase and Mercury's association.
+- SBC: one consistent Rau snapshot per instant (shared with transit), target house sign / ruling star and participant natal-star target cells, distinct geometric and special Vedha contacts, benefic/malefic names and separate personal Janma caution. Incomplete ephemeris, rays, or target data is not treated as clear.
+- Varshaphala: exact containing solar-return year + actual Mudda period; year lord and Muntha context; reuse returned chart intervals. No invented annual activation dates.
+- Bounded sampling: every Dasha interval is listed, but at most 72 distinct eligible PD midpoints are evaluated. Preserve one representative per matched yoga when possible and spread remaining points over range. Up to 10 return charts; only containing sampled years are evaluated. A dot is evidence at that instant, **not** an uninterrupted transit window. Separate blue Dasha bands, green supportive / red challenging / amber mixed / gray neutral / slate-blue incomplete markers. Missing layers override combined tone while known flags remain visible. No uncalibrated weighting or probability.
+- All-yoga overview, individual focus, filters, 16-row pagination, expandable evidence, and CSV containing every yoga/PD interval. Client-side offline, no new external dependencies.
+
+## Validation (reference only)
+Bundled Swiss Ephemeris WASM; fixed reference profile: 7 Oct 1977 23:45, Mumbai, Lahiri. Deterministic existing reference starts 17 Dec 2026 18:00 UTC (17 Dec 23:30 Mumbai) and spans 3 × 365.25 days. This is a regression fixture, not an assertion about today's actual situation.
+- Entire reference range covered: 27 exact PD intervals, all 27 sampled, 4 exact annual charts; 36 yoga/interval samples.
+- Bhadra: structural match, Mercury participant in 3 PD intervals; Mercury combust under configured orb; D9 Aries, D10 Virgo. Full classical strength not established.
+- Gajakesari: angular candidate only, strict registry screen not matched. 27 direct participant intervals, including 27 with MD participation, 9 AD and 6 PD. Jupiter D9 Capricorn. Candidate is not a confirmed result.
+- Budha-Aditya: same-sign candidate, 6 participant intervals; local non-combust qualifier not matched.
+- All 36 combined sampled results mixed. This reflects simultaneous positive and caution links, not failed execution, exact events, or a forecast guarantee.
+- Regression independently compares clipped PD boundaries against shared lifetime tree, transit longitudes against Swiss calculations and each active KP star/sub/SSL profile against existing KP function. All 78 non-HTTP tests and HTTP asset smoke passed (79/79), 172 local assets returned HTTP 200. Standalone preview scripts parsed/executed in a VM and filters, pagination and stale-render behavior exercised with mock DOM contracts. Real interactive Chrome E2E could not run because the browser executable was unavailable in this workspace. Asset smoke is HTTP delivery only.
+- Fixture: docs/validation/ASTRO_AGENT43_YOGA_TIMELINE_SWISS.json; interactive frozen report: docs/validation/ASTRO_AGENT43_YOGA_TIMELINE_PREVIEW.html; regression inventory in ASTRO_AGENT43_REGRESSION_RESULTS.json.
+
+## Limits and next stage
+Traditional interpretive links are not scientifically validated predictions. Do not use these grades for medical, safety, financial or legal decisions. Continuous transit-boundary refinement is not included in this yoga panel (existing event boundary module remains separate). Agent44 proposal: extend the formation catalogue with separately attributed Raja, Dhana and other yoga families and explicit exceptions, then connect historical timeline review without implying predictive validation.

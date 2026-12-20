@@ -40,7 +40,7 @@ function transitCheck(raw,profiles,event,lords,lordFn=root.KP_PREDICTION_13?.kpl
 }
 // Resolve return-to-return year from the profile's fixed offset, NOT the
 // civil January boundary and NOT the viewer's current divisional chart.
-function makeAnnualProvider(natal,b,{maxYears=10}={}){
+function makeAnnualProvider(natal,b,{maxYears=10,profileScoped=false,birthJD=null}={}){
  maxYears=fin(maxYears)?Math.max(1,Math.min(10,Math.floor(maxYears))):10;
  const V=root.VARSHAPHALA,returns=new Map(),charts=new Map();
  const natalSun=natal?.planets?.Sun?.sid,off=Number(b?.utcOff),key=birthKey(b);
@@ -51,7 +51,7 @@ function makeAnnualProvider(natal,b,{maxYears=10}={}){
  };
  function at(t){
    if(!V?.findSolarReturn||!V?.castAnnualChart||!fin(natalSun)||!fin(off)||!fin(t))return {error:'Annual chart provider unavailable.'};
-   if(birthKey(root.BIRTH)!==key)return {error:'Birth settings changed.'};
+   if(birthKey(profileScoped?b:root.BIRTH)!==key)return {error:'Birth settings changed.'};
    if(b.ephem==='swiss'&&(!root.sweLoaded||!root.swe))return {error:'Swiss Ephemeris not loaded.'};
    const civil=new Date(t+off*3600000).getUTCFullYear();
    if(charts.size>=maxYears&&!charts.has(civil)&&!charts.has(civil-1))return {error:'Annual calculation budget reached; narrow the date range.'};
@@ -61,7 +61,7 @@ function makeAnnualProvider(natal,b,{maxYears=10}={}){
    if(!start||!end||t<ms(start.jd)||t>=ms(end.jd))return {error:'No containing solar-return interval.'};
    if(!charts.has(year)){
      if(charts.size>=maxYears)return {error:'Annual calculation budget reached; narrow the date range.'};
-     const v=V.castAnnualChart(year);info.yearCharts++;
+     const v=profileScoped?V.castAnnualChart(year,{birth:b,natal,birthJD,summaryOnly:true}):V.castAnnualChart(year);info.yearCharts++;
      if(!v||!fin(v.varshapraveshJD)||Math.abs(ms(v.varshapraveshJD)-ms(start.jd))>2000){charts.set(year,null);}
      else charts.set(year,{year,start:ms(start.jd),end:ms(end.jd),yearLord:v.yearLord,yearLordHouse:v.yearLordHouse,yearLordMethod:v.yearLordMethod,munthaHouse:v.muntha?.house,munthaLord:v.muntha?.lord,mudda:K().annualPeriods(v,end.jd,'mudda')});
    }

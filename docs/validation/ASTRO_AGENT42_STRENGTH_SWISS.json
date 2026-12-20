@@ -1,0 +1,3530 @@
+{
+  "status": "partial",
+  "reference": 1797530400000,
+  "at": 245096100000,
+  "offset": 5.5,
+  "time": {
+    "at": 245096100000,
+    "offset": 5.5,
+    "localMeanHour": 23.108513333339943,
+    "nata": 55.54256666669971,
+    "solar": {
+      "daylight": false,
+      "start": 245076738680,
+      "end": 245120436596,
+      "part": 1,
+      "calendar": {
+        "ahargana": 714404151586,
+        "dayLord": "Venus",
+        "varshaLord": "Jupiter",
+        "maasaLord": "Jupiter",
+        "method": "Santanam anchor 1860-01-01; configured Savana 360-day year / 30-day month"
+      },
+      "thirdLord": "Venus",
+      "vedicSunrise": 245034021893,
+      "dayLord": "Venus",
+      "hourIndex": 17,
+      "horaLord": "Saturn",
+      "method": "NOAA sunrise/sunset; fixed 60-minute Hora from sunrise (Santanam note)."
+    }
+  },
+  "tropical": {
+    "ayanamsa": 23.546517446895034,
+    "planets": {
+      "Sun": 194.36299799557025,
+      "Moon": 130.9937326828802,
+      "Mars": 110.99623187698973,
+      "Mercury": 185.98030981567297,
+      "Jupiter": 95.6853842455032,
+      "Venus": 168.50996982346214,
+      "Saturn": 146.98966979990092
+    },
+    "source": "Selected computed D1 Sayana positions, checked against sidereal longitude and ayanamsa"
+  },
+  "angles": {
+    "1": 76.89423415489495,
+    "4": 159.61687028397228,
+    "7": 256.894234154895,
+    "10": 339.6168702839723,
+    "source": "Computed sidereal Asc/IC/Desc/MC, confirmed against D1 Lagna"
+  },
+  "rows": [
+    {
+      "planet": "Sun",
+      "status": "partial",
+      "required": 390,
+      "fullTotal": null,
+      "fullRatio": null,
+      "sthana": 170.39450648377493,
+      "sthanaParts": {
+        "uccha": 6.394506483774914,
+        "kendra": 60,
+        "oddEven": 0,
+        "drekkana": 0,
+        "saptavargaja": 104,
+        "vargas": [
+          {
+            "div": 1,
+            "sign": 5,
+            "signName": "Virgo",
+            "ruler": "Mercury",
+            "relation": "Enemy",
+            "points": 4
+          },
+          {
+            "div": 2,
+            "sign": 4,
+            "signName": "Leo",
+            "ruler": "Sun",
+            "relation": "Own",
+            "points": 30
+          },
+          {
+            "div": 3,
+            "sign": 1,
+            "signName": "Taurus",
+            "ruler": "Venus",
+            "relation": "Neutral",
+            "points": 10
+          },
+          {
+            "div": 7,
+            "sign": 3,
+            "signName": "Cancer",
+            "ruler": "Moon",
+            "relation": "Great friend",
+            "points": 20
+          },
+          {
+            "div": 9,
+            "sign": 3,
+            "signName": "Cancer",
+            "ruler": "Moon",
+            "relation": "Great friend",
+            "points": 20
+          },
+          {
+            "div": 12,
+            "sign": 1,
+            "signName": "Taurus",
+            "ruler": "Venus",
+            "relation": "Neutral",
+            "points": 10
+          },
+          {
+            "div": 30,
+            "sign": 9,
+            "signName": "Capricorn",
+            "ruler": "Saturn",
+            "relation": "Neutral",
+            "points": 10
+          }
+        ]
+      },
+      "dig": 3.733203421567661,
+      "digFrom": 4,
+      "naisargika": 60,
+      "kala": {
+        "natonnata": 4.457433333300287,
+        "paksha": 38.87691156243663,
+        "tribhaga": 0,
+        "dina": 0,
+        "hora": 0,
+        "ayana": 22.818501002214873,
+        "varsha": 0,
+        "maasa": 0,
+        "yuddha": 0
+      },
+      "kalaSubtotal": 66.15284589795179,
+      "kalaKnown": 9,
+      "kalaComplete": true,
+      "ayana": {
+        "longitude": 194.36299799557025,
+        "quadrantArc": 14.362997995570254,
+        "khanda": 21.54449699335538,
+        "north": false,
+        "base": 22.818501002214873
+      },
+      "cheshta": 22.818501002214873,
+      "cheshtaKendra": 75.63700200442975,
+      "cheshtaSource": "BPHS 27.18 un-doubled Ayana base; BPHS 28 solar Kendra separately",
+      "ray": {
+        "ucchaRasmi": 1.6394506483774913,
+        "cheshtaRasmi": 3.521233400147658,
+        "shubha": 2.580342024262575,
+        "ashubha": 5.419657975737425,
+        "ishta": 15.80342024262575,
+        "kashta": 44.19657975737425
+      },
+      "geometric": {
+        "ishta": 12.079447529116859,
+        "kashta": 44.64451369932593
+      },
+      "drik": -13.456816001716554,
+      "drikVariant": 23.547289154558612,
+      "aspects": [
+        {
+          "source": "Moon",
+          "arc": 63.36926531269012,
+          "base": 18.369265312690118,
+          "value": 18.369265312690118,
+          "special": false,
+          "nature": "challenging",
+          "signed": -4.592316328172529
+        },
+        {
+          "source": "Mars",
+          "arc": 83.36676611858059,
+          "base": 38.366766118580585,
+          "value": 50.05014917787088,
+          "special": true,
+          "nature": "challenging",
+          "signed": -12.51253729446772
+        },
+        {
+          "source": "Mercury",
+          "arc": 8.382688179897286,
+          "base": 0,
+          "value": 0,
+          "special": false,
+          "nature": "challenging",
+          "signed": 0
+        },
+        {
+          "source": "Jupiter",
+          "arc": 98.67761375006711,
+          "base": 40.661193124966445,
+          "value": 49.338806875033555,
+          "special": true,
+          "nature": "supportive",
+          "signed": 12.334701718758389
+        },
+        {
+          "source": "Venus",
+          "arc": 25.85302817210811,
+          "base": 0,
+          "value": 0,
+          "special": false,
+          "nature": "supportive",
+          "signed": 0
+        },
+        {
+          "source": "Saturn",
+          "arc": 47.37332819566939,
+          "base": 8.686664097834694,
+          "value": 34.746656391338774,
+          "special": true,
+          "nature": "challenging",
+          "signed": -8.686664097834694
+        }
+      ],
+      "conditions": {
+        "dignity": "Enemy sign",
+        "nature": "Natural malefic",
+        "functional": {
+          "support": [],
+          "challenge": [],
+          "context": [
+            3
+          ]
+        },
+        "combust": {
+          "label": "Not applicable",
+          "tone": "neutral",
+          "applicable": false
+        },
+        "motion": {
+          "label": "Direct luminary motion",
+          "tone": "neutral",
+          "speed": 0.9872565362899959,
+          "source": "Swiss natal ecliptic speed"
+        },
+        "avastha": "Kumara (developing)",
+        "maitri": {
+          "natural": "Neutral",
+          "temporary": "Enemy",
+          "compound": "Enemy",
+          "relative": 1,
+          "tone": "challenging"
+        },
+        "war": [],
+        "mitigation": null
+      },
+      "charts": [
+        {
+          "div": 1,
+          "sign": "Virgo",
+          "signIndex": 5,
+          "house": 4,
+          "tulya": 4,
+          "label": "Other sign"
+        },
+        {
+          "div": 9,
+          "sign": "Cancer",
+          "signIndex": 3,
+          "house": 5,
+          "tulya": 2,
+          "label": "Other sign"
+        },
+        {
+          "div": 10,
+          "sign": "Scorpio",
+          "signIndex": 7,
+          "house": 1,
+          "tulya": 6,
+          "label": "Other sign"
+        }
+      ],
+      "active": []
+    },
+    {
+      "planet": "Moon",
+      "status": "partial",
+      "required": 360,
+      "fullTotal": null,
+      "fullRatio": null,
+      "sthana": 205.18426158800494,
+      "sthanaParts": {
+        "uccha": 35.18426158800495,
+        "kendra": 30,
+        "oddEven": 15,
+        "drekkana": 0,
+        "saptavargaja": 125,
+        "vargas": [
+          {
+            "div": 1,
+            "sign": 3,
+            "signName": "Cancer",
+            "ruler": "Moon",
+            "relation": "Own",
+            "points": 30
+          },
+          {
+            "div": 2,
+            "sign": 4,
+            "signName": "Leo",
+            "ruler": "Sun",
+            "relation": "Great friend",
+            "points": 20
+          },
+          {
+            "div": 3,
+            "sign": 7,
+            "signName": "Scorpio",
+            "ruler": "Mars",
+            "relation": "Friend",
+            "points": 15
+          },
+          {
+            "div": 7,
+            "sign": 1,
+            "signName": "Taurus",
+            "ruler": "Venus",
+            "relation": "Friend",
+            "points": 15
+          },
+          {
+            "div": 9,
+            "sign": 8,
+            "signName": "Sagittarius",
+            "ruler": "Jupiter",
+            "relation": "Friend",
+            "points": 15
+          },
+          {
+            "div": 12,
+            "sign": 9,
+            "signName": "Capricorn",
+            "ruler": "Saturn",
+            "relation": "Friend",
+            "points": 15
+          },
+          {
+            "div": 30,
+            "sign": 11,
+            "signName": "Pisces",
+            "ruler": "Jupiter",
+            "relation": "Friend",
+            "points": 15
+          }
+        ]
+      },
+      "dig": 42.61011498400429,
+      "digFrom": 10,
+      "naisargika": 51.42857142857143,
+      "kala": {
+        "natonnata": 55.54256666669971,
+        "paksha": 21.12308843756337,
+        "tribhaga": 0,
+        "dina": 0,
+        "hora": 0,
+        "ayana": 8.031035317056071,
+        "varsha": 0,
+        "maasa": 0,
+        "yuddha": 0
+      },
+      "kalaSubtotal": 84.69669042131915,
+      "kalaKnown": 9,
+      "kalaComplete": true,
+      "ayana": {
+        "longitude": 130.9937326828802,
+        "quadrantArc": 49.00626731711981,
+        "khanda": 65.90689404883179,
+        "north": true,
+        "base": 8.031035317056071
+      },
+      "cheshta": 21.12308843756337,
+      "cheshtaKendra": 63.36926531269012,
+      "cheshtaSource": "BPHS 27.18 elongation-based Paksha, un-doubled",
+      "ray": {
+        "ucchaRasmi": 4.518426158800495,
+        "cheshtaRasmi": 3.1123088437563373,
+        "shubha": 3.8153675012784163,
+        "ashubha": 4.184632498721584,
+        "ishta": 28.153675012784163,
+        "kashta": 31.846324987215837
+      },
+      "geometric": {
+        "ishta": 27.261699674337848,
+        "kashta": 31.06057416725733
+      },
+      "drik": 0.24238539058585928,
+      "drikVariant": 2.2330160546022313,
+      "aspects": [
+        {
+          "source": "Sun",
+          "arc": 296.6307346873099,
+          "base": 1.6846326563450589,
+          "value": 1.6846326563450589,
+          "special": false,
+          "nature": "challenging",
+          "signed": -0.4211581640862647
+        },
+        {
+          "source": "Mars",
+          "arc": 19.997500805890468,
+          "base": 0,
+          "value": 0,
+          "special": false,
+          "nature": "challenging",
+          "signed": 0
+        },
+        {
+          "source": "Mercury",
+          "arc": 305.01342286720717,
+          "base": 0,
+          "value": 0,
+          "special": false,
+          "nature": "challenging",
+          "signed": 0
+        },
+        {
+          "source": "Jupiter",
+          "arc": 35.30834843737699,
+          "base": 2.654174218688496,
+          "value": 2.654174218688496,
+          "special": false,
+          "nature": "supportive",
+          "signed": 0.663543554672124
+        },
+        {
+          "source": "Venus",
+          "arc": 322.483762859418,
+          "base": 0,
+          "value": 0,
+          "special": false,
+          "nature": "supportive",
+          "signed": 0
+        },
+        {
+          "source": "Saturn",
+          "arc": 344.00406288297927,
+          "base": 0,
+          "value": 0,
+          "special": false,
+          "nature": "challenging",
+          "signed": 0
+        }
+      ],
+      "conditions": {
+        "dignity": "Own sign",
+        "nature": "Waning/new Moon · malefic",
+        "functional": {
+          "support": [],
+          "challenge": [],
+          "context": [
+            2
+          ]
+        },
+        "combust": {
+          "label": "Outside combustion orb",
+          "tone": "neutral",
+          "applicable": true,
+          "active": false,
+          "angle": 63.36926531269012,
+          "orb": 12,
+          "rule": "Existing app fixed longitude orb; direct/retro-specific variants not applied"
+        },
+        "motion": {
+          "label": "Direct luminary motion",
+          "tone": "neutral",
+          "speed": 12.520813922599578,
+          "source": "Swiss natal ecliptic speed"
+        },
+        "avastha": "Yuva (mature)",
+        "maitri": {
+          "natural": "Own",
+          "temporary": "—",
+          "compound": "Own",
+          "tone": "neutral"
+        },
+        "war": [],
+        "mitigation": null
+      },
+      "charts": [
+        {
+          "div": 1,
+          "sign": "Cancer",
+          "signIndex": 3,
+          "house": 2,
+          "tulya": 2,
+          "label": "Own sign"
+        },
+        {
+          "div": 9,
+          "sign": "Sagittarius",
+          "signIndex": 8,
+          "house": 10,
+          "tulya": 7,
+          "label": "Other sign"
+        },
+        {
+          "div": 10,
+          "sign": "Leo",
+          "signIndex": 4,
+          "house": 10,
+          "tulya": 3,
+          "label": "Other sign"
+        }
+      ],
+      "active": [
+        {
+          "level": "MD",
+          "lord": "Moon",
+          "start": 1791569994597.816,
+          "end": 2107145994597.816,
+          "active": true,
+          "links": [
+            2,
+            4,
+            8
+          ],
+          "planetTheme": "family continuity, speech and comfort",
+          "owned": [
+            2
+          ],
+          "occupied": 2,
+          "dispositor": 2,
+          "star": 4,
+          "aspected": [
+            8
+          ],
+          "nature": "challenging",
+          "dignity": "Own sign",
+          "kp": {
+            "planet": "Moon",
+            "nakshatra": "Ashlesha",
+            "star": "Mercury",
+            "sub": "Mercury",
+            "ssl": "Sun",
+            "direct": [
+              2
+            ],
+            "starHouses": [
+              1,
+              4
+            ],
+            "combined": [
+              1,
+              2,
+              4
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              2,
+              3,
+              4
+            ],
+            "sources": {
+              "1": [
+                "star-lord Mercury cusp ownership"
+              ],
+              "2": [
+                "Moon occupation",
+                "Moon cusp ownership"
+              ],
+              "4": [
+                "star-lord Mercury occupation",
+                "star-lord Mercury cusp ownership"
+              ]
+            },
+            "subStar": "Moon"
+          }
+        },
+        {
+          "level": "AD",
+          "lord": "Moon",
+          "start": 1791569994597.816,
+          "end": 1817867994597.816,
+          "active": true,
+          "links": [
+            2,
+            4,
+            8
+          ],
+          "planetTheme": "family continuity, speech and comfort",
+          "owned": [
+            2
+          ],
+          "occupied": 2,
+          "dispositor": 2,
+          "star": 4,
+          "aspected": [
+            8
+          ],
+          "nature": "challenging",
+          "dignity": "Own sign",
+          "kp": {
+            "planet": "Moon",
+            "nakshatra": "Ashlesha",
+            "star": "Mercury",
+            "sub": "Mercury",
+            "ssl": "Sun",
+            "direct": [
+              2
+            ],
+            "starHouses": [
+              1,
+              4
+            ],
+            "combined": [
+              1,
+              2,
+              4
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              2,
+              3,
+              4
+            ],
+            "sources": {
+              "1": [
+                "star-lord Mercury cusp ownership"
+              ],
+              "2": [
+                "Moon occupation",
+                "Moon cusp ownership"
+              ],
+              "4": [
+                "star-lord Mercury occupation",
+                "star-lord Mercury cusp ownership"
+              ]
+            },
+            "subStar": "Moon"
+          }
+        }
+      ]
+    },
+    {
+      "planet": "Mars",
+      "status": "partial",
+      "required": 300,
+      "fullTotal": null,
+      "fullRatio": null,
+      "sthana": 210.18342852330176,
+      "sthanaParts": {
+        "uccha": 10.183428523301776,
+        "kendra": 60,
+        "oddEven": 30,
+        "drekkana": 0,
+        "saptavargaja": 110,
+        "vargas": [
+          {
+            "div": 1,
+            "sign": 2,
+            "signName": "Gemini",
+            "ruler": "Mercury",
+            "relation": "Neutral",
+            "points": 10
+          },
+          {
+            "div": 2,
+            "sign": 3,
+            "signName": "Cancer",
+            "ruler": "Moon",
+            "relation": "Great friend",
+            "points": 20
+          },
+          {
+            "div": 3,
+            "sign": 10,
+            "signName": "Aquarius",
+            "ruler": "Saturn",
+            "relation": "Friend",
+            "points": 15
+          },
+          {
+            "div": 7,
+            "sign": 8,
+            "signName": "Sagittarius",
+            "ruler": "Jupiter",
+            "relation": "Neutral",
+            "points": 10
+          },
+          {
+            "div": 9,
+            "sign": 2,
+            "signName": "Gemini",
+            "ruler": "Mercury",
+            "relation": "Neutral",
+            "points": 10
+          },
+          {
+            "div": 12,
+            "sign": 0,
+            "signName": "Aries",
+            "ruler": "Mars",
+            "relation": "Own",
+            "points": 30
+          },
+          {
+            "div": 30,
+            "sign": 6,
+            "signName": "Libra",
+            "ruler": "Venus",
+            "relation": "Friend",
+            "points": 15
+          }
+        ]
+      },
+      "dig": 24.0557186179592,
+      "digFrom": 4,
+      "naisargika": 17.142857142857142,
+      "kala": {
+        "natonnata": 55.54256666669971,
+        "paksha": 38.87691156243663,
+        "tribhaga": 0,
+        "dina": 0,
+        "hora": 0,
+        "ayana": 57.20050241640137,
+        "varsha": 0,
+        "maasa": 0,
+        "yuddha": 0
+      },
+      "kalaSubtotal": 151.6199806455377,
+      "kalaKnown": 9,
+      "kalaComplete": true,
+      "ayana": {
+        "longitude": 110.99623187698973,
+        "quadrantArc": 69.00376812301027,
+        "khanda": 81.6015072492041,
+        "north": true,
+        "base": 57.20050241640137
+      },
+      "cheshta": null,
+      "cheshtaKendra": null,
+      "cheshtaSource": "Classical mean / true / fast-apex Kendra unavailable",
+      "ray": null,
+      "geometric": null,
+      "drik": -4.793855507157986,
+      "drikVariant": 4.571193204519076,
+      "aspects": [
+        {
+          "source": "Sun",
+          "arc": 276.6332338814194,
+          "base": 11.683383059290293,
+          "value": 11.683383059290293,
+          "special": false,
+          "nature": "challenging",
+          "signed": -2.920845764822573
+        },
+        {
+          "source": "Moon",
+          "arc": 340.00249919410953,
+          "base": 0,
+          "value": 0,
+          "special": false,
+          "nature": "challenging",
+          "signed": 0
+        },
+        {
+          "source": "Mercury",
+          "arc": 285.0159220613167,
+          "base": 7.49203896934165,
+          "value": 7.49203896934165,
+          "special": false,
+          "nature": "challenging",
+          "signed": -1.8730097423354124
+        },
+        {
+          "source": "Jupiter",
+          "arc": 15.310847631486524,
+          "base": 0,
+          "value": 0,
+          "special": false,
+          "nature": "supportive",
+          "signed": 0
+        },
+        {
+          "source": "Venus",
+          "arc": 302.4862620535275,
+          "base": 0,
+          "value": 0,
+          "special": false,
+          "nature": "supportive",
+          "signed": 0
+        },
+        {
+          "source": "Saturn",
+          "arc": 324.0065620770888,
+          "base": 0,
+          "value": 0,
+          "special": false,
+          "nature": "challenging",
+          "signed": 0
+        }
+      ],
+      "conditions": {
+        "dignity": "Neutral sign",
+        "nature": "Natural malefic",
+        "functional": {
+          "support": [],
+          "challenge": [
+            6
+          ],
+          "context": [
+            11
+          ]
+        },
+        "combust": {
+          "label": "Outside combustion orb",
+          "tone": "neutral",
+          "applicable": true,
+          "active": false,
+          "angle": 83.36676611858059,
+          "orb": 17,
+          "rule": "Existing app fixed longitude orb; direct/retro-specific variants not applied"
+        },
+        "motion": {
+          "label": "Direct / slower",
+          "tone": "neutral",
+          "speed": 0.5142298252767431,
+          "source": "Swiss natal ecliptic speed",
+          "ratio": 0.9813546283907311,
+          "mean": 0.524,
+          "retro": false
+        },
+        "avastha": "Mrita (inactive)",
+        "maitri": {
+          "natural": "Enemy",
+          "temporary": "Friend",
+          "compound": "Neutral",
+          "relative": 4,
+          "tone": "neutral"
+        },
+        "war": [],
+        "mitigation": null
+      },
+      "charts": [
+        {
+          "div": 1,
+          "sign": "Gemini",
+          "signIndex": 2,
+          "house": 1,
+          "tulya": 1,
+          "label": "Other sign"
+        },
+        {
+          "div": 9,
+          "sign": "Gemini",
+          "signIndex": 2,
+          "house": 4,
+          "tulya": 1,
+          "label": "Other sign"
+        },
+        {
+          "div": 10,
+          "sign": "Pisces",
+          "signIndex": 11,
+          "house": 5,
+          "tulya": 10,
+          "label": "Other sign"
+        }
+      ],
+      "active": []
+    },
+    {
+      "planet": "Mercury",
+      "status": "partial",
+      "required": 420,
+      "fullTotal": null,
+      "fullRatio": null,
+      "sthana": 269.14459745625936,
+      "sthanaParts": {
+        "uccha": 59.144597456259326,
+        "kendra": 60,
+        "oddEven": 15,
+        "drekkana": 15,
+        "saptavargaja": 120,
+        "vargas": [
+          {
+            "div": 1,
+            "sign": 5,
+            "signName": "Virgo",
+            "ruler": "Mercury",
+            "relation": "Own",
+            "points": 30
+          },
+          {
+            "div": 2,
+            "sign": 3,
+            "signName": "Cancer",
+            "ruler": "Moon",
+            "relation": "Neutral",
+            "points": 10
+          },
+          {
+            "div": 3,
+            "sign": 9,
+            "signName": "Capricorn",
+            "ruler": "Saturn",
+            "relation": "Friend",
+            "points": 15
+          },
+          {
+            "div": 7,
+            "sign": 1,
+            "signName": "Taurus",
+            "ruler": "Venus",
+            "relation": "Great friend",
+            "points": 20
+          },
+          {
+            "div": 9,
+            "sign": 0,
+            "signName": "Aries",
+            "ruler": "Mars",
+            "relation": "Friend",
+            "points": 15
+          },
+          {
+            "div": 12,
+            "sign": 9,
+            "signName": "Capricorn",
+            "ruler": "Saturn",
+            "relation": "Friend",
+            "points": 15
+          },
+          {
+            "div": 30,
+            "sign": 11,
+            "signName": "Pisces",
+            "ruler": "Jupiter",
+            "relation": "Friend",
+            "points": 15
+          }
+        ]
+      },
+      "dig": 31.486813928705676,
+      "digFrom": 7,
+      "naisargika": 25.714285714285715,
+      "kala": {
+        "natonnata": 60,
+        "paksha": 21.12308843756337,
+        "tribhaga": 0,
+        "dina": 0,
+        "hora": 0,
+        "ayana": 32.990154907836484,
+        "varsha": 0,
+        "maasa": 0,
+        "yuddha": 0
+      },
+      "kalaSubtotal": 114.11324334539985,
+      "kalaKnown": 9,
+      "kalaComplete": true,
+      "ayana": {
+        "longitude": 185.98030981567297,
+        "quadrantArc": 5.9803098156729675,
+        "khanda": 8.970464723509451,
+        "north": false,
+        "base": 32.990154907836484
+      },
+      "cheshta": null,
+      "cheshtaKendra": null,
+      "cheshtaSource": "Classical mean / true / fast-apex Kendra unavailable",
+      "ray": null,
+      "geometric": null,
+      "drik": -5.700805680220164,
+      "drikVariant": 28.15979140859352,
+      "aspects": [
+        {
+          "source": "Sun",
+          "arc": 351.6173118201027,
+          "base": 0,
+          "value": 0,
+          "special": false,
+          "nature": "challenging",
+          "signed": 0
+        },
+        {
+          "source": "Moon",
+          "arc": 54.98657713279283,
+          "base": 12.493288566396416,
+          "value": 12.493288566396416,
+          "special": false,
+          "nature": "challenging",
+          "signed": -3.123322141599104
+        },
+        {
+          "source": "Mars",
+          "arc": 74.9840779386833,
+          "base": 29.9840779386833,
+          "value": 37.47611690802495,
+          "special": true,
+          "nature": "challenging",
+          "signed": -9.369029227006237
+        },
+        {
+          "source": "Jupiter",
+          "arc": 90.29492557016982,
+          "base": 44.85253721491509,
+          "value": 45.14746278508491,
+          "special": true,
+          "nature": "supportive",
+          "signed": 11.286865696271228
+        },
+        {
+          "source": "Venus",
+          "arc": 17.470339992210825,
+          "base": 0,
+          "value": 0,
+          "special": false,
+          "nature": "supportive",
+          "signed": 0
+        },
+        {
+          "source": "Saturn",
+          "arc": 38.9906400157721,
+          "base": 4.4953200078860505,
+          "value": 17.981280031544202,
+          "special": true,
+          "nature": "challenging",
+          "signed": -4.4953200078860505
+        }
+      ],
+      "conditions": {
+        "dignity": "Exalted sign",
+        "nature": "Mercury · malefic association",
+        "functional": {
+          "support": [
+            1
+          ],
+          "challenge": [],
+          "context": [
+            4
+          ]
+        },
+        "combust": {
+          "label": "Astangata (combust)",
+          "tone": "challenging",
+          "applicable": true,
+          "active": true,
+          "angle": 8.382688179897286,
+          "orb": 14,
+          "rule": "Existing app fixed longitude orb; direct/retro-specific variants not applied"
+        },
+        "motion": {
+          "label": "Atigami (very fast, app threshold)",
+          "tone": "neutral",
+          "speed": 1.775796879659239,
+          "source": "Swiss natal ecliptic speed",
+          "ratio": 1.8010110341371592,
+          "mean": 0.986,
+          "retro": false
+        },
+        "avastha": "Yuva (mature)",
+        "maitri": {
+          "natural": "Own",
+          "temporary": "—",
+          "compound": "Own",
+          "tone": "neutral"
+        },
+        "war": [],
+        "mitigation": null
+      },
+      "charts": [
+        {
+          "div": 1,
+          "sign": "Virgo",
+          "signIndex": 5,
+          "house": 4,
+          "tulya": 4,
+          "label": "Exalted sign"
+        },
+        {
+          "div": 9,
+          "sign": "Aries",
+          "signIndex": 0,
+          "house": 2,
+          "tulya": 11,
+          "label": "Other sign"
+        },
+        {
+          "div": 10,
+          "sign": "Virgo",
+          "signIndex": 5,
+          "house": 11,
+          "tulya": 4,
+          "label": "Exalted sign"
+        }
+      ],
+      "active": []
+    },
+    {
+      "planet": "Jupiter",
+      "status": "partial",
+      "required": 390,
+      "fullTotal": null,
+      "fullRatio": null,
+      "sthana": 242.37962226620272,
+      "sthanaParts": {
+        "uccha": 52.379622266202716,
+        "kendra": 60,
+        "oddEven": 15,
+        "drekkana": 0,
+        "saptavargaja": 115,
+        "vargas": [
+          {
+            "div": 1,
+            "sign": 2,
+            "signName": "Gemini",
+            "ruler": "Mercury",
+            "relation": "Neutral",
+            "points": 10
+          },
+          {
+            "div": 2,
+            "sign": 4,
+            "signName": "Leo",
+            "ruler": "Sun",
+            "relation": "Great friend",
+            "points": 20
+          },
+          {
+            "div": 3,
+            "sign": 6,
+            "signName": "Libra",
+            "ruler": "Venus",
+            "relation": "Neutral",
+            "points": 10
+          },
+          {
+            "div": 7,
+            "sign": 4,
+            "signName": "Leo",
+            "ruler": "Sun",
+            "relation": "Great friend",
+            "points": 20
+          },
+          {
+            "div": 9,
+            "sign": 9,
+            "signName": "Capricorn",
+            "ruler": "Saturn",
+            "relation": "Friend",
+            "points": 15
+          },
+          {
+            "div": 12,
+            "sign": 6,
+            "signName": "Libra",
+            "ruler": "Venus",
+            "relation": "Neutral",
+            "points": 10
+          },
+          {
+            "div": 30,
+            "sign": 8,
+            "signName": "Sagittarius",
+            "ruler": "Jupiter",
+            "relation": "Own",
+            "points": 30
+          }
+        ]
+      },
+      "dig": 58.41487754790438,
+      "digFrom": 7,
+      "naisargika": 34.285714285714285,
+      "kala": {
+        "natonnata": 4.457433333300287,
+        "paksha": 21.12308843756337,
+        "tribhaga": 60,
+        "dina": 0,
+        "hora": 0,
+        "ayana": 59.241948767266244,
+        "varsha": 15,
+        "maasa": 30,
+        "yuddha": 0
+      },
+      "kalaSubtotal": 189.8224705381299,
+      "kalaKnown": 9,
+      "kalaComplete": true,
+      "ayana": {
+        "longitude": 95.6853842455032,
+        "quadrantArc": 84.3146157544968,
+        "khanda": 87.72584630179873,
+        "north": true,
+        "base": 59.241948767266244
+      },
+      "cheshta": null,
+      "cheshtaKendra": null,
+      "cheshtaSource": "Classical mean / true / fast-apex Kendra unavailable",
+      "ray": null,
+      "geometric": null,
+      "drik": -7.018494217784742,
+      "drikVariant": 11.915834263571398,
+      "aspects": [
+        {
+          "source": "Sun",
+          "arc": 261.3223862499329,
+          "base": 19.338806875033555,
+          "value": 19.338806875033555,
+          "special": false,
+          "nature": "challenging",
+          "signed": -4.834701718758389
+        },
+        {
+          "source": "Moon",
+          "arc": 324.691651562623,
+          "base": 0,
+          "value": 0,
+          "special": false,
+          "nature": "challenging",
+          "signed": 0
+        },
+        {
+          "source": "Mars",
+          "arc": 344.6891523685135,
+          "base": 0,
+          "value": 0,
+          "special": false,
+          "nature": "challenging",
+          "signed": 0
+        },
+        {
+          "source": "Mercury",
+          "arc": 269.7050744298302,
+          "base": 15.147462785084912,
+          "value": 15.147462785084912,
+          "special": false,
+          "nature": "challenging",
+          "signed": -3.786865696271228
+        },
+        {
+          "source": "Venus",
+          "arc": 287.175414422041,
+          "base": 6.412292788979499,
+          "value": 6.412292788979499,
+          "special": false,
+          "nature": "supportive",
+          "signed": 1.6030731972448748
+        },
+        {
+          "source": "Saturn",
+          "arc": 308.6957144456023,
+          "base": 0,
+          "value": 0,
+          "special": false,
+          "nature": "challenging",
+          "signed": 0
+        }
+      ],
+      "conditions": {
+        "dignity": "Neutral sign",
+        "nature": "Natural benefic",
+        "functional": {
+          "support": [],
+          "challenge": [],
+          "context": [
+            7,
+            10
+          ]
+        },
+        "combust": {
+          "label": "Outside combustion orb",
+          "tone": "neutral",
+          "applicable": true,
+          "active": false,
+          "angle": 98.67761375006711,
+          "orb": 11,
+          "rule": "Existing app fixed longitude orb; direct/retro-specific variants not applied"
+        },
+        "motion": {
+          "label": "Direct / slower",
+          "tone": "neutral",
+          "speed": 0.05416162271489558,
+          "source": "Swiss natal ecliptic speed",
+          "ratio": 0.6517644129349649,
+          "mean": 0.0831,
+          "retro": false
+        },
+        "avastha": "Yuva (mature)",
+        "maitri": {
+          "natural": "Enemy",
+          "temporary": "Friend",
+          "compound": "Neutral",
+          "relative": 4,
+          "tone": "neutral"
+        },
+        "war": [],
+        "mitigation": null
+      },
+      "charts": [
+        {
+          "div": 1,
+          "sign": "Gemini",
+          "signIndex": 2,
+          "house": 1,
+          "tulya": 1,
+          "label": "Other sign"
+        },
+        {
+          "div": 9,
+          "sign": "Capricorn",
+          "signIndex": 9,
+          "house": 11,
+          "tulya": 8,
+          "label": "Debilitated sign"
+        },
+        {
+          "div": 10,
+          "sign": "Libra",
+          "signIndex": 6,
+          "house": 12,
+          "tulya": 5,
+          "label": "Other sign"
+        }
+      ],
+      "active": []
+    },
+    {
+      "planet": "Venus",
+      "status": "partial",
+      "required": 330,
+      "fullTotal": null,
+      "fullRatio": null,
+      "sthana": 165.67884920781094,
+      "sthanaParts": {
+        "uccha": 10.67884920781095,
+        "kendra": 15,
+        "oddEven": 15,
+        "drekkana": 15,
+        "saptavargaja": 110,
+        "vargas": [
+          {
+            "div": 1,
+            "sign": 4,
+            "signName": "Leo",
+            "ruler": "Sun",
+            "relation": "Neutral",
+            "points": 10
+          },
+          {
+            "div": 2,
+            "sign": 3,
+            "signName": "Cancer",
+            "ruler": "Moon",
+            "relation": "Neutral",
+            "points": 10
+          },
+          {
+            "div": 3,
+            "sign": 0,
+            "signName": "Aries",
+            "ruler": "Mars",
+            "relation": "Friend",
+            "points": 15
+          },
+          {
+            "div": 7,
+            "sign": 9,
+            "signName": "Capricorn",
+            "ruler": "Saturn",
+            "relation": "Neutral",
+            "points": 10
+          },
+          {
+            "div": 9,
+            "sign": 7,
+            "signName": "Scorpio",
+            "ruler": "Mars",
+            "relation": "Friend",
+            "points": 15
+          },
+          {
+            "div": 12,
+            "sign": 1,
+            "signName": "Taurus",
+            "ruler": "Venus",
+            "relation": "Own",
+            "points": 30
+          },
+          {
+            "div": 30,
+            "sign": 2,
+            "signName": "Gemini",
+            "ruler": "Mercury",
+            "relation": "Great friend",
+            "points": 20
+          }
+        ]
+      },
+      "dig": 55.11552736419829,
+      "digFrom": 10,
+      "naisargika": 42.857142857142854,
+      "kala": {
+        "natonnata": 4.457433333300287,
+        "paksha": 21.12308843756337,
+        "tribhaga": 60,
+        "dina": 45,
+        "hora": 0,
+        "ayana": 35.74501508826893,
+        "varsha": 0,
+        "maasa": 0,
+        "yuddha": 0
+      },
+      "kalaSubtotal": 166.32553685913257,
+      "kalaKnown": 9,
+      "kalaComplete": true,
+      "ayana": {
+        "longitude": 168.50996982346214,
+        "quadrantArc": 11.490030176537857,
+        "khanda": 17.235045264806786,
+        "north": true,
+        "base": 35.74501508826893
+      },
+      "cheshta": null,
+      "cheshtaKendra": null,
+      "cheshtaSource": "Classical mean / true / fast-apex Kendra unavailable",
+      "ray": null,
+      "geometric": null,
+      "drik": 2.5773995086079395,
+      "drikVariant": 23.44583869207719,
+      "aspects": [
+        {
+          "source": "Sun",
+          "arc": 334.1469718278919,
+          "base": 0,
+          "value": 0,
+          "special": false,
+          "nature": "challenging",
+          "signed": 0
+        },
+        {
+          "source": "Moon",
+          "arc": 37.51623714058201,
+          "base": 3.7581185702910034,
+          "value": 3.7581185702910034,
+          "special": false,
+          "nature": "challenging",
+          "signed": -0.9395296425727508
+        },
+        {
+          "source": "Mars",
+          "arc": 57.513737946472475,
+          "base": 13.756868973236237,
+          "value": 13.756868973236237,
+          "special": false,
+          "nature": "challenging",
+          "signed": -3.4392172433090593
+        },
+        {
+          "source": "Mercury",
+          "arc": 342.5296600077892,
+          "base": 0,
+          "value": 0,
+          "special": false,
+          "nature": "challenging",
+          "signed": 0
+        },
+        {
+          "source": "Jupiter",
+          "arc": 72.824585577959,
+          "base": 27.824585577959,
+          "value": 27.824585577959,
+          "special": false,
+          "nature": "supportive",
+          "signed": 6.95614639448975
+        },
+        {
+          "source": "Saturn",
+          "arc": 21.520300023561276,
+          "base": 0,
+          "value": 0,
+          "special": false,
+          "nature": "challenging",
+          "signed": 0
+        }
+      ],
+      "conditions": {
+        "dignity": "Neutral sign",
+        "nature": "Natural benefic",
+        "functional": {
+          "support": [
+            5
+          ],
+          "challenge": [
+            12
+          ],
+          "context": []
+        },
+        "combust": {
+          "label": "Outside combustion orb",
+          "tone": "neutral",
+          "applicable": true,
+          "active": false,
+          "angle": 25.85302817210811,
+          "orb": 10,
+          "rule": "Existing app fixed longitude orb; direct/retro-specific variants not applied"
+        },
+        "motion": {
+          "label": "Fast direct",
+          "tone": "neutral",
+          "speed": 1.230741002898955,
+          "source": "Swiss natal ecliptic speed",
+          "ratio": 1.2482160272808873,
+          "mean": 0.986,
+          "retro": false
+        },
+        "avastha": "Mrita (inactive)",
+        "maitri": {
+          "natural": "Enemy",
+          "temporary": "Friend",
+          "compound": "Neutral",
+          "relative": 2,
+          "tone": "neutral"
+        },
+        "war": [],
+        "mitigation": null
+      },
+      "charts": [
+        {
+          "div": 1,
+          "sign": "Leo",
+          "signIndex": 4,
+          "house": 3,
+          "tulya": 3,
+          "label": "Other sign"
+        },
+        {
+          "div": 9,
+          "sign": "Scorpio",
+          "signIndex": 7,
+          "house": 9,
+          "tulya": 6,
+          "label": "Other sign"
+        },
+        {
+          "div": 10,
+          "sign": "Aries",
+          "signIndex": 0,
+          "house": 6,
+          "tulya": 11,
+          "label": "Other sign"
+        }
+      ],
+      "active": []
+    },
+    {
+      "planet": "Saturn",
+      "status": "partial",
+      "required": 300,
+      "fullTotal": null,
+      "fullRatio": null,
+      "sthana": 144.48105078433528,
+      "sthanaParts": {
+        "uccha": 34.48105078433529,
+        "kendra": 15,
+        "oddEven": 15,
+        "drekkana": 0,
+        "saptavargaja": 80,
+        "vargas": [
+          {
+            "div": 1,
+            "sign": 4,
+            "signName": "Leo",
+            "ruler": "Sun",
+            "relation": "Neutral",
+            "points": 10
+          },
+          {
+            "div": 2,
+            "sign": 4,
+            "signName": "Leo",
+            "ruler": "Sun",
+            "relation": "Neutral",
+            "points": 10
+          },
+          {
+            "div": 3,
+            "sign": 4,
+            "signName": "Leo",
+            "ruler": "Sun",
+            "relation": "Neutral",
+            "points": 10
+          },
+          {
+            "div": 7,
+            "sign": 4,
+            "signName": "Leo",
+            "ruler": "Sun",
+            "relation": "Neutral",
+            "points": 10
+          },
+          {
+            "div": 9,
+            "sign": 1,
+            "signName": "Taurus",
+            "ruler": "Venus",
+            "relation": "Neutral",
+            "points": 10
+          },
+          {
+            "div": 12,
+            "sign": 5,
+            "signName": "Virgo",
+            "ruler": "Mercury",
+            "relation": "Great friend",
+            "points": 20
+          },
+          {
+            "div": 30,
+            "sign": 0,
+            "signName": "Aries",
+            "ruler": "Mars",
+            "relation": "Neutral",
+            "points": 10
+          }
+        ]
+      },
+      "dig": 15.516306066036975,
+      "digFrom": 1,
+      "naisargika": 8.571428571428571,
+      "kala": {
+        "natonnata": 55.54256666669971,
+        "paksha": 38.87691156243663,
+        "tribhaga": 0,
+        "dina": 0,
+        "hora": 60,
+        "ayana": 13.89621225996367,
+        "varsha": 0,
+        "maasa": 0,
+        "yuddha": 0
+      },
+      "kalaSubtotal": 168.31569048910004,
+      "kalaKnown": 9,
+      "kalaComplete": true,
+      "ayana": {
+        "longitude": 146.98966979990092,
+        "quadrantArc": 33.01033020009908,
+        "khanda": 48.31136322010899,
+        "north": true,
+        "base": 13.89621225996367
+      },
+      "cheshta": null,
+      "cheshtaKendra": null,
+      "cheshtaSource": "Classical mean / true / fast-apex Kendra unavailable",
+      "ray": null,
+      "geometric": null,
+      "drik": 1.9138559539358155,
+      "drikVariant": 9.902963036834961,
+      "aspects": [
+        {
+          "source": "Sun",
+          "arc": 312.6266718043306,
+          "base": 0,
+          "value": 0,
+          "special": false,
+          "nature": "challenging",
+          "signed": 0
+        },
+        {
+          "source": "Moon",
+          "arc": 15.99593711702073,
+          "base": 0,
+          "value": 0,
+          "special": false,
+          "nature": "challenging",
+          "signed": 0
+        },
+        {
+          "source": "Mars",
+          "arc": 35.9934379229112,
+          "base": 2.996718961455599,
+          "value": 2.996718961455599,
+          "special": false,
+          "nature": "challenging",
+          "signed": -0.7491797403638998
+        },
+        {
+          "source": "Mercury",
+          "arc": 321.0093599842279,
+          "base": 0,
+          "value": 0,
+          "special": false,
+          "nature": "challenging",
+          "signed": 0
+        },
+        {
+          "source": "Jupiter",
+          "arc": 51.30428555439772,
+          "base": 10.652142777198861,
+          "value": 10.652142777198861,
+          "special": false,
+          "nature": "supportive",
+          "signed": 2.6630356942997153
+        },
+        {
+          "source": "Venus",
+          "arc": 338.4796999764387,
+          "base": 0,
+          "value": 0,
+          "special": false,
+          "nature": "supportive",
+          "signed": 0
+        }
+      ],
+      "conditions": {
+        "dignity": "Neutral sign",
+        "nature": "Natural malefic",
+        "functional": {
+          "support": [
+            9
+          ],
+          "challenge": [
+            8
+          ],
+          "context": []
+        },
+        "combust": {
+          "label": "Outside combustion orb",
+          "tone": "neutral",
+          "applicable": true,
+          "active": false,
+          "angle": 47.37332819566939,
+          "orb": 15,
+          "rule": "Existing app fixed longitude orb; direct/retro-specific variants not applied"
+        },
+        "motion": {
+          "label": "Atigami (very fast, app threshold)",
+          "tone": "neutral",
+          "speed": 0.10022303085092776,
+          "source": "Swiss natal ecliptic speed",
+          "ratio": 2.991732264206799,
+          "mean": 0.0335,
+          "retro": false
+        },
+        "avastha": "Bala (early)",
+        "maitri": {
+          "natural": "Enemy",
+          "temporary": "Friend",
+          "compound": "Neutral",
+          "relative": 2,
+          "tone": "neutral"
+        },
+        "war": [],
+        "mitigation": null
+      },
+      "charts": [
+        {
+          "div": 1,
+          "sign": "Leo",
+          "signIndex": 4,
+          "house": 3,
+          "tulya": 3,
+          "label": "Other sign"
+        },
+        {
+          "div": 9,
+          "sign": "Taurus",
+          "signIndex": 1,
+          "house": 3,
+          "tulya": 12,
+          "label": "Other sign"
+        },
+        {
+          "div": 10,
+          "sign": "Virgo",
+          "signIndex": 5,
+          "house": 11,
+          "tulya": 4,
+          "label": "Other sign"
+        }
+      ],
+      "active": []
+    }
+  ],
+  "houses": [
+    {
+      "house": 1,
+      "bb": 1,
+      "lord": "Mercury",
+      "bbLord": "Mercury",
+      "lordHouse": 4,
+      "bbLordHouse": 4,
+      "d9Tulya": 11,
+      "d10Tulya": 4,
+      "bbD9Tulya": 11,
+      "bbD10Tulya": 4,
+      "lordSthana": 269.14459745625936,
+      "bbLordSthana": 269.14459745625936,
+      "active": [],
+      "fullBhavaBala": null
+    },
+    {
+      "house": 2,
+      "bb": 3,
+      "lord": "Moon",
+      "bbLord": "Sun",
+      "lordHouse": 2,
+      "bbLordHouse": 4,
+      "d9Tulya": 7,
+      "d10Tulya": 3,
+      "bbD9Tulya": 2,
+      "bbD10Tulya": 6,
+      "lordSthana": 205.18426158800494,
+      "bbLordSthana": 170.39450648377493,
+      "active": [
+        "MD Moon",
+        "AD Moon"
+      ],
+      "fullBhavaBala": null
+    },
+    {
+      "house": 3,
+      "bb": 5,
+      "lord": "Sun",
+      "bbLord": "Venus",
+      "lordHouse": 4,
+      "bbLordHouse": 3,
+      "d9Tulya": 2,
+      "d10Tulya": 6,
+      "bbD9Tulya": 6,
+      "bbD10Tulya": 11,
+      "lordSthana": 170.39450648377493,
+      "bbLordSthana": 165.67884920781094,
+      "active": [],
+      "fullBhavaBala": null
+    },
+    {
+      "house": 4,
+      "bb": 7,
+      "lord": "Mercury",
+      "bbLord": "Jupiter",
+      "lordHouse": 4,
+      "bbLordHouse": 1,
+      "d9Tulya": 11,
+      "d10Tulya": 4,
+      "bbD9Tulya": 8,
+      "bbD10Tulya": 5,
+      "lordSthana": 269.14459745625936,
+      "bbLordSthana": 242.37962226620272,
+      "active": [],
+      "fullBhavaBala": null
+    },
+    {
+      "house": 5,
+      "bb": 9,
+      "lord": "Venus",
+      "bbLord": "Saturn",
+      "lordHouse": 3,
+      "bbLordHouse": 3,
+      "d9Tulya": 6,
+      "d10Tulya": 11,
+      "bbD9Tulya": 12,
+      "bbD10Tulya": 4,
+      "lordSthana": 165.67884920781094,
+      "bbLordSthana": 144.48105078433528,
+      "active": [],
+      "fullBhavaBala": null
+    },
+    {
+      "house": 6,
+      "bb": 11,
+      "lord": "Mars",
+      "bbLord": "Mars",
+      "lordHouse": 1,
+      "bbLordHouse": 1,
+      "d9Tulya": 1,
+      "d10Tulya": 10,
+      "bbD9Tulya": 1,
+      "bbD10Tulya": 10,
+      "lordSthana": 210.18342852330176,
+      "bbLordSthana": 210.18342852330176,
+      "active": [],
+      "fullBhavaBala": null
+    },
+    {
+      "house": 7,
+      "bb": 1,
+      "lord": "Jupiter",
+      "bbLord": "Mercury",
+      "lordHouse": 1,
+      "bbLordHouse": 4,
+      "d9Tulya": 8,
+      "d10Tulya": 5,
+      "bbD9Tulya": 11,
+      "bbD10Tulya": 4,
+      "lordSthana": 242.37962226620272,
+      "bbLordSthana": 269.14459745625936,
+      "active": [],
+      "fullBhavaBala": null
+    },
+    {
+      "house": 8,
+      "bb": 3,
+      "lord": "Saturn",
+      "bbLord": "Sun",
+      "lordHouse": 3,
+      "bbLordHouse": 4,
+      "d9Tulya": 12,
+      "d10Tulya": 4,
+      "bbD9Tulya": 2,
+      "bbD10Tulya": 6,
+      "lordSthana": 144.48105078433528,
+      "bbLordSthana": 170.39450648377493,
+      "active": [],
+      "fullBhavaBala": null
+    },
+    {
+      "house": 9,
+      "bb": 5,
+      "lord": "Saturn",
+      "bbLord": "Venus",
+      "lordHouse": 3,
+      "bbLordHouse": 3,
+      "d9Tulya": 12,
+      "d10Tulya": 4,
+      "bbD9Tulya": 6,
+      "bbD10Tulya": 11,
+      "lordSthana": 144.48105078433528,
+      "bbLordSthana": 165.67884920781094,
+      "active": [],
+      "fullBhavaBala": null
+    },
+    {
+      "house": 10,
+      "bb": 7,
+      "lord": "Jupiter",
+      "bbLord": "Jupiter",
+      "lordHouse": 1,
+      "bbLordHouse": 1,
+      "d9Tulya": 8,
+      "d10Tulya": 5,
+      "bbD9Tulya": 8,
+      "bbD10Tulya": 5,
+      "lordSthana": 242.37962226620272,
+      "bbLordSthana": 242.37962226620272,
+      "active": [],
+      "fullBhavaBala": null
+    },
+    {
+      "house": 11,
+      "bb": 9,
+      "lord": "Mars",
+      "bbLord": "Saturn",
+      "lordHouse": 1,
+      "bbLordHouse": 3,
+      "d9Tulya": 1,
+      "d10Tulya": 10,
+      "bbD9Tulya": 12,
+      "bbD10Tulya": 4,
+      "lordSthana": 210.18342852330176,
+      "bbLordSthana": 144.48105078433528,
+      "active": [],
+      "fullBhavaBala": null
+    },
+    {
+      "house": 12,
+      "bb": 11,
+      "lord": "Venus",
+      "bbLord": "Mars",
+      "lordHouse": 3,
+      "bbLordHouse": 1,
+      "d9Tulya": 6,
+      "d10Tulya": 11,
+      "bbD9Tulya": 1,
+      "bbD10Tulya": 10,
+      "lordSthana": 165.67884920781094,
+      "bbLordSthana": 210.18342852330176,
+      "active": [],
+      "fullBhavaBala": null
+    }
+  ],
+  "matrix": [
+    {
+      "planet": "Sun",
+      "cells": [
+        null,
+        {
+          "natural": "Friend",
+          "temporary": "Friend",
+          "compound": "Great friend",
+          "relative": 11,
+          "tone": "supportive"
+        },
+        {
+          "natural": "Friend",
+          "temporary": "Friend",
+          "compound": "Great friend",
+          "relative": 10,
+          "tone": "supportive"
+        },
+        {
+          "natural": "Neutral",
+          "temporary": "Enemy",
+          "compound": "Enemy",
+          "relative": 1,
+          "tone": "challenging"
+        },
+        {
+          "natural": "Friend",
+          "temporary": "Friend",
+          "compound": "Great friend",
+          "relative": 10,
+          "tone": "supportive"
+        },
+        {
+          "natural": "Enemy",
+          "temporary": "Friend",
+          "compound": "Neutral",
+          "relative": 12,
+          "tone": "neutral"
+        },
+        {
+          "natural": "Enemy",
+          "temporary": "Friend",
+          "compound": "Neutral",
+          "relative": 12,
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "planet": "Moon",
+      "cells": [
+        {
+          "natural": "Friend",
+          "temporary": "Friend",
+          "compound": "Great friend",
+          "relative": 3,
+          "tone": "supportive"
+        },
+        null,
+        {
+          "natural": "Neutral",
+          "temporary": "Friend",
+          "compound": "Friend",
+          "relative": 12,
+          "tone": "supportive"
+        },
+        {
+          "natural": "Friend",
+          "temporary": "Friend",
+          "compound": "Great friend",
+          "relative": 3,
+          "tone": "supportive"
+        },
+        {
+          "natural": "Neutral",
+          "temporary": "Friend",
+          "compound": "Friend",
+          "relative": 12,
+          "tone": "supportive"
+        },
+        {
+          "natural": "Neutral",
+          "temporary": "Friend",
+          "compound": "Friend",
+          "relative": 2,
+          "tone": "supportive"
+        },
+        {
+          "natural": "Neutral",
+          "temporary": "Friend",
+          "compound": "Friend",
+          "relative": 2,
+          "tone": "supportive"
+        }
+      ]
+    },
+    {
+      "planet": "Mars",
+      "cells": [
+        {
+          "natural": "Friend",
+          "temporary": "Friend",
+          "compound": "Great friend",
+          "relative": 4,
+          "tone": "supportive"
+        },
+        {
+          "natural": "Friend",
+          "temporary": "Friend",
+          "compound": "Great friend",
+          "relative": 2,
+          "tone": "supportive"
+        },
+        null,
+        {
+          "natural": "Enemy",
+          "temporary": "Friend",
+          "compound": "Neutral",
+          "relative": 4,
+          "tone": "neutral"
+        },
+        {
+          "natural": "Friend",
+          "temporary": "Enemy",
+          "compound": "Neutral",
+          "relative": 1,
+          "tone": "neutral"
+        },
+        {
+          "natural": "Neutral",
+          "temporary": "Friend",
+          "compound": "Friend",
+          "relative": 3,
+          "tone": "supportive"
+        },
+        {
+          "natural": "Neutral",
+          "temporary": "Friend",
+          "compound": "Friend",
+          "relative": 3,
+          "tone": "supportive"
+        }
+      ]
+    },
+    {
+      "planet": "Mercury",
+      "cells": [
+        {
+          "natural": "Friend",
+          "temporary": "Enemy",
+          "compound": "Neutral",
+          "relative": 1,
+          "tone": "neutral"
+        },
+        {
+          "natural": "Enemy",
+          "temporary": "Friend",
+          "compound": "Neutral",
+          "relative": 11,
+          "tone": "neutral"
+        },
+        {
+          "natural": "Neutral",
+          "temporary": "Friend",
+          "compound": "Friend",
+          "relative": 10,
+          "tone": "supportive"
+        },
+        null,
+        {
+          "natural": "Neutral",
+          "temporary": "Friend",
+          "compound": "Friend",
+          "relative": 10,
+          "tone": "supportive"
+        },
+        {
+          "natural": "Friend",
+          "temporary": "Friend",
+          "compound": "Great friend",
+          "relative": 12,
+          "tone": "supportive"
+        },
+        {
+          "natural": "Neutral",
+          "temporary": "Friend",
+          "compound": "Friend",
+          "relative": 12,
+          "tone": "supportive"
+        }
+      ]
+    },
+    {
+      "planet": "Jupiter",
+      "cells": [
+        {
+          "natural": "Friend",
+          "temporary": "Friend",
+          "compound": "Great friend",
+          "relative": 4,
+          "tone": "supportive"
+        },
+        {
+          "natural": "Friend",
+          "temporary": "Friend",
+          "compound": "Great friend",
+          "relative": 2,
+          "tone": "supportive"
+        },
+        {
+          "natural": "Friend",
+          "temporary": "Enemy",
+          "compound": "Neutral",
+          "relative": 1,
+          "tone": "neutral"
+        },
+        {
+          "natural": "Enemy",
+          "temporary": "Friend",
+          "compound": "Neutral",
+          "relative": 4,
+          "tone": "neutral"
+        },
+        null,
+        {
+          "natural": "Enemy",
+          "temporary": "Friend",
+          "compound": "Neutral",
+          "relative": 3,
+          "tone": "neutral"
+        },
+        {
+          "natural": "Neutral",
+          "temporary": "Friend",
+          "compound": "Friend",
+          "relative": 3,
+          "tone": "supportive"
+        }
+      ]
+    },
+    {
+      "planet": "Venus",
+      "cells": [
+        {
+          "natural": "Enemy",
+          "temporary": "Friend",
+          "compound": "Neutral",
+          "relative": 2,
+          "tone": "neutral"
+        },
+        {
+          "natural": "Enemy",
+          "temporary": "Friend",
+          "compound": "Neutral",
+          "relative": 12,
+          "tone": "neutral"
+        },
+        {
+          "natural": "Neutral",
+          "temporary": "Friend",
+          "compound": "Friend",
+          "relative": 11,
+          "tone": "supportive"
+        },
+        {
+          "natural": "Friend",
+          "temporary": "Friend",
+          "compound": "Great friend",
+          "relative": 2,
+          "tone": "supportive"
+        },
+        {
+          "natural": "Neutral",
+          "temporary": "Friend",
+          "compound": "Friend",
+          "relative": 11,
+          "tone": "supportive"
+        },
+        null,
+        {
+          "natural": "Friend",
+          "temporary": "Enemy",
+          "compound": "Neutral",
+          "relative": 1,
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "planet": "Saturn",
+      "cells": [
+        {
+          "natural": "Enemy",
+          "temporary": "Friend",
+          "compound": "Neutral",
+          "relative": 2,
+          "tone": "neutral"
+        },
+        {
+          "natural": "Enemy",
+          "temporary": "Friend",
+          "compound": "Neutral",
+          "relative": 12,
+          "tone": "neutral"
+        },
+        {
+          "natural": "Enemy",
+          "temporary": "Friend",
+          "compound": "Neutral",
+          "relative": 11,
+          "tone": "neutral"
+        },
+        {
+          "natural": "Friend",
+          "temporary": "Friend",
+          "compound": "Great friend",
+          "relative": 2,
+          "tone": "supportive"
+        },
+        {
+          "natural": "Neutral",
+          "temporary": "Friend",
+          "compound": "Friend",
+          "relative": 11,
+          "tone": "supportive"
+        },
+        {
+          "natural": "Friend",
+          "temporary": "Enemy",
+          "compound": "Neutral",
+          "relative": 1,
+          "tone": "neutral"
+        },
+        null
+      ]
+    }
+  ],
+  "wars": [],
+  "warComplete": true,
+  "cancellation": [],
+  "patterns": [
+    {
+      "id": "MAHAPURUSHA_Mars",
+      "title": "Ruchaka Yoga",
+      "status": "unmatched",
+      "source": "Phaladeepika ch. 6 · Mahapurusha formation",
+      "trace": [
+        {
+          "fact": "planets.Mars.house",
+          "op": "in",
+          "expected": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "actual": 1,
+          "result": true
+        },
+        {
+          "fact": "planets.Mars.own",
+          "op": "eq",
+          "expected": true,
+          "actual": false,
+          "result": false
+        },
+        {
+          "fact": "planets.Mars.exalted",
+          "op": "eq",
+          "expected": true,
+          "actual": false,
+          "result": false
+        }
+      ],
+      "participants": [
+        "Mars"
+      ],
+      "active": [],
+      "activation": "no active participant",
+      "constraints": [],
+      "fullStrength": "Not established",
+      "divisional": [
+        {
+          "planet": "Mars",
+          "charts": [
+            {
+              "div": 1,
+              "sign": "Gemini",
+              "signIndex": 2,
+              "house": 1,
+              "tulya": 1,
+              "label": "Other sign"
+            },
+            {
+              "div": 9,
+              "sign": "Gemini",
+              "signIndex": 2,
+              "house": 4,
+              "tulya": 1,
+              "label": "Other sign"
+            },
+            {
+              "div": 10,
+              "sign": "Pisces",
+              "signIndex": 11,
+              "house": 5,
+              "tulya": 10,
+              "label": "Other sign"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAHAPURUSHA_Mercury",
+      "title": "Bhadra Yoga",
+      "status": "matched",
+      "source": "Phaladeepika ch. 6 · Mahapurusha formation",
+      "trace": [
+        {
+          "fact": "planets.Mercury.house",
+          "op": "in",
+          "expected": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "actual": 4,
+          "result": true
+        },
+        {
+          "fact": "planets.Mercury.own",
+          "op": "eq",
+          "expected": true,
+          "actual": true,
+          "result": true
+        },
+        {
+          "fact": "planets.Mercury.exalted",
+          "op": "eq",
+          "expected": true,
+          "actual": true,
+          "result": true
+        }
+      ],
+      "participants": [
+        "Mercury"
+      ],
+      "active": [],
+      "activation": "no active participant",
+      "constraints": [
+        "Combust Mercury"
+      ],
+      "fullStrength": "Not established",
+      "divisional": [
+        {
+          "planet": "Mercury",
+          "charts": [
+            {
+              "div": 1,
+              "sign": "Virgo",
+              "signIndex": 5,
+              "house": 4,
+              "tulya": 4,
+              "label": "Exalted sign"
+            },
+            {
+              "div": 9,
+              "sign": "Aries",
+              "signIndex": 0,
+              "house": 2,
+              "tulya": 11,
+              "label": "Other sign"
+            },
+            {
+              "div": 10,
+              "sign": "Virgo",
+              "signIndex": 5,
+              "house": 11,
+              "tulya": 4,
+              "label": "Exalted sign"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAHAPURUSHA_Jupiter",
+      "title": "Hamsa Yoga",
+      "status": "unmatched",
+      "source": "Phaladeepika ch. 6 · Mahapurusha formation",
+      "trace": [
+        {
+          "fact": "planets.Jupiter.house",
+          "op": "in",
+          "expected": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "actual": 1,
+          "result": true
+        },
+        {
+          "fact": "planets.Jupiter.own",
+          "op": "eq",
+          "expected": true,
+          "actual": false,
+          "result": false
+        },
+        {
+          "fact": "planets.Jupiter.exalted",
+          "op": "eq",
+          "expected": true,
+          "actual": false,
+          "result": false
+        }
+      ],
+      "participants": [
+        "Jupiter"
+      ],
+      "active": [],
+      "activation": "no active participant",
+      "constraints": [],
+      "fullStrength": "Not established",
+      "divisional": [
+        {
+          "planet": "Jupiter",
+          "charts": [
+            {
+              "div": 1,
+              "sign": "Gemini",
+              "signIndex": 2,
+              "house": 1,
+              "tulya": 1,
+              "label": "Other sign"
+            },
+            {
+              "div": 9,
+              "sign": "Capricorn",
+              "signIndex": 9,
+              "house": 11,
+              "tulya": 8,
+              "label": "Debilitated sign"
+            },
+            {
+              "div": 10,
+              "sign": "Libra",
+              "signIndex": 6,
+              "house": 12,
+              "tulya": 5,
+              "label": "Other sign"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAHAPURUSHA_Venus",
+      "title": "Malavya Yoga",
+      "status": "unmatched",
+      "source": "Phaladeepika ch. 6 · Mahapurusha formation",
+      "trace": [
+        {
+          "fact": "planets.Venus.house",
+          "op": "in",
+          "expected": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "actual": 3,
+          "result": false
+        },
+        {
+          "fact": "planets.Venus.own",
+          "op": "eq",
+          "expected": true,
+          "actual": false,
+          "result": false
+        },
+        {
+          "fact": "planets.Venus.exalted",
+          "op": "eq",
+          "expected": true,
+          "actual": false,
+          "result": false
+        }
+      ],
+      "participants": [
+        "Venus"
+      ],
+      "active": [],
+      "activation": "no active participant",
+      "constraints": [],
+      "fullStrength": "Not established",
+      "divisional": [
+        {
+          "planet": "Venus",
+          "charts": [
+            {
+              "div": 1,
+              "sign": "Leo",
+              "signIndex": 4,
+              "house": 3,
+              "tulya": 3,
+              "label": "Other sign"
+            },
+            {
+              "div": 9,
+              "sign": "Scorpio",
+              "signIndex": 7,
+              "house": 9,
+              "tulya": 6,
+              "label": "Other sign"
+            },
+            {
+              "div": 10,
+              "sign": "Aries",
+              "signIndex": 0,
+              "house": 6,
+              "tulya": 11,
+              "label": "Other sign"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAHAPURUSHA_Saturn",
+      "title": "Sasa Yoga",
+      "status": "unmatched",
+      "source": "Phaladeepika ch. 6 · Mahapurusha formation",
+      "trace": [
+        {
+          "fact": "planets.Saturn.house",
+          "op": "in",
+          "expected": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "actual": 3,
+          "result": false
+        },
+        {
+          "fact": "planets.Saturn.own",
+          "op": "eq",
+          "expected": true,
+          "actual": false,
+          "result": false
+        },
+        {
+          "fact": "planets.Saturn.exalted",
+          "op": "eq",
+          "expected": true,
+          "actual": false,
+          "result": false
+        }
+      ],
+      "participants": [
+        "Saturn"
+      ],
+      "active": [],
+      "activation": "no active participant",
+      "constraints": [],
+      "fullStrength": "Not established",
+      "divisional": [
+        {
+          "planet": "Saturn",
+          "charts": [
+            {
+              "div": 1,
+              "sign": "Leo",
+              "signIndex": 4,
+              "house": 3,
+              "tulya": 3,
+              "label": "Other sign"
+            },
+            {
+              "div": 9,
+              "sign": "Taurus",
+              "signIndex": 1,
+              "house": 3,
+              "tulya": 12,
+              "label": "Other sign"
+            },
+            {
+              "div": 10,
+              "sign": "Virgo",
+              "signIndex": 5,
+              "house": 11,
+              "tulya": 4,
+              "label": "Other sign"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GAJAKESARI_CANDIDATE",
+      "title": "Gajakesari · angular candidate",
+      "status": "matched",
+      "source": "BPHS ch. 36 v. 3 · Gajakesari (strict variant)",
+      "trace": [
+        {
+          "fact": "planets.Jupiter.house",
+          "op": "in",
+          "expected": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "actual": 1,
+          "result": true
+        },
+        {
+          "fact": "planets.Jupiter.moonHouse",
+          "op": "in",
+          "expected": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "actual": 12,
+          "result": false
+        }
+      ],
+      "participants": [
+        "Jupiter",
+        "Moon"
+      ],
+      "active": [
+        "MD Moon",
+        "AD Moon"
+      ],
+      "activation": "active participant",
+      "constraints": [],
+      "fullStrength": "Not established",
+      "divisional": [
+        {
+          "planet": "Jupiter",
+          "charts": [
+            {
+              "div": 1,
+              "sign": "Gemini",
+              "signIndex": 2,
+              "house": 1,
+              "tulya": 1,
+              "label": "Other sign"
+            },
+            {
+              "div": 9,
+              "sign": "Capricorn",
+              "signIndex": 9,
+              "house": 11,
+              "tulya": 8,
+              "label": "Debilitated sign"
+            },
+            {
+              "div": 10,
+              "sign": "Libra",
+              "signIndex": 6,
+              "house": 12,
+              "tulya": 5,
+              "label": "Other sign"
+            }
+          ]
+        },
+        {
+          "planet": "Moon",
+          "charts": [
+            {
+              "div": 1,
+              "sign": "Cancer",
+              "signIndex": 3,
+              "house": 2,
+              "tulya": 2,
+              "label": "Own sign"
+            },
+            {
+              "div": 9,
+              "sign": "Sagittarius",
+              "signIndex": 8,
+              "house": 10,
+              "tulya": 7,
+              "label": "Other sign"
+            },
+            {
+              "div": 10,
+              "sign": "Leo",
+              "signIndex": 4,
+              "house": 10,
+              "tulya": 3,
+              "label": "Other sign"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GAJAKESARI_STRICT",
+      "title": "Gajakesari · strict conditions",
+      "status": "unmatched",
+      "source": "BPHS ch. 36 v. 3 · Gajakesari (strict variant)",
+      "trace": [
+        {
+          "fact": "planets.Jupiter.house",
+          "op": "in",
+          "expected": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "actual": 1,
+          "result": true
+        },
+        {
+          "fact": "planets.Jupiter.moonHouse",
+          "op": "in",
+          "expected": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "actual": 12,
+          "result": false
+        },
+        {
+          "fact": "planets.Jupiter.beneficContact",
+          "op": "eq",
+          "expected": true,
+          "actual": false,
+          "result": false
+        },
+        {
+          "fact": "planets.Jupiter.debilitated",
+          "op": "eq",
+          "expected": false,
+          "actual": false,
+          "result": true
+        },
+        {
+          "fact": "planets.Jupiter.combust",
+          "op": "eq",
+          "expected": false,
+          "actual": false,
+          "result": true
+        },
+        {
+          "fact": "planets.Jupiter.enemyNatural",
+          "op": "eq",
+          "expected": false,
+          "actual": true,
+          "result": false
+        }
+      ],
+      "participants": [
+        "Moon",
+        "Jupiter"
+      ],
+      "active": [
+        "MD Moon",
+        "AD Moon"
+      ],
+      "activation": "active participant",
+      "constraints": [],
+      "fullStrength": "Not established",
+      "divisional": [
+        {
+          "planet": "Moon",
+          "charts": [
+            {
+              "div": 1,
+              "sign": "Cancer",
+              "signIndex": 3,
+              "house": 2,
+              "tulya": 2,
+              "label": "Own sign"
+            },
+            {
+              "div": 9,
+              "sign": "Sagittarius",
+              "signIndex": 8,
+              "house": 10,
+              "tulya": 7,
+              "label": "Other sign"
+            },
+            {
+              "div": 10,
+              "sign": "Leo",
+              "signIndex": 4,
+              "house": 10,
+              "tulya": 3,
+              "label": "Other sign"
+            }
+          ]
+        },
+        {
+          "planet": "Jupiter",
+          "charts": [
+            {
+              "div": 1,
+              "sign": "Gemini",
+              "signIndex": 2,
+              "house": 1,
+              "tulya": 1,
+              "label": "Other sign"
+            },
+            {
+              "div": 9,
+              "sign": "Capricorn",
+              "signIndex": 9,
+              "house": 11,
+              "tulya": 8,
+              "label": "Debilitated sign"
+            },
+            {
+              "div": 10,
+              "sign": "Libra",
+              "signIndex": 6,
+              "house": 12,
+              "tulya": 5,
+              "label": "Other sign"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PRISRI_CHANDRA_MANGALA",
+      "title": "Chandra-Mangala · same-sign screen",
+      "status": "unmatched",
+      "source": "@prisri/jyotish 1.1.15 · reviewed yoga condition; ISC",
+      "trace": [
+        {
+          "fact": "planets.Mars.moonHouse",
+          "op": "eq",
+          "expected": 1,
+          "actual": 12,
+          "result": false
+        }
+      ],
+      "participants": [
+        "Moon",
+        "Mars"
+      ],
+      "active": [
+        "MD Moon",
+        "AD Moon"
+      ],
+      "activation": "active participant",
+      "constraints": [],
+      "fullStrength": "Not established",
+      "divisional": [
+        {
+          "planet": "Moon",
+          "charts": [
+            {
+              "div": 1,
+              "sign": "Cancer",
+              "signIndex": 3,
+              "house": 2,
+              "tulya": 2,
+              "label": "Own sign"
+            },
+            {
+              "div": 9,
+              "sign": "Sagittarius",
+              "signIndex": 8,
+              "house": 10,
+              "tulya": 7,
+              "label": "Other sign"
+            },
+            {
+              "div": 10,
+              "sign": "Leo",
+              "signIndex": 4,
+              "house": 10,
+              "tulya": 3,
+              "label": "Other sign"
+            }
+          ]
+        },
+        {
+          "planet": "Mars",
+          "charts": [
+            {
+              "div": 1,
+              "sign": "Gemini",
+              "signIndex": 2,
+              "house": 1,
+              "tulya": 1,
+              "label": "Other sign"
+            },
+            {
+              "div": 9,
+              "sign": "Gemini",
+              "signIndex": 2,
+              "house": 4,
+              "tulya": 1,
+              "label": "Other sign"
+            },
+            {
+              "div": 10,
+              "sign": "Pisces",
+              "signIndex": 11,
+              "house": 5,
+              "tulya": 10,
+              "label": "Other sign"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PRISRI_SARASWATI",
+      "title": "Saraswati · placement candidate",
+      "status": "unmatched",
+      "source": "@prisri/jyotish 1.1.15 · reviewed yoga condition; ISC",
+      "trace": [
+        {
+          "fact": "planets.Jupiter.house",
+          "op": "in",
+          "expected": [
+            1,
+            2,
+            4,
+            5,
+            7,
+            9,
+            10
+          ],
+          "actual": 1,
+          "result": true
+        },
+        {
+          "fact": "planets.Venus.house",
+          "op": "in",
+          "expected": [
+            1,
+            2,
+            4,
+            5,
+            7,
+            9,
+            10
+          ],
+          "actual": 3,
+          "result": false
+        },
+        {
+          "fact": "planets.Mercury.house",
+          "op": "in",
+          "expected": [
+            1,
+            2,
+            4,
+            5,
+            7,
+            9,
+            10
+          ],
+          "actual": 4,
+          "result": true
+        }
+      ],
+      "participants": [
+        "Jupiter",
+        "Venus",
+        "Mercury"
+      ],
+      "active": [],
+      "activation": "no active participant",
+      "constraints": [
+        "Combust Mercury"
+      ],
+      "fullStrength": "Not established",
+      "divisional": [
+        {
+          "planet": "Jupiter",
+          "charts": [
+            {
+              "div": 1,
+              "sign": "Gemini",
+              "signIndex": 2,
+              "house": 1,
+              "tulya": 1,
+              "label": "Other sign"
+            },
+            {
+              "div": 9,
+              "sign": "Capricorn",
+              "signIndex": 9,
+              "house": 11,
+              "tulya": 8,
+              "label": "Debilitated sign"
+            },
+            {
+              "div": 10,
+              "sign": "Libra",
+              "signIndex": 6,
+              "house": 12,
+              "tulya": 5,
+              "label": "Other sign"
+            }
+          ]
+        },
+        {
+          "planet": "Venus",
+          "charts": [
+            {
+              "div": 1,
+              "sign": "Leo",
+              "signIndex": 4,
+              "house": 3,
+              "tulya": 3,
+              "label": "Other sign"
+            },
+            {
+              "div": 9,
+              "sign": "Scorpio",
+              "signIndex": 7,
+              "house": 9,
+              "tulya": 6,
+              "label": "Other sign"
+            },
+            {
+              "div": 10,
+              "sign": "Aries",
+              "signIndex": 0,
+              "house": 6,
+              "tulya": 11,
+              "label": "Other sign"
+            }
+          ]
+        },
+        {
+          "planet": "Mercury",
+          "charts": [
+            {
+              "div": 1,
+              "sign": "Virgo",
+              "signIndex": 5,
+              "house": 4,
+              "tulya": 4,
+              "label": "Exalted sign"
+            },
+            {
+              "div": 9,
+              "sign": "Aries",
+              "signIndex": 0,
+              "house": 2,
+              "tulya": 11,
+              "label": "Other sign"
+            },
+            {
+              "div": 10,
+              "sign": "Virgo",
+              "signIndex": 5,
+              "house": 11,
+              "tulya": 4,
+              "label": "Exalted sign"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PRISRI_VIPARITA_6",
+      "title": "Harsha · dusthana lord screen",
+      "status": "unmatched",
+      "source": "@prisri/jyotish 1.1.15 · reviewed yoga condition; ISC",
+      "trace": [
+        {
+          "fact": "houses.6.lordHouse",
+          "op": "in",
+          "expected": [
+            6,
+            8,
+            12
+          ],
+          "actual": 1,
+          "result": false
+        }
+      ],
+      "participants": [
+        "Mars"
+      ],
+      "active": [],
+      "activation": "no active participant",
+      "constraints": [],
+      "fullStrength": "Not established",
+      "divisional": [
+        {
+          "planet": "Mars",
+          "charts": [
+            {
+              "div": 1,
+              "sign": "Gemini",
+              "signIndex": 2,
+              "house": 1,
+              "tulya": 1,
+              "label": "Other sign"
+            },
+            {
+              "div": 9,
+              "sign": "Gemini",
+              "signIndex": 2,
+              "house": 4,
+              "tulya": 1,
+              "label": "Other sign"
+            },
+            {
+              "div": 10,
+              "sign": "Pisces",
+              "signIndex": 11,
+              "house": 5,
+              "tulya": 10,
+              "label": "Other sign"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PRISRI_VIPARITA_8",
+      "title": "Sarala · dusthana lord screen",
+      "status": "unmatched",
+      "source": "@prisri/jyotish 1.1.15 · reviewed yoga condition; ISC",
+      "trace": [
+        {
+          "fact": "houses.8.lordHouse",
+          "op": "in",
+          "expected": [
+            6,
+            8,
+            12
+          ],
+          "actual": 3,
+          "result": false
+        }
+      ],
+      "participants": [
+        "Saturn"
+      ],
+      "active": [],
+      "activation": "no active participant",
+      "constraints": [],
+      "fullStrength": "Not established",
+      "divisional": [
+        {
+          "planet": "Saturn",
+          "charts": [
+            {
+              "div": 1,
+              "sign": "Leo",
+              "signIndex": 4,
+              "house": 3,
+              "tulya": 3,
+              "label": "Other sign"
+            },
+            {
+              "div": 9,
+              "sign": "Taurus",
+              "signIndex": 1,
+              "house": 3,
+              "tulya": 12,
+              "label": "Other sign"
+            },
+            {
+              "div": 10,
+              "sign": "Virgo",
+              "signIndex": 5,
+              "house": 11,
+              "tulya": 4,
+              "label": "Other sign"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PRISRI_VIPARITA_12",
+      "title": "Vimala · dusthana lord screen",
+      "status": "unmatched",
+      "source": "@prisri/jyotish 1.1.15 · reviewed yoga condition; ISC",
+      "trace": [
+        {
+          "fact": "houses.12.lordHouse",
+          "op": "in",
+          "expected": [
+            6,
+            8,
+            12
+          ],
+          "actual": 3,
+          "result": false
+        }
+      ],
+      "participants": [
+        "Venus"
+      ],
+      "active": [],
+      "activation": "no active participant",
+      "constraints": [],
+      "fullStrength": "Not established",
+      "divisional": [
+        {
+          "planet": "Venus",
+          "charts": [
+            {
+              "div": 1,
+              "sign": "Leo",
+              "signIndex": 4,
+              "house": 3,
+              "tulya": 3,
+              "label": "Other sign"
+            },
+            {
+              "div": 9,
+              "sign": "Scorpio",
+              "signIndex": 7,
+              "house": 9,
+              "tulya": 6,
+              "label": "Other sign"
+            },
+            {
+              "div": 10,
+              "sign": "Aries",
+              "signIndex": 0,
+              "house": 6,
+              "tulya": 11,
+              "label": "Other sign"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "periods": [
+    {
+      "level": "MD",
+      "lord": "Moon",
+      "start": 1791569994597.816,
+      "end": 2107145994597.816,
+      "active": true,
+      "links": [
+        2,
+        4,
+        8
+      ],
+      "planetTheme": "family continuity, speech and comfort",
+      "owned": [
+        2
+      ],
+      "occupied": 2,
+      "dispositor": 2,
+      "star": 4,
+      "aspected": [
+        8
+      ],
+      "nature": "challenging",
+      "dignity": "Own sign",
+      "kp": {
+        "planet": "Moon",
+        "nakshatra": "Ashlesha",
+        "star": "Mercury",
+        "sub": "Mercury",
+        "ssl": "Sun",
+        "direct": [
+          2
+        ],
+        "starHouses": [
+          1,
+          4
+        ],
+        "combined": [
+          1,
+          2,
+          4
+        ],
+        "subHouses": [
+          1,
+          2,
+          4
+        ],
+        "sslHouses": [
+          2,
+          3,
+          4
+        ],
+        "sources": {
+          "1": [
+            "star-lord Mercury cusp ownership"
+          ],
+          "2": [
+            "Moon occupation",
+            "Moon cusp ownership"
+          ],
+          "4": [
+            "star-lord Mercury occupation",
+            "star-lord Mercury cusp ownership"
+          ]
+        },
+        "subStar": "Moon"
+      }
+    },
+    {
+      "level": "AD",
+      "lord": "Moon",
+      "start": 1791569994597.816,
+      "end": 1817867994597.816,
+      "active": true,
+      "links": [
+        2,
+        4,
+        8
+      ],
+      "planetTheme": "family continuity, speech and comfort",
+      "owned": [
+        2
+      ],
+      "occupied": 2,
+      "dispositor": 2,
+      "star": 4,
+      "aspected": [
+        8
+      ],
+      "nature": "challenging",
+      "dignity": "Own sign",
+      "kp": {
+        "planet": "Moon",
+        "nakshatra": "Ashlesha",
+        "star": "Mercury",
+        "sub": "Mercury",
+        "ssl": "Sun",
+        "direct": [
+          2
+        ],
+        "starHouses": [
+          1,
+          4
+        ],
+        "combined": [
+          1,
+          2,
+          4
+        ],
+        "subHouses": [
+          1,
+          2,
+          4
+        ],
+        "sslHouses": [
+          2,
+          3,
+          4
+        ],
+        "sources": {
+          "1": [
+            "star-lord Mercury cusp ownership"
+          ],
+          "2": [
+            "Moon occupation",
+            "Moon cusp ownership"
+          ],
+          "4": [
+            "star-lord Mercury occupation",
+            "star-lord Mercury cusp ownership"
+          ]
+        },
+        "subStar": "Moon"
+      }
+    },
+    {
+      "level": "PD",
+      "lord": "Rahu",
+      "start": 1795295544597.816,
+      "end": 1799240244597.816,
+      "active": true,
+      "links": [
+        2,
+        4
+      ],
+      "planetTheme": "changing interests in homes, property and belonging",
+      "owned": [],
+      "occupied": 4,
+      "dispositor": 4,
+      "star": 2,
+      "aspected": [],
+      "nature": "challenging",
+      "dignity": "Node dignity convention not assigned",
+      "kp": {
+        "planet": "Rahu",
+        "nakshatra": "Hasta",
+        "star": "Moon",
+        "sub": "Venus",
+        "ssl": "Rahu",
+        "direct": [
+          4
+        ],
+        "starHouses": [
+          2
+        ],
+        "combined": [
+          2,
+          4
+        ],
+        "subHouses": [
+          3,
+          5,
+          12
+        ],
+        "sslHouses": [
+          2,
+          4
+        ],
+        "sources": {
+          "2": [
+            "star-lord Moon occupation",
+            "star-lord Moon cusp ownership"
+          ],
+          "4": [
+            "Rahu occupation"
+          ]
+        },
+        "subStar": "Venus"
+      }
+    }
+  ],
+  "sources": {
+    "b27": "https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-27",
+    "b28": "https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-28",
+    "santanam": "https://vedic-astro.s3.amazonaws.com/books/bhrihat_parasara_hora_shastra.pdf#page=40",
+    "pd7": "https://www.siva.sh/phaladeepika/7/26-30"
+  }
+}

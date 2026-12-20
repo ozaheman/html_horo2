@@ -198,7 +198,7 @@ window.TUSHAR_ROY.analyze = function(d1Planets, houses, ascendant, d9Planets = n
         let sbInfo = '';
         const pName = item.title.split(' ')[0];
         if (d1Planets[pName] && d1Planets[pName].sb !== undefined && d1Planets[pName].sb !== null) {
-            sbInfo = `<span style="color:var(--gold); font-size:9px; margin-left:10px;">Strength (Shadbala): ${d1Planets[pName].sb}</span>`;
+            sbInfo = `<span style="color:var(--gold); font-size:9px; margin-left:10px;">Stored strength (unverified): ${d1Planets[pName].sb}</span>`;
         }
 
         resultHtml += `

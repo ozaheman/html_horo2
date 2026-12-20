@@ -1,0 +1,6090 @@
+{
+  "status": "calculated",
+  "version": "1.0.0",
+  "model": {
+    "status": "calculated",
+    "normalization": {
+      "status": "calculated",
+      "chart": {
+        "ascSign": 3
+      },
+      "planets": {
+        "Sun": {
+          "sign": 6,
+          "house": 4,
+          "longitude": 170.81648054867526,
+          "own": false,
+          "exalted": false,
+          "debilitated": false,
+          "dignified": false,
+          "compoundStatus": "Enemy",
+          "enemyNatural": false,
+          "combust": false,
+          "natural": "challenging",
+          "functional": "challenging",
+          "owners": [
+            3
+          ],
+          "moonHouse": 3,
+          "fullShadbala": null,
+          "sthana": 170.39450648377493,
+          "cancellationKendra": true,
+          "beneficContact": false
+        },
+        "Moon": {
+          "sign": 4,
+          "house": 2,
+          "longitude": 107.44721523598514,
+          "own": true,
+          "exalted": false,
+          "debilitated": false,
+          "dignified": true,
+          "compoundStatus": null,
+          "enemyNatural": false,
+          "combust": false,
+          "natural": "challenging",
+          "functional": "neutral",
+          "owners": [
+            2
+          ],
+          "moonHouse": 1,
+          "fullShadbala": null,
+          "sthana": 205.18426158800494,
+          "cancellationKendra": true,
+          "beneficContact": false
+        },
+        "Mars": {
+          "sign": 3,
+          "house": 1,
+          "longitude": 87.44971443009467,
+          "own": false,
+          "exalted": false,
+          "debilitated": false,
+          "dignified": false,
+          "compoundStatus": "Neutral",
+          "enemyNatural": true,
+          "combust": false,
+          "natural": "challenging",
+          "functional": "challenging",
+          "owners": [
+            11,
+            6
+          ],
+          "moonHouse": 12,
+          "fullShadbala": null,
+          "sthana": 210.18342852330176,
+          "cancellationKendra": true,
+          "beneficContact": true
+        },
+        "Mercury": {
+          "sign": 6,
+          "house": 4,
+          "longitude": 162.43379236877797,
+          "own": true,
+          "exalted": true,
+          "debilitated": false,
+          "dignified": true,
+          "compoundStatus": null,
+          "enemyNatural": false,
+          "combust": true,
+          "natural": "challenging",
+          "functional": "supportive",
+          "owners": [
+            1,
+            4
+          ],
+          "moonHouse": 3,
+          "fullShadbala": null,
+          "sthana": 269.14459745625936,
+          "cancellationKendra": true,
+          "beneficContact": false
+        },
+        "Jupiter": {
+          "sign": 3,
+          "house": 1,
+          "longitude": 72.13886679860815,
+          "own": false,
+          "exalted": false,
+          "debilitated": false,
+          "dignified": false,
+          "compoundStatus": "Neutral",
+          "enemyNatural": true,
+          "combust": false,
+          "natural": "supportive",
+          "functional": "neutral",
+          "owners": [
+            7,
+            10
+          ],
+          "moonHouse": 12,
+          "fullShadbala": null,
+          "sthana": 242.37962226620272,
+          "cancellationKendra": true,
+          "beneficContact": false
+        },
+        "Venus": {
+          "sign": 5,
+          "house": 3,
+          "longitude": 144.96345237656715,
+          "own": false,
+          "exalted": false,
+          "debilitated": false,
+          "dignified": false,
+          "compoundStatus": "Neutral",
+          "enemyNatural": true,
+          "combust": false,
+          "natural": "supportive",
+          "functional": "supportive",
+          "owners": [
+            12,
+            5
+          ],
+          "moonHouse": 2,
+          "fullShadbala": null,
+          "sthana": 165.67884920781094,
+          "cancellationKendra": true,
+          "beneficContact": false
+        },
+        "Saturn": {
+          "sign": 5,
+          "house": 3,
+          "longitude": 123.44315235300587,
+          "own": false,
+          "exalted": false,
+          "debilitated": false,
+          "dignified": false,
+          "compoundStatus": "Neutral",
+          "enemyNatural": true,
+          "combust": false,
+          "natural": "challenging",
+          "functional": "supportive",
+          "owners": [
+            8,
+            9
+          ],
+          "moonHouse": 2,
+          "fullShadbala": null,
+          "sthana": 144.48105078433528,
+          "cancellationKendra": true,
+          "beneficContact": true
+        },
+        "Rahu": {
+          "sign": 6,
+          "house": 4,
+          "longitude": 171.52293938226956,
+          "own": null,
+          "exalted": null,
+          "debilitated": null,
+          "dignified": null,
+          "compoundStatus": null,
+          "enemyNatural": null,
+          "combust": false,
+          "natural": "challenging",
+          "functional": null,
+          "owners": [],
+          "moonHouse": 3,
+          "fullShadbala": null,
+          "sthana": null,
+          "cancellationKendra": null,
+          "beneficContact": false
+        },
+        "Ketu": {
+          "sign": 12,
+          "house": 10,
+          "longitude": 351.5229393822695,
+          "own": null,
+          "exalted": null,
+          "debilitated": null,
+          "dignified": null,
+          "compoundStatus": null,
+          "enemyNatural": null,
+          "combust": false,
+          "natural": "challenging",
+          "functional": null,
+          "owners": [],
+          "moonHouse": 9,
+          "fullShadbala": null,
+          "sthana": null,
+          "cancellationKendra": null,
+          "beneficContact": false
+        }
+      },
+      "houses": {
+        "1": {
+          "sign": 3,
+          "lord": "Mercury",
+          "lordHouse": 4,
+          "beneficAspect": false,
+          "maleficAspect": false,
+          "beneficOccupant": true,
+          "maleficOccupant": true
+        },
+        "2": {
+          "sign": 4,
+          "lord": "Moon",
+          "lordHouse": 2,
+          "beneficAspect": false,
+          "maleficAspect": false,
+          "beneficOccupant": false,
+          "maleficOccupant": true
+        },
+        "3": {
+          "sign": 5,
+          "lord": "Sun",
+          "lordHouse": 4,
+          "beneficAspect": false,
+          "maleficAspect": false,
+          "beneficOccupant": true,
+          "maleficOccupant": true
+        },
+        "4": {
+          "sign": 6,
+          "lord": "Mercury",
+          "lordHouse": 4,
+          "beneficAspect": false,
+          "maleficAspect": true,
+          "beneficOccupant": false,
+          "maleficOccupant": true
+        },
+        "5": {
+          "sign": 7,
+          "lord": "Venus",
+          "lordHouse": 3,
+          "beneficAspect": true,
+          "maleficAspect": true,
+          "beneficOccupant": false,
+          "maleficOccupant": false
+        },
+        "6": {
+          "sign": 8,
+          "lord": "Mars",
+          "lordHouse": 1,
+          "beneficAspect": false,
+          "maleficAspect": false,
+          "beneficOccupant": false,
+          "maleficOccupant": false
+        },
+        "7": {
+          "sign": 9,
+          "lord": "Jupiter",
+          "lordHouse": 1,
+          "beneficAspect": true,
+          "maleficAspect": true,
+          "beneficOccupant": false,
+          "maleficOccupant": false
+        },
+        "8": {
+          "sign": 10,
+          "lord": "Saturn",
+          "lordHouse": 3,
+          "beneficAspect": false,
+          "maleficAspect": true,
+          "beneficOccupant": false,
+          "maleficOccupant": false
+        },
+        "9": {
+          "sign": 11,
+          "lord": "Saturn",
+          "lordHouse": 3,
+          "beneficAspect": true,
+          "maleficAspect": true,
+          "beneficOccupant": false,
+          "maleficOccupant": false
+        },
+        "10": {
+          "sign": 12,
+          "lord": "Jupiter",
+          "lordHouse": 1,
+          "beneficAspect": false,
+          "maleficAspect": true,
+          "beneficOccupant": false,
+          "maleficOccupant": true
+        },
+        "11": {
+          "sign": 1,
+          "lord": "Mars",
+          "lordHouse": 1,
+          "beneficAspect": false,
+          "maleficAspect": false,
+          "beneficOccupant": false,
+          "maleficOccupant": false
+        },
+        "12": {
+          "sign": 2,
+          "lord": "Venus",
+          "lordHouse": 3,
+          "beneficAspect": false,
+          "maleficAspect": true,
+          "beneficOccupant": false,
+          "maleficOccupant": false
+        }
+      },
+      "warnings": []
+    },
+    "charts": {
+      "1": {
+        "div": 1,
+        "asc": 2,
+        "planets": {
+          "Sun": {
+            "sign": 5
+          },
+          "Moon": {
+            "sign": 3
+          },
+          "Mars": {
+            "sign": 2
+          },
+          "Mercury": {
+            "sign": 5
+          },
+          "Jupiter": {
+            "sign": 2
+          },
+          "Venus": {
+            "sign": 4
+          },
+          "Saturn": {
+            "sign": 4
+          },
+          "Rahu": {
+            "sign": 5
+          },
+          "Ketu": {
+            "sign": 11
+          }
+        },
+        "ready": true,
+        "status": "calculated"
+      },
+      "3": {
+        "div": 3,
+        "asc": 6,
+        "planets": {
+          "Sun": {
+            "sign": 1
+          },
+          "Moon": {
+            "sign": 7
+          },
+          "Mars": {
+            "sign": 10
+          },
+          "Mercury": {
+            "sign": 9
+          },
+          "Jupiter": {
+            "sign": 6
+          },
+          "Venus": {
+            "sign": 0
+          },
+          "Saturn": {
+            "sign": 4
+          },
+          "Rahu": {
+            "sign": 1
+          },
+          "Ketu": {
+            "sign": 7
+          }
+        },
+        "ready": true,
+        "status": "calculated"
+      },
+      "9": {
+        "div": 9,
+        "asc": 11,
+        "planets": {
+          "Sun": {
+            "sign": 3
+          },
+          "Moon": {
+            "sign": 8
+          },
+          "Mars": {
+            "sign": 2
+          },
+          "Mercury": {
+            "sign": 0
+          },
+          "Jupiter": {
+            "sign": 9
+          },
+          "Venus": {
+            "sign": 7
+          },
+          "Saturn": {
+            "sign": 1
+          },
+          "Rahu": {
+            "sign": 3
+          },
+          "Ketu": {
+            "sign": 9
+          }
+        },
+        "ready": true,
+        "status": "calculated"
+      },
+      "10": {
+        "div": 10,
+        "asc": 7,
+        "planets": {
+          "Sun": {
+            "sign": 7
+          },
+          "Moon": {
+            "sign": 4
+          },
+          "Mars": {
+            "sign": 11
+          },
+          "Mercury": {
+            "sign": 5
+          },
+          "Jupiter": {
+            "sign": 6
+          },
+          "Venus": {
+            "sign": 0
+          },
+          "Saturn": {
+            "sign": 5
+          },
+          "Rahu": {
+            "sign": 8
+          },
+          "Ketu": {
+            "sign": 2
+          }
+        },
+        "ready": true,
+        "status": "calculated"
+      }
+    },
+    "facts": {
+      "sav": {
+        "byHouse": {
+          "1": 34,
+          "2": 29,
+          "3": 22,
+          "4": 27,
+          "5": 21,
+          "6": 30,
+          "7": 25,
+          "8": 27,
+          "9": 24,
+          "10": 30,
+          "11": 39,
+          "12": 29
+        },
+        "enterpriseAdvantage": false,
+        "employmentAdvantage": true,
+        "high3": false,
+        "high10": false,
+        "mid10": true,
+        "low10": false,
+        "balance": -5,
+        "networkExpenseDifference": 10
+      },
+      "jaimini": {
+        "amk": "Venus"
+      },
+      "d1": {
+        "consultLink10": true,
+        "h1": {
+          "house": 1,
+          "status": "calculated",
+          "sign": 2,
+          "signName": "Gemini",
+          "lord": "Mercury",
+          "lordSign": 5,
+          "lordSignName": "Virgo",
+          "lordHouse": 4,
+          "dignity": "Exalted",
+          "occupants": [
+            "Mars",
+            "Jupiter"
+          ],
+          "aspects": [],
+          "sunMars": true,
+          "mercRahu": false,
+          "jupiter": true,
+          "marsRahu": true
+        },
+        "h2": {
+          "house": 2,
+          "status": "calculated",
+          "sign": 3,
+          "signName": "Cancer",
+          "lord": "Moon",
+          "lordSign": 3,
+          "lordSignName": "Cancer",
+          "lordHouse": 2,
+          "dignity": "Own sign",
+          "occupants": [
+            "Moon"
+          ],
+          "aspects": [],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h3": {
+          "house": 3,
+          "status": "calculated",
+          "sign": 4,
+          "signName": "Leo",
+          "lord": "Sun",
+          "lordSign": 5,
+          "lordSignName": "Virgo",
+          "lordHouse": 4,
+          "dignity": "Other sign",
+          "occupants": [
+            "Venus",
+            "Saturn"
+          ],
+          "aspects": [],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h4": {
+          "house": 4,
+          "status": "calculated",
+          "sign": 5,
+          "signName": "Virgo",
+          "lord": "Mercury",
+          "lordSign": 5,
+          "lordSignName": "Virgo",
+          "lordHouse": 4,
+          "dignity": "Exalted",
+          "occupants": [
+            "Sun",
+            "Mercury",
+            "Rahu"
+          ],
+          "aspects": [
+            "Mars"
+          ],
+          "sunMars": true,
+          "mercRahu": true,
+          "jupiter": false,
+          "marsRahu": true
+        },
+        "h5": {
+          "house": 5,
+          "status": "calculated",
+          "sign": 6,
+          "signName": "Libra",
+          "lord": "Venus",
+          "lordSign": 4,
+          "lordSignName": "Leo",
+          "lordHouse": 3,
+          "dignity": "Other sign",
+          "occupants": [],
+          "aspects": [
+            "Jupiter",
+            "Saturn"
+          ],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h6": {
+          "house": 6,
+          "status": "calculated",
+          "sign": 7,
+          "signName": "Scorpio",
+          "lord": "Mars",
+          "lordSign": 2,
+          "lordSignName": "Gemini",
+          "lordHouse": 1,
+          "dignity": "Other sign",
+          "occupants": [],
+          "aspects": [],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h7": {
+          "house": 7,
+          "status": "calculated",
+          "sign": 8,
+          "signName": "Sagittarius",
+          "lord": "Jupiter",
+          "lordSign": 2,
+          "lordSignName": "Gemini",
+          "lordHouse": 1,
+          "dignity": "Other sign",
+          "occupants": [],
+          "aspects": [
+            "Mars",
+            "Jupiter"
+          ],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h8": {
+          "house": 8,
+          "status": "calculated",
+          "sign": 9,
+          "signName": "Capricorn",
+          "lord": "Saturn",
+          "lordSign": 4,
+          "lordSignName": "Leo",
+          "lordHouse": 3,
+          "dignity": "Other sign",
+          "occupants": [],
+          "aspects": [
+            "Moon",
+            "Mars"
+          ],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h9": {
+          "house": 9,
+          "status": "calculated",
+          "sign": 10,
+          "signName": "Aquarius",
+          "lord": "Saturn",
+          "lordSign": 4,
+          "lordSignName": "Leo",
+          "lordHouse": 3,
+          "dignity": "Other sign",
+          "occupants": [],
+          "aspects": [
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h10": {
+          "house": 10,
+          "status": "calculated",
+          "sign": 11,
+          "signName": "Pisces",
+          "lord": "Jupiter",
+          "lordSign": 2,
+          "lordSignName": "Gemini",
+          "lordHouse": 1,
+          "dignity": "Other sign",
+          "occupants": [
+            "Ketu"
+          ],
+          "aspects": [
+            "Sun",
+            "Mercury"
+          ],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h11": {
+          "house": 11,
+          "status": "calculated",
+          "sign": 0,
+          "signName": "Aries",
+          "lord": "Mars",
+          "lordSign": 2,
+          "lordSignName": "Gemini",
+          "lordHouse": 1,
+          "dignity": "Other sign",
+          "occupants": [],
+          "aspects": [],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h12": {
+          "house": 12,
+          "status": "calculated",
+          "sign": 1,
+          "signName": "Taurus",
+          "lord": "Venus",
+          "lordSign": 4,
+          "lordSignName": "Leo",
+          "lordHouse": 3,
+          "dignity": "Other sign",
+          "occupants": [],
+          "aspects": [
+            "Saturn"
+          ],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        }
+      },
+      "d3": {
+        "consultLink10": true,
+        "h1": {
+          "house": 1,
+          "status": "calculated",
+          "sign": 6,
+          "signName": "Libra",
+          "lord": "Venus",
+          "lordSign": 0,
+          "lordSignName": "Aries",
+          "lordHouse": 7,
+          "dignity": "Other sign",
+          "occupants": [
+            "Jupiter"
+          ],
+          "aspects": [
+            "Venus",
+            "Saturn"
+          ],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": true,
+          "marsRahu": false
+        },
+        "h2": {
+          "house": 2,
+          "status": "calculated",
+          "sign": 7,
+          "signName": "Scorpio",
+          "lord": "Mars",
+          "lordSign": 10,
+          "lordSignName": "Aquarius",
+          "lordHouse": 5,
+          "dignity": "Other sign",
+          "occupants": [
+            "Moon",
+            "Ketu"
+          ],
+          "aspects": [
+            "Sun"
+          ],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h3": {
+          "house": 3,
+          "status": "calculated",
+          "sign": 8,
+          "signName": "Sagittarius",
+          "lord": "Jupiter",
+          "lordSign": 6,
+          "lordSignName": "Libra",
+          "lordHouse": 1,
+          "dignity": "Other sign",
+          "occupants": [],
+          "aspects": [],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h4": {
+          "house": 4,
+          "status": "calculated",
+          "sign": 9,
+          "signName": "Capricorn",
+          "lord": "Saturn",
+          "lordSign": 4,
+          "lordSignName": "Leo",
+          "lordHouse": 11,
+          "dignity": "Other sign",
+          "occupants": [
+            "Mercury"
+          ],
+          "aspects": [],
+          "sunMars": false,
+          "mercRahu": true,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h5": {
+          "house": 5,
+          "status": "calculated",
+          "sign": 10,
+          "signName": "Aquarius",
+          "lord": "Saturn",
+          "lordSign": 4,
+          "lordSignName": "Leo",
+          "lordHouse": 11,
+          "dignity": "Other sign",
+          "occupants": [
+            "Mars"
+          ],
+          "aspects": [
+            "Jupiter",
+            "Saturn"
+          ],
+          "sunMars": true,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": true
+        },
+        "h6": {
+          "house": 6,
+          "status": "calculated",
+          "sign": 11,
+          "signName": "Pisces",
+          "lord": "Jupiter",
+          "lordSign": 6,
+          "lordSignName": "Libra",
+          "lordHouse": 1,
+          "dignity": "Other sign",
+          "occupants": [],
+          "aspects": [],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h7": {
+          "house": 7,
+          "status": "calculated",
+          "sign": 0,
+          "signName": "Aries",
+          "lord": "Mars",
+          "lordSign": 10,
+          "lordSignName": "Aquarius",
+          "lordHouse": 5,
+          "dignity": "Other sign",
+          "occupants": [
+            "Venus"
+          ],
+          "aspects": [
+            "Jupiter"
+          ],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h8": {
+          "house": 8,
+          "status": "calculated",
+          "sign": 1,
+          "signName": "Taurus",
+          "lord": "Venus",
+          "lordSign": 0,
+          "lordSignName": "Aries",
+          "lordHouse": 7,
+          "dignity": "Other sign",
+          "occupants": [
+            "Sun",
+            "Rahu"
+          ],
+          "aspects": [
+            "Moon",
+            "Mars",
+            "Saturn"
+          ],
+          "sunMars": true,
+          "mercRahu": true,
+          "jupiter": false,
+          "marsRahu": true
+        },
+        "h9": {
+          "house": 9,
+          "status": "calculated",
+          "sign": 2,
+          "signName": "Gemini",
+          "lord": "Mercury",
+          "lordSign": 9,
+          "lordSignName": "Capricorn",
+          "lordHouse": 4,
+          "dignity": "Other sign",
+          "occupants": [],
+          "aspects": [
+            "Jupiter"
+          ],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h10": {
+          "house": 10,
+          "status": "calculated",
+          "sign": 3,
+          "signName": "Cancer",
+          "lord": "Moon",
+          "lordSign": 7,
+          "lordSignName": "Scorpio",
+          "lordHouse": 2,
+          "dignity": "Debilitated",
+          "occupants": [],
+          "aspects": [
+            "Mercury"
+          ],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h11": {
+          "house": 11,
+          "status": "calculated",
+          "sign": 4,
+          "signName": "Leo",
+          "lord": "Sun",
+          "lordSign": 1,
+          "lordSignName": "Taurus",
+          "lordHouse": 8,
+          "dignity": "Other sign",
+          "occupants": [
+            "Saturn"
+          ],
+          "aspects": [
+            "Mars"
+          ],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h12": {
+          "house": 12,
+          "status": "calculated",
+          "sign": 5,
+          "signName": "Virgo",
+          "lord": "Mercury",
+          "lordSign": 9,
+          "lordSignName": "Capricorn",
+          "lordHouse": 4,
+          "dignity": "Other sign",
+          "occupants": [],
+          "aspects": [
+            "Mars"
+          ],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        }
+      },
+      "d9": {
+        "consultLink10": true,
+        "h1": {
+          "house": 1,
+          "status": "calculated",
+          "sign": 11,
+          "signName": "Pisces",
+          "lord": "Jupiter",
+          "lordSign": 9,
+          "lordSignName": "Capricorn",
+          "lordHouse": 11,
+          "dignity": "Debilitated",
+          "occupants": [],
+          "aspects": [],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h2": {
+          "house": 2,
+          "status": "calculated",
+          "sign": 0,
+          "signName": "Aries",
+          "lord": "Mars",
+          "lordSign": 2,
+          "lordSignName": "Gemini",
+          "lordHouse": 4,
+          "dignity": "Other sign",
+          "occupants": [
+            "Mercury"
+          ],
+          "aspects": [],
+          "sunMars": false,
+          "mercRahu": true,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h3": {
+          "house": 3,
+          "status": "calculated",
+          "sign": 1,
+          "signName": "Taurus",
+          "lord": "Venus",
+          "lordSign": 7,
+          "lordSignName": "Scorpio",
+          "lordHouse": 9,
+          "dignity": "Other sign",
+          "occupants": [
+            "Saturn"
+          ],
+          "aspects": [
+            "Jupiter",
+            "Venus"
+          ],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h4": {
+          "house": 4,
+          "status": "calculated",
+          "sign": 2,
+          "signName": "Gemini",
+          "lord": "Mercury",
+          "lordSign": 0,
+          "lordSignName": "Aries",
+          "lordHouse": 2,
+          "dignity": "Other sign",
+          "occupants": [
+            "Mars"
+          ],
+          "aspects": [
+            "Moon"
+          ],
+          "sunMars": true,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": true
+        },
+        "h5": {
+          "house": 5,
+          "status": "calculated",
+          "sign": 3,
+          "signName": "Cancer",
+          "lord": "Moon",
+          "lordSign": 8,
+          "lordSignName": "Sagittarius",
+          "lordHouse": 10,
+          "dignity": "Other sign",
+          "occupants": [
+            "Sun",
+            "Rahu"
+          ],
+          "aspects": [
+            "Jupiter",
+            "Saturn"
+          ],
+          "sunMars": true,
+          "mercRahu": true,
+          "jupiter": false,
+          "marsRahu": true
+        },
+        "h6": {
+          "house": 6,
+          "status": "calculated",
+          "sign": 4,
+          "signName": "Leo",
+          "lord": "Sun",
+          "lordSign": 3,
+          "lordSignName": "Cancer",
+          "lordHouse": 5,
+          "dignity": "Other sign",
+          "occupants": [],
+          "aspects": [],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h7": {
+          "house": 7,
+          "status": "calculated",
+          "sign": 5,
+          "signName": "Virgo",
+          "lord": "Mercury",
+          "lordSign": 0,
+          "lordSignName": "Aries",
+          "lordHouse": 2,
+          "dignity": "Other sign",
+          "occupants": [],
+          "aspects": [
+            "Mars",
+            "Jupiter"
+          ],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h8": {
+          "house": 8,
+          "status": "calculated",
+          "sign": 6,
+          "signName": "Libra",
+          "lord": "Venus",
+          "lordSign": 7,
+          "lordSignName": "Scorpio",
+          "lordHouse": 9,
+          "dignity": "Other sign",
+          "occupants": [],
+          "aspects": [
+            "Mercury"
+          ],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h9": {
+          "house": 9,
+          "status": "calculated",
+          "sign": 7,
+          "signName": "Scorpio",
+          "lord": "Mars",
+          "lordSign": 2,
+          "lordSignName": "Gemini",
+          "lordHouse": 4,
+          "dignity": "Other sign",
+          "occupants": [
+            "Venus"
+          ],
+          "aspects": [
+            "Saturn"
+          ],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h10": {
+          "house": 10,
+          "status": "calculated",
+          "sign": 8,
+          "signName": "Sagittarius",
+          "lord": "Jupiter",
+          "lordSign": 9,
+          "lordSignName": "Capricorn",
+          "lordHouse": 11,
+          "dignity": "Debilitated",
+          "occupants": [
+            "Moon"
+          ],
+          "aspects": [
+            "Mars"
+          ],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h11": {
+          "house": 11,
+          "status": "calculated",
+          "sign": 9,
+          "signName": "Capricorn",
+          "lord": "Saturn",
+          "lordSign": 1,
+          "lordSignName": "Taurus",
+          "lordHouse": 3,
+          "dignity": "Other sign",
+          "occupants": [
+            "Jupiter",
+            "Ketu"
+          ],
+          "aspects": [
+            "Sun",
+            "Mars"
+          ],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": true,
+          "marsRahu": false
+        },
+        "h12": {
+          "house": 12,
+          "status": "calculated",
+          "sign": 10,
+          "signName": "Aquarius",
+          "lord": "Saturn",
+          "lordSign": 1,
+          "lordSignName": "Taurus",
+          "lordHouse": 3,
+          "dignity": "Other sign",
+          "occupants": [],
+          "aspects": [
+            "Saturn"
+          ],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "d1Lord10Dignity": "Debilitated"
+      },
+      "d10": {
+        "consultLink10": false,
+        "h1": {
+          "house": 1,
+          "status": "calculated",
+          "sign": 7,
+          "signName": "Scorpio",
+          "lord": "Mars",
+          "lordSign": 11,
+          "lordSignName": "Pisces",
+          "lordHouse": 5,
+          "dignity": "Other sign",
+          "occupants": [
+            "Sun"
+          ],
+          "aspects": [
+            "Saturn"
+          ],
+          "sunMars": true,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h2": {
+          "house": 2,
+          "status": "calculated",
+          "sign": 8,
+          "signName": "Sagittarius",
+          "lord": "Jupiter",
+          "lordSign": 6,
+          "lordSignName": "Libra",
+          "lordHouse": 12,
+          "dignity": "Other sign",
+          "occupants": [
+            "Rahu"
+          ],
+          "aspects": [],
+          "sunMars": false,
+          "mercRahu": true,
+          "jupiter": false,
+          "marsRahu": true
+        },
+        "h3": {
+          "house": 3,
+          "status": "calculated",
+          "sign": 9,
+          "signName": "Capricorn",
+          "lord": "Saturn",
+          "lordSign": 5,
+          "lordSignName": "Virgo",
+          "lordHouse": 11,
+          "dignity": "Other sign",
+          "occupants": [],
+          "aspects": [],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h4": {
+          "house": 4,
+          "status": "calculated",
+          "sign": 10,
+          "signName": "Aquarius",
+          "lord": "Saturn",
+          "lordSign": 5,
+          "lordSignName": "Virgo",
+          "lordHouse": 11,
+          "dignity": "Other sign",
+          "occupants": [],
+          "aspects": [
+            "Moon",
+            "Jupiter"
+          ],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h5": {
+          "house": 5,
+          "status": "calculated",
+          "sign": 11,
+          "signName": "Pisces",
+          "lord": "Jupiter",
+          "lordSign": 6,
+          "lordSignName": "Libra",
+          "lordHouse": 12,
+          "dignity": "Other sign",
+          "occupants": [
+            "Mars"
+          ],
+          "aspects": [
+            "Mercury",
+            "Saturn"
+          ],
+          "sunMars": true,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": true
+        },
+        "h6": {
+          "house": 6,
+          "status": "calculated",
+          "sign": 0,
+          "signName": "Aries",
+          "lord": "Mars",
+          "lordSign": 11,
+          "lordSignName": "Pisces",
+          "lordHouse": 5,
+          "dignity": "Other sign",
+          "occupants": [
+            "Venus"
+          ],
+          "aspects": [
+            "Jupiter"
+          ],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h7": {
+          "house": 7,
+          "status": "calculated",
+          "sign": 1,
+          "signName": "Taurus",
+          "lord": "Venus",
+          "lordSign": 0,
+          "lordSignName": "Aries",
+          "lordHouse": 6,
+          "dignity": "Other sign",
+          "occupants": [],
+          "aspects": [
+            "Sun"
+          ],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h8": {
+          "house": 8,
+          "status": "calculated",
+          "sign": 2,
+          "signName": "Gemini",
+          "lord": "Mercury",
+          "lordSign": 5,
+          "lordSignName": "Virgo",
+          "lordHouse": 11,
+          "dignity": "Exalted",
+          "occupants": [
+            "Ketu"
+          ],
+          "aspects": [
+            "Mars",
+            "Jupiter",
+            "Saturn"
+          ],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h9": {
+          "house": 9,
+          "status": "calculated",
+          "sign": 3,
+          "signName": "Cancer",
+          "lord": "Moon",
+          "lordSign": 4,
+          "lordSignName": "Leo",
+          "lordHouse": 10,
+          "dignity": "Other sign",
+          "occupants": [],
+          "aspects": [],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h10": {
+          "house": 10,
+          "status": "calculated",
+          "sign": 4,
+          "signName": "Leo",
+          "lord": "Sun",
+          "lordSign": 7,
+          "lordSignName": "Scorpio",
+          "lordHouse": 1,
+          "dignity": "Other sign",
+          "occupants": [
+            "Moon"
+          ],
+          "aspects": [],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h11": {
+          "house": 11,
+          "status": "calculated",
+          "sign": 5,
+          "signName": "Virgo",
+          "lord": "Mercury",
+          "lordSign": 5,
+          "lordSignName": "Virgo",
+          "lordHouse": 11,
+          "dignity": "Exalted",
+          "occupants": [
+            "Mercury",
+            "Saturn"
+          ],
+          "aspects": [
+            "Mars"
+          ],
+          "sunMars": false,
+          "mercRahu": true,
+          "jupiter": false,
+          "marsRahu": false
+        },
+        "h12": {
+          "house": 12,
+          "status": "calculated",
+          "sign": 6,
+          "signName": "Libra",
+          "lord": "Venus",
+          "lordSign": 0,
+          "lordSignName": "Aries",
+          "lordHouse": 6,
+          "dignity": "Other sign",
+          "occupants": [
+            "Jupiter"
+          ],
+          "aspects": [
+            "Mars",
+            "Venus"
+          ],
+          "sunMars": false,
+          "mercRahu": false,
+          "jupiter": true,
+          "marsRahu": false
+        }
+      }
+    },
+    "layers": [
+      {
+        "name": "D1 own Lagna",
+        "overlay": false,
+        "asc": "Gemini",
+        "status": "calculated",
+        "houses": [
+          {
+            "house": 3,
+            "primary": {
+              "house": 3,
+              "status": "calculated",
+              "sign": 4,
+              "signName": "Leo",
+              "lord": "Sun",
+              "lordSign": 5,
+              "lordSignName": "Virgo",
+              "lordHouse": 4,
+              "dignity": "Other sign",
+              "occupants": [
+                "Venus",
+                "Saturn"
+              ],
+              "aspects": []
+            },
+            "bhavat": {
+              "house": 5,
+              "status": "calculated",
+              "sign": 6,
+              "signName": "Libra",
+              "lord": "Venus",
+              "lordSign": 4,
+              "lordSignName": "Leo",
+              "lordHouse": 3,
+              "dignity": "Other sign",
+              "occupants": [],
+              "aspects": [
+                "Jupiter",
+                "Saturn"
+              ]
+            },
+            "tone": "neutral"
+          },
+          {
+            "house": 6,
+            "primary": {
+              "house": 6,
+              "status": "calculated",
+              "sign": 7,
+              "signName": "Scorpio",
+              "lord": "Mars",
+              "lordSign": 2,
+              "lordSignName": "Gemini",
+              "lordHouse": 1,
+              "dignity": "Other sign",
+              "occupants": [],
+              "aspects": []
+            },
+            "bhavat": {
+              "house": 11,
+              "status": "calculated",
+              "sign": 0,
+              "signName": "Aries",
+              "lord": "Mars",
+              "lordSign": 2,
+              "lordSignName": "Gemini",
+              "lordHouse": 1,
+              "dignity": "Other sign",
+              "occupants": [],
+              "aspects": []
+            },
+            "tone": "neutral"
+          },
+          {
+            "house": 7,
+            "primary": {
+              "house": 7,
+              "status": "calculated",
+              "sign": 8,
+              "signName": "Sagittarius",
+              "lord": "Jupiter",
+              "lordSign": 2,
+              "lordSignName": "Gemini",
+              "lordHouse": 1,
+              "dignity": "Other sign",
+              "occupants": [],
+              "aspects": [
+                "Mars",
+                "Jupiter"
+              ]
+            },
+            "bhavat": {
+              "house": 1,
+              "status": "calculated",
+              "sign": 2,
+              "signName": "Gemini",
+              "lord": "Mercury",
+              "lordSign": 5,
+              "lordSignName": "Virgo",
+              "lordHouse": 4,
+              "dignity": "Exalted",
+              "occupants": [
+                "Mars",
+                "Jupiter"
+              ],
+              "aspects": []
+            },
+            "tone": "supportive"
+          },
+          {
+            "house": 10,
+            "primary": {
+              "house": 10,
+              "status": "calculated",
+              "sign": 11,
+              "signName": "Pisces",
+              "lord": "Jupiter",
+              "lordSign": 2,
+              "lordSignName": "Gemini",
+              "lordHouse": 1,
+              "dignity": "Other sign",
+              "occupants": [
+                "Ketu"
+              ],
+              "aspects": [
+                "Sun",
+                "Mercury"
+              ]
+            },
+            "bhavat": {
+              "house": 7,
+              "status": "calculated",
+              "sign": 8,
+              "signName": "Sagittarius",
+              "lord": "Jupiter",
+              "lordSign": 2,
+              "lordSignName": "Gemini",
+              "lordHouse": 1,
+              "dignity": "Other sign",
+              "occupants": [],
+              "aspects": [
+                "Mars",
+                "Jupiter"
+              ]
+            },
+            "tone": "neutral"
+          },
+          {
+            "house": 11,
+            "primary": {
+              "house": 11,
+              "status": "calculated",
+              "sign": 0,
+              "signName": "Aries",
+              "lord": "Mars",
+              "lordSign": 2,
+              "lordSignName": "Gemini",
+              "lordHouse": 1,
+              "dignity": "Other sign",
+              "occupants": [],
+              "aspects": []
+            },
+            "bhavat": {
+              "house": 9,
+              "status": "calculated",
+              "sign": 10,
+              "signName": "Aquarius",
+              "lord": "Saturn",
+              "lordSign": 4,
+              "lordSignName": "Leo",
+              "lordHouse": 3,
+              "dignity": "Other sign",
+              "occupants": [],
+              "aspects": [
+                "Jupiter",
+                "Venus",
+                "Saturn"
+              ]
+            },
+            "tone": "neutral"
+          }
+        ]
+      },
+      {
+        "name": "D3 own Lagna",
+        "overlay": false,
+        "asc": "Libra",
+        "status": "calculated",
+        "houses": [
+          {
+            "house": 3,
+            "primary": {
+              "house": 3,
+              "status": "calculated",
+              "sign": 8,
+              "signName": "Sagittarius",
+              "lord": "Jupiter",
+              "lordSign": 6,
+              "lordSignName": "Libra",
+              "lordHouse": 1,
+              "dignity": "Other sign",
+              "occupants": [],
+              "aspects": []
+            },
+            "bhavat": {
+              "house": 5,
+              "status": "calculated",
+              "sign": 10,
+              "signName": "Aquarius",
+              "lord": "Saturn",
+              "lordSign": 4,
+              "lordSignName": "Leo",
+              "lordHouse": 11,
+              "dignity": "Other sign",
+              "occupants": [
+                "Mars"
+              ],
+              "aspects": [
+                "Jupiter",
+                "Saturn"
+              ]
+            },
+            "tone": "neutral"
+          },
+          {
+            "house": 6,
+            "primary": {
+              "house": 6,
+              "status": "calculated",
+              "sign": 11,
+              "signName": "Pisces",
+              "lord": "Jupiter",
+              "lordSign": 6,
+              "lordSignName": "Libra",
+              "lordHouse": 1,
+              "dignity": "Other sign",
+              "occupants": [],
+              "aspects": []
+            },
+            "bhavat": {
+              "house": 11,
+              "status": "calculated",
+              "sign": 4,
+              "signName": "Leo",
+              "lord": "Sun",
+              "lordSign": 1,
+              "lordSignName": "Taurus",
+              "lordHouse": 8,
+              "dignity": "Other sign",
+              "occupants": [
+                "Saturn"
+              ],
+              "aspects": [
+                "Mars"
+              ]
+            },
+            "tone": "neutral"
+          },
+          {
+            "house": 7,
+            "primary": {
+              "house": 7,
+              "status": "calculated",
+              "sign": 0,
+              "signName": "Aries",
+              "lord": "Mars",
+              "lordSign": 10,
+              "lordSignName": "Aquarius",
+              "lordHouse": 5,
+              "dignity": "Other sign",
+              "occupants": [
+                "Venus"
+              ],
+              "aspects": [
+                "Jupiter"
+              ]
+            },
+            "bhavat": {
+              "house": 1,
+              "status": "calculated",
+              "sign": 6,
+              "signName": "Libra",
+              "lord": "Venus",
+              "lordSign": 0,
+              "lordSignName": "Aries",
+              "lordHouse": 7,
+              "dignity": "Other sign",
+              "occupants": [
+                "Jupiter"
+              ],
+              "aspects": [
+                "Venus",
+                "Saturn"
+              ]
+            },
+            "tone": "neutral"
+          },
+          {
+            "house": 10,
+            "primary": {
+              "house": 10,
+              "status": "calculated",
+              "sign": 3,
+              "signName": "Cancer",
+              "lord": "Moon",
+              "lordSign": 7,
+              "lordSignName": "Scorpio",
+              "lordHouse": 2,
+              "dignity": "Debilitated",
+              "occupants": [],
+              "aspects": [
+                "Mercury"
+              ]
+            },
+            "bhavat": {
+              "house": 7,
+              "status": "calculated",
+              "sign": 0,
+              "signName": "Aries",
+              "lord": "Mars",
+              "lordSign": 10,
+              "lordSignName": "Aquarius",
+              "lordHouse": 5,
+              "dignity": "Other sign",
+              "occupants": [
+                "Venus"
+              ],
+              "aspects": [
+                "Jupiter"
+              ]
+            },
+            "tone": "challenging"
+          },
+          {
+            "house": 11,
+            "primary": {
+              "house": 11,
+              "status": "calculated",
+              "sign": 4,
+              "signName": "Leo",
+              "lord": "Sun",
+              "lordSign": 1,
+              "lordSignName": "Taurus",
+              "lordHouse": 8,
+              "dignity": "Other sign",
+              "occupants": [
+                "Saturn"
+              ],
+              "aspects": [
+                "Mars"
+              ]
+            },
+            "bhavat": {
+              "house": 9,
+              "status": "calculated",
+              "sign": 2,
+              "signName": "Gemini",
+              "lord": "Mercury",
+              "lordSign": 9,
+              "lordSignName": "Capricorn",
+              "lordHouse": 4,
+              "dignity": "Other sign",
+              "occupants": [],
+              "aspects": [
+                "Jupiter"
+              ]
+            },
+            "tone": "neutral"
+          }
+        ]
+      },
+      {
+        "name": "D9 own Lagna",
+        "overlay": false,
+        "asc": "Pisces",
+        "status": "calculated",
+        "houses": [
+          {
+            "house": 3,
+            "primary": {
+              "house": 3,
+              "status": "calculated",
+              "sign": 1,
+              "signName": "Taurus",
+              "lord": "Venus",
+              "lordSign": 7,
+              "lordSignName": "Scorpio",
+              "lordHouse": 9,
+              "dignity": "Other sign",
+              "occupants": [
+                "Saturn"
+              ],
+              "aspects": [
+                "Jupiter",
+                "Venus"
+              ]
+            },
+            "bhavat": {
+              "house": 5,
+              "status": "calculated",
+              "sign": 3,
+              "signName": "Cancer",
+              "lord": "Moon",
+              "lordSign": 8,
+              "lordSignName": "Sagittarius",
+              "lordHouse": 10,
+              "dignity": "Other sign",
+              "occupants": [
+                "Sun",
+                "Rahu"
+              ],
+              "aspects": [
+                "Jupiter",
+                "Saturn"
+              ]
+            },
+            "tone": "neutral"
+          },
+          {
+            "house": 6,
+            "primary": {
+              "house": 6,
+              "status": "calculated",
+              "sign": 4,
+              "signName": "Leo",
+              "lord": "Sun",
+              "lordSign": 3,
+              "lordSignName": "Cancer",
+              "lordHouse": 5,
+              "dignity": "Other sign",
+              "occupants": [],
+              "aspects": []
+            },
+            "bhavat": {
+              "house": 11,
+              "status": "calculated",
+              "sign": 9,
+              "signName": "Capricorn",
+              "lord": "Saturn",
+              "lordSign": 1,
+              "lordSignName": "Taurus",
+              "lordHouse": 3,
+              "dignity": "Other sign",
+              "occupants": [
+                "Jupiter",
+                "Ketu"
+              ],
+              "aspects": [
+                "Sun",
+                "Mars"
+              ]
+            },
+            "tone": "neutral"
+          },
+          {
+            "house": 7,
+            "primary": {
+              "house": 7,
+              "status": "calculated",
+              "sign": 5,
+              "signName": "Virgo",
+              "lord": "Mercury",
+              "lordSign": 0,
+              "lordSignName": "Aries",
+              "lordHouse": 2,
+              "dignity": "Other sign",
+              "occupants": [],
+              "aspects": [
+                "Mars",
+                "Jupiter"
+              ]
+            },
+            "bhavat": {
+              "house": 1,
+              "status": "calculated",
+              "sign": 11,
+              "signName": "Pisces",
+              "lord": "Jupiter",
+              "lordSign": 9,
+              "lordSignName": "Capricorn",
+              "lordHouse": 11,
+              "dignity": "Debilitated",
+              "occupants": [],
+              "aspects": []
+            },
+            "tone": "challenging"
+          },
+          {
+            "house": 10,
+            "primary": {
+              "house": 10,
+              "status": "calculated",
+              "sign": 8,
+              "signName": "Sagittarius",
+              "lord": "Jupiter",
+              "lordSign": 9,
+              "lordSignName": "Capricorn",
+              "lordHouse": 11,
+              "dignity": "Debilitated",
+              "occupants": [
+                "Moon"
+              ],
+              "aspects": [
+                "Mars"
+              ]
+            },
+            "bhavat": {
+              "house": 7,
+              "status": "calculated",
+              "sign": 5,
+              "signName": "Virgo",
+              "lord": "Mercury",
+              "lordSign": 0,
+              "lordSignName": "Aries",
+              "lordHouse": 2,
+              "dignity": "Other sign",
+              "occupants": [],
+              "aspects": [
+                "Mars",
+                "Jupiter"
+              ]
+            },
+            "tone": "challenging"
+          },
+          {
+            "house": 11,
+            "primary": {
+              "house": 11,
+              "status": "calculated",
+              "sign": 9,
+              "signName": "Capricorn",
+              "lord": "Saturn",
+              "lordSign": 1,
+              "lordSignName": "Taurus",
+              "lordHouse": 3,
+              "dignity": "Other sign",
+              "occupants": [
+                "Jupiter",
+                "Ketu"
+              ],
+              "aspects": [
+                "Sun",
+                "Mars"
+              ]
+            },
+            "bhavat": {
+              "house": 9,
+              "status": "calculated",
+              "sign": 7,
+              "signName": "Scorpio",
+              "lord": "Mars",
+              "lordSign": 2,
+              "lordSignName": "Gemini",
+              "lordHouse": 4,
+              "dignity": "Other sign",
+              "occupants": [
+                "Venus"
+              ],
+              "aspects": [
+                "Saturn"
+              ]
+            },
+            "tone": "neutral"
+          }
+        ]
+      },
+      {
+        "name": "D10 own Lagna",
+        "overlay": false,
+        "asc": "Scorpio",
+        "status": "calculated",
+        "houses": [
+          {
+            "house": 3,
+            "primary": {
+              "house": 3,
+              "status": "calculated",
+              "sign": 9,
+              "signName": "Capricorn",
+              "lord": "Saturn",
+              "lordSign": 5,
+              "lordSignName": "Virgo",
+              "lordHouse": 11,
+              "dignity": "Other sign",
+              "occupants": [],
+              "aspects": []
+            },
+            "bhavat": {
+              "house": 5,
+              "status": "calculated",
+              "sign": 11,
+              "signName": "Pisces",
+              "lord": "Jupiter",
+              "lordSign": 6,
+              "lordSignName": "Libra",
+              "lordHouse": 12,
+              "dignity": "Other sign",
+              "occupants": [
+                "Mars"
+              ],
+              "aspects": [
+                "Mercury",
+                "Saturn"
+              ]
+            },
+            "tone": "neutral"
+          },
+          {
+            "house": 6,
+            "primary": {
+              "house": 6,
+              "status": "calculated",
+              "sign": 0,
+              "signName": "Aries",
+              "lord": "Mars",
+              "lordSign": 11,
+              "lordSignName": "Pisces",
+              "lordHouse": 5,
+              "dignity": "Other sign",
+              "occupants": [
+                "Venus"
+              ],
+              "aspects": [
+                "Jupiter"
+              ]
+            },
+            "bhavat": {
+              "house": 11,
+              "status": "calculated",
+              "sign": 5,
+              "signName": "Virgo",
+              "lord": "Mercury",
+              "lordSign": 5,
+              "lordSignName": "Virgo",
+              "lordHouse": 11,
+              "dignity": "Exalted",
+              "occupants": [
+                "Mercury",
+                "Saturn"
+              ],
+              "aspects": [
+                "Mars"
+              ]
+            },
+            "tone": "supportive"
+          },
+          {
+            "house": 7,
+            "primary": {
+              "house": 7,
+              "status": "calculated",
+              "sign": 1,
+              "signName": "Taurus",
+              "lord": "Venus",
+              "lordSign": 0,
+              "lordSignName": "Aries",
+              "lordHouse": 6,
+              "dignity": "Other sign",
+              "occupants": [],
+              "aspects": [
+                "Sun"
+              ]
+            },
+            "bhavat": {
+              "house": 1,
+              "status": "calculated",
+              "sign": 7,
+              "signName": "Scorpio",
+              "lord": "Mars",
+              "lordSign": 11,
+              "lordSignName": "Pisces",
+              "lordHouse": 5,
+              "dignity": "Other sign",
+              "occupants": [
+                "Sun"
+              ],
+              "aspects": [
+                "Saturn"
+              ]
+            },
+            "tone": "neutral"
+          },
+          {
+            "house": 10,
+            "primary": {
+              "house": 10,
+              "status": "calculated",
+              "sign": 4,
+              "signName": "Leo",
+              "lord": "Sun",
+              "lordSign": 7,
+              "lordSignName": "Scorpio",
+              "lordHouse": 1,
+              "dignity": "Other sign",
+              "occupants": [
+                "Moon"
+              ],
+              "aspects": []
+            },
+            "bhavat": {
+              "house": 7,
+              "status": "calculated",
+              "sign": 1,
+              "signName": "Taurus",
+              "lord": "Venus",
+              "lordSign": 0,
+              "lordSignName": "Aries",
+              "lordHouse": 6,
+              "dignity": "Other sign",
+              "occupants": [],
+              "aspects": [
+                "Sun"
+              ]
+            },
+            "tone": "neutral"
+          },
+          {
+            "house": 11,
+            "primary": {
+              "house": 11,
+              "status": "calculated",
+              "sign": 5,
+              "signName": "Virgo",
+              "lord": "Mercury",
+              "lordSign": 5,
+              "lordSignName": "Virgo",
+              "lordHouse": 11,
+              "dignity": "Exalted",
+              "occupants": [
+                "Mercury",
+                "Saturn"
+              ],
+              "aspects": [
+                "Mars"
+              ]
+            },
+            "bhavat": {
+              "house": 9,
+              "status": "calculated",
+              "sign": 3,
+              "signName": "Cancer",
+              "lord": "Moon",
+              "lordSign": 4,
+              "lordSignName": "Leo",
+              "lordHouse": 10,
+              "dignity": "Other sign",
+              "occupants": [],
+              "aspects": []
+            },
+            "tone": "supportive"
+          }
+        ]
+      },
+      {
+        "name": "Rashi Tulya D9",
+        "overlay": true,
+        "asc": "Gemini",
+        "status": "calculated",
+        "houses": [
+          {
+            "house": 3,
+            "primary": {
+              "house": 3,
+              "status": "calculated",
+              "sign": 4,
+              "signName": "Leo",
+              "lord": "Sun",
+              "lordSign": 3,
+              "lordSignName": "Cancer",
+              "lordHouse": 2,
+              "dignity": "Other sign",
+              "occupants": [],
+              "aspects": []
+            },
+            "bhavat": {
+              "house": 5,
+              "status": "calculated",
+              "sign": 6,
+              "signName": "Libra",
+              "lord": "Venus",
+              "lordSign": 7,
+              "lordSignName": "Scorpio",
+              "lordHouse": 6,
+              "dignity": "Other sign",
+              "occupants": [],
+              "aspects": [
+                "Mercury"
+              ]
+            },
+            "tone": "neutral"
+          },
+          {
+            "house": 6,
+            "primary": {
+              "house": 6,
+              "status": "calculated",
+              "sign": 7,
+              "signName": "Scorpio",
+              "lord": "Mars",
+              "lordSign": 2,
+              "lordSignName": "Gemini",
+              "lordHouse": 1,
+              "dignity": "Other sign",
+              "occupants": [
+                "Venus"
+              ],
+              "aspects": [
+                "Saturn"
+              ]
+            },
+            "bhavat": {
+              "house": 11,
+              "status": "calculated",
+              "sign": 0,
+              "signName": "Aries",
+              "lord": "Mars",
+              "lordSign": 2,
+              "lordSignName": "Gemini",
+              "lordHouse": 1,
+              "dignity": "Other sign",
+              "occupants": [
+                "Mercury"
+              ],
+              "aspects": []
+            },
+            "tone": "neutral"
+          },
+          {
+            "house": 7,
+            "primary": {
+              "house": 7,
+              "status": "calculated",
+              "sign": 8,
+              "signName": "Sagittarius",
+              "lord": "Jupiter",
+              "lordSign": 9,
+              "lordSignName": "Capricorn",
+              "lordHouse": 8,
+              "dignity": "Debilitated",
+              "occupants": [
+                "Moon"
+              ],
+              "aspects": [
+                "Mars"
+              ]
+            },
+            "bhavat": {
+              "house": 1,
+              "status": "calculated",
+              "sign": 2,
+              "signName": "Gemini",
+              "lord": "Mercury",
+              "lordSign": 0,
+              "lordSignName": "Aries",
+              "lordHouse": 11,
+              "dignity": "Other sign",
+              "occupants": [
+                "Mars"
+              ],
+              "aspects": [
+                "Moon"
+              ]
+            },
+            "tone": "challenging"
+          },
+          {
+            "house": 10,
+            "primary": {
+              "house": 10,
+              "status": "calculated",
+              "sign": 11,
+              "signName": "Pisces",
+              "lord": "Jupiter",
+              "lordSign": 9,
+              "lordSignName": "Capricorn",
+              "lordHouse": 8,
+              "dignity": "Debilitated",
+              "occupants": [],
+              "aspects": []
+            },
+            "bhavat": {
+              "house": 7,
+              "status": "calculated",
+              "sign": 8,
+              "signName": "Sagittarius",
+              "lord": "Jupiter",
+              "lordSign": 9,
+              "lordSignName": "Capricorn",
+              "lordHouse": 8,
+              "dignity": "Debilitated",
+              "occupants": [
+                "Moon"
+              ],
+              "aspects": [
+                "Mars"
+              ]
+            },
+            "tone": "challenging"
+          },
+          {
+            "house": 11,
+            "primary": {
+              "house": 11,
+              "status": "calculated",
+              "sign": 0,
+              "signName": "Aries",
+              "lord": "Mars",
+              "lordSign": 2,
+              "lordSignName": "Gemini",
+              "lordHouse": 1,
+              "dignity": "Other sign",
+              "occupants": [
+                "Mercury"
+              ],
+              "aspects": []
+            },
+            "bhavat": {
+              "house": 9,
+              "status": "calculated",
+              "sign": 10,
+              "signName": "Aquarius",
+              "lord": "Saturn",
+              "lordSign": 1,
+              "lordSignName": "Taurus",
+              "lordHouse": 12,
+              "dignity": "Other sign",
+              "occupants": [],
+              "aspects": [
+                "Saturn"
+              ]
+            },
+            "tone": "neutral"
+          }
+        ]
+      },
+      {
+        "name": "Rashi Tulya D10",
+        "overlay": true,
+        "asc": "Gemini",
+        "status": "calculated",
+        "houses": [
+          {
+            "house": 3,
+            "primary": {
+              "house": 3,
+              "status": "calculated",
+              "sign": 4,
+              "signName": "Leo",
+              "lord": "Sun",
+              "lordSign": 7,
+              "lordSignName": "Scorpio",
+              "lordHouse": 6,
+              "dignity": "Other sign",
+              "occupants": [
+                "Moon"
+              ],
+              "aspects": []
+            },
+            "bhavat": {
+              "house": 5,
+              "status": "calculated",
+              "sign": 6,
+              "signName": "Libra",
+              "lord": "Venus",
+              "lordSign": 0,
+              "lordSignName": "Aries",
+              "lordHouse": 11,
+              "dignity": "Other sign",
+              "occupants": [
+                "Jupiter"
+              ],
+              "aspects": [
+                "Mars",
+                "Venus"
+              ]
+            },
+            "tone": "neutral"
+          },
+          {
+            "house": 6,
+            "primary": {
+              "house": 6,
+              "status": "calculated",
+              "sign": 7,
+              "signName": "Scorpio",
+              "lord": "Mars",
+              "lordSign": 11,
+              "lordSignName": "Pisces",
+              "lordHouse": 10,
+              "dignity": "Other sign",
+              "occupants": [
+                "Sun"
+              ],
+              "aspects": [
+                "Saturn"
+              ]
+            },
+            "bhavat": {
+              "house": 11,
+              "status": "calculated",
+              "sign": 0,
+              "signName": "Aries",
+              "lord": "Mars",
+              "lordSign": 11,
+              "lordSignName": "Pisces",
+              "lordHouse": 10,
+              "dignity": "Other sign",
+              "occupants": [
+                "Venus"
+              ],
+              "aspects": [
+                "Jupiter"
+              ]
+            },
+            "tone": "neutral"
+          },
+          {
+            "house": 7,
+            "primary": {
+              "house": 7,
+              "status": "calculated",
+              "sign": 8,
+              "signName": "Sagittarius",
+              "lord": "Jupiter",
+              "lordSign": 6,
+              "lordSignName": "Libra",
+              "lordHouse": 5,
+              "dignity": "Other sign",
+              "occupants": [
+                "Rahu"
+              ],
+              "aspects": []
+            },
+            "bhavat": {
+              "house": 1,
+              "status": "calculated",
+              "sign": 2,
+              "signName": "Gemini",
+              "lord": "Mercury",
+              "lordSign": 5,
+              "lordSignName": "Virgo",
+              "lordHouse": 4,
+              "dignity": "Exalted",
+              "occupants": [
+                "Ketu"
+              ],
+              "aspects": [
+                "Mars",
+                "Jupiter",
+                "Saturn"
+              ]
+            },
+            "tone": "supportive"
+          },
+          {
+            "house": 10,
+            "primary": {
+              "house": 10,
+              "status": "calculated",
+              "sign": 11,
+              "signName": "Pisces",
+              "lord": "Jupiter",
+              "lordSign": 6,
+              "lordSignName": "Libra",
+              "lordHouse": 5,
+              "dignity": "Other sign",
+              "occupants": [
+                "Mars"
+              ],
+              "aspects": [
+                "Mercury",
+                "Saturn"
+              ]
+            },
+            "bhavat": {
+              "house": 7,
+              "status": "calculated",
+              "sign": 8,
+              "signName": "Sagittarius",
+              "lord": "Jupiter",
+              "lordSign": 6,
+              "lordSignName": "Libra",
+              "lordHouse": 5,
+              "dignity": "Other sign",
+              "occupants": [
+                "Rahu"
+              ],
+              "aspects": []
+            },
+            "tone": "neutral"
+          },
+          {
+            "house": 11,
+            "primary": {
+              "house": 11,
+              "status": "calculated",
+              "sign": 0,
+              "signName": "Aries",
+              "lord": "Mars",
+              "lordSign": 11,
+              "lordSignName": "Pisces",
+              "lordHouse": 10,
+              "dignity": "Other sign",
+              "occupants": [
+                "Venus"
+              ],
+              "aspects": [
+                "Jupiter"
+              ]
+            },
+            "bhavat": {
+              "house": 9,
+              "status": "calculated",
+              "sign": 10,
+              "signName": "Aquarius",
+              "lord": "Saturn",
+              "lordSign": 5,
+              "lordSignName": "Virgo",
+              "lordHouse": 4,
+              "dignity": "Other sign",
+              "occupants": [],
+              "aspects": [
+                "Moon",
+                "Jupiter"
+              ]
+            },
+            "tone": "neutral"
+          }
+        ]
+      }
+    ],
+    "directions": [
+      {
+        "planet": "Sun",
+        "theme": "Leadership, administration and public accountability",
+        "routes": [
+          "D1 full aspect H10",
+          "D10 H10 lord"
+        ]
+      },
+      {
+        "planet": "Moon",
+        "theme": "Public-facing coordination, hospitality and responsive services",
+        "routes": [
+          "D10 H10 occupation"
+        ]
+      },
+      {
+        "planet": "Mercury",
+        "theme": "Design documentation, analysis, trade and communication",
+        "routes": [
+          "D1 full aspect H10"
+        ]
+      },
+      {
+        "planet": "Jupiter",
+        "theme": "Consultancy, teaching, strategic planning and institutional work",
+        "routes": [
+          "D1 H10 lord"
+        ]
+      },
+      {
+        "planet": "Venus",
+        "theme": "Architecture, aesthetics, design and creative industries",
+        "routes": [
+          "Seven-graha AmK"
+        ]
+      },
+      {
+        "planet": "Ketu",
+        "theme": "Research, focused specialist work and review",
+        "routes": [
+          "D1 H10 occupation"
+        ]
+      }
+    ],
+    "arudha": {
+      "status": "calculated",
+      "house": 10,
+      "sourceSign": 11,
+      "sourceSignName": "Pisces",
+      "lord": "Jupiter",
+      "lordSign": 2,
+      "padaSign": 2,
+      "sign": 2,
+      "signName": "Gemini",
+      "chartHouse": 1,
+      "exception": "Computed pada fell in the 1st or 7th from its source; shifted to the 10th from the computed pada.",
+      "method": "House-to-lord distance projected from lord; 1st/7th exception applied.",
+      "coLordChoice": null
+    },
+    "condition": {
+      "lord": "Jupiter",
+      "d1": "Neutral sign",
+      "combust": "Outside combustion orb",
+      "avastha": "Yuva (mature)",
+      "sapt": 13.425,
+      "sthana": 242.37962226620272,
+      "fullShadbala": null
+    },
+    "savStatus": "calculated"
+  },
+  "domains": [
+    {
+      "id": "employment",
+      "title": "Employment / operations",
+      "positive": 2,
+      "negative": 0,
+      "net": 2,
+      "groups": 6,
+      "incomplete": 0,
+      "tone": "supportive",
+      "matched": 1,
+      "groupRows": [
+        {
+          "group": "sav_balance",
+          "positive": 2,
+          "negative": 0,
+          "complete": true,
+          "matched": [
+            "C_H6_OVER_H7"
+          ]
+        },
+        {
+          "group": "lord10_route",
+          "positive": 0,
+          "negative": 0,
+          "complete": true,
+          "matched": []
+        },
+        {
+          "group": "authority_h10",
+          "positive": 0,
+          "negative": 0,
+          "complete": true,
+          "matched": []
+        },
+        {
+          "group": "advisory_h10",
+          "positive": 0,
+          "negative": 0,
+          "complete": true,
+          "matched": []
+        },
+        {
+          "group": "lord6_dignity",
+          "positive": 0,
+          "negative": 0,
+          "complete": true,
+          "matched": []
+        },
+        {
+          "group": "d10_lord6",
+          "positive": 0,
+          "negative": 0,
+          "complete": true,
+          "matched": []
+        }
+      ]
+    },
+    {
+      "id": "enterprise",
+      "title": "Enterprise / business",
+      "positive": 2,
+      "negative": 0,
+      "net": 2,
+      "groups": 11,
+      "incomplete": 0,
+      "tone": "supportive",
+      "matched": 1,
+      "groupRows": [
+        {
+          "group": "sav_balance",
+          "positive": 0,
+          "negative": 0,
+          "complete": true,
+          "matched": []
+        },
+        {
+          "group": "initiative_sav",
+          "positive": 0,
+          "negative": 0,
+          "complete": true,
+          "matched": []
+        },
+        {
+          "group": "lord10_route",
+          "positive": 2,
+          "negative": 0,
+          "complete": true,
+          "matched": [
+            "C_H10_LORD_ENTERPRISE"
+          ]
+        },
+        {
+          "group": "authority_h10",
+          "positive": 0,
+          "negative": 0,
+          "complete": true,
+          "matched": []
+        },
+        {
+          "group": "commerce_h10",
+          "positive": 0,
+          "negative": 0,
+          "complete": true,
+          "matched": []
+        },
+        {
+          "group": "advisory_h10",
+          "positive": 0,
+          "negative": 0,
+          "complete": true,
+          "matched": []
+        },
+        {
+          "group": "initiative_h3",
+          "positive": 0,
+          "negative": 0,
+          "complete": true,
+          "matched": []
+        },
+        {
+          "group": "amatya",
+          "positive": 0,
+          "negative": 0,
+          "complete": true,
+          "matched": []
+        },
+        {
+          "group": "lord7_dignity",
+          "positive": 0,
+          "negative": 0,
+          "complete": true,
+          "matched": []
+        },
+        {
+          "group": "d10_lord7",
+          "positive": 0,
+          "negative": 0,
+          "complete": true,
+          "matched": []
+        },
+        {
+          "group": "d3_lord3",
+          "positive": 0,
+          "negative": 0,
+          "complete": true,
+          "matched": []
+        }
+      ]
+    },
+    {
+      "id": "consulting",
+      "title": "Consulting / specialist",
+      "positive": 1,
+      "negative": 0,
+      "net": 1,
+      "groups": 3,
+      "incomplete": 0,
+      "tone": "supportive",
+      "matched": 1,
+      "groupRows": [
+        {
+          "group": "consult_karaka",
+          "positive": 1,
+          "negative": 0,
+          "complete": true,
+          "matched": [
+            "A_CONSULT_MERC_JUP"
+          ]
+        },
+        {
+          "group": "consult_route",
+          "positive": 0,
+          "negative": 0,
+          "complete": true,
+          "matched": []
+        },
+        {
+          "group": "consult_d10",
+          "positive": 0,
+          "negative": 0,
+          "complete": true,
+          "matched": []
+        }
+      ]
+    },
+    {
+      "id": "growth",
+      "title": "Professional growth",
+      "positive": 3,
+      "negative": -1,
+      "net": 2,
+      "groups": 6,
+      "incomplete": 0,
+      "tone": "mixed",
+      "matched": 3,
+      "groupRows": [
+        {
+          "group": "sav10",
+          "positive": 1,
+          "negative": 0,
+          "complete": true,
+          "matched": [
+            "G_H10_SAV_MID"
+          ]
+        },
+        {
+          "group": "lord10_placement",
+          "positive": 2,
+          "negative": 0,
+          "complete": true,
+          "matched": [
+            "G_H10_ANG_TRI"
+          ]
+        },
+        {
+          "group": "lord10_dignity",
+          "positive": 0,
+          "negative": 0,
+          "complete": true,
+          "matched": []
+        },
+        {
+          "group": "career_network",
+          "positive": 0,
+          "negative": 0,
+          "complete": true,
+          "matched": []
+        },
+        {
+          "group": "d10_lord10",
+          "positive": 0,
+          "negative": 0,
+          "complete": true,
+          "matched": []
+        },
+        {
+          "group": "d9_d1lord10",
+          "positive": 0,
+          "negative": -1,
+          "complete": true,
+          "matched": [
+            "A_D9_L10_LOW"
+          ]
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "C_H7_OVER_H6",
+      "source": "career",
+      "domain": "enterprise",
+      "group": "sav_balance",
+      "weight": 2,
+      "title": "H7 exceeds H6 by more than 3 bindus",
+      "condition": {
+        "fact": "sav.enterpriseAdvantage",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Client and trade themes have a stronger SAV comparison than service under this convention.",
+      "sourceInfo": {
+        "label": "@prisri/jyotish v1.1.15 · src/predictions/career.ts",
+        "kind": "Imported heuristic, adapted; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "sav.enterpriseAdvantage",
+          "op": "eq",
+          "expected": true,
+          "actual": false,
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "C_H6_OVER_H7",
+      "source": "career",
+      "domain": "employment",
+      "group": "sav_balance",
+      "weight": 2,
+      "title": "H6 exceeds H7 by more than 3 bindus",
+      "condition": {
+        "fact": "sav.employmentAdvantage",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Service and structured-work themes have a stronger SAV comparison than trade under this convention.",
+      "sourceInfo": {
+        "label": "@prisri/jyotish v1.1.15 · src/predictions/career.ts",
+        "kind": "Imported heuristic, adapted; not a Shastra verse"
+      },
+      "status": "matched",
+      "trace": [
+        {
+          "fact": "sav.employmentAdvantage",
+          "op": "eq",
+          "expected": true,
+          "actual": true,
+          "result": true
+        }
+      ],
+      "effective": 2
+    },
+    {
+      "id": "C_H3_SAV",
+      "source": "career",
+      "domain": "enterprise",
+      "group": "initiative_sav",
+      "weight": 1,
+      "title": "H3 SAV at least 30",
+      "condition": {
+        "fact": "sav.high3",
+        "op": "eq",
+        "value": true
+      },
+      "text": "The imported screen emphasizes initiative and communication.",
+      "sourceInfo": {
+        "label": "@prisri/jyotish v1.1.15 · src/predictions/career.ts",
+        "kind": "Imported heuristic, adapted; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "sav.high3",
+          "op": "eq",
+          "expected": true,
+          "actual": false,
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "C_H10_LORD_ENTERPRISE",
+      "source": "career",
+      "domain": "enterprise",
+      "group": "lord10_route",
+      "weight": 2,
+      "title": "H10 lord placed in H1, H3, H7, H10 or H11",
+      "condition": {
+        "fact": "d1.h10.lordHouse",
+        "op": "in",
+        "value": [
+          1,
+          3,
+          7,
+          10,
+          11
+        ]
+      },
+      "text": "Self-directed work, enterprise, clients, public responsibilities or networks are linked to vocation.",
+      "sourceInfo": {
+        "label": "@prisri/jyotish v1.1.15 · src/predictions/career.ts",
+        "kind": "Imported heuristic, adapted; not a Shastra verse"
+      },
+      "status": "matched",
+      "trace": [
+        {
+          "fact": "d1.h10.lordHouse",
+          "op": "in",
+          "expected": [
+            1,
+            3,
+            7,
+            10,
+            11
+          ],
+          "actual": 1,
+          "result": true
+        }
+      ],
+      "effective": 2
+    },
+    {
+      "id": "C_H10_LORD_SERVICE",
+      "source": "career",
+      "domain": "employment",
+      "group": "lord10_route",
+      "weight": 1,
+      "title": "H10 lord placed in H6, H8 or H12",
+      "condition": {
+        "fact": "d1.h10.lordHouse",
+        "op": "in",
+        "value": [
+          6,
+          8,
+          12
+        ]
+      },
+      "text": "Imported service-oriented route; institutional or complex responsibilities are possible themes, not a career prescription.",
+      "sourceInfo": {
+        "label": "@prisri/jyotish v1.1.15 · src/predictions/career.ts",
+        "kind": "Imported heuristic, adapted; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "d1.h10.lordHouse",
+          "op": "in",
+          "expected": [
+            6,
+            8,
+            12
+          ],
+          "actual": 1,
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "C_SUN_MARS_H10_JOB",
+      "source": "career",
+      "domain": "employment",
+      "group": "authority_h10",
+      "weight": 1,
+      "title": "Sun or Mars occupies H10",
+      "condition": {
+        "fact": "d1.h10.sunMars",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Authority, execution and organizational responsibility are traditional motifs.",
+      "sourceInfo": {
+        "label": "@prisri/jyotish v1.1.15 · src/predictions/career.ts",
+        "kind": "Imported heuristic, adapted; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "d1.h10.sunMars",
+          "op": "eq",
+          "expected": true,
+          "actual": false,
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "C_SUN_MARS_H10_BUS",
+      "source": "career",
+      "domain": "enterprise",
+      "group": "authority_h10",
+      "weight": 1,
+      "title": "Sun or Mars occupies H10",
+      "condition": {
+        "fact": "d1.h10.sunMars",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Independent execution and decision-making are traditional motifs.",
+      "sourceInfo": {
+        "label": "@prisri/jyotish v1.1.15 · src/predictions/career.ts",
+        "kind": "Imported heuristic, adapted; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "d1.h10.sunMars",
+          "op": "eq",
+          "expected": true,
+          "actual": false,
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "C_MERC_RAHU_H10",
+      "source": "career",
+      "domain": "enterprise",
+      "group": "commerce_h10",
+      "weight": 2,
+      "title": "Mercury or Rahu occupies H10",
+      "condition": {
+        "fact": "d1.h10.mercRahu",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Commerce, systems, innovation or communication are symbolic professional themes.",
+      "sourceInfo": {
+        "label": "@prisri/jyotish v1.1.15 · src/predictions/career.ts",
+        "kind": "Imported heuristic, adapted; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "d1.h10.mercRahu",
+          "op": "eq",
+          "expected": true,
+          "actual": false,
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "C_JUP_H10_JOB",
+      "source": "career",
+      "domain": "employment",
+      "group": "advisory_h10",
+      "weight": 1,
+      "title": "Jupiter occupies H10",
+      "condition": {
+        "fact": "d1.h10.jupiter",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Teaching, advisory or institutional responsibility motifs.",
+      "sourceInfo": {
+        "label": "@prisri/jyotish v1.1.15 · src/predictions/career.ts",
+        "kind": "Imported heuristic, adapted; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "d1.h10.jupiter",
+          "op": "eq",
+          "expected": true,
+          "actual": false,
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "C_JUP_H10_BUS",
+      "source": "career",
+      "domain": "enterprise",
+      "group": "advisory_h10",
+      "weight": 1,
+      "title": "Jupiter occupies H10",
+      "condition": {
+        "fact": "d1.h10.jupiter",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Advisory and knowledge-based client-service motifs.",
+      "sourceInfo": {
+        "label": "@prisri/jyotish v1.1.15 · src/predictions/career.ts",
+        "kind": "Imported heuristic, adapted; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "d1.h10.jupiter",
+          "op": "eq",
+          "expected": true,
+          "actual": false,
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "C_MARS_RAHU_H3",
+      "source": "career",
+      "domain": "enterprise",
+      "group": "initiative_h3",
+      "weight": 1,
+      "title": "Mars or Rahu occupies H3",
+      "condition": {
+        "fact": "d1.h3.marsRahu",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Technical initiative or unconventional communication motifs.",
+      "sourceInfo": {
+        "label": "@prisri/jyotish v1.1.15 · src/predictions/career.ts",
+        "kind": "Imported heuristic, adapted; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "d1.h3.marsRahu",
+          "op": "eq",
+          "expected": true,
+          "actual": false,
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "G_H10_SAV_HIGH",
+      "source": "growth",
+      "domain": "growth",
+      "group": "sav10",
+      "weight": 2,
+      "title": "H10 SAV at least 32",
+      "condition": {
+        "fact": "sav.high10",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Higher bindu band for vocation in the imported heuristic.",
+      "sourceInfo": {
+        "label": "@prisri/jyotish v1.1.15 · src/predictions/growth.ts",
+        "kind": "Imported heuristic, adapted; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "sav.high10",
+          "op": "eq",
+          "expected": true,
+          "actual": false,
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "G_H10_SAV_MID",
+      "source": "growth",
+      "domain": "growth",
+      "group": "sav10",
+      "weight": 1,
+      "title": "H10 SAV 28–31",
+      "condition": {
+        "fact": "sav.mid10",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Intermediate supportive SAV band.",
+      "sourceInfo": {
+        "label": "@prisri/jyotish v1.1.15 · src/predictions/growth.ts",
+        "kind": "Imported heuristic, adapted; not a Shastra verse"
+      },
+      "status": "matched",
+      "trace": [
+        {
+          "fact": "sav.mid10",
+          "op": "eq",
+          "expected": true,
+          "actual": true,
+          "result": true
+        }
+      ],
+      "effective": 1
+    },
+    {
+      "id": "G_H10_SAV_LOW",
+      "source": "growth",
+      "domain": "growth",
+      "group": "sav10",
+      "weight": -1,
+      "title": "H10 SAV below 25",
+      "condition": {
+        "fact": "sav.low10",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Lower SAV band is a caution within this traditional scoring convention.",
+      "sourceInfo": {
+        "label": "@prisri/jyotish v1.1.15 · src/predictions/growth.ts",
+        "kind": "Imported heuristic, adapted; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "sav.low10",
+          "op": "eq",
+          "expected": true,
+          "actual": false,
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "G_H10_ANG_TRI",
+      "source": "growth",
+      "domain": "growth",
+      "group": "lord10_placement",
+      "weight": 2,
+      "title": "H10 lord occupies an angle, trine or H11",
+      "condition": {
+        "fact": "d1.h10.lordHouse",
+        "op": "in",
+        "value": [
+          1,
+          4,
+          5,
+          7,
+          9,
+          10,
+          11
+        ]
+      },
+      "text": "Professional role links with foundational, governance or collective themes.",
+      "sourceInfo": {
+        "label": "@prisri/jyotish v1.1.15 · src/predictions/growth.ts",
+        "kind": "Imported heuristic, adapted; not a Shastra verse"
+      },
+      "status": "matched",
+      "trace": [
+        {
+          "fact": "d1.h10.lordHouse",
+          "op": "in",
+          "expected": [
+            1,
+            4,
+            5,
+            7,
+            9,
+            10,
+            11
+          ],
+          "actual": 1,
+          "result": true
+        }
+      ],
+      "effective": 2
+    },
+    {
+      "id": "G_H10_DIGNITY",
+      "source": "growth",
+      "domain": "growth",
+      "group": "lord10_dignity",
+      "weight": 2,
+      "title": "H10 lord in own or exalted sign",
+      "condition": {
+        "fact": "d1.h10.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "D1 lord-dignity support; not a guarantee of success.",
+      "sourceInfo": {
+        "label": "@prisri/jyotish v1.1.15 · src/predictions/growth.ts",
+        "kind": "Imported heuristic, adapted; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "d1.h10.dignity",
+          "op": "in",
+          "expected": [
+            "Own sign",
+            "Exalted"
+          ],
+          "actual": "Other sign",
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "A_H10_DEBIL",
+      "source": "app",
+      "domain": "growth",
+      "group": "lord10_dignity",
+      "weight": -2,
+      "title": "H10 lord debilitated",
+      "condition": {
+        "fact": "d1.h10.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Check mitigation and other chart evidence before interpreting a challenge.",
+      "sourceInfo": {
+        "label": "Agent38 · D1/D3/D9/D10 and house-link evidence",
+        "kind": "App-defined traditional screening convention; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "d1.h10.dignity",
+          "op": "eq",
+          "expected": "Debilitated",
+          "actual": "Other sign",
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "G_H11_LORD_H10",
+      "source": "growth",
+      "domain": "growth",
+      "group": "career_network",
+      "weight": 1,
+      "title": "H11 lord in H10 or H10 lord in H11",
+      "condition": {
+        "any": [
+          {
+            "fact": "d1.h11.lordHouse",
+            "op": "eq",
+            "value": 10
+          },
+          {
+            "fact": "d1.h10.lordHouse",
+            "op": "eq",
+            "value": 11
+          }
+        ]
+      },
+      "text": "Vocation and network themes are linked; no earnings forecast.",
+      "sourceInfo": {
+        "label": "@prisri/jyotish v1.1.15 · src/predictions/growth.ts",
+        "kind": "Imported heuristic, adapted; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "d1.h11.lordHouse",
+          "op": "eq",
+          "expected": 10,
+          "actual": 1,
+          "result": false
+        },
+        {
+          "fact": "d1.h10.lordHouse",
+          "op": "eq",
+          "expected": 11,
+          "actual": 1,
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "G_AMK_MERC_MARS",
+      "source": "growth",
+      "domain": "enterprise",
+      "group": "amatya",
+      "weight": 1,
+      "title": "Seven-graha Amatyakaraka Mercury or Mars",
+      "condition": {
+        "fact": "jaimini.amk",
+        "op": "in",
+        "value": [
+          "Mercury",
+          "Mars"
+        ]
+      },
+      "text": "Amatyakaraka commerce or technical/execution motif; Rahu excluded in the app’s seven-graha scheme.",
+      "sourceInfo": {
+        "label": "@prisri/jyotish v1.1.15 · src/predictions/growth.ts",
+        "kind": "Imported heuristic, adapted; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "jaimini.amk",
+          "op": "in",
+          "expected": [
+            "Mercury",
+            "Mars"
+          ],
+          "actual": "Venus",
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "A_H7_DIGNITY_GOOD",
+      "source": "app",
+      "domain": "enterprise",
+      "group": "lord7_dignity",
+      "weight": 1,
+      "title": "D1 H7 lord own or exalted",
+      "condition": {
+        "fact": "d1.h7.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Client, collaboration and agreement themes supported by dignity.",
+      "sourceInfo": {
+        "label": "Agent38 · D1/D3/D9/D10 and house-link evidence",
+        "kind": "App-defined traditional screening convention; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "d1.h7.dignity",
+          "op": "in",
+          "expected": [
+            "Own sign",
+            "Exalted"
+          ],
+          "actual": "Other sign",
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "A_H7_DIGNITY_LOW",
+      "source": "app",
+      "domain": "enterprise",
+      "group": "lord7_dignity",
+      "weight": -1,
+      "title": "D1 H7 lord debilitated",
+      "condition": {
+        "fact": "d1.h7.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Competing client and agreement themes; not a partnership directive.",
+      "sourceInfo": {
+        "label": "Agent38 · D1/D3/D9/D10 and house-link evidence",
+        "kind": "App-defined traditional screening convention; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "d1.h7.dignity",
+          "op": "eq",
+          "expected": "Debilitated",
+          "actual": "Other sign",
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "A_H6_DIGNITY_GOOD",
+      "source": "app",
+      "domain": "employment",
+      "group": "lord6_dignity",
+      "weight": 1,
+      "title": "D1 H6 lord own or exalted",
+      "condition": {
+        "fact": "d1.h6.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Service and work-routine themes have lord-dignity support.",
+      "sourceInfo": {
+        "label": "Agent38 · D1/D3/D9/D10 and house-link evidence",
+        "kind": "App-defined traditional screening convention; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "d1.h6.dignity",
+          "op": "in",
+          "expected": [
+            "Own sign",
+            "Exalted"
+          ],
+          "actual": "Other sign",
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "A_H6_DIGNITY_LOW",
+      "source": "app",
+      "domain": "employment",
+      "group": "lord6_dignity",
+      "weight": -1,
+      "title": "D1 H6 lord debilitated",
+      "condition": {
+        "fact": "d1.h6.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Work-routine themes carry a traditional caution.",
+      "sourceInfo": {
+        "label": "Agent38 · D1/D3/D9/D10 and house-link evidence",
+        "kind": "App-defined traditional screening convention; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "d1.h6.dignity",
+          "op": "eq",
+          "expected": "Debilitated",
+          "actual": "Other sign",
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "A_D10_H10_GOOD",
+      "source": "app",
+      "domain": "growth",
+      "group": "d10_lord10",
+      "weight": 2,
+      "title": "D10 H10 lord own or exalted",
+      "condition": {
+        "fact": "d10.h10.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Independent Dashamsha Lagna career-strength screen.",
+      "sourceInfo": {
+        "label": "Agent38 · D1/D3/D9/D10 and house-link evidence",
+        "kind": "App-defined traditional screening convention; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "d10.h10.dignity",
+          "op": "in",
+          "expected": [
+            "Own sign",
+            "Exalted"
+          ],
+          "actual": "Other sign",
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "A_D10_H10_LOW",
+      "source": "app",
+      "domain": "growth",
+      "group": "d10_lord10",
+      "weight": -2,
+      "title": "D10 H10 lord debilitated",
+      "condition": {
+        "fact": "d10.h10.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Independent Dashamsha caution; retain disagreement with D1.",
+      "sourceInfo": {
+        "label": "Agent38 · D1/D3/D9/D10 and house-link evidence",
+        "kind": "App-defined traditional screening convention; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "d10.h10.dignity",
+          "op": "eq",
+          "expected": "Debilitated",
+          "actual": "Other sign",
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "A_D10_H7_GOOD",
+      "source": "app",
+      "domain": "enterprise",
+      "group": "d10_lord7",
+      "weight": 1,
+      "title": "D10 H7 lord own or exalted",
+      "condition": {
+        "fact": "d10.h7.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Professional clients and external collaboration context.",
+      "sourceInfo": {
+        "label": "Agent38 · D1/D3/D9/D10 and house-link evidence",
+        "kind": "App-defined traditional screening convention; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "d10.h7.dignity",
+          "op": "in",
+          "expected": [
+            "Own sign",
+            "Exalted"
+          ],
+          "actual": "Other sign",
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "A_D10_H7_LOW",
+      "source": "app",
+      "domain": "enterprise",
+      "group": "d10_lord7",
+      "weight": -1,
+      "title": "D10 H7 lord debilitated",
+      "condition": {
+        "fact": "d10.h7.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Professional client and agreement caution.",
+      "sourceInfo": {
+        "label": "Agent38 · D1/D3/D9/D10 and house-link evidence",
+        "kind": "App-defined traditional screening convention; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "d10.h7.dignity",
+          "op": "eq",
+          "expected": "Debilitated",
+          "actual": "Other sign",
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "A_D10_H6_GOOD",
+      "source": "app",
+      "domain": "employment",
+      "group": "d10_lord6",
+      "weight": 1,
+      "title": "D10 H6 lord own or exalted",
+      "condition": {
+        "fact": "d10.h6.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Professional service and routine context.",
+      "sourceInfo": {
+        "label": "Agent38 · D1/D3/D9/D10 and house-link evidence",
+        "kind": "App-defined traditional screening convention; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "d10.h6.dignity",
+          "op": "in",
+          "expected": [
+            "Own sign",
+            "Exalted"
+          ],
+          "actual": "Other sign",
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "A_D10_H6_LOW",
+      "source": "app",
+      "domain": "employment",
+      "group": "d10_lord6",
+      "weight": -1,
+      "title": "D10 H6 lord debilitated",
+      "condition": {
+        "fact": "d10.h6.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Professional routine caution.",
+      "sourceInfo": {
+        "label": "Agent38 · D1/D3/D9/D10 and house-link evidence",
+        "kind": "App-defined traditional screening convention; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "d10.h6.dignity",
+          "op": "eq",
+          "expected": "Debilitated",
+          "actual": "Other sign",
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "A_D9_L10_GOOD",
+      "source": "app",
+      "domain": "growth",
+      "group": "d9_d1lord10",
+      "weight": 1,
+      "title": "D1 H10 lord owns or is exalted in its D9 sign",
+      "condition": {
+        "fact": "d9.d1Lord10Dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Navamsha sign-dignity cross-check of the natal career lord.",
+      "sourceInfo": {
+        "label": "Agent38 · D1/D3/D9/D10 and house-link evidence",
+        "kind": "App-defined traditional screening convention; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "d9.d1Lord10Dignity",
+          "op": "in",
+          "expected": [
+            "Own sign",
+            "Exalted"
+          ],
+          "actual": "Debilitated",
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "A_D9_L10_LOW",
+      "source": "app",
+      "domain": "growth",
+      "group": "d9_d1lord10",
+      "weight": -1,
+      "title": "D1 H10 lord debilitated in D9",
+      "condition": {
+        "fact": "d9.d1Lord10Dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Natal career lord has a competing Navamsha dignity indication.",
+      "sourceInfo": {
+        "label": "Agent38 · D1/D3/D9/D10 and house-link evidence",
+        "kind": "App-defined traditional screening convention; not a Shastra verse"
+      },
+      "status": "matched",
+      "trace": [
+        {
+          "fact": "d9.d1Lord10Dignity",
+          "op": "eq",
+          "expected": "Debilitated",
+          "actual": "Debilitated",
+          "result": true
+        }
+      ],
+      "effective": -1
+    },
+    {
+      "id": "A_D3_H3_GOOD",
+      "source": "app",
+      "domain": "enterprise",
+      "group": "d3_lord3",
+      "weight": 1,
+      "title": "D3 H3 lord own or exalted",
+      "condition": {
+        "fact": "d3.h3.dignity",
+        "op": "in",
+        "value": [
+          "Own sign",
+          "Exalted"
+        ]
+      },
+      "text": "Drekkana self-effort and communication screen.",
+      "sourceInfo": {
+        "label": "Agent38 · D1/D3/D9/D10 and house-link evidence",
+        "kind": "App-defined traditional screening convention; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "d3.h3.dignity",
+          "op": "in",
+          "expected": [
+            "Own sign",
+            "Exalted"
+          ],
+          "actual": "Other sign",
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "A_D3_H3_LOW",
+      "source": "app",
+      "domain": "enterprise",
+      "group": "d3_lord3",
+      "weight": -1,
+      "title": "D3 H3 lord debilitated",
+      "condition": {
+        "fact": "d3.h3.dignity",
+        "op": "eq",
+        "value": "Debilitated"
+      },
+      "text": "Drekkana competing initiative theme.",
+      "sourceInfo": {
+        "label": "Agent38 · D1/D3/D9/D10 and house-link evidence",
+        "kind": "App-defined traditional screening convention; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "d3.h3.dignity",
+          "op": "eq",
+          "expected": "Debilitated",
+          "actual": "Other sign",
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "A_CONSULT_MERC_JUP",
+      "source": "app",
+      "domain": "consulting",
+      "group": "consult_karaka",
+      "weight": 1,
+      "title": "Mercury or Jupiter linked to H10 by occupation, ownership or full aspect",
+      "condition": {
+        "fact": "d1.consultLink10",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Knowledge-sharing, communication and advisory role motifs.",
+      "sourceInfo": {
+        "label": "Agent38 · D1/D3/D9/D10 and house-link evidence",
+        "kind": "App-defined traditional screening convention; not a Shastra verse"
+      },
+      "status": "matched",
+      "trace": [
+        {
+          "fact": "d1.consultLink10",
+          "op": "eq",
+          "expected": true,
+          "actual": true,
+          "result": true
+        }
+      ],
+      "effective": 1
+    },
+    {
+      "id": "A_CONSULT_3_7_10",
+      "source": "app",
+      "domain": "consulting",
+      "group": "consult_route",
+      "weight": 1,
+      "title": "H10 lord in H3 or H7",
+      "condition": {
+        "fact": "d1.h10.lordHouse",
+        "op": "in",
+        "value": [
+          3,
+          7
+        ]
+      },
+      "text": "Communication or client-facing professional route.",
+      "sourceInfo": {
+        "label": "Agent38 · D1/D3/D9/D10 and house-link evidence",
+        "kind": "App-defined traditional screening convention; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "d1.h10.lordHouse",
+          "op": "in",
+          "expected": [
+            3,
+            7
+          ],
+          "actual": 1,
+          "result": false
+        }
+      ],
+      "effective": 0
+    },
+    {
+      "id": "A_CONSULT_D10",
+      "source": "app",
+      "domain": "consulting",
+      "group": "consult_d10",
+      "weight": 1,
+      "title": "Mercury or Jupiter linked to D10 H10",
+      "condition": {
+        "fact": "d10.consultLink10",
+        "op": "eq",
+        "value": true
+      },
+      "text": "Independent Dashamsha advisory or communication cross-check.",
+      "sourceInfo": {
+        "label": "Agent38 · D1/D3/D9/D10 and house-link evidence",
+        "kind": "App-defined traditional screening convention; not a Shastra verse"
+      },
+      "status": "unmatched",
+      "trace": [
+        {
+          "fact": "d10.consultLink10",
+          "op": "eq",
+          "expected": true,
+          "actual": false,
+          "result": false
+        }
+      ],
+      "effective": 0
+    }
+  ],
+  "reference": 1797530400000,
+  "end": 1955318400000,
+  "offset": 5.5,
+  "events": [
+    {
+      "id": 6,
+      "name": "Service and work routine",
+      "status": "challenging",
+      "promise": {
+        "cusp": {
+          "house": 6,
+          "sid": 226.33955543862976,
+          "rasLord": "Mars",
+          "nakLord": "Saturn",
+          "subLord": "Jupiter",
+          "subSubLord": "Mars"
+        },
+        "stellar": {
+          "status": "mixed",
+          "core": [],
+          "support": [
+            2
+          ],
+          "competing": [
+            9
+          ],
+          "relevant": true
+        },
+        "sl": {
+          "status": "supportive",
+          "core": [],
+          "support": [
+            10
+          ],
+          "competing": [],
+          "relevant": true
+        },
+        "ss": {
+          "status": "supportive",
+          "core": [
+            6
+          ],
+          "support": [
+            10,
+            11
+          ],
+          "competing": [],
+          "relevant": true
+        },
+        "starHouses": [
+          2,
+          8,
+          9
+        ],
+        "subHouses": [
+          4,
+          7,
+          10,
+          12
+        ],
+        "sslHouses": [
+          1,
+          6,
+          7,
+          10,
+          11,
+          12
+        ],
+        "guide": {
+          "label": "Employment / service",
+          "cusp": 10,
+          "csl": "Venus",
+          "passed": false,
+          "positive": [],
+          "negative": [
+            5
+          ],
+          "rule": "10th CSL → 6th supports service; 5th/9th are shown as the guide’s job-disruption factors."
+        },
+        "coreMatched": false,
+        "matched": false,
+        "status": "mixed"
+      },
+      "timing": {
+        "levels": [
+          {
+            "level": "MD",
+            "period": {
+              "lord": "Moon",
+              "start": 1791569994597.816,
+              "end": 2107145994597.816
+            },
+            "profile": {
+              "planet": "Moon",
+              "nakshatra": "Ashlesha",
+              "star": "Mercury",
+              "sub": "Mercury",
+              "ssl": "Sun",
+              "direct": [
+                2
+              ],
+              "starHouses": [
+                1,
+                4
+              ],
+              "combined": [
+                1,
+                2,
+                4
+              ],
+              "subHouses": [
+                1,
+                2,
+                4
+              ],
+              "sslHouses": [
+                2,
+                3,
+                4
+              ],
+              "sources": {
+                "1": [
+                  "star-lord Mercury cusp ownership"
+                ],
+                "2": [
+                  "Moon occupation",
+                  "Moon cusp ownership"
+                ],
+                "4": [
+                  "star-lord Mercury occupation",
+                  "star-lord Mercury cusp ownership"
+                ]
+              },
+              "subStar": "Moon"
+            },
+            "check": {
+              "star": {
+                "status": "neutral",
+                "core": [],
+                "support": [],
+                "competing": [],
+                "relevant": false
+              },
+              "sub": {
+                "status": "supportive",
+                "core": [],
+                "support": [
+                  2
+                ],
+                "competing": [],
+                "relevant": true
+              },
+              "ssl": {
+                "status": "supportive",
+                "core": [],
+                "support": [
+                  2
+                ],
+                "competing": [],
+                "relevant": true
+              },
+              "matched": false,
+              "status": "mixed"
+            }
+          },
+          {
+            "level": "AD",
+            "period": {
+              "lord": "Moon",
+              "start": 1791569994597.816,
+              "end": 1817867994597.816
+            },
+            "profile": {
+              "planet": "Moon",
+              "nakshatra": "Ashlesha",
+              "star": "Mercury",
+              "sub": "Mercury",
+              "ssl": "Sun",
+              "direct": [
+                2
+              ],
+              "starHouses": [
+                1,
+                4
+              ],
+              "combined": [
+                1,
+                2,
+                4
+              ],
+              "subHouses": [
+                1,
+                2,
+                4
+              ],
+              "sslHouses": [
+                2,
+                3,
+                4
+              ],
+              "sources": {
+                "1": [
+                  "star-lord Mercury cusp ownership"
+                ],
+                "2": [
+                  "Moon occupation",
+                  "Moon cusp ownership"
+                ],
+                "4": [
+                  "star-lord Mercury occupation",
+                  "star-lord Mercury cusp ownership"
+                ]
+              },
+              "subStar": "Moon"
+            },
+            "check": {
+              "star": {
+                "status": "neutral",
+                "core": [],
+                "support": [],
+                "competing": [],
+                "relevant": false
+              },
+              "sub": {
+                "status": "supportive",
+                "core": [],
+                "support": [
+                  2
+                ],
+                "competing": [],
+                "relevant": true
+              },
+              "ssl": {
+                "status": "supportive",
+                "core": [],
+                "support": [
+                  2
+                ],
+                "competing": [],
+                "relevant": true
+              },
+              "matched": false,
+              "status": "mixed"
+            }
+          },
+          {
+            "level": "PD",
+            "period": {
+              "lord": "Rahu",
+              "start": 1795295544597.816,
+              "end": 1799240244597.816
+            },
+            "profile": {
+              "planet": "Rahu",
+              "nakshatra": "Hasta",
+              "star": "Moon",
+              "sub": "Venus",
+              "ssl": "Rahu",
+              "direct": [
+                4
+              ],
+              "starHouses": [
+                2
+              ],
+              "combined": [
+                2,
+                4
+              ],
+              "subHouses": [
+                3,
+                5,
+                12
+              ],
+              "sslHouses": [
+                2,
+                4
+              ],
+              "sources": {
+                "2": [
+                  "star-lord Moon occupation",
+                  "star-lord Moon cusp ownership"
+                ],
+                "4": [
+                  "Rahu occupation"
+                ]
+              },
+              "subStar": "Venus"
+            },
+            "check": {
+              "star": {
+                "status": "supportive",
+                "core": [],
+                "support": [
+                  2
+                ],
+                "competing": [],
+                "relevant": true
+              },
+              "sub": {
+                "status": "challenging",
+                "core": [],
+                "support": [],
+                "competing": [
+                  5
+                ],
+                "relevant": false
+              },
+              "ssl": {
+                "status": "supportive",
+                "core": [],
+                "support": [
+                  2
+                ],
+                "competing": [],
+                "relevant": true
+              },
+              "matched": false,
+              "status": "mixed"
+            }
+          }
+        ],
+        "mdMatched": false,
+        "qualifies": false,
+        "status": "challenging",
+        "core": [],
+        "support": [
+          2
+        ],
+        "competing": [
+          5
+        ]
+      },
+      "windows": [],
+      "mdWindows": []
+    },
+    {
+      "id": 8,
+      "name": "Business and clients",
+      "status": "challenging",
+      "promise": {
+        "cusp": {
+          "house": 7,
+          "sid": 256.8942378322945,
+          "rasLord": "Jupiter",
+          "nakLord": "Venus",
+          "subLord": "Moon",
+          "subSubLord": "Mercury"
+        },
+        "stellar": {
+          "status": "challenging",
+          "core": [],
+          "support": [],
+          "competing": [
+            5,
+            12
+          ],
+          "relevant": false
+        },
+        "sl": {
+          "status": "supportive",
+          "core": [],
+          "support": [
+            2
+          ],
+          "competing": [],
+          "relevant": true
+        },
+        "ss": {
+          "status": "supportive",
+          "core": [],
+          "support": [
+            2
+          ],
+          "competing": [],
+          "relevant": true
+        },
+        "starHouses": [
+          3,
+          5,
+          12
+        ],
+        "subHouses": [
+          1,
+          2,
+          4
+        ],
+        "sslHouses": [
+          1,
+          2,
+          4
+        ],
+        "guide": {
+          "label": "Independent business / commerce",
+          "cusp": 10,
+          "csl": "Venus",
+          "passed": false,
+          "positive": [],
+          "negative": [
+            5,
+            12
+          ],
+          "rule": "10th CSL → 7th supports trade; 6th is shown as the 12th-from-7th counter-factor."
+        },
+        "coreMatched": false,
+        "matched": false,
+        "status": "mixed"
+      },
+      "timing": {
+        "levels": [
+          {
+            "level": "MD",
+            "period": {
+              "lord": "Moon",
+              "start": 1791569994597.816,
+              "end": 2107145994597.816
+            },
+            "profile": {
+              "planet": "Moon",
+              "nakshatra": "Ashlesha",
+              "star": "Mercury",
+              "sub": "Mercury",
+              "ssl": "Sun",
+              "direct": [
+                2
+              ],
+              "starHouses": [
+                1,
+                4
+              ],
+              "combined": [
+                1,
+                2,
+                4
+              ],
+              "subHouses": [
+                1,
+                2,
+                4
+              ],
+              "sslHouses": [
+                2,
+                3,
+                4
+              ],
+              "sources": {
+                "1": [
+                  "star-lord Mercury cusp ownership"
+                ],
+                "2": [
+                  "Moon occupation",
+                  "Moon cusp ownership"
+                ],
+                "4": [
+                  "star-lord Mercury occupation",
+                  "star-lord Mercury cusp ownership"
+                ]
+              },
+              "subStar": "Moon"
+            },
+            "check": {
+              "star": {
+                "status": "neutral",
+                "core": [],
+                "support": [],
+                "competing": [],
+                "relevant": false
+              },
+              "sub": {
+                "status": "supportive",
+                "core": [],
+                "support": [
+                  2
+                ],
+                "competing": [],
+                "relevant": true
+              },
+              "ssl": {
+                "status": "supportive",
+                "core": [],
+                "support": [
+                  2
+                ],
+                "competing": [],
+                "relevant": true
+              },
+              "matched": false,
+              "status": "mixed"
+            }
+          },
+          {
+            "level": "AD",
+            "period": {
+              "lord": "Moon",
+              "start": 1791569994597.816,
+              "end": 1817867994597.816
+            },
+            "profile": {
+              "planet": "Moon",
+              "nakshatra": "Ashlesha",
+              "star": "Mercury",
+              "sub": "Mercury",
+              "ssl": "Sun",
+              "direct": [
+                2
+              ],
+              "starHouses": [
+                1,
+                4
+              ],
+              "combined": [
+                1,
+                2,
+                4
+              ],
+              "subHouses": [
+                1,
+                2,
+                4
+              ],
+              "sslHouses": [
+                2,
+                3,
+                4
+              ],
+              "sources": {
+                "1": [
+                  "star-lord Mercury cusp ownership"
+                ],
+                "2": [
+                  "Moon occupation",
+                  "Moon cusp ownership"
+                ],
+                "4": [
+                  "star-lord Mercury occupation",
+                  "star-lord Mercury cusp ownership"
+                ]
+              },
+              "subStar": "Moon"
+            },
+            "check": {
+              "star": {
+                "status": "neutral",
+                "core": [],
+                "support": [],
+                "competing": [],
+                "relevant": false
+              },
+              "sub": {
+                "status": "supportive",
+                "core": [],
+                "support": [
+                  2
+                ],
+                "competing": [],
+                "relevant": true
+              },
+              "ssl": {
+                "status": "supportive",
+                "core": [],
+                "support": [
+                  2
+                ],
+                "competing": [],
+                "relevant": true
+              },
+              "matched": false,
+              "status": "mixed"
+            }
+          },
+          {
+            "level": "PD",
+            "period": {
+              "lord": "Rahu",
+              "start": 1795295544597.816,
+              "end": 1799240244597.816
+            },
+            "profile": {
+              "planet": "Rahu",
+              "nakshatra": "Hasta",
+              "star": "Moon",
+              "sub": "Venus",
+              "ssl": "Rahu",
+              "direct": [
+                4
+              ],
+              "starHouses": [
+                2
+              ],
+              "combined": [
+                2,
+                4
+              ],
+              "subHouses": [
+                3,
+                5,
+                12
+              ],
+              "sslHouses": [
+                2,
+                4
+              ],
+              "sources": {
+                "2": [
+                  "star-lord Moon occupation",
+                  "star-lord Moon cusp ownership"
+                ],
+                "4": [
+                  "Rahu occupation"
+                ]
+              },
+              "subStar": "Venus"
+            },
+            "check": {
+              "star": {
+                "status": "supportive",
+                "core": [],
+                "support": [
+                  2
+                ],
+                "competing": [],
+                "relevant": true
+              },
+              "sub": {
+                "status": "challenging",
+                "core": [],
+                "support": [],
+                "competing": [
+                  5,
+                  12
+                ],
+                "relevant": false
+              },
+              "ssl": {
+                "status": "supportive",
+                "core": [],
+                "support": [
+                  2
+                ],
+                "competing": [],
+                "relevant": true
+              },
+              "matched": false,
+              "status": "mixed"
+            }
+          }
+        ],
+        "mdMatched": false,
+        "qualifies": false,
+        "status": "challenging",
+        "core": [],
+        "support": [
+          2
+        ],
+        "competing": [
+          5,
+          12
+        ]
+      },
+      "windows": [],
+      "mdWindows": []
+    },
+    {
+      "id": 11,
+      "name": "Career and professional role",
+      "status": "challenging",
+      "promise": {
+        "cusp": {
+          "house": 10,
+          "sid": 339.6168705893214,
+          "rasLord": "Jupiter",
+          "nakLord": "Saturn",
+          "subLord": "Venus",
+          "subSubLord": "Saturn"
+        },
+        "stellar": {
+          "status": "mixed",
+          "core": [],
+          "support": [
+            2
+          ],
+          "competing": [
+            9
+          ],
+          "relevant": true
+        },
+        "sl": {
+          "status": "challenging",
+          "core": [],
+          "support": [],
+          "competing": [
+            5
+          ],
+          "relevant": false
+        },
+        "ss": {
+          "status": "mixed",
+          "core": [
+            10
+          ],
+          "support": [
+            2
+          ],
+          "competing": [
+            9
+          ],
+          "relevant": true
+        },
+        "starHouses": [
+          2,
+          8,
+          9
+        ],
+        "subHouses": [
+          3,
+          5,
+          12
+        ],
+        "sslHouses": [
+          2,
+          8,
+          9,
+          10
+        ],
+        "guide": {
+          "label": "Employment / service",
+          "cusp": 10,
+          "csl": "Venus",
+          "passed": false,
+          "positive": [],
+          "negative": [
+            5
+          ],
+          "rule": "10th CSL → 6th supports service; 5th/9th are shown as the guide’s job-disruption factors."
+        },
+        "coreMatched": false,
+        "matched": false,
+        "status": "challenging"
+      },
+      "timing": {
+        "levels": [
+          {
+            "level": "MD",
+            "period": {
+              "lord": "Moon",
+              "start": 1791569994597.816,
+              "end": 2107145994597.816
+            },
+            "profile": {
+              "planet": "Moon",
+              "nakshatra": "Ashlesha",
+              "star": "Mercury",
+              "sub": "Mercury",
+              "ssl": "Sun",
+              "direct": [
+                2
+              ],
+              "starHouses": [
+                1,
+                4
+              ],
+              "combined": [
+                1,
+                2,
+                4
+              ],
+              "subHouses": [
+                1,
+                2,
+                4
+              ],
+              "sslHouses": [
+                2,
+                3,
+                4
+              ],
+              "sources": {
+                "1": [
+                  "star-lord Mercury cusp ownership"
+                ],
+                "2": [
+                  "Moon occupation",
+                  "Moon cusp ownership"
+                ],
+                "4": [
+                  "star-lord Mercury occupation",
+                  "star-lord Mercury cusp ownership"
+                ]
+              },
+              "subStar": "Moon"
+            },
+            "check": {
+              "star": {
+                "status": "neutral",
+                "core": [],
+                "support": [],
+                "competing": [],
+                "relevant": false
+              },
+              "sub": {
+                "status": "supportive",
+                "core": [],
+                "support": [
+                  2
+                ],
+                "competing": [],
+                "relevant": true
+              },
+              "ssl": {
+                "status": "supportive",
+                "core": [],
+                "support": [
+                  2
+                ],
+                "competing": [],
+                "relevant": true
+              },
+              "matched": false,
+              "status": "mixed"
+            }
+          },
+          {
+            "level": "AD",
+            "period": {
+              "lord": "Moon",
+              "start": 1791569994597.816,
+              "end": 1817867994597.816
+            },
+            "profile": {
+              "planet": "Moon",
+              "nakshatra": "Ashlesha",
+              "star": "Mercury",
+              "sub": "Mercury",
+              "ssl": "Sun",
+              "direct": [
+                2
+              ],
+              "starHouses": [
+                1,
+                4
+              ],
+              "combined": [
+                1,
+                2,
+                4
+              ],
+              "subHouses": [
+                1,
+                2,
+                4
+              ],
+              "sslHouses": [
+                2,
+                3,
+                4
+              ],
+              "sources": {
+                "1": [
+                  "star-lord Mercury cusp ownership"
+                ],
+                "2": [
+                  "Moon occupation",
+                  "Moon cusp ownership"
+                ],
+                "4": [
+                  "star-lord Mercury occupation",
+                  "star-lord Mercury cusp ownership"
+                ]
+              },
+              "subStar": "Moon"
+            },
+            "check": {
+              "star": {
+                "status": "neutral",
+                "core": [],
+                "support": [],
+                "competing": [],
+                "relevant": false
+              },
+              "sub": {
+                "status": "supportive",
+                "core": [],
+                "support": [
+                  2
+                ],
+                "competing": [],
+                "relevant": true
+              },
+              "ssl": {
+                "status": "supportive",
+                "core": [],
+                "support": [
+                  2
+                ],
+                "competing": [],
+                "relevant": true
+              },
+              "matched": false,
+              "status": "mixed"
+            }
+          },
+          {
+            "level": "PD",
+            "period": {
+              "lord": "Rahu",
+              "start": 1795295544597.816,
+              "end": 1799240244597.816
+            },
+            "profile": {
+              "planet": "Rahu",
+              "nakshatra": "Hasta",
+              "star": "Moon",
+              "sub": "Venus",
+              "ssl": "Rahu",
+              "direct": [
+                4
+              ],
+              "starHouses": [
+                2
+              ],
+              "combined": [
+                2,
+                4
+              ],
+              "subHouses": [
+                3,
+                5,
+                12
+              ],
+              "sslHouses": [
+                2,
+                4
+              ],
+              "sources": {
+                "2": [
+                  "star-lord Moon occupation",
+                  "star-lord Moon cusp ownership"
+                ],
+                "4": [
+                  "Rahu occupation"
+                ]
+              },
+              "subStar": "Venus"
+            },
+            "check": {
+              "star": {
+                "status": "supportive",
+                "core": [],
+                "support": [
+                  2
+                ],
+                "competing": [],
+                "relevant": true
+              },
+              "sub": {
+                "status": "challenging",
+                "core": [],
+                "support": [],
+                "competing": [
+                  5
+                ],
+                "relevant": false
+              },
+              "ssl": {
+                "status": "supportive",
+                "core": [],
+                "support": [
+                  2
+                ],
+                "competing": [],
+                "relevant": true
+              },
+              "matched": false,
+              "status": "mixed"
+            }
+          }
+        ],
+        "mdMatched": false,
+        "qualifies": false,
+        "status": "challenging",
+        "core": [],
+        "support": [
+          2
+        ],
+        "competing": [
+          5
+        ]
+      },
+      "windows": [],
+      "mdWindows": []
+    },
+    {
+      "id": 12,
+      "name": "Networks and fulfilment",
+      "status": "challenging",
+      "promise": {
+        "cusp": {
+          "house": 11,
+          "sid": 13.319495585846141,
+          "rasLord": "Mars",
+          "nakLord": "Ketu",
+          "subLord": "Mercury",
+          "subSubLord": "Saturn"
+        },
+        "stellar": {
+          "status": "supportive",
+          "core": [],
+          "support": [
+            10
+          ],
+          "competing": [],
+          "relevant": true
+        },
+        "sl": {
+          "status": "supportive",
+          "core": [],
+          "support": [
+            2
+          ],
+          "competing": [],
+          "relevant": true
+        },
+        "ss": {
+          "status": "mixed",
+          "core": [],
+          "support": [
+            2,
+            10
+          ],
+          "competing": [
+            8
+          ],
+          "relevant": true
+        },
+        "starHouses": [
+          10
+        ],
+        "subHouses": [
+          1,
+          2,
+          4
+        ],
+        "sslHouses": [
+          2,
+          8,
+          9,
+          10
+        ],
+        "guide": null,
+        "coreMatched": false,
+        "matched": false,
+        "status": "mixed"
+      },
+      "timing": {
+        "levels": [
+          {
+            "level": "MD",
+            "period": {
+              "lord": "Moon",
+              "start": 1791569994597.816,
+              "end": 2107145994597.816
+            },
+            "profile": {
+              "planet": "Moon",
+              "nakshatra": "Ashlesha",
+              "star": "Mercury",
+              "sub": "Mercury",
+              "ssl": "Sun",
+              "direct": [
+                2
+              ],
+              "starHouses": [
+                1,
+                4
+              ],
+              "combined": [
+                1,
+                2,
+                4
+              ],
+              "subHouses": [
+                1,
+                2,
+                4
+              ],
+              "sslHouses": [
+                2,
+                3,
+                4
+              ],
+              "sources": {
+                "1": [
+                  "star-lord Mercury cusp ownership"
+                ],
+                "2": [
+                  "Moon occupation",
+                  "Moon cusp ownership"
+                ],
+                "4": [
+                  "star-lord Mercury occupation",
+                  "star-lord Mercury cusp ownership"
+                ]
+              },
+              "subStar": "Moon"
+            },
+            "check": {
+              "star": {
+                "status": "neutral",
+                "core": [],
+                "support": [],
+                "competing": [],
+                "relevant": false
+              },
+              "sub": {
+                "status": "supportive",
+                "core": [],
+                "support": [
+                  2
+                ],
+                "competing": [],
+                "relevant": true
+              },
+              "ssl": {
+                "status": "supportive",
+                "core": [],
+                "support": [
+                  2
+                ],
+                "competing": [],
+                "relevant": true
+              },
+              "matched": false,
+              "status": "mixed"
+            }
+          },
+          {
+            "level": "AD",
+            "period": {
+              "lord": "Moon",
+              "start": 1791569994597.816,
+              "end": 1817867994597.816
+            },
+            "profile": {
+              "planet": "Moon",
+              "nakshatra": "Ashlesha",
+              "star": "Mercury",
+              "sub": "Mercury",
+              "ssl": "Sun",
+              "direct": [
+                2
+              ],
+              "starHouses": [
+                1,
+                4
+              ],
+              "combined": [
+                1,
+                2,
+                4
+              ],
+              "subHouses": [
+                1,
+                2,
+                4
+              ],
+              "sslHouses": [
+                2,
+                3,
+                4
+              ],
+              "sources": {
+                "1": [
+                  "star-lord Mercury cusp ownership"
+                ],
+                "2": [
+                  "Moon occupation",
+                  "Moon cusp ownership"
+                ],
+                "4": [
+                  "star-lord Mercury occupation",
+                  "star-lord Mercury cusp ownership"
+                ]
+              },
+              "subStar": "Moon"
+            },
+            "check": {
+              "star": {
+                "status": "neutral",
+                "core": [],
+                "support": [],
+                "competing": [],
+                "relevant": false
+              },
+              "sub": {
+                "status": "supportive",
+                "core": [],
+                "support": [
+                  2
+                ],
+                "competing": [],
+                "relevant": true
+              },
+              "ssl": {
+                "status": "supportive",
+                "core": [],
+                "support": [
+                  2
+                ],
+                "competing": [],
+                "relevant": true
+              },
+              "matched": false,
+              "status": "mixed"
+            }
+          },
+          {
+            "level": "PD",
+            "period": {
+              "lord": "Rahu",
+              "start": 1795295544597.816,
+              "end": 1799240244597.816
+            },
+            "profile": {
+              "planet": "Rahu",
+              "nakshatra": "Hasta",
+              "star": "Moon",
+              "sub": "Venus",
+              "ssl": "Rahu",
+              "direct": [
+                4
+              ],
+              "starHouses": [
+                2
+              ],
+              "combined": [
+                2,
+                4
+              ],
+              "subHouses": [
+                3,
+                5,
+                12
+              ],
+              "sslHouses": [
+                2,
+                4
+              ],
+              "sources": {
+                "2": [
+                  "star-lord Moon occupation",
+                  "star-lord Moon cusp ownership"
+                ],
+                "4": [
+                  "Rahu occupation"
+                ]
+              },
+              "subStar": "Venus"
+            },
+            "check": {
+              "star": {
+                "status": "supportive",
+                "core": [],
+                "support": [
+                  2
+                ],
+                "competing": [],
+                "relevant": true
+              },
+              "sub": {
+                "status": "challenging",
+                "core": [],
+                "support": [],
+                "competing": [
+                  12
+                ],
+                "relevant": false
+              },
+              "ssl": {
+                "status": "supportive",
+                "core": [],
+                "support": [
+                  2
+                ],
+                "competing": [],
+                "relevant": true
+              },
+              "matched": false,
+              "status": "mixed"
+            }
+          }
+        ],
+        "mdMatched": false,
+        "qualifies": false,
+        "status": "challenging",
+        "core": [],
+        "support": [
+          2
+        ],
+        "competing": [
+          12
+        ]
+      },
+      "windows": [],
+      "mdWindows": []
+    }
+  ],
+  "active": [
+    {
+      "level": "MD",
+      "lord": "Moon",
+      "start": 1791569994597.816,
+      "end": 2107145994597.816,
+      "active": true,
+      "links": [
+        1,
+        2,
+        3,
+        4,
+        8
+      ],
+      "planetTheme": "family continuity, speech and comfort",
+      "owned": [
+        2
+      ],
+      "occupied": 2,
+      "dispositor": 2,
+      "star": 4,
+      "aspected": [
+        8
+      ],
+      "nature": "challenging",
+      "dignity": "Own sign",
+      "kp": {
+        "planet": "Moon",
+        "nakshatra": "Ashlesha",
+        "star": "Mercury",
+        "sub": "Mercury",
+        "ssl": "Sun",
+        "direct": [
+          2
+        ],
+        "starHouses": [
+          1,
+          4
+        ],
+        "combined": [
+          1,
+          2,
+          4
+        ],
+        "subHouses": [
+          1,
+          2,
+          4
+        ],
+        "sslHouses": [
+          2,
+          3,
+          4
+        ],
+        "sources": {
+          "1": [
+            "star-lord Mercury cusp ownership"
+          ],
+          "2": [
+            "Moon occupation",
+            "Moon cusp ownership"
+          ],
+          "4": [
+            "star-lord Mercury occupation",
+            "star-lord Mercury cusp ownership"
+          ]
+        },
+        "subStar": "Moon"
+      },
+      "occupation": 2,
+      "direct": [
+        2
+      ],
+      "professional": [
+        3
+      ]
+    },
+    {
+      "level": "AD",
+      "lord": "Moon",
+      "start": 1791569994597.816,
+      "end": 1817867994597.816,
+      "active": true,
+      "links": [
+        1,
+        2,
+        3,
+        4,
+        8
+      ],
+      "planetTheme": "family continuity, speech and comfort",
+      "owned": [
+        2
+      ],
+      "occupied": 2,
+      "dispositor": 2,
+      "star": 4,
+      "aspected": [
+        8
+      ],
+      "nature": "challenging",
+      "dignity": "Own sign",
+      "kp": {
+        "planet": "Moon",
+        "nakshatra": "Ashlesha",
+        "star": "Mercury",
+        "sub": "Mercury",
+        "ssl": "Sun",
+        "direct": [
+          2
+        ],
+        "starHouses": [
+          1,
+          4
+        ],
+        "combined": [
+          1,
+          2,
+          4
+        ],
+        "subHouses": [
+          1,
+          2,
+          4
+        ],
+        "sslHouses": [
+          2,
+          3,
+          4
+        ],
+        "sources": {
+          "1": [
+            "star-lord Mercury cusp ownership"
+          ],
+          "2": [
+            "Moon occupation",
+            "Moon cusp ownership"
+          ],
+          "4": [
+            "star-lord Mercury occupation",
+            "star-lord Mercury cusp ownership"
+          ]
+        },
+        "subStar": "Moon"
+      },
+      "occupation": 2,
+      "direct": [
+        2
+      ],
+      "professional": [
+        3
+      ]
+    },
+    {
+      "level": "PD",
+      "lord": "Rahu",
+      "start": 1795295544597.816,
+      "end": 1799240244597.816,
+      "active": true,
+      "links": [
+        1,
+        2,
+        4,
+        7,
+        10
+      ],
+      "planetTheme": "changing interests in homes, property and belonging",
+      "owned": [],
+      "occupied": 4,
+      "dispositor": 4,
+      "star": 2,
+      "aspected": [],
+      "nature": "challenging",
+      "dignity": "Node dignity convention not assigned",
+      "kp": {
+        "planet": "Rahu",
+        "nakshatra": "Hasta",
+        "star": "Moon",
+        "sub": "Venus",
+        "ssl": "Rahu",
+        "direct": [
+          4
+        ],
+        "starHouses": [
+          2
+        ],
+        "combined": [
+          2,
+          4
+        ],
+        "subHouses": [
+          3,
+          5,
+          12
+        ],
+        "sslHouses": [
+          2,
+          4
+        ],
+        "sources": {
+          "2": [
+            "star-lord Moon occupation",
+            "star-lord Moon cusp ownership"
+          ],
+          "4": [
+            "Rahu occupation"
+          ]
+        },
+        "subStar": "Venus"
+      },
+      "occupation": 4,
+      "direct": [
+        4
+      ],
+      "professional": [
+        7,
+        10
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "name": "Staff, recruitment & work systems",
+      "houses": [
+        6,
+        10,
+        11
+      ],
+      "kpId": 6,
+      "houseEvidence": [
+        {
+          "house": 6,
+          "lord": "Mars",
+          "dignity": "Other sign",
+          "sav": 30
+        },
+        {
+          "house": 10,
+          "lord": "Jupiter",
+          "dignity": "Other sign",
+          "sav": 30
+        },
+        {
+          "house": 11,
+          "lord": "Mars",
+          "dignity": "Other sign",
+          "sav": 39
+        }
+      ],
+      "active": [
+        {
+          "level": "PD",
+          "lord": "Rahu",
+          "direct": [],
+          "extended": [
+            10
+          ]
+        }
+      ],
+      "kpContext": "challenging"
+    },
+    {
+      "name": "Office premises & organizational base",
+      "houses": [
+        4,
+        10,
+        12
+      ],
+      "kpId": null,
+      "houseEvidence": [
+        {
+          "house": 4,
+          "lord": "Mercury",
+          "dignity": "Exalted",
+          "sav": 27
+        },
+        {
+          "house": 10,
+          "lord": "Jupiter",
+          "dignity": "Other sign",
+          "sav": 30
+        },
+        {
+          "house": 12,
+          "lord": "Venus",
+          "dignity": "Other sign",
+          "sav": 29
+        }
+      ],
+      "active": [
+        {
+          "level": "MD",
+          "lord": "Moon",
+          "direct": [],
+          "extended": [
+            4
+          ]
+        },
+        {
+          "level": "AD",
+          "lord": "Moon",
+          "direct": [],
+          "extended": [
+            4
+          ]
+        },
+        {
+          "level": "PD",
+          "lord": "Rahu",
+          "direct": [
+            4
+          ],
+          "extended": [
+            10
+          ]
+        }
+      ],
+      "kpContext": null
+    },
+    {
+      "name": "New clients & agreements",
+      "houses": [
+        3,
+        7,
+        10,
+        11
+      ],
+      "kpId": 8,
+      "houseEvidence": [
+        {
+          "house": 3,
+          "lord": "Sun",
+          "dignity": "Other sign",
+          "sav": 22
+        },
+        {
+          "house": 7,
+          "lord": "Jupiter",
+          "dignity": "Other sign",
+          "sav": 25
+        },
+        {
+          "house": 10,
+          "lord": "Jupiter",
+          "dignity": "Other sign",
+          "sav": 30
+        },
+        {
+          "house": 11,
+          "lord": "Mars",
+          "dignity": "Other sign",
+          "sav": 39
+        }
+      ],
+      "active": [
+        {
+          "level": "MD",
+          "lord": "Moon",
+          "direct": [],
+          "extended": [
+            3
+          ]
+        },
+        {
+          "level": "AD",
+          "lord": "Moon",
+          "direct": [],
+          "extended": [
+            3
+          ]
+        },
+        {
+          "level": "PD",
+          "lord": "Rahu",
+          "direct": [],
+          "extended": [
+            7,
+            10
+          ]
+        }
+      ],
+      "kpContext": "challenging"
+    },
+    {
+      "name": "Professional projects & delivery",
+      "houses": [
+        3,
+        6,
+        10
+      ],
+      "kpId": 11,
+      "houseEvidence": [
+        {
+          "house": 3,
+          "lord": "Sun",
+          "dignity": "Other sign",
+          "sav": 22
+        },
+        {
+          "house": 6,
+          "lord": "Mars",
+          "dignity": "Other sign",
+          "sav": 30
+        },
+        {
+          "house": 10,
+          "lord": "Jupiter",
+          "dignity": "Other sign",
+          "sav": 30
+        }
+      ],
+      "active": [
+        {
+          "level": "MD",
+          "lord": "Moon",
+          "direct": [],
+          "extended": [
+            3
+          ]
+        },
+        {
+          "level": "AD",
+          "lord": "Moon",
+          "direct": [],
+          "extended": [
+            3
+          ]
+        },
+        {
+          "level": "PD",
+          "lord": "Rahu",
+          "direct": [],
+          "extended": [
+            10
+          ]
+        }
+      ],
+      "kpContext": "challenging"
+    },
+    {
+      "name": "Mentor, training & advisory support",
+      "houses": [
+        9,
+        10,
+        11
+      ],
+      "kpId": null,
+      "houseEvidence": [
+        {
+          "house": 9,
+          "lord": "Saturn",
+          "dignity": "Other sign",
+          "sav": 24
+        },
+        {
+          "house": 10,
+          "lord": "Jupiter",
+          "dignity": "Other sign",
+          "sav": 30
+        },
+        {
+          "house": 11,
+          "lord": "Mars",
+          "dignity": "Other sign",
+          "sav": 39
+        }
+      ],
+      "active": [
+        {
+          "level": "PD",
+          "lord": "Rahu",
+          "direct": [],
+          "extended": [
+            10
+          ]
+        }
+      ],
+      "kpContext": null
+    },
+    {
+      "name": "Receivables & resource administration",
+      "houses": [
+        2,
+        6,
+        11
+      ],
+      "kpId": 12,
+      "houseEvidence": [
+        {
+          "house": 2,
+          "lord": "Moon",
+          "dignity": "Own sign",
+          "sav": 29
+        },
+        {
+          "house": 6,
+          "lord": "Mars",
+          "dignity": "Other sign",
+          "sav": 30
+        },
+        {
+          "house": 11,
+          "lord": "Mars",
+          "dignity": "Other sign",
+          "sav": 39
+        }
+      ],
+      "active": [
+        {
+          "level": "MD",
+          "lord": "Moon",
+          "direct": [
+            2
+          ],
+          "extended": []
+        },
+        {
+          "level": "AD",
+          "lord": "Moon",
+          "direct": [
+            2
+          ],
+          "extended": []
+        },
+        {
+          "level": "PD",
+          "lord": "Rahu",
+          "direct": [],
+          "extended": [
+            2
+          ]
+        }
+      ],
+      "kpContext": "challenging"
+    },
+    {
+      "name": "Independent business development",
+      "houses": [
+        3,
+        7,
+        10,
+        11
+      ],
+      "kpId": 8,
+      "houseEvidence": [
+        {
+          "house": 3,
+          "lord": "Sun",
+          "dignity": "Other sign",
+          "sav": 22
+        },
+        {
+          "house": 7,
+          "lord": "Jupiter",
+          "dignity": "Other sign",
+          "sav": 25
+        },
+        {
+          "house": 10,
+          "lord": "Jupiter",
+          "dignity": "Other sign",
+          "sav": 30
+        },
+        {
+          "house": 11,
+          "lord": "Mars",
+          "dignity": "Other sign",
+          "sav": 39
+        }
+      ],
+      "active": [
+        {
+          "level": "MD",
+          "lord": "Moon",
+          "direct": [],
+          "extended": [
+            3
+          ]
+        },
+        {
+          "level": "AD",
+          "lord": "Moon",
+          "direct": [],
+          "extended": [
+            3
+          ]
+        },
+        {
+          "level": "PD",
+          "lord": "Rahu",
+          "direct": [],
+          "extended": [
+            7,
+            10
+          ]
+        }
+      ],
+      "kpContext": "challenging"
+    },
+    {
+      "name": "Service role & professional responsibilities",
+      "houses": [
+        6,
+        10,
+        11
+      ],
+      "kpId": 6,
+      "houseEvidence": [
+        {
+          "house": 6,
+          "lord": "Mars",
+          "dignity": "Other sign",
+          "sav": 30
+        },
+        {
+          "house": 10,
+          "lord": "Jupiter",
+          "dignity": "Other sign",
+          "sav": 30
+        },
+        {
+          "house": 11,
+          "lord": "Mars",
+          "dignity": "Other sign",
+          "sav": 39
+        }
+      ],
+      "active": [
+        {
+          "level": "PD",
+          "lord": "Rahu",
+          "direct": [],
+          "extended": [
+            10
+          ]
+        }
+      ],
+      "kpContext": "challenging"
+    }
+  ],
+  "transits": [
+    {
+      "planet": "Sun",
+      "house": 7,
+      "moonHouse": 6,
+      "tone": "supportive",
+      "bav": 3,
+      "sav": 25
+    },
+    {
+      "planet": "Moon",
+      "house": 10,
+      "moonHouse": 9,
+      "tone": "challenging",
+      "bav": 5,
+      "sav": 30
+    },
+    {
+      "planet": "Mars",
+      "house": 3,
+      "moonHouse": 2,
+      "tone": "challenging",
+      "bav": 2,
+      "sav": 22
+    },
+    {
+      "planet": "Mercury",
+      "house": 6,
+      "moonHouse": 5,
+      "tone": "mixed",
+      "bav": 5,
+      "sav": 30
+    },
+    {
+      "planet": "Jupiter",
+      "house": 3,
+      "moonHouse": 2,
+      "tone": "supportive",
+      "bav": 2,
+      "sav": 22
+    },
+    {
+      "planet": "Saturn",
+      "house": 10,
+      "moonHouse": 9,
+      "tone": "challenging",
+      "bav": 3,
+      "sav": 30
+    },
+    {
+      "planet": "Rahu",
+      "house": 8,
+      "moonHouse": 7,
+      "tone": "challenging",
+      "bav": null,
+      "sav": 27
+    }
+  ],
+  "kpStatus": "calculated",
+  "counts": {
+    "total": 36,
+    "matched": 6,
+    "incomplete": 0,
+    "unmatched": 30
+  }
+}

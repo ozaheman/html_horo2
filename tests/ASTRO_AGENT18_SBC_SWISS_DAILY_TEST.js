@@ -199,6 +199,213 @@ const names=['Sun','Moon','Mars','Mercury','Jupiter','Venus','Saturn','Rahu','Ke
  fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT37_SHASTRA_INFERENCE_SWISS.json'),JSON.stringify(inference,null,2)+'\n');
  fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT37_SHASTRA_INFERENCE_PREVIEW.html'),combinedPreview.replace('Combined Natal Phaladesh preview','Shastra Inference preview').replace('Combined Natal Phaladesh · Swiss Ephemeris reference profile','Shastra Inference · Swiss Ephemeris reference profile').replace(combinedHtml,ruleHtml));
  console.log('AGENT37 INTEGRATED SWISS PASS',JSON.stringify(inference.counts));
+ // Agent38: production natal career profile, same Swiss chart and current-date KP evidence.
+ require('../src/data/career_rules.js');
+ const CE=require('../src/predictions/analysis/career_profile.js'),career=CE.evaluate(natD1,{phaladesh:ph,extended:deep,combined,synthesis:report.natal,kp:kpPromise,dasha:deep.periods,reference:+now,end:kpPromise.end,offset:kpPromise.offset,birth:primary});
+ assert.equal(career.counts.total,36);assert.equal(career.model.savStatus,'calculated');assert.equal(career.model.layers.length,6);assert.equal(career.events.length,4);assert.equal(career.active.length,3);
+ for(const d of [1,3,9,10]){const pp=f.computeAll(native.birthJD,primary.ayan,d,'swiss'),aa=f.computeAsc(native.birthJD,primary.lat,primary.lon,primary.utcOff,primary.ayan,d);assert.equal(career.model.charts[d].asc,aa.sn);for(const g of names)assert.equal(career.model.charts[d].planets[g].sign,pp[g].sn);}
+ for(let i=1;i<=12;i++)assert.equal(career.model.facts.sav.byHouse[i],combined.ashtakvarga.sav[(natD1.asc.sn+i-1)%12]);
+ for(const e of career.events)assert.deepEqual(e.windows,kpPromise.events.find(x=>x.id===e.id).windows);
+ const careerHtml=CE.render(career);
+ assert.ok(careerHtml.includes('Career, business and professional growth')&&careerHtml.includes('Bhavat Bhavam')&&careerHtml.includes('SSL'));
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT38_CAREER_SWISS.json'),JSON.stringify(career,null,2)+'\n');
+ const careerPreview=combinedPreview.replace('Combined Natal Phaladesh preview','Career and business preview').replace('Combined Natal Phaladesh · Swiss Ephemeris reference profile','Career and business · Swiss Ephemeris reference profile').replace(combinedHtml,careerHtml);
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT38_CAREER_PREVIEW.html'),careerPreview);
+ console.log('AGENT38 SWISS CAREER PASS',JSON.stringify({counts:career.counts,domains:career.domains.map(x=>[x.id,x.positive,x.negative,x.incomplete]),windows:career.events.map(x=>[x.id,x.windows.length])}));
+ // Agent39: wealth evidence on the same Swiss-derived natal chart and KP dates.
+ require('../src/data/wealth_rules.js');
+ const WE=require('../src/predictions/analysis/wealth_profile.js'),wealthTree=KR.dateTree(Math.round((native.birthJD-2440587.5)*86400000),natD1.planets.Moon.sid),wealth=WE.evaluate(natD1,{phaladesh:ph,extended:deep,combined,synthesis:report.natal,kp:kpPromise,dasha:deep.periods,tree:wealthTree,reference:+now,end:kpPromise.end,offset:kpPromise.offset,birth:primary});
+ assert.equal(wealth.counts.total,51);assert.equal(wealth.model.savStatus,'calculated');assert.equal(wealth.model.layers.length,7);assert.equal(wealth.events.length,7);assert.equal(wealth.active.length,3);assert.equal(wealth.model.yogaChecks.length,6);
+ for(const d of [1,2,4,9,10]){const pp=f.computeAll(native.birthJD,primary.ayan,d,'swiss'),aa=f.computeAsc(native.birthJD,primary.lat,primary.lon,primary.utcOff,primary.ayan,d);assert.equal(wealth.model.charts[d].asc,aa.sn);for(const g of names)assert.equal(wealth.model.charts[d].planets[g].sign,pp[g].sn);}
+ const rudra=x=>{const a=((x%360)+360)%360;return ((12-Math.floor(a/30))+Math.min(10,Math.floor((a%30)/(30/11))))%12;};
+ assert.equal(wealth.model.charts[11].asc,rudra(natD1.asc.sid));for(const g of names)assert.equal(wealth.model.charts[11].planets[g].sign,rudra(natD1.planets[g].sid));
+ for(let i=1;i<=12;i++)assert.equal(wealth.model.facts.sav.byHouse[i],combined.ashtakvarga.sav[(natD1.asc.sn+i-1)%12]);
+ for(const e of wealth.events)assert.deepEqual(e.windows,kpPromise.events.find(x=>x.id===e.id).windows);
+ assert.ok(wealth.intervals.length);assert.ok(wealth.intervals.every(x=>x.start>=+now&&x.end<=kpPromise.end&&x.end>x.start));
+ const wealthHtml=WE.render(wealth);assert.ok(wealthHtml.includes('Wealth, income &amp; property')&&wealthHtml.includes('D2 Hora')&&wealthHtml.includes('Indu Lagna')&&wealthHtml.includes('SSL'));
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT39_WEALTH_SWISS.json'),JSON.stringify(wealth,null,2)+'\n');
+ const wealthPreview=combinedPreview.replace('Combined Natal Phaladesh preview','Wealth and property preview').replace('Combined Natal Phaladesh · Swiss Ephemeris reference profile','Wealth and property · Swiss Ephemeris reference profile').replace(combinedHtml,wealthHtml);
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT39_WEALTH_PREVIEW.html'),wealthPreview);
+ console.log('AGENT39 SWISS WEALTH PASS',JSON.stringify({counts:wealth.counts,domains:wealth.domains.map(x=>[x.id,x.positive,x.negative,x.incomplete]),windows:wealth.events.map(x=>[x.id,x.windows.length]),intervals:wealth.intervals.length}));
+ // Agent40: natal and independent partner relationship chart evidence.
+ require('../src/data/relationship_rules.js');
+ const RP=require('../src/predictions/analysis/relationship_profile.js');
+ const rel=RP.evaluate(natD1,{phaladesh:ph,extended:deep,combined,kp:kpPromise,dasha:deep.periods,tree:wealthTree,reference:+now,end:kpPromise.end,offset:kpPromise.offset,birth:primary});
+ assert.equal(rel.counts.total,47);assert.equal(rel.model.savStatus,'calculated');assert.equal(rel.model.layers.length,7);assert.equal(rel.active.length,3);
+ for(const d of [1,7,9,10,12]){const pp=f.computeAll(native.birthJD,primary.ayan,d,'swiss'),aa=f.computeAsc(native.birthJD,primary.lat,primary.lon,primary.utcOff,primary.ayan,d);assert.equal(rel.model.charts[d].asc,aa.sn);for(const g of names)assert.equal(rel.model.charts[d].planets[g].sign,pp[g].sn);}
+ assert.equal(rel.model.facts.sav.h7,combined.ashtakvarga.sav[(natD1.asc.sn+6)%12]);
+ assert.equal(rel.model.arudha[12].sign,combined.jaimini.ul.sign);
+ for(const e of rel.events)assert.deepEqual(e.windows,kpPromise.events.find(x=>x.id===e.id).windows);
+ const otherBirth={...partner,date:new Date(1981,8,18,1,20)},otherChart={asc:pc.asc,planets:pc.natal};
+ const partnerRel=RP.forPerson({birth:otherBirth,natal:{d1:otherChart}},+now,kpPromise.end),currentRel=RP.forPerson({birth:primary,natal:{d1:natD1}},+now,kpPromise.end);
+ assert.equal(partnerRel.model.savStatus,'calculated');assert.equal(partnerRel.active.length,3);assert.equal(currentRel.model.facts.sav.h7,rel.model.facts.sav.h7);
+ for(const d of [1,7,9,10,12]){const pp=f.computeAll(pc.birthJD,otherBirth.ayan,d,'swiss'),aa=f.computeAsc(pc.birthJD,otherBirth.lat,otherBirth.lon,otherBirth.utcOff,otherBirth.ayan,d);assert.equal(partnerRel.model.charts[d].asc,aa.sn);for(const g of names)assert.equal(partnerRel.model.charts[d].planets[g].sign,pp[g].sn);}
+ const independentKP=KR.kpPromiseReport(otherChart,{at:Math.round((pc.birthJD-2440587.5)*86400000),reference:+now,end:kpPromise.end,offset:otherBirth.utcOff,data:KR.kpData(otherChart,otherBirth)});
+ for(const e of partnerRel.events)assert.deepEqual(e.windows,independentKP.events.find(x=>x.id===e.id).windows);
+ assert.deepEqual(partnerRel.active.map(x=>[x.level,x.lord]),independentKP.periods.map(x=>[x.level,x.period.lord]));
+ assert.deepEqual(currentRel.active.map(x=>[x.level,x.lord]),rel.active.map(x=>[x.level,x.lord]));
+ const pair=RP.compare(currentRel,partnerRel);assert.equal(pair.status,'calculated');assert.equal(pair.aToB.length,9);assert.equal(pair.bToA.length,9);
+ assert.equal(pair.taraAB.count+pair.taraBA.count,29);assert.strictEqual(global.BIRTH,primary);
+ const relHtml=RP.render(rel),pairHtml=RP.renderPair(currentRel,partnerRel,['Native reference','Partner reference']);
+ assert.ok(relHtml.includes('Upapada')&&relHtml.includes('Bhavat Bhavam')&&relHtml.includes('SSL'));assert.ok(pairHtml.includes('Directional Tara')&&pairHtml.includes('Reciprocal overlays'));
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT40_RELATIONSHIP_SWISS.json'),JSON.stringify({native:rel,partner:partnerRel,pair},null,2)+'\n');
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT40_RELATIONSHIP_PREVIEW.html'),combinedPreview.replace('Combined Natal Phaladesh preview','Relationship Phaladesh preview').replace('Combined Natal Phaladesh · Swiss Ephemeris reference profile','Relationship Phaladesh · Swiss Ephemeris reference profiles').replace(combinedHtml,relHtml+pairHtml));
+ console.log('AGENT40 SWISS RELATIONSHIP PASS',JSON.stringify({counts:rel.counts,domains:rel.domains.map(x=>[x.id,x.positive,x.negative,x.incomplete]),windows:rel.events.map(x=>[x.id,x.windows.length]),partnerWindows:partnerRel.events.map(x=>[x.id,x.windows.length]),tara:[pair.taraAB.name,pair.taraBA.name],overlaps:pair.overlaps.length}));
+ // Agent41: actual Swiss education chart, opt-in KP15 study screens, and bounded transit samples.
+ require('../src/data/education_rules.js');
+ const ED=require('../src/predictions/analysis/education_profile.js'),eduData=KR.kpData(natD1,primary);
+ const eduKP=KR.kpPromiseReport(natD1,{at:Math.round((native.birthJD-2440587.5)*86400000),tree:wealthTree,reference:+now,end:kpPromise.end,offset:kpPromise.offset,data:eduData,extraEvents:ED.extraEvents()});
+ assert.deepEqual(eduKP.events.slice(0,13),kpPromise.events);assert.equal(eduKP.events.length,15);
+ for(const e of eduKP.events.slice(13)){const rule=global.KP_PREDICTION_15.EVENTS[e.guideKey];assert.equal(e.promise.guide.passed,global.KP_PREDICTION_15.getPromise(eduData,rule).passed);assert.equal(e.promise.cusp.house,rule.cusp);assert.equal(e.promise.cusp.subSubLord,eduData.cuspLords[rule.cusp-1].subSubLord);}
+ const edu=ED.evaluate(natD1,{phaladesh:ph,extended:deep,combined,kp:eduKP,dasha:deep.periods,tree:wealthTree,reference:+now,end:eduKP.end,offset:eduKP.offset,birth:primary});
+ assert.equal(edu.counts.total,64);assert.equal(edu.model.savStatus,'calculated');assert.equal(edu.model.layers.length,10);assert.equal(edu.active.length,3);
+ for(const d of [1,5,9,10,20,24]){const pp=f.computeAll(native.birthJD,primary.ayan,d,'swiss'),aa=f.computeAsc(native.birthJD,primary.lat,primary.lon,primary.utcOff,primary.ayan,d);assert.equal(edu.model.charts[d].asc,aa.sn);for(const g of names)assert.equal(edu.model.charts[d].planets[g].sign,pp[g].sn);}
+ const d5src=x=>{const n=Math.floor(x/30),p=Math.min(4,Math.floor((x%30)/6));return (n%2?[1,3,5,7,9]:[0,10,8,2,6])[p];},d20src=x=>{const n=Math.floor(x/30),p=Math.min(19,Math.floor((x%30)/1.5));return ([0,8,4][n%3]+p)%12;};
+ for(const [d,fn] of [['5s',d5src],['20s',d20src]]){assert.equal(edu.model.charts[d].asc,fn(natD1.asc.sid));for(const g of names)assert.equal(edu.model.charts[d].planets[g].sign,fn(natD1.planets[g].sid));}
+ for(const h of [3,4,5,6,9,10,11,12])assert.equal(edu.model.facts.sav['h'+h],combined.ashtakvarga.sav[(natD1.asc.sn+h-1)%12]);
+ for(const e of edu.events)assert.deepEqual(e.windows,eduKP.events.find(x=>x.id===e.id).windows);
+ assert.ok(edu.intervals.length&&edu.intervals.every(x=>x.basicMD&&x.basicAD&&x.higherMD&&x.higherAD&&x.start>=+now&&x.end<=eduKP.end&&x.end>x.start));
+ assert.ok(edu.samples.uniqueInstants<=6);for(const x of edu.samples.rows){assert.ok(x.at>=x.start&&x.at<x.end);const pp=f.computeAll(UI.dateJD(new Date(x.at)),primary.ayan,1,'swiss');for(const q of x.contacts)assert.ok(Math.abs(q.longitude-pp[q.planet].sid)<1e-9);}
+ const eduHtml=ED.render(edu);assert.ok(eduHtml.includes('Saraswati')&&eduHtml.includes('Budha-Aditya')&&eduHtml.includes('Bhavat Bhavam')&&eduHtml.includes('SSL')&&eduHtml.includes('D20 source modality'));
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT41_EDUCATION_SWISS.json'),JSON.stringify(edu,null,2)+'\n');
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT41_EDUCATION_PREVIEW.html'),combinedPreview.replace('Combined Natal Phaladesh preview','Education Phaladesh preview').replace('Combined Natal Phaladesh · Swiss Ephemeris reference profile','Education Phaladesh · Swiss Ephemeris reference profile').replace(combinedHtml,eduHtml));
+ console.log('AGENT41 SWISS EDUCATION PASS',JSON.stringify({counts:edu.counts,domains:edu.domains.map(x=>[x.id,x.positive,x.negative,x.incomplete]),windows:edu.events.map(x=>[x.id,x.windows.length]),samples:edu.samples.uniqueInstants,variants:edu.model.conventions}));
+ // Agent42: strength audit with actual Swiss longitudes and matched angles.
+ require('../src/core/panchang_engine.js');
+ const ST=require('../src/predictions/analysis/strength_profile.js'),strengthAt=Math.round((native.birthJD-2440587.5)*86400000);
+ const strength=ST.evaluate(natD1,{birth:primary,at:strengthAt,reference:+now,dasha:deep.periods,phaladesh:ph,extended:deep});
+ assert.equal(strength.rows.length,7);assert.equal(strength.houses.length,12);for(const h of strength.houses){const expected=synthesis.houses.find(x=>x.house===h.house);assert.equal(h.bb,expected.bb);assert.equal(h.lord,expected.layers[0].primary.lord);assert.equal(h.bbLord,expected.layers[0].derived.lord);}assert.ok(strength.tropical&&strength.time?.solar&&strength.angles);assert.equal(strength.periods.length,3);
+ const exPoints={Sun:10,Moon:33,Mars:298,Mercury:165,Jupiter:95,Venus:357,Saturn:200},minH={Sun:4,Moon:10,Mars:4,Mercury:7,Jupiter:7,Venus:10,Saturn:1},strengthFold=(a,b)=>Math.abs(((a-b+180)%360+360)%360-180),strengthOrder=['Saturn','Mars','Mercury','Jupiter','Venus','Moon','Sun'];
+ for(const r of strength.rows){
+   const g=r.planet,p=natD1.planets[g];assert.ok(Math.abs(r.sthanaParts.uccha-strengthFold(p.sid,exPoints[g]+180)/3)<1e-9);
+   assert.ok(Math.abs(r.dig-strengthFold(p.sid,strength.angles[minH[g]])/3)<1e-9);
+   assert.ok(Math.abs(r.naisargika-(strengthOrder.indexOf(g)+1)*60/7)<1e-9);
+   assert.ok(Math.abs(r.ayana.longitude-p.trop)<1e-8);
+   assert.ok(r.sthana===deep.planets.find(x=>x.planet===g).strength.sthana&&r.fullTotal===null&&r.fullRatio===null);
+   for(const d of r.charts){const pp=f.computeAll(native.birthJD,primary.ayan,d.div,'swiss'),a=f.computeAsc(native.birthJD,primary.lat,primary.lon,primary.utcOff,primary.ayan,d.div);assert.equal(d.signIndex,pp[g].sn);assert.equal(d.house,((d.signIndex-a.sn+12)%12)+1);}
+   if(r.ray)assert.ok(Math.abs(r.ray.ishta+r.ray.kashta-60)<1e-9);
+ }
+ assert.equal(strength.rows.filter(x=>x.ray).length,2);assert.equal(strength.rows.filter(x=>x.cheshta!==null).length,2);
+ assert.equal(strength.time.solar.daylight,false);assert.equal(strength.time.solar.dayLord,'Venus');
+ assert.ok(strength.rows.every(x=>x.kalaKnown===9&&x.kalaComplete));assert.equal(strength.rows.reduce((s,x)=>s+x.kala.varsha,0),15);assert.equal(strength.rows.reduce((s,x)=>s+x.kala.maasa,0),30);assert.equal(strength.rows.reduce((s,x)=>s+x.kala.dina,0),45);assert.equal(strength.rows.reduce((s,x)=>s+x.kala.hora,0),60);assert.ok(strength.time.solar.start<=strengthAt&&strengthAt<strength.time.solar.end);
+ const supplied=ST.evaluate(natD1,{birth:primary,at:strengthAt,reference:+now,dasha:deep.periods,phaladesh:ph,extended:deep,kendra:{Mars:{arc:90,source:'Synthetic fixture input only'}}});
+ assert.equal(supplied.rows.find(x=>x.planet==='Mars').cheshta,30);
+ assert.ok(supplied.rows.find(x=>x.planet==='Mars').ray&&supplied.rows.every(x=>x.fullTotal===null));
+ const strengthHTML=ST.render(strength);assert.ok(strengthHTML.includes('Panchadha Maitri')&&strengthHTML.includes('Neechabhanga')&&strengthHTML.includes('Not established'));
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT42_STRENGTH_SWISS.json'),JSON.stringify(strength,null,2)+'\n');
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT42_STRENGTH_PREVIEW.html'),combinedPreview.replace('Combined Natal Phaladesh preview','Planetary strength and yoga validation preview').replace('Combined Natal Phaladesh · Swiss Ephemeris reference profile','Planetary strength &amp; yoga validation · Swiss Ephemeris reference profile').replace(combinedHtml,strengthHTML));
+ console.log('AGENT42 SWISS STRENGTH PASS',JSON.stringify({rows:strength.rows.map(x=>[x.planet,x.sthana,x.dig,x.kalaKnown,x.cheshta,x.ray?.ishta??null]),wars:strength.wars.length,cancellation:strength.cancellation.map(x=>[x.planet,x.result]),yogas:strength.patterns.filter(x=>x.status==='matched').map(x=>[x.id,x.active]),solar:strength.time.solar}));
+
+ const YT=require('../src/predictions/analysis/yoga_activation_timeline.js'),yoga=await YT.evaluate(natD1,{birth:primary,at:strengthAt,tree:wealthTree,start:+now,end:+now+Math.round(3*365.25*86400000),offset:primary.utcOff,phaladesh:ph,extended:deep,strength,maxSamples:72,yieldUI:async()=>{}});
+ assert.ok(['calculated','partial'].includes(yoga.status),yoga.error);
+ assert.ok(yoga.kpComplete,yoga.kpReason);assert.equal(yoga.gaps.length,0);assert.ok(yoga.intervals.length>10);
+ assert.equal(yoga.yogas.filter(x=>x.id==='GAJAKESARI').length,1);
+ assert.ok(yoga.yogas.some(y=>y.id==='MAHAPURUSHA_Mercury'&&y.status==='matched'));
+ assert.ok(yoga.plan.sampled>0&&yoga.plan.sampled===yoga.plan.eligible);assert.equal(yoga.calls,yoga.samples.length);assert.ok(yoga.annualCharts>0&&yoga.annualCharts<=10);
+ for(const w of yoga.intervals){const parent=wealthTree.find(m=>m.lord===w.md&&w.start>=m.start&&w.start<m.end);assert.ok(parent);const ad=parent.ads.find(a=>a.lord===w.ad&&w.start>=a.start&&w.start<a.end);assert.ok(ad);const pd=ad.pds.find(p=>p.lord===w.pd&&w.start>=p.start&&w.start<p.end);assert.ok(pd);assert.equal(w.end,Math.ceil(Math.min(yoga.end,pd.end)));}
+ for(const y of yoga.yogas)for(const w of y.windows){
+  assert.equal(w.eligible,y.status==='matched'&&w.levels.some(l=>y.participants.includes(l.lord)));
+  if(w.sample){const z=w.sample;assert.ok(w.eligible&&w.start<=z.at&&z.at<w.end);assert.equal(z.gochar.rows.length,7);assert.ok(z.sbc.targets.length>0,z.sbc.reason);assert.ok(z.annual.start<=z.at&&z.at<z.annual.end,z.annual.reason);assert.ok(z.transitKP.rows.length===4);assert.ok(z.missing===0,'Missing layers '+JSON.stringify({kp:z.periodKP.status,tr:z.transitKP.status,go:z.gochar.status,sbc:z.sbc.status,annual:z.annual.status}));}
+ }
+ const ys=yoga.samples[0],actual=f.computeAll(ys.at/86400000+2440587.5,primary.ayan,1,'swiss');
+ for(const y of yoga.yogas){const w=y.windows[ys.index];if(w.sample){for(const g of w.sample.gochar.rows)assert.ok(Math.abs(g.sid-actual[g.planet].sid)<1e-7);for(const p of w.levels){const k=KR.planetKpProfile(p.lord,eduData);for(const key of ['star','sub','ssl','starHouses','subHouses','sslHouses'])assert.deepEqual(p.profile[key],k[key]);}}}
+ const yogaHTML=YT.render(yoga);assert.ok(yogaHTML.includes('Sampled instants only')&&yogaHTML.includes('data-yt-export'));
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT43_YOGA_TIMELINE_SWISS.json'),JSON.stringify(yoga,null,2)+'\n');
+ const yoScript=fs.readFileSync(path.join(dir,'src/predictions/analysis/yoga_activation_timeline.js'),'utf8').replace(/<\/script/gi,'<\\/script');
+ const yoData=JSON.stringify(yoga).replace(/</g,'\\u003c');
+ const yoPreview=combinedPreview.replace('Combined Natal Phaladesh preview','Unified yoga activation · preview').replace('Combined Natal Phaladesh · Swiss Ephemeris reference profile','Unified yoga activation · Swiss Ephemeris reference profile').replace(combinedHtml,yogaHTML).replace('</body>','<script>'+yoScript+'</script><script>YOGA_ACTIVATION_TIMELINE.bind(document.body,'+yoData+');</script></body>');
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT43_YOGA_TIMELINE_PREVIEW.html'),yoPreview);
+ console.log('AGENT43 SWISS YOGA PASS',JSON.stringify({status:yoga.status,intervals:yoga.intervals.length,matched:yoga.yogas.filter(x=>x.status==='matched').map(x=>[x.title,x.counts.eligible,x.counts.sampled]),samples:yoga.samples.length,annualCharts:yoga.annualCharts,coverage:yoga.coveredMs,tones:yoga.samples.flatMap(x=>x.entries).reduce((a,x)=>(a[x.status]=(a[x.status]||0)+1,a),{})}));
+
+ const X44=require('../src/predictions/analysis/expanded_classical_yogas.js'),LF=require('../src/predictions/analysis/lifetime_event_graph.js'),lifeStart=Date.now(),expanded=X44.evaluate(natD1,{birth:primary,phaladesh:ph,extended:deep}),life=LF.evaluate(natD1,{birth:primary,at:strengthAt,reference:+now,tree:wealthTree,phaladesh:ph,extended:deep,expanded,kpData:eduData});
+ assert.ok(expanded.rows.length>80&&expanded.matched>0);assert.equal(expanded.rows.filter(x=>x.family==='Parivartana').length,66);assert.equal(life.coverage,100);assert.equal(life.events.length,15);assert.equal(life.status,'calculated');assert.ok(life.intervals.length>700);assert.equal(life.intervals[0].start,strengthAt);assert.equal(life.intervals.at(-1).end,strengthAt+120*LF.YEAR);
+ for(const e of life.events){assert.equal(e.scores.length,life.intervals.length);assert.ok(e.scores.every(s=>s[0]>=0&&s[0]<=100&&s[1]>=0&&s[1]<=100&&Math.abs(s[2]-100)<1e-6));for(const g of Object.keys(e.byLord)){const pp=e.byLord[g],kp=KR.planetKpProfile(g,eduData);assert.equal(pp.stellar,kp.star);assert.equal(pp.sublord,kp.sub);assert.equal(pp.sslLord,kp.ssl);}}
+ const lifeIndex=LF.indexAt(life,+now),lifeDetails=LF.details(life,lifeIndex,life.events.map(e=>e.id),60);assert.ok(lifeIndex>=0);assert.equal(lifeDetails.rows.length,15);assert.equal(lifeDetails.w.md,life.intervals[lifeIndex].md);assert.equal(LF.csv(life).split('\r\n').length,life.events.length*life.intervals.length+1);
+ const xt=await YT.evaluate(natD1,{birth:primary,at:strengthAt,tree:wealthTree,start:+now,end:+now+Math.round(3*365.25*86400000),offset:primary.utcOff,phaladesh:ph,extended:deep,strength,includeExpanded:true,maxSamples:3,yieldUI:async()=>{}});
+ assert.ok(xt.yogas.some(x=>x.id.startsWith('X44_')&&x.status==='matched'));assert.ok(xt.samples.length<=3);
+ const lifeHTML=LF.render(life);assert.ok(lifeHTML.includes('data-lf-chart')&&lifeHTML.includes('data-lf-event="marriage"')&&lifeHTML.includes('not event probabilities'));
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT44_LIFETIME_SWISS.json'),JSON.stringify(life)+'\n');
+ const scripts44=['src/predictions/analysis/expanded_classical_yogas.js','src/predictions/analysis/lifetime_event_graph.js'].map(p=>'<script>'+fs.readFileSync(path.join(dir,p),'utf8').replace(/<\/script/gi,'<\\/script')+'</script>').join('');
+ const lifeData=JSON.stringify(life).replace(/</g,'\\u003c'),lifePreview=combinedPreview.replace('Combined Natal Phaladesh preview','Lifetime event graph · Agent44').replace('Combined Natal Phaladesh · Swiss Ephemeris reference profile','Lifetime event graph · Swiss Ephemeris reference profile').replace(combinedHtml,lifeHTML).replace('</body>',scripts44+'<script>LIFETIME_EVENT_GRAPH.bind(document.body,'+lifeData+');</script></body>');
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT44_LIFETIME_PREVIEW.html'),lifePreview);
+ console.log('AGENT44 SWISS LIFETIME PASS',JSON.stringify({status:life.status,intervals:life.intervals.length,tracks:life.events.length,points:life.intervals.length*life.events.length,expanded:expanded.groups,matched:expanded.matched,distinctGroups:expanded.associationGroups.length,currentDasha:[lifeDetails.w.md,lifeDetails.w.ad,lifeDetails.w.pd],current:lifeDetails.rows.map(x=>[x.event.id,x.score,x.competing,x.coverage]),ms:Date.now()-lifeStart}));
+
+ const O45=require('../src/predictions/analysis/lifetime_timing_overlay.js'),U45=require('../src/predictions/ui/lifetime_timing_overlay_ui.js'),c45=O45.context(natD1,primary,{at:strengthAt,reference:+now,life,tree:wealthTree,phaladesh:ph,extended:deep,kpData:eduData}),p45=O45.partnerContext(partner,{reference:+now});
+ assert.ok(!c45.error,c45.error);assert.ok(!p45.error,p45.error);assert.ok(c45.kpComplete&&p45.kpComplete);assert.equal(p45.at,Date.parse('1981-09-17T19:50:00Z'));assert.strictEqual(global.BIRTH,primary);assert.strictEqual(global.VIMSH,primaryTree);
+ const s45=O45.localDateTime('2026-12-20','00:00',5.5),e45=s45+7*86400000,ids45=['income','career','partnership','property'];
+ const scan45=await O45.scan(c45,{start:s45,end:e45,stepHours:24,ids:ids45,yieldUI:async()=>{}});
+ assert.equal(scan45.status,'calculated',JSON.stringify(scan45.points.map(x=>x.events.map(e=>[e.id,e.verdict.tone,e.annual.reason,e.sbc.reason]))));
+ assert.equal(scan45.points.length,7);assert.equal(scan45.annualCharts,1);
+ for(const p of scan45.points){
+  const actual=f.computeAll(p.at/86400000+2440587.5,primary.ayan,1,'swiss');assert.equal(p.slow.length,4);assert.equal(p.events.length,4);
+  for(const row of p.slow){assert.ok(Math.abs(row.sid-actual[row.planet].sid)<1e-7);assert.equal(row.house,((actual[row.planet].sn-native.asc.sn+12)%12)+1);}
+  for(const v of p.events){assert.ok(v.annual.start<=p.at&&p.at<v.annual.end);assert.equal(v.timing.levels.length,3);assert.ok(v.sbc.targets.length>0);assert.equal(v.fast.rows.length,4);assert.deepEqual(v.base.support,life.events.find(x=>x.id===v.id).scores[p.index][0]);}
+ }
+ const pa45=O45.inspect(p45,s45,ids45);assert.equal(pa45.events.length,4);assert.ok(pa45.events.every(x=>x.annual.status!=='undetermined'&&x.sbc.status!=='undetermined'),JSON.stringify(pa45.events.map(e=>[e.annual.reason,e.sbc.reason])));
+ assert.notEqual(scan45.points[0].events[0].annual.start,pa45.events[0].annual.start);
+ const partnerReturn=global.VARSHAPHALA.findSolarReturn(pa45.annualYear,p45.natal.planets.Sun.sid,p45.birth),partnerAnnual=global.VARSHAPHALA.castAnnualChart(pa45.annualYear,{birth:p45.birth,natal:p45.natal,birthJD:p45.at/86400000+2440587.5,summaryOnly:true});
+ assert.ok(partnerReturn&&partnerAnnual);assert.ok(Math.abs(partnerAnnual.varshapraveshJD-partnerReturn.jd)<1e-8);assert.equal(partnerAnnual.age,pa45.annualYear-1981);assert.equal(pa45.events[0].annual.rows[1].lord,partnerAnnual.yearLord);assert.ok(Math.abs(f.computeAll(partnerReturn.jd,'lahiri',1,'swiss').Sun.sid-p45.natal.planets.Sun.sid)<.00002);
+ const pair45=O45.pair(c45,p45);assert.equal(pair45.status,'calculated');assert.equal(pair45.coverage,100);assert.ok(pair45.windows.length>1300);assert.equal(pair45.start,Math.max(c45.life.start,p45.life.start));
+ for(const w of pair45.windows){assert.ok(w.start>=life.intervals[w.a].start&&w.end<=life.intervals[w.a].end);assert.ok(w.start>=p45.life.intervals[w.b].start&&w.end<=p45.life.intervals[w.b].end);}
+ const pp45=O45.pairPoint(pair45,'income',s45);assert.equal(pp45.shared,Math.min(pp45.a,pp45.b));assert.equal(O45.pairSeries(pair45,'income').length,pair45.windows.length);
+ // Boundary wrapper uses production strict eligibility, including no-match.
+ const b45=await O45.boundaries(c45,{start:s45,end:s45+86400000,ids:['income'],options:{yieldUI:async()=>{}}});
+ assert.ok(['calculated','partial'].includes(b45.status),b45.error);assert.equal(b45.events.length,1);
+ assert.strictEqual(global.BIRTH,primary);assert.strictEqual(global.VIMSH,primaryTree);
+ const fixture45={scan:scan45,pair:pair45,partnerPoint:pa45,boundary:b45};
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT45_TIMING_SWISS.json'),JSON.stringify(fixture45)+'\n');
+ const overlayScripts=['src/predictions/analysis/lifetime_timing_overlay.js','src/predictions/ui/lifetime_timing_overlay_ui.js'].map(p=>'<script>'+fs.readFileSync(path.join(dir,p),'utf8').replace(/<\/script/gi,'<\\/script')+'</script>').join('');
+ const freeze45=JSON.stringify({scan:scan45,pair:pair45}).replace(/</g,'\\u003c');
+ const preview45=lifePreview.replace('Lifetime event graph · Agent44','Lifetime timing & partner · Agent45').replace('</main>',U45.render(life,{preview:true})+'</main>').replace('</body>',overlayScripts+'<script>const fixture45='+freeze45+';LIFETIME_TIMING_OVERLAY_UI.bind(document.body,fixture45.pair.a,{preview:true,fixture:fixture45});</script></body>');
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT45_TIMING_PREVIEW.html'),preview45);
+ console.log('AGENT45 SWISS OVERLAY PASS',JSON.stringify({status:scan45.status,samples:scan45.points.length,rows:scan45.points.reduce((s,p)=>s+p.events.length,0),annualCharts:scan45.annualCharts,primaryAnnual:scan45.points[0].annualYear,partnerAnnual:pa45.annualYear,pairIntervals:pair45.windows.length,pairCoverage:pair45.coverage,comparison:pp45.shared,boundary:b45.status,boundaryMatches:b45.events[0].matched,tones:scan45.points.flatMap(p=>p.events).reduce((o,x)=>(o[x.verdict.tone]=(o[x.verdict.tone]||0)+1,o),{})}));
+
+ require('../src/predictions/jaimini/jemini_prediction.js');
+ const V46=require('../src/predictions/analysis/event_verification.js'),U46=require('../src/predictions/ui/event_verification_ui.js');
+ const chara46=V46.charaContext(natD1,life);
+ assert.equal(chara46.periods.length,12);assert.equal(chara46.periods[0].start,life.at);
+ for(let i=1;i<12;i++)assert.equal(chara46.periods[i].start,chara46.periods[i-1].end);
+ const range46=V46.windows(life,{ids:life.events.map(e=>e.id)});
+ assert.equal(range46.coverage,100);assert.equal(range46.windows.length,life.intervals.length);
+ const annual46=V46.calendar(life,{year:2027,ids:ids45});
+ assert.equal(annual46.months.length,12);assert.ok(annual46.months.every(x=>x.coverage===100&&x.rows.length===4));
+ assert.ok(Math.abs(annual46.months.reduce((s,m)=>s+m.end-m.start,0)-365*86400000)<1);
+ const methods46=V46.crossCheck(life,chara46,s45,'income',{point:scan45.points[0]});
+ assert.equal(methods46.methods.length,5);assert.equal(methods46.known,5);assert.equal(methods46.actualSample,true);
+ const noSample46=V46.crossCheck(life,chara46,s45+1000,'income',{point:scan45.points[0]});
+ assert.equal(noSample46.actualSample,false);assert.equal(noSample46.methods[3].tone,'undetermined');assert.equal(noSample46.methods[4].tone,'undetermined');
+ assert.strictEqual(global.BIRTH,primary);assert.strictEqual(global.VIMSH,primaryTree);
+ const fixture46={chara:chara46,methods:methods46,summary:{intervals:range46.windows.length,concurrent:range46.concurrent,calendarYear:2027,tracks:life.events.length,methodCounts:[methods46.known,noSample46.known],annualCoverage:annual46.yearSummary.coverage}};
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT46_VERIFICATION_SWISS.json'),JSON.stringify(fixture46)+'\n');
+ const newScripts46=['src/predictions/analysis/event_verification.js','src/predictions/ui/event_verification_ui.js'].map(p=>'<script>'+fs.readFileSync(path.join(dir,p),'utf8').replace(/<\/script/gi,'<\\/script')+'</script>').join('');
+ const freeze46=JSON.stringify({chara:chara46}).replace(/</g,'\\u003c');
+ const preview46=preview45.replace('Lifetime timing & partner · Agent45','Lifetime timing & event verification · Agent46').replace('</main>',U46.render(life,{preview:true})+'</main>').replace('LIFETIME_TIMING_OVERLAY_UI.bind(document.body,fixture45.pair.a,{preview:true,fixture:fixture45});','const binding45=LIFETIME_TIMING_OVERLAY_UI.bind(document.body,fixture45.pair.a,{preview:true,fixture:fixture45});').replace('</body>',newScripts46+'<script>EVENT_VERIFICATION_UI.bind(document.body,fixture45.pair.a,{preview:true,overlayBinding:binding45,fixture:{...fixture45,...'+freeze46+'}});</script></body>');
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT46_VERIFICATION_PREVIEW.html'),preview46);
+ console.log('AGENT46 SWISS VERIFICATION PASS',JSON.stringify(fixture46.summary));
+
+ const M47=require('../src/predictions/analysis/multiyear_forecast.js'),U47=require('../src/predictions/ui/multiyear_forecast_ui.js');
+ const ids47=['income','career','business','marriage','children','property'],a47=O45.localDateTime('2027-01-01','00:00',5.5),b47=O45.localDateTime('2029-01-01','00:00',5.5);
+ const report47=await M47.scan(c45,{start:a47,end:b47,ids:ids47,stepDays:30,refine:6,chara:chara46,yieldUI:async()=>{}});
+ assert.ok(['calculated','partial'].includes(report47.status),report47.error);assert.equal(report47.years.length,2);assert.equal(report47.plan.ids.length,6);
+ assert.equal(report47.points.length,report47.plan.times.length);assert.equal(report47.points[0].at,a47);assert.equal(report47.points.at(-1).at,b47-1);
+ assert.ok(report47.points.every(x=>x.events.length===6&&x.sd?.start<=x.at&&x.at<x.sd?.end&&x.ca?.start<=x.at&&x.at<x.ca?.end));
+ assert.ok(report47.annualCharts>=2&&report47.annualCharts<=4);assert.equal(report47.charaADCount,144);
+ const sd47=M47.sookshma(c45.tree);assert.ok(sd47.length>6500&&sd47[0].start===life.start&&sd47.at(-1).end===life.end);for(let i=1;i<sd47.length;i++)assert.equal(sd47[i].start,sd47[i-1].end);
+ require('../src/core/sarvatobhadra_extended.js');require('../src/core/panchang_engine.js');require('../src/core/sarvatobhadra_muhurta.js');require('../src/core/upagraha_engine.js');require('../src/core/sarvatobhadra_finder.js');
+ const el47=report47.episodes.find(x=>M47.ELECTION_MAP[x.id]&&x.peak);
+ assert.ok(el47,'Expected at least one mapped reinforced episode for fixture');
+ const start47=el47.peak.at,end47=Math.min(start47+6*3600000,el47.end);
+ const elect47=await M47.election(c45,el47,{start:start47,end:end47,place:{lat:19.076,lon:72.8777,offset:5.5},stepMinutes:60,yieldUI:async()=>{}});
+ assert.ok(['partial','calculated'].includes(elect47.status),elect47.error);assert.ok(elect47.rows.length>0);assert.ok(elect47.rows.every(x=>x.at>=el47.start&&x.at<el47.end&&['clear','conditional','blocked','unknown'].includes(x.status)));
+ assert.ok(elect47.rows.some(x=>x.checks.length>0),JSON.stringify(elect47.rows).slice(0,1000));
+ assert.strictEqual(global.BIRTH,primary);assert.strictEqual(global.VIMSH,primaryTree);
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT47_MULTIYEAR_SWISS.json'),JSON.stringify({report:report47,election:elect47})+'\n');
+ const scripts47=['src/predictions/analysis/multiyear_forecast.js','src/predictions/ui/multiyear_forecast_ui.js'].map(p=>'<script>'+fs.readFileSync(path.join(dir,p),'utf8').replace(/<\/script/gi,'<\\/script')+'</script>').join('');
+ const frozen47=JSON.stringify(report47).replace(/</g,'\\u003c'),electFrozen47=JSON.stringify(elect47).replace(/</g,'\\u003c');
+ const preview47=preview46.replace('Lifetime timing & event verification · Agent46','Multi-year forecast & event verification · Agent47').replace('</main>',U47.render(life,{preview:true,birth:primary})+'</main>').replace('</body>',scripts47+'<script>const report47='+frozen47+';MULTIYEAR_FORECAST_UI.bind(document.body,fixture45.pair.a,{preview:true,fixture:report47});document.querySelector("[data-mf47-election]").innerHTML=MULTIYEAR_FORECAST_UI.electionHTML('+electFrozen47+');</script></body>');
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT47_MULTIYEAR_PREVIEW.html'),preview47);
+ console.log('AGENT47 SWISS MULTIYEAR PASS',JSON.stringify({samples:report47.points.length,coarse:report47.plan.coarseCount,added:report47.plan.refinedCount,years:report47.years.length,activityRows:report47.points.reduce((s,x)=>s+x.events.length,0),refined:report47.plan.candidates.length,eligible:report47.plan.eligible,episodes:report47.episodes.length,reinforced:report47.episodes.filter(x=>x.peak).length,sd:report47.sdCount,charaAD:report47.charaADCount,annual:report47.annualCharts,election:eventSummary47(elect47)}));
+ function eventSummary47(r){return {event:r.event,rows:r.rows.length,status:r.status,tones:r.rows.reduce((m,x)=>(m[x.status]=(m[x.status]||0)+1,m),{})};}
  global.BIRTH_PLANETS=oldBP;global.BIRTH_ASC=oldBA;
 
 

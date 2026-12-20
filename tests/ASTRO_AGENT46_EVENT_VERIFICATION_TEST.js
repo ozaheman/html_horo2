@@ -1,0 +1,53 @@
+'use strict';
+const assert=require('assert/strict'),fs=require('fs'),vm=require('vm');
+global.window=global;
+const LF=require('../src/predictions/analysis/lifetime_event_graph.js'),O=require('../src/predictions/analysis/lifetime_timing_overlay.js'),V=require('../src/predictions/analysis/event_verification.js'),U=require('../src/predictions/ui/event_verification_ui.js');
+const f=JSON.parse(fs.readFileSync('docs/validation/ASTRO_AGENT45_TIMING_SWISS.json')),z=JSON.parse(fs.readFileSync('docs/validation/ASTRO_AGENT46_VERIFICATION_SWISS.json')),life=f.pair.a,p=V.DEFAULT,day=86400000,t=Date.UTC(2026,11,20);
+assert.equal(V.tone(70,70,100,p),'mixed');assert.equal(V.tone(70,20,100,p),'supportive');assert.equal(V.tone(40,90,100,p),'challenging');assert.equal(V.tone(40,20,100,p),'neutral');assert.equal(V.tone(70,30,69,p),'undetermined');assert.equal(V.tone(null,30,100,p),'undetermined');assert.equal(V.policy({support:0}),null);assert.equal(V.policy({coverage:69}),null);
+const a={id:'a',name:'<test>',scores:[[80,20,100],[20,80,100],[20,20,100],[80,80,100],[90,20,50],[80,10,100]]},b={id:'b',name:'B',scores:[[80,20,100],[20,80,100],[20,20,100],[80,10,100],[null,null,50],[80,20,100]]};
+const l={start:t,end:t+5*day,at:t,offset:0,events:[a,b],intervals:[{index:0,start:t,end:t+day,md:'Moon',ad:'Mars',pd:'Sun'},{index:1,start:t+day,end:t+1.5*day},{index:2,start:t+1.5*day,end:t+2*day},{index:3,start:t+2*day,end:t+3*day},{index:4,start:t+3*day,end:t+4*day},{index:5,start:t+4*day,end:t+5*day}]};
+const w=V.windows(l,{ids:['a','b']});assert.equal(w.windows.length,6);assert.equal(w.concurrent,3);assert.equal(w.coverage,100);assert.deepEqual(w.windows[4].supportive,[]);
+const clip=V.windows(l,{start:t+day/2,end:t+1.25*day,ids:['a']});assert.equal(clip.windows.length,2);assert.equal(clip.windows[0].start,t+day/2);assert.equal(clip.windows[1].end,t+1.25*day);
+const agg=V.summarize(l,t,t+2*day,['a']);assert.equal(agg.rows[0].support,50);assert.equal(agg.rows[0].competing,35);assert.equal(agg.rows[0].flagged,50);assert.equal(agg.rows[0].caution,25);assert.equal(agg.rows[0].coverage,100);
+const unknown=V.summarize(l,t,t+5*day,['a']);assert.equal(unknown.rows[0].coverage,80);assert.equal(unknown.rows[0].tone,'undetermined');
+assert.ok(V.csv(w).includes('"<test>"'));assert.equal(V.csv(w).split('\r\n').length,13);
+const m=V.calendar(life,{year:2027,ids:['income']});assert.equal(m.months.length,12);assert.equal(m.months.reduce((s,x)=>s+x.end-x.start,0),365*day);assert.equal(m.yearSummary.rows[0].coverage,100);
+const leap=V.calendar(life,{year:2028,ids:['career']});assert.equal(leap.months[1].end-leap.months[1].start,29*day);
+assert.equal(V.anniversary(Date.UTC(2000,1,29,13,7),5.5,1),Date.UTC(2001,1,28,13,7));
+assert.equal(V.years(life,['career']).length,121);
+function rec(date,outcome,time='',id){return {date,eventId:'a',outcome,time,id,title:'<script>unsafe</script>'};}
+const records=[];for(const x of [rec('2026-12-20','occurred','','tp'),rec('2026-12-21','absent','','tn'),rec('2026-12-22','absent','','fp'),rec('2026-12-23','occurred','','unknown'),rec('2026-12-24','occurred','','tp2')]){const r=V.record(l,x,records);assert.ok(!r.error,r.error);records.push(r);}
+assert.ok(V.record(l,rec('2026-12-20','absent'),records).error);
+assert.ok(V.record(l,rec('2026-12-22','absent','12:00'),[]).error);
+assert.ok(V.record(l,rec('2026-12-25','absent'),[]).error);
+const r=V.backtest(l,records,{split:t+2*day,thresholds:p});
+assert.equal(r.review.tp,1);assert.equal(r.review.tn,1);assert.equal(r.review.agreement,100);assert.equal(r.later.fp,1);assert.equal(r.later.tp,1);assert.equal(r.later.unknown,1);assert.equal(r.later.precision,50);assert.equal(r.later.sampleCoverage,66.67);assert.equal(r.later.recall,100);
+const straddle={...l,intervals:[{index:0,start:t,end:t+day/2},{index:1,start:t+day/2,end:t+day}]};
+assert.equal(V.classify(straddle,records[0],p).prediction,null);assert.equal(V.classify(straddle,{...records[0],end:t+1},p).prediction,true);
+const no=V.backtest(l,[],{split:t});assert.equal(no.later.agreement,null);assert.equal(no.review.precision,null);
+assert.ok(U.backHTML(r,0).includes('&lt;script&gt;unsafe&lt;/script&gt;'));assert.ok(!U.backHTML(r,0).includes('<script>unsafe'));
+const cross=V.crossCheck(life,z.chara,f.scan.points[0].at,'income',{point:f.scan.points[0]});assert.equal(cross.known,5);assert.equal(cross.methods.length,5);assert.equal(cross.actualSample,true);assert.ok(cross.strictKP);assert.equal(V.crossCheck(life,z.chara,f.scan.points[0].at+1,'income',{point:f.scan.points[0]}).known,3);assert.ok(V.crossCheck(life,z.chara,null,'income').error);
+assert.equal(V.crossCheck(life,z.chara,life.end-1,'income').methods[2].tone,'undetermined');
+const preview=fs.readFileSync('docs/validation/ASTRO_AGENT46_VERIFICATION_PREVIEW.html','utf8');const scripts=preview.split('<script>').slice(1).map(x=>x.split('</script>')[0]);assert.equal(scripts.length,10);scripts.forEach(s=>new vm.Script(s));assert.ok(preview.includes('const binding45='));
+function mock(value='',dataset={}){const handlers={};return {value,dataset,handlers,checked:false,innerHTML:'',textContent:'',addEventListener(k,h){handlers[k]=h;}};}
+const nodes={},node=(k,v='')=>nodes['[data-ev46-'+k+']']=mock(v);
+for(const k of ['status','years','summary','months','windows','methods','backtest','history-status','import','sample-list','note','history-time'])node(k);
+node('support','60');node('competing','60');node('coverage','70');node('year','2027');node('from','2027-01-01');node('to','2027-12-31');node('mode','any');node('sort','date');node('event','income');node('day','2026-12-20');node('time','00:00:00');node('history-event','income');node('history-date','2026-12-20');node('outcome','occurred');node('split','2026-12-21');
+const boxes=life.events.map(e=>Object.assign(mock('',{ev46Track:e.id}),{checked:['income','career','promotion'].includes(e.id)})),host=Object.assign(mock(),{querySelector:s=>nodes[s],querySelectorAll:()=>boxes}),container={querySelector:()=>host,contains:()=>true};
+(async()=>{
+ const binding=U.bind(container,life,{preview:true,fixture:{...f,...z},overlayBinding:{getReport:()=>f.scan,getHistory:()=>[{eventId:'income',date:'2026-12-18',title:'Diary label'}]}});
+ assert.ok(binding);assert.ok(nodes['[data-ev46-years]'].innerHTML.includes('2027'));assert.ok(nodes['[data-ev46-months]'].innerHTML.includes('Jan'));assert.ok(nodes['[data-ev46-methods]'].innerHTML.includes('5/5 evaluated'));
+ const click=(dataset)=>host.handlers.click({target:{closest:()=>({dataset})}});
+ await click({ev46Month:'2'});assert.equal(nodes['[data-ev46-from]'].value,'2027-02-01');assert.equal(nodes['[data-ev46-to]'].value,'2027-02-28');
+ nodes['[data-ev46-sort]'].value='support';nodes['[data-ev46-sort]'].handlers.change();
+ await click({ev46Action:'all'});assert.equal(binding.getWindows().ids.length,15);
+ await click({ev46Action:'none'});assert.equal(boxes.filter(x=>x.checked).length,0);
+ boxes[0].checked=true;await click({ev46Action:'apply'});assert.equal(binding.getWindows().ids.length,1);
+ await click({ev46Action:'add'});assert.equal(binding.getRecords().length,1);assert.equal(binding.getBacktest().rows.length,1);
+ await click({ev46Action:'diary'});assert.equal(binding.getRecords().length,2);
+ await click({ev46Remove:binding.getRecords()[0].id});assert.equal(binding.getRecords().length,1);
+ await click({ev46Action:'samples'});assert.ok(nodes['[data-ev46-sample-list]'].innerHTML.includes('2026-12-20'));
+ nodes['[data-ev46-sample-list]'].value='2';nodes['[data-ev46-sample-list]'].handlers.change();assert.equal(nodes['[data-ev46-day]'].value,'2026-12-22');
+ nodes['[data-ev46-support]'].value='200';await click({ev46Action:'apply'});assert.equal(binding.getPolicy().support,60);
+ console.log('AGENT46 EVENT VERIFICATION PASS: exact window clipping, month/leap-year duration, unknown coverage, explicit positive/negative labels, date precision, split metrics, five methods, no-sample handling, preview VM and instrumented controls.');
+})().catch(e=>{console.error(e);process.exitCode=1;});

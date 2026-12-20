@@ -85,9 +85,25 @@ function initPredictionsUI() {
     PREDICTIONS_UI.requestId = (PREDICTIONS_UI.requestId || 0) + 1;
     clearProgress();
     predictionsPanel.classList.toggle('sbc-expanded',predictionMode.value==='sbc');
-    predictionsPanel.classList.toggle('lifeareas-expanded', ['lifeareas','kundli_report','integrated_events','boundary_timeline'].includes(predictionMode.value));
+    predictionsPanel.classList.toggle('lifeareas-expanded', ['lifeareas','kundli_report','career_profile','wealth_profile','relationship_profile','education_profile','strength_profile','yoga_timeline','lifetime_graph','expanded_yogas','integrated_events','boundary_timeline'].includes(predictionMode.value));
     const c = document.getElementById('predictionsContent');
     if (c) c.innerHTML = '<div class="pred-empty-state">Method changed. Select <strong>Analyze</strong> to generate this report for the chosen dates.</div>';
+  });
+  document.getElementById('btnBizCareerProfile')?.addEventListener('click', () => {
+    if(!predictionMode)return;
+    document.getElementById('closeBiz')?.click();
+    predictionMode.value='career_profile';
+    predictionMode.dispatchEvent(new Event('change'));
+    predictionsPanel.classList.add('open');
+    btnUpdatePredictions.click();
+  });
+  document.getElementById('btnBizWealthProfile')?.addEventListener('click', () => {
+    if(!predictionMode)return;
+    document.getElementById('closeBiz')?.click();
+    predictionMode.value='wealth_profile';
+    predictionMode.dispatchEvent(new Event('change'));
+    predictionsPanel.classList.add('open');
+    btnUpdatePredictions.click();
   });
   PREDICTIONS_UI.initialized = true;
 
@@ -384,7 +400,7 @@ async function updatePredictionsDisplay() {
   try {
     const mode = document.getElementById('predictionModeSel')?.value || 'default';
     document.getElementById('predictionsPanel')?.classList.toggle('sbc-expanded',mode==='sbc');
-    document.getElementById('predictionsPanel')?.classList.toggle('lifeareas-expanded',['lifeareas','kundli_report','integrated_events','boundary_timeline'].includes(mode));
+    document.getElementById('predictionsPanel')?.classList.toggle('lifeareas-expanded',['lifeareas','kundli_report','career_profile','wealth_profile','relationship_profile','education_profile','strength_profile','yoga_timeline','lifetime_graph','expanded_yogas','integrated_events','boundary_timeline'].includes(mode));
     if (mode === 'sbc') {
       clearProgress();
       if (!window.SBC_UI) { content.textContent = 'SBC engine is not loaded.'; return; }
@@ -419,8 +435,50 @@ async function updatePredictionsDisplay() {
     const solarYear = targetDate < birthThisYear ? targetYear - 1 : targetYear;
 
     let gocharChartConfigsToRender = null;
+    let strengthMount = null;
+    let yogaMount = null;
+    let lifetimeMount = null;
 
-    if (mode==='boundary_timeline') {
+    if (mode==='lifetime_graph' || mode==='expanded_yogas') {
+      const K=window.KUNDLI_REPORT,X=window.EXPANDED_CLASSICAL_YOGAS,F=window.LIFETIME_EVENT_GRAPH;
+      if(!K||!X||!F)html+='<p>Lifetime/expanded yoga engine unavailable.</p>';
+      else{
+        await showProgress('Calculating the selected native’s classical placements and lifetime Dasha…');
+        if(!current())return;
+        const natal=K.selectedNatal(),birth={...window.BIRTH};
+        if(mode==='expanded_yogas')html+=X.render(X.evaluate(natal,{birth}));
+        else {
+          const T=window.LIFETIME_TIMING_OVERLAY,U=window.LIFETIME_TIMING_OVERLAY_UI,V=window.EVENT_VERIFICATION_UI,M=window.MULTIYEAR_FORECAST_UI;
+          const ctx=T?.context(natal,birth,{at:K.birthInstant(),reference:+targetDate});
+          const report=ctx?.life??F.evaluate(natal,{birth,at:K.birthInstant(),reference:+targetDate});
+          let profiles=[];try{const saved=window.getSavedProfiles?.();if(Array.isArray(saved))profiles=saved.filter(p=>p&&typeof p==='object');}catch(_){}
+          html+=F.render(report);
+          if(ctx&&!ctx.error&&U)html+=U.render(report,{profiles});
+          else if(ctx?.error)html+='<p>Timing overlay unavailable; lifetime-only evidence shown.</p>';
+          if(V&&report.intervals?.length)html+=V.render(report,{actualAvailable:!!(ctx&&!ctx.error)});
+          if(M&&report.intervals?.length)html+=M.render(report,{birth,actualAvailable:!!(ctx&&!ctx.error)});
+          lifetimeMount=()=>{const graph=F.bind(content,report,current);const timing=ctx&&!ctx.error&&U?U.bind(content,report,{ctx,graph,profiles,current}):null;if(V&&report.intervals?.length)V.bind(content,report,{ctx:ctx&&!ctx.error?ctx:null,overlayBinding:timing,current,chara:window.EVENT_VERIFICATION.charaContext(natal,report)});if(M&&report.intervals?.length)M.bind(content,report,{ctx:ctx&&!ctx.error?ctx:null,current});};
+        }
+      }
+    } else if (mode==='yoga_timeline') {
+      const K=window.KUNDLI_REPORT,Y=window.YOGA_ACTIVATION_TIMELINE;
+      if(!K||!Y){html+='<p>Yoga activation module unavailable.</p>';}
+      else{
+        const birth={...window.BIRTH};
+        const offset=birth.utcOff==null||birth.utcOff===''?NaN:Number(birth.utcOff);
+        const range=Y.calendarRange(document.getElementById('pred-start')?.value,document.getElementById('pred-end')?.value,offset);
+        if(!range)html+='<p>Select a valid date range and profile UTC offset.</p>';
+        else{
+          await showProgress('Checking natal yoga conditions and exact Dasha intervals…');
+          if(!current())return;
+          const result=await Y.evaluate(K.selectedNatal(),{...range,at:K.birthInstant(),birth,includeExpanded:true,live:current,onProgress:o=>{
+            const el=document.getElementById('pred-progress');if(el)el.textContent='Yoga '+o.phase+' · '+o.done+' / '+o.total;
+          }});
+          if(!current()||result.status==='cancelled')return;
+          html+=Y.render(result);yogaMount=()=>Y.bind(content,result,current);
+        }
+      }
+    } else if (mode==='boundary_timeline') {
       const K=window.KUNDLI_REPORT,T=window.EVENT_BOUNDARY_TIMELINE;
       if(!K||!T){html+='<p>Event boundary calculation module unavailable.</p>';}
       else{
@@ -450,7 +508,20 @@ async function updatePredictionsDisplay() {
         if(!current()||result.status==='cancelled')return;
         html+=I.render(result);
       }
-    } else if (['kundli_report','kp_dates','annual_report'].includes(mode)) {
+    } else if(mode==='strength_profile'){
+      const K=window.KUNDLI_REPORT,S=window.STRENGTH_PROFILE;
+      if(!K||!S){html+='<p>Planetary strength module unavailable.</p>';}
+      else {
+        const natal=K.selectedNatal(),at=K.birthInstant(),reference=+targetDate,tree=K.dateTree(at,natal?.planets?.Moon?.sid);
+        const md=tree.find(m=>reference>=m.start&&reference<m.end),ad=md?.ads.find(a=>reference>=a.start&&reference<a.end),pd=ad?.pds.find(p=>reference>=p.start&&reference<p.end);
+        const dasha=[['MD',md],['AD',ad],['PD',pd]].filter(x=>x[1]).map(x=>({level:x[0],lord:x[1].lord,start:x[1].start,end:x[1].end}));
+        const birth={...window.BIRTH},phaladesh=window.NATAL_PHALADESH?.evaluate(natal,{birth,dasha}),extended=window.PHALADESH_EXTENDED?.evaluate(natal,{phaladesh,birth,dasha,reference}),inference=window.SHASTRA_INFERENCE?.evaluate(natal,{phaladesh,extended,birth,dasha,reference});
+        const options={birth,at,reference,dasha,phaladesh,extended,inference};
+        const report=S.evaluate(natal,options);
+        html+=S.inputHTML(report)+ '<div data-strength-result>'+S.render(report)+'</div>';
+        strengthMount=()=>S.bindInputs(content,natal,options,current);
+      }
+    } else if (['kundli_report','career_profile','wealth_profile','relationship_profile','education_profile','kp_dates','annual_report'].includes(mode)) {
       const K=window.KUNDLI_REPORT;
       if(!K){html+='<p>Report module unavailable.</p>';}
       else if(mode==='annual_report'){
@@ -466,24 +537,58 @@ async function updatePredictionsDisplay() {
         if(mode==='kp_dates')html+=K.kpHTML(K.kpReport(natal,{reference:+targetDate}));
         else {
           const at=K.birthInstant(),tree=K.dateTree(at,natal?.planets?.Moon?.sid);
-          const md=tree.find(m=>+targetDate>=m.start&&+targetDate<m.end);
-          const ad=md?.ads.find(a=>+targetDate>=a.start&&+targetDate<a.end),pd=ad?.pds.find(p=>+targetDate>=p.start&&+targetDate<p.end);
+          // Education uses the selected profile's fixed UTC offset for the entered
+          // calendar range (inclusive end day), not the browser's timezone.
+          const edu=mode==='education_profile',profileOffset=window.BIRTH?.utcOff==null||window.BIRTH.utcOff===''?NaN:Number(window.BIRTH.utcOff);
+          const localDay=id=>Date.parse(document.getElementById(id)?.value+'T00:00:00Z')-profileOffset*3600000;
+          const reportRef=edu?localDay('pred-start'):+targetDate,reportEnd=edu?localDay('pred-end')+86400000:+(PREDICTIONS_UI.currentEndDate||new Date(+targetDate+90*86400000));
+          const md=tree.find(m=>reportRef>=m.start&&reportRef<m.end);
+          const ad=md?.ads.find(a=>reportRef>=a.start&&reportRef<a.end),pd=ad?.pds.find(p=>reportRef>=p.start&&reportRef<p.end);
           const dasha=[['MD',md],['AD',ad],['PD',pd]].filter(x=>x[1]).map(x=>({level:x[0],lord:x[1].lord,start:x[1].start,end:x[1].end}));
-          const kp=K.kpPromiseReport(natal,{at,tree,reference:+targetDate,end:+(PREDICTIONS_UI.currentEndDate||new Date(+targetDate+90*86400000))});
+          const kp=edu?K.kpPromiseReport(natal,{at,tree,reference:reportRef,end:reportEnd,offset:profileOffset,extraEvents:window.EDUCATION_PROFILE?.extraEvents()??[]}):K.kpPromiseReport(natal,{at,tree,reference:+targetDate,end:+(PREDICTIONS_UI.currentEndDate||new Date(+targetDate+90*86400000))});
           let phaladesh;
           try{phaladesh=window.NATAL_PHALADESH?.evaluate(natal,{birth:window.BIRTH,dasha});}
           catch(error){phaladesh={status:'unavailable',reason:'Phaladesh calculation unavailable: '+String(error.message||error)};}
           const synthesis=K.narrative(natal,dasha);
           let extended;
-          try{extended=window.PHALADESH_EXTENDED?.evaluate(natal,{phaladesh,synthesis,kp,dasha,reference:+targetDate,birth:window.BIRTH});}
+          try{extended=window.PHALADESH_EXTENDED?.evaluate(natal,{phaladesh,synthesis,kp,dasha,reference:reportRef,birth:window.BIRTH});}
           catch(error){extended={status:"unavailable",reason:"Extended Phaladesh calculation unavailable: "+String(error.message||error)};}
           let combined;
-          try{combined=window.PHALADESH_SYNTHESIS?.evaluate(natal,{phaladesh,extended,reference:+targetDate,birth:window.BIRTH,dasha});}
+          try{combined=window.PHALADESH_SYNTHESIS?.evaluate(natal,{phaladesh,extended,reference:reportRef,birth:window.BIRTH,dasha});}
           catch(error){combined={status:"unavailable",reason:"Combined Phaladesh calculation unavailable: "+String(error.message||error)};}
+          if(mode==='education_profile'){
+            const E=window.EDUCATION_PROFILE;
+            if(!E)html+='<p>Education profile module unavailable.</p>';
+            else html+=E.render(E.evaluate(natal,{phaladesh,extended,combined,synthesis,kp,dasha,tree,reference:reportRef,end:kp.end,offset:kp.offset,birth:window.BIRTH}));
+          } else if(mode==='relationship_profile'){
+            const R=window.RELATIONSHIP_PROFILE;
+            if(!R)html+='<p>Relationship profile module unavailable.</p>';
+            else html+=R.render(R.evaluate(natal,{phaladesh,extended,combined,synthesis,kp,dasha,tree,reference:+targetDate,end:kp.end,offset:kp.offset,birth:window.BIRTH}));
+          } else if(mode==='wealth_profile'){
+            const W=window.WEALTH_PROFILE;
+            if(!W)html+='<p>Wealth profile module unavailable.</p>';
+            else{
+              const wealth=W.evaluate(natal,{phaladesh,extended,combined,synthesis,kp,dasha,tree,reference:+targetDate,end:kp.end,offset:kp.offset,birth:window.BIRTH});
+              html+=W.render(wealth);
+            }
+          } else if(mode==='career_profile'){
+            const C=window.CAREER_PROFILE;
+            if(!C)html+='<p>Career profile module unavailable.</p>';
+            else{
+              const career=C.evaluate(natal,{phaladesh,extended,combined,synthesis,kp,dasha,reference:+targetDate,end:kp.end,offset:kp.offset,birth:window.BIRTH});
+              html+=C.render(career);
+            }
+          } else {
           let inference;
           try{inference=window.SHASTRA_INFERENCE?.evaluate(natal,{phaladesh,extended,combined,dasha,reference:+targetDate,birth:window.BIRTH});}
           catch(error){inference={status:"unavailable",reason:"Shastra inference unavailable: "+String(error.message||error)};}
           html+=K.narrativeHTML(synthesis,kp,phaladesh,extended,combined,inference);
+          if(window.STRENGTH_PROFILE&&phaladesh?.asc){
+            const S=window.STRENGTH_PROFILE;
+            const strength=S.evaluate(natal,{birth:window.BIRTH,at,reference:reportRef,dasha,phaladesh,extended,inference});
+            html+=S.summaryHTML(strength);
+          }
+          }
         }
       }
     } else if (mode === 'lifeareas') {
@@ -1458,6 +1563,9 @@ async function updatePredictionsDisplay() {
     await showProgress('Rendering Prediction Dashboard...');
     if (!current()) return;
     content.innerHTML = window.I18N ? window.I18N.t(html) : html;
+    if(strengthMount&&current())strengthMount();
+    if(yogaMount&&current())yogaMount();
+    if(lifetimeMount&&current())lifetimeMount();
     window.NATAL_HOUSE_SYNTHESIS?.bind?.(content);
     clearProgress();
     // Step-by-Step charts are rendered only AFTER their HTML is committed.
@@ -2210,7 +2318,7 @@ function renderNatalDegreesSection() {
 
     // Calculate Shadbala if available
     const shad = window.SHADBALA ? window.SHADBALA.calculate(p, window.BIRTH_PLANETS || window.CURRENT_PLANETARY_POSITIONS, window.BIRTH_ASC) : null;
-    const shadLabel = shad ? `<br/><span style="color:var(--gold);font-size:7px;">${shad.level} (${shad.total.toFixed(0)})</span>` : '';
+    const shadLabel = shad ? `<br/><span style="color:var(--gold);font-size:7px;">Legacy index: ${shad.level} (${shad.total.toFixed(0)})</span>` : '';
 
     html += `
       <tr style="border-bottom:1px solid rgba(255,255,255,0.05);">

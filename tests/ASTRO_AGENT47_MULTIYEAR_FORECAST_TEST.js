@@ -1,0 +1,38 @@
+'use strict';
+const assert=require('assert/strict'),fs=require('fs'),vm=require('vm');global.window=global;
+const LF=require('../src/predictions/analysis/lifetime_event_graph.js'),O=require('../src/predictions/analysis/lifetime_timing_overlay.js'),V=require('../src/predictions/analysis/event_verification.js'),M=require('../src/predictions/analysis/multiyear_forecast.js'),U=require('../src/predictions/ui/multiyear_forecast_ui.js');
+const x=JSON.parse(fs.readFileSync('docs/validation/ASTRO_AGENT45_TIMING_SWISS.json')),q=JSON.parse(fs.readFileSync('docs/validation/ASTRO_AGENT47_MULTIYEAR_SWISS.json')),r=q.report,life=x.pair.a,DAY=86400000,t=Date.UTC(2027,0,1);
+let s=M.subdivide({lord:'Ketu',fullStart:0,fullEnd:12000,start:500,end:12000});
+assert.equal(s[0].lord,'Ketu');assert.equal(s[0].start,500);assert.equal(s[0].end,700);assert.equal(s[1].lord,'Venus');assert.equal(s[1].end,2700);assert.equal(s.at(-1).end,12000);
+for(let i=1;i<s.length;i++)assert.equal(s[i].start,s[i-1].end);
+assert.equal(M.periodAt(s,700).lord,'Venus');assert.equal(M.periodAt(s,12000),null);assert.equal(M.subdivide({lord:'bogus'}).length,0);
+const c=M.charaSubperiods({direction:'Reverse (apasavya)',periods:[{start:0,end:1200,sign:'Aries',signIndex:0}]});assert.equal(c.length,12);assert.equal(c[0].sign,'Aries');assert.equal(c[1].sign,'Pisces');assert.equal(c.at(-1).end,1200);
+const p=M.plan(life,{start:t,end:t+365*DAY,ids:['income','property'],stepDays:14,refine:4});assert.ok(!p.error,p.error);assert.equal(p.times[0].at,t);assert.equal(p.times.at(-1).at,t+365*DAY-1);assert.equal(new Set(p.times.map(x=>x.at)).size,p.times.length);assert.ok(p.times.length<=M.MAX_POINTS);assert.ok(p.candidates.length<=4);
+assert.ok(M.plan(life,{start:t,end:t+6*366*DAY,ids:['income']}).error);
+assert.ok(M.plan(life,{start:t,end:t+DAY,ids:life.events.map(e=>e.id)}).error);
+assert.ok(M.plan(life,{start:t,end:t+DAY,ids:['income'],stepDays:1}).error);
+assert.ok(M.plan(life,{start:t,end:t+DAY,ids:['income'],refine:13}).error);
+assert.equal(r.points.length,71);assert.equal(r.years.length,2);assert.equal(r.points.flatMap(x=>x.events).length,426);
+assert.equal(r.sdCount,6562);assert.equal(r.charaADCount,144);assert.equal(r.annualCharts,3);
+assert.ok(r.points.every(x=>x.sd.start<=x.at&&x.at<x.sd.end&&x.ca.start<=x.at&&x.at<x.ca.end));assert.equal(q.election.rows.length,6);assert.ok(q.election.rows.every(x=>x.status==='blocked'));
+const evt={id:'income',name:'Income',base:{support:70,competing:20,coverage:100},promise:{matched:true},timing:{qualifies:true},fast:{matched:true,status:'supportive'},annual:{matched:true,status:'mixed'},sbc:{status:'neutral'},slow:{status:'challenging'}};
+const e=M.summarizeEvidence(evt,null,null,{},life.events[0],V.DEFAULT);assert.equal(e.reinforced,true);assert.equal(e.strict,true);assert.equal(e.tone,'mixed');
+const missing=M.summarizeEvidence({...evt,sbc:{status:'undetermined'}},null,null,{},life.events[0],V.DEFAULT);assert.equal(missing.known,3);assert.equal(missing.reinforced,false);assert.equal(missing.strict,false);assert.equal(missing.tone,'undetermined');
+const low=M.summarizeEvidence({...evt,base:{support:40,competing:20,coverage:100}},null,null,{},life.events[0],V.DEFAULT);assert.equal(low.reinforced,false);
+assert.equal(M.csv(r).split('\r\n').length,427);assert.ok(U.annualReport(r).includes('2027 monthly sample calendar'));assert.ok(U.monthlyHTML(r,'income','2028').includes('Dec'));assert.ok(U.electionHTML(q.election).includes('Rule veto'));
+const preview=fs.readFileSync('docs/validation/ASTRO_AGENT47_MULTIYEAR_PREVIEW.html','utf8'),scripts=preview.split('<script>').slice(1).map(x=>x.split('</script>')[0]);assert.equal(scripts.length,13);scripts.forEach(s=>new vm.Script(s));
+function mock(value='',dataset={}){const handlers={};return {value,dataset,handlers,checked:false,disabled:false,innerHTML:'',textContent:'',addEventListener(k,h){handlers[k]=h;}};}
+const nodes={},node=(k,v='')=>nodes['[data-mf47-'+k+']']=mock(v);
+for(const k of ['status','summary','years','months','windows','samples','detail','election','election-from','election-to','election-window','offset'])node(k);
+node('view','all');node('year','all');node('metric','base');node('offset','5.5');const acts={};for(const k of ['run','cancel','csv','report','elect','cancel-elect'])acts['[data-mf47-action="'+k+'"]']=mock();
+let dots=0;const ctx2=new Proxy({},{get:(o,k)=>o[k]??(()=>{if(k==='arc')dots++;}),set:(o,k,v)=>(o[k]=v,true)});nodes['[data-mf47-chart]']=Object.assign(mock(),{getContext:()=>ctx2,getBoundingClientRect:()=>({width:1000,left:0})});
+const host=Object.assign(mock(),{querySelector:s=>nodes[s]??acts[s],querySelectorAll:()=>[]}),container={querySelector:()=>host,contains:()=>true};
+(async()=>{
+const ctx={testProvider:true,life};const stopped=await M.scan(ctx,{start:t,end:t+DAY,ids:['income'],live:()=>false,annual:{}});assert.equal(stopped.status,'cancelled');assert.deepEqual(stopped.points,[]);
+const fixture=U.bind(container,life,{preview:true,fixture:r});assert.ok(fixture&&dots>0);assert.ok(nodes['[data-mf47-months]'].innerHTML.includes('Jan'));assert.equal(nodes['[data-mf47-year]'].value,'2027');
+const click=(dataset)=>host.handlers.click({target:{closest:()=>({dataset})}});
+nodes['[data-mf47-view]'].value='income';nodes['[data-mf47-view]'].handlers.change();nodes['[data-mf47-metric]'].value='context';nodes['[data-mf47-metric]'].handlers.change();assert.ok(nodes['[data-mf47-years]'].innerHTML.includes('Income'));assert.ok(!nodes['[data-mf47-years]'].innerHTML.includes('Career'));
+const ep=r.episodes.findIndex(x=>x.peak&&M.ELECTION_MAP[x.id]);await click({mf47Window:String(ep)});assert.equal(nodes['[data-mf47-election-window]'].value,String(ep));assert.ok(nodes['[data-mf47-detail]'].innerHTML.includes('Sookshma'));assert.ok(nodes['[data-mf47-election-from]'].value);
+const unavailable=await M.election(ctx,{id:'children',peak:{},start:t,end:t+DAY},{start:t,end:t+DAY,place:{lat:19,lon:72,offset:5.5}});assert.equal(unavailable.status,'unavailable');
+console.log('AGENT47 MULTIYEAR PASS: exact clipped Sookshma, Chara equal split, bounds, unique sample grid, missing evidence, CSV and annual calendar, frozen actual election, cancellation, Canvas controls and preview VM.');
+})().catch(e=>{console.error(e);process.exitCode=1;});
