@@ -60,7 +60,8 @@ function kpRoles(lord,d,lordFn=root.KP_PREDICTION_13?.kplords){
 function kpReport(natal,{at=birthInstant(),offset=Number(root.BIRTH?.utcOff),reference=Date.now(),data=kpData(natal),lordFn=root.KP_PREDICTION_13?.kplords}={}){
  const moon=natal?.planets?.Moon?.sid,mds=dateTree(at,moon),roles=Object.fromEntries(G.map(g=>[g,kpRoles(g,data,lordFn)]));
  if(!fin(offset))offset=0;
- return {status:mds.length?(data.error?'partial':'calculated'):'unavailable',mds,roles,offset,reference,warning:data.warning,error:data.error,method:'KP Placidus; occupied house and cusp-sign ownership are separate; node sign-lord proxy is explicitly labeled. 365.25-day Vimshottari year; first period uses the remaining natal Moon Nakshatra fraction; exact UTC boundaries displayed in the profile fixed offset.'};
+ const fourthHouse=root.KP_FOURTH_HOUSE_TRANSCRIPT?.evaluate(data,root.KP_FOURTH_HOUSE_TRANSCRIPT.chainAt(mds,reference));
+ return {fourthHouse,status:mds.length?(data.error?'partial':'calculated'):'unavailable',mds,roles,offset,reference,warning:data.warning,error:data.error,method:'KP Placidus; occupied house and cusp-sign ownership are separate; node sign-lord proxy is explicitly labeled. 365.25-day Vimshottari year; first period uses the remaining natal Moon Nakshatra fraction; exact UTC boundaries displayed in the profile fixed offset.'};
 }
 function kpHTML(r){
  if(!r.mds.length)return '<p>KP Dasha dates unavailable: birth instant and Moon longitude required.</p>';
@@ -72,7 +73,7 @@ function kpHTML(r){
  const active=r.mds.find(m=>r.reference>=m.start&&r.reference<m.end),ad=active?.ads.find(a=>r.reference>=a.start&&r.reference<a.end);
  return '<section class="pred-item"><h2>KP Vimshottari Dasha dates · 120 years</h2><p>'+esc(r.method)+' Dates: '+esc(offLabel(r.offset))+'. End times are exclusive. Change the prediction From date to display the selected Antardasha’s Pratyantardasha (PD) table.</p>'+(r.warning?'<p>'+esc(r.warning)+'</p>':'')+(r.error?'<p>House evidence incomplete: '+esc(r.error)+'</p>':'')+
  (active&&ad?'<p><b>Active:</b> '+esc(active.lord)+' MD / '+esc(ad.lord)+' AD.</p><h3>Pratyantardasha (selected Antardasha)</h3>'+table(headers,ad.pds.map(p=>row(p,'PD'))):'')+
- r.mds.map(m=>'<details class="pred-item" '+(m===active?'open':'')+'><summary><b>'+esc(m.lord)+' Mahadasha</b> · '+esc(fmt(m.start,r.offset))+' – '+esc(fmt(m.end,r.offset))+'</summary>'+table(headers,[row(m,'MD'),...m.ads.map(a=>row(a,'AD'))])+'</details>').join('')+'</section>';
+ r.mds.map(m=>'<details class="pred-item" '+(m===active?'open':'')+'><summary><b>'+esc(m.lord)+' Mahadasha</b> · '+esc(fmt(m.start,r.offset))+' – '+esc(fmt(m.end,r.offset))+'</summary>'+table(headers,[row(m,'MD'),...m.ads.map(a=>row(a,'AD'))])+'</details>').join('')+(r.fourthHouse&&root.KP_FOURTH_HOUSE_TRANSCRIPT?root.KP_FOURTH_HOUSE_TRANSCRIPT.renderResult(r.fourthHouse):'')+'</section>';
 }
 // Agent 31: configurable KP event-house overlap screen, using the production
 // Placidus KP13 four-source significations. No actual event is guaranteed.
@@ -269,6 +270,6 @@ function annualHTML(v,endJD,offset=0,reference=Date.now()){
  '<details open><summary><b>Mudda Vimshottari · classical age / birth star start</b></summary><p>Start lord from completed age plus birth Nakshatra number minus two, modulo nine. Duration is proportional to the exact return-to-return year, using the 120-year Vimshottari weights. Reference: K.S. Charak, A Textbook of Varshaphala, Mudda Dasha.</p>'+body('mudda')+'</details>'+
  '<details><summary><b>Annual-Moon balance · sample-style alternative (exploratory)</b></summary><p>Uses annual Moon Nakshatra and elapsed fraction; the first lord can recur at the end. This is not the same as classical age-based Mudda, and the sample’s exact calculation convention is not established.</p>'+body('annual-moon')+'</details></section>';
 }
-root.KUNDLI_REPORT=Object.freeze({selectedNatal,birthInstant,dateTree,kpData,kpRoles,kpReport,kpHTML,planetKpProfile,kpImpact,periodKpCheck,cuspPromise,kpTiming,kpPromiseReport,kpPromiseHTML,narrative,narrativeHTML,annualPeriods,longitudeRows,annualHTML,fmt});
+root.KUNDLI_REPORT=Object.freeze({EVENT_TOPICS:Object.freeze(KP_EVENTS.map(x=>Object.freeze({...x,core:Object.freeze(x.core.slice()),support:Object.freeze(x.support.slice()),competing:Object.freeze(x.competing.slice())}))),selectedNatal,birthInstant,dateTree,kpData,kpRoles,kpReport,kpHTML,planetKpProfile,kpImpact,periodKpCheck,cuspPromise,kpTiming,kpPromiseReport,kpPromiseHTML,narrative,narrativeHTML,annualPeriods,longitudeRows,annualHTML,fmt});
 if(typeof module!=='undefined'&&module.exports)module.exports=root.KUNDLI_REPORT;
 })(typeof window!=='undefined'?window:globalThis);

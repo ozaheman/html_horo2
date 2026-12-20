@@ -1,0 +1,28 @@
+'use strict';
+const assert=require('assert/strict'),fs=require('fs'),path=require('path'),vm=require('vm');global.window=global;
+const O=require('../src/predictions/analysis/lifetime_timing_overlay.js'),H=require('../src/predictions/analysis/historical_refinement.js'),C=require('../src/predictions/kp/KP_cusp_coverage_audit.js'),M=require('../src/predictions/analysis/multi_system_timing.js'),U=require('../src/predictions/ui/multi_system_timing_ui.js');
+const fixture=JSON.parse(fs.readFileSync(path.join(__dirname,'../docs/validation/ASTRO_AGENT50_MULTI_SYSTEM_SWISS.json'),'utf8')),life=JSON.parse(fs.readFileSync(path.join(__dirname,'../docs/validation/ASTRO_AGENT45_TIMING_SWISS.json'),'utf8')).pair.a,r=fixture.report,a=fixture.audit;
+const day=86400000,asOf=Date.UTC(2026,11,20),p=M.calendarPlan(life,{from:'2026-01-01',to:'2027-12-31',stepDays:14,ids:['income','income','career','property']});
+assert.deepEqual(p.ids,['income','career','property']);assert.equal(p.items.length,54);assert.equal(p.items[0].at,Date.UTC(2026,0,1,6,30));assert.equal(p.items.at(-1).at,Date.UTC(2027,11,31,6,30));
+for(const x of [{from:'2026-01-01',to:'2026-09-01',stepDays:1,ids:['income']},{from:'2026-01-01',to:'2026-01-01',stepDays:2,ids:['income']},{from:'2026-01-01',to:'2026-01-01',ids:[]},{from:'2027-01-01',to:'2026-01-01',ids:['income']}])assert.ok(M.calendarPlan(life,x).error);
+const rec=[{id:'a',eventId:'income',date:'2020-02-01',time:'12:00',outcome:'occurred'},{id:'b',eventId:'career',date:'2020-02-01',until:'2020-02-03',outcome:'occurred'},{id:'c',eventId:'property',date:'2025-02-01',outcome:'absent'}];
+const h=M.historyPlan(life,{records:rec,stepDays:1,asOf});assert.equal(h.items.length,4);assert.equal(h.items[0].at,Date.UTC(2020,1,1,6,30));assert.deepEqual(h.items[0].ids,['income','career']);assert.deepEqual(h.items[0].records,['a','b']);
+assert.ok(M.historyPlan(life,{records:[...rec,{...rec[0],id:'d'}],asOf}).error);
+assert.ok(M.historyPlan(life,{records:[{...rec[2],date:'2027-01-01'}],asOf}).error);assert.ok(M.historyPlan(life,{records:[{...rec[2],time:'12:00'}],asOf}).error);
+assert.ok(M.historyPlan(life,{records:[{...rec[1],until:'2020-06-01'}],stepDays:1,asOf}).error);
+const inventory=C.inventory({topics:[{cusp:4},{cusp:13}],guide:{g:{cusp:7}},legacy:[{primary_house:4,requiredPlanets:['Venus']},{primary_house:1},{primary_house:9}],fourth:[{}]});
+assert.equal(inventory.rows.length,12);assert.equal(inventory.unmapped.topics,1);assert.equal(inventory.rows[3].legacyConditional,1);assert.equal(inventory.rows[1].legacyCount,0);
+assert.equal(C.evaluate({cuspLords:Array.from({length:12},()=>({house:1}))}).calculated,0);
+assert.equal(a.calculated,12);assert.equal(a.totals.topics,13);assert.equal(a.totals.guide,14);assert.equal(a.totals.legacy,406);assert.equal(a.totals.fourth,6);assert.equal(a.rows.reduce((s,x)=>s+x.legacyCount,0),406);assert.ok(a.rows[6].topics.some(t=>t.alternateGuide?.differentCusp));
+assert.equal(r.points.length,54);assert.equal(r.snapshotCount,54);assert.equal(r.points.flatMap(p=>p.events).length,162);assert.equal(r.methods,11);assert.equal(r.years.length,2);assert.equal(r.points.flatMap(p=>p.events).filter(e=>e.strict===true).length,9);
+const sample=r.points[0].events[0],sum=M.summary([sample],1);assert.equal(sum.complete,1);assert.ok(sum.methodCounts.some(x=>x.support===1&&x.caution===1));const empty=M.summary([],2);assert.equal(empty.available,0);assert.equal(empty.strictKnown,0);assert.equal(empty.samples,2);
+assert.equal(M.csv(r).split('\r\n').length,163);assert.ok(U.detail(r.points[0],sample.id,r.plan.offset).includes('Motion-active'));assert.ok(U.groupsHTML(r,sample.id,'year').includes('2027'));assert.ok(U.overview(r).includes('162'));assert.equal(fixture.syntheticHistorySummary.length,3);
+let n=0;for(const m of fs.readFileSync(path.join(__dirname,'../docs/validation/ASTRO_AGENT50_MULTI_SYSTEM_PREVIEW.html'),'utf8').matchAll(/<script>([\s\S]*?)<\/script>/g)){new vm.Script(m[1]);n++;}assert.equal(n,24);
+const nodes={},mock=(value='')=>({value,handlers:{},checked:false,disabled:false,innerHTML:'',textContent:'',addEventListener(k,h){this.handlers[k]=h;}});
+for(const k of ['activity','sample','group','metric','chart','overview','history-result','detail','groups','from','to','step','calendar','history','cancel','load','records','export','status'])nodes[k]=mock();
+nodes.group.value='month';nodes.metric.value='counts';let dots=0;
+const context=new Proxy({},{get:(o,k)=>o[k]??(()=>{if(k==='arc')dots++;}),set:(o,k,v)=>(o[k]=v,true)});Object.assign(nodes.chart,{getContext:()=>context,getBoundingClientRect:()=>({width:1000})});
+const tracks=life.events.map(e=>mock(e.id)),host={querySelector:s=>nodes[s.slice(11,-1)],querySelectorAll:s=>s.includes('track')?tracks:[]},container={querySelector:()=>host,contains:()=>true};
+// prefix "[data-ms50-" contains 11 characters.
+const ui=U.bind(container,life,{preview:true,fixture:r,prior:{getRecords:()=>rec}});assert.equal(ui.getReport(),r);assert.ok(dots>0);assert.ok(nodes.detail.innerHTML.includes('Income')||nodes.detail.innerHTML.includes('income'));nodes.activity.value='career';nodes.activity.handlers.change();assert.ok(nodes.detail.innerHTML.includes('Career')||nodes.detail.innerHTML.includes('career'));nodes.group.value='year';nodes.group.handlers.change();assert.ok(nodes.groups.innerHTML.includes('Yearly'));nodes.metric.value='original';nodes.metric.handlers.change();nodes.load.handlers.click();assert.ok(nodes.records.innerHTML.includes('2020-02-01'));
+console.log('AGENT50 MULTI SYSTEM PASS: 12-cusp inventory versus execution, precise dates, deduplicated historical instants, sample-budget and overlapping-record rejection, unknowns, mixed counting, CSV, interactive mock and '+n+' preview scripts.');

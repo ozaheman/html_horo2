@@ -185,6 +185,9 @@
     html+='<p class="kp15-note">Source workflow: (1) event promise from primary cusp CSL; (2) Mahadasha theme; (3) Antardasha completes/activates the event combination; (4) Pratyantardasha and Sun transit refine timing. The guide’s MD 100% / AD ~50% wealth weighting is shown as a source-specific teaching, not a universal score.</p>';
     html+='<div class="kp15-meta">House system: '+esc(data.method)+' · Ayanamsha: '+esc(data.ayanamsa||'not recorded')+' · Reference date: '+fmt(now)+(data.warning?' · ⚠ '+esc(data.warning):'')+'</div>';
     html+=renderSignificators(data);
+    if(window.KP_FOURTH_HOUSE_TRANSCRIPT)html+=window.KP_FOURTH_HOUSE_TRANSCRIPT.render(data,tree,now);
+    if(window.KP_CUSP_COVERAGE_AUDIT)html+=window.KP_CUSP_COVERAGE_AUDIT.render(window.KP_CUSP_COVERAGE_AUDIT.evaluate(data,{chain:window.KP_FOURTH_HOUSE_TRANSCRIPT?.chainAt(tree,+now)}));
+    if(window.KP_REGISTRY_AUDIT&&window.KP_REGISTRY_AUDIT_UI)html+=window.KP_REGISTRY_AUDIT_UI.renderSummary(window.KP_REGISTRY_AUDIT.evaluate(data));
     html+=renderRelationshipAnalysis(data,tree,now);
     html+='<div class="kp15-subhead">Select life event</div><select class="kp15-select" aria-label="Select KP event" onchange="window.KP15_selectEvent(this.value)">';
     keys.forEach(k=>html+='<option value="'+k+'"'+(k==='job'?' selected':'')+'>'+esc(EVENTS[k].label)+'</option>');html+='</select>';

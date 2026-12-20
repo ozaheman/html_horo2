@@ -448,7 +448,7 @@ async function updatePredictionsDisplay() {
         const natal=K.selectedNatal(),birth={...window.BIRTH};
         if(mode==='expanded_yogas')html+=X.render(X.evaluate(natal,{birth}));
         else {
-          const T=window.LIFETIME_TIMING_OVERLAY,U=window.LIFETIME_TIMING_OVERLAY_UI,V=window.EVENT_VERIFICATION_UI,M=window.MULTIYEAR_FORECAST_UI;
+          const T=window.LIFETIME_TIMING_OVERLAY,U=window.LIFETIME_TIMING_OVERLAY_UI,V=window.EVENT_VERIFICATION_UI,M=window.MULTIYEAR_FORECAST_UI,A=window.EVENT_ACTIVATION_UI,H=window.HISTORICAL_REFINEMENT_UI,Z=window.MULTI_SYSTEM_TIMING_UI;
           const ctx=T?.context(natal,birth,{at:K.birthInstant(),reference:+targetDate});
           const report=ctx?.life??F.evaluate(natal,{birth,at:K.birthInstant(),reference:+targetDate});
           let profiles=[];try{const saved=window.getSavedProfiles?.();if(Array.isArray(saved))profiles=saved.filter(p=>p&&typeof p==='object');}catch(_){}
@@ -457,7 +457,15 @@ async function updatePredictionsDisplay() {
           else if(ctx?.error)html+='<p>Timing overlay unavailable; lifetime-only evidence shown.</p>';
           if(V&&report.intervals?.length)html+=V.render(report,{actualAvailable:!!(ctx&&!ctx.error)});
           if(M&&report.intervals?.length)html+=M.render(report,{birth,actualAvailable:!!(ctx&&!ctx.error)});
-          lifetimeMount=()=>{const graph=F.bind(content,report,current);const timing=ctx&&!ctx.error&&U?U.bind(content,report,{ctx,graph,profiles,current}):null;if(V&&report.intervals?.length)V.bind(content,report,{ctx:ctx&&!ctx.error?ctx:null,overlayBinding:timing,current,chara:window.EVENT_VERIFICATION.charaContext(natal,report)});if(M&&report.intervals?.length)M.bind(content,report,{ctx:ctx&&!ctx.error?ctx:null,current});};
+          if(A&&report.intervals?.length)html+=A.render(report,{actualAvailable:!!(ctx&&!ctx.error)});
+          if(H&&report.intervals?.length)html+=H.render(report);
+          if(Z&&report.intervals?.length)html+=Z.render(report,{actualAvailable:!!(ctx&&!ctx.error),audit:window.KP_CUSP_COVERAGE_AUDIT?.evaluate(ctx?.kpData??{error:ctx?.error??"KP context unavailable"},{chain:window.KP_FOURTH_HOUSE_TRANSCRIPT?.chainAt(ctx?.tree,+targetDate)})});
+          const Q=window.KP_REGISTRY_AUDIT_UI,qa=window.KP_REGISTRY_AUDIT?.evaluate(ctx?.kpData,ctx?.profiles);
+          if(Q&&qa?.totals&&report.intervals?.length)html+=Q.render(report,qa,{available:!!(ctx&&!ctx.error)});
+          const S=window.EVENT_PHALADESH_SYNTHESIS_UI,guide52=window.EVENT_PHALADESH_SYNTHESIS?.guideNatal(report,ctx?.kpData,ctx?.profiles??{});
+          if(S&&report.intervals?.length)html+=S.render(report,{available:!!(ctx&&!ctx.error)});
+          const J=window.JOINT_PARTNER_PREDICTION_UI;if(J&&report.intervals?.length)html+=J.render(report,{profiles,available:!!(ctx&&!ctx.error)});
+          lifetimeMount=()=>{const graph=F.bind(content,report,current);const timing=ctx&&!ctx.error&&U?U.bind(content,report,{ctx,graph,profiles,current}):null;const verification=V&&report.intervals?.length?V.bind(content,report,{ctx:ctx&&!ctx.error?ctx:null,overlayBinding:timing,current,chara:window.EVENT_VERIFICATION.charaContext(natal,report)}):null;if(M&&report.intervals?.length)M.bind(content,report,{ctx:ctx&&!ctx.error?ctx:null,current});if(A&&report.intervals?.length)A.bind(content,report,{ctx:ctx&&!ctx.error?ctx:null,current});const history=H&&report.intervals?.length?H.bind(content,report,{prior:verification,current}):null;if(Z&&report.intervals?.length)Z.bind(content,report,{ctx:ctx&&!ctx.error?ctx:null,prior:history,current});if(Q&&qa?.totals&&report.intervals?.length)Q.bind(content,report,qa,{ctx:ctx&&!ctx.error?ctx:null,profiles:ctx?.profiles??{},current});if(S&&report.intervals?.length)S.bind(content,report,{ctx:ctx&&!ctx.error?ctx:null,guides:guide52,profiles:ctx?.profiles??{},legacy:qa,prior:history,current});if(J&&report.intervals?.length)J.bind(content,report,{ctx:ctx&&!ctx.error?ctx:null,profiles,current});};
         }
       }
     } else if (mode==='yoga_timeline') {

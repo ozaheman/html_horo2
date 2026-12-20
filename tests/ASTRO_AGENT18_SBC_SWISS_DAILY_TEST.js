@@ -20,7 +20,7 @@ const names=['Sun','Moon','Mars','Mercury','Jupiter','Venus','Saturn','Rahu','Ke
  ${['getAyanamsa','toSid','jd','calcAscendant','tanD','divLon','isRetrograde','computeAll','computeAsc','birthJD','buildVimsh','getMoonNakLord','getKPLords'].map(extract).join('\n')}
  return {computeAll,computeAsc,birthJD,buildVimsh,getMoonNakLord,VYRS,getAyanamsa,getKPLords,divLon,jd,norm360};`;
  const f=new Function(globals)();Object.assign(global,f);
- require('../src/core/constant.js');require('../src/features/ashtakvarga/ashtakvarga_core.js');require('../src/core/jyotish_shared_engine.js');require('../src/core/sarvatobhadra_engine.js');require('../src/core/sarvatobhadra_refinement.js');require('../src/core/sarvatobhadra_boundaries.js');require('../src/predictions/kp/KP_placidus.js');require('../src/predictions/kp/KP_prediction.js');require('../src/predictions/kp/KP_prediction_13.js');require('../src/predictions/kp/KP_prediction_15_significators_timing.js');require('../src/core/sarvatobhadra_kp_bridge.js');require('../src/core/sarvatobhadra_daily_market.js');require('../src/predictions/ui/sarvatobhadra_daily_ui.js');require('../src/predictions/ui/sarvatobhadra_ui.js');
+ require('../src/core/constant.js');require('../src/features/ashtakvarga/ashtakvarga_core.js');require('../src/core/jyotish_shared_engine.js');require('../src/core/sarvatobhadra_engine.js');require('../src/core/sarvatobhadra_refinement.js');require('../src/core/sarvatobhadra_boundaries.js');require('../src/predictions/kp/KP_placidus.js');require('../src/predictions/kp/KP_prediction.js');require('../src/predictions/kp/KP_prediction_13.js');require('../src/predictions/kp/KP_fourth_house_transcript.js');require('../src/predictions/kp/KP_prediction_15_significators_timing.js');require('../src/core/sarvatobhadra_kp_bridge.js');require('../src/core/sarvatobhadra_daily_market.js');require('../src/predictions/ui/sarvatobhadra_daily_ui.js');require('../src/predictions/ui/sarvatobhadra_ui.js');
 
  const UI=global.SBC_UI,R=global.SBC_REFINEMENT,now=new Date('2026-12-17T18:00:00Z');
  const primary={name:'Native reference',date:new Date(1977,9,7,23,45),lat:19.076,lon:72.8777,utcOff:5.5,city:'Mumbai',ayan:'lahiri',ephem:'swiss'};
@@ -406,6 +406,142 @@ const names=['Sun','Moon','Mars','Mercury','Jupiter','Venus','Saturn','Rahu','Ke
  fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT47_MULTIYEAR_PREVIEW.html'),preview47);
  console.log('AGENT47 SWISS MULTIYEAR PASS',JSON.stringify({samples:report47.points.length,coarse:report47.plan.coarseCount,added:report47.plan.refinedCount,years:report47.years.length,activityRows:report47.points.reduce((s,x)=>s+x.events.length,0),refined:report47.plan.candidates.length,eligible:report47.plan.eligible,episodes:report47.episodes.length,reinforced:report47.episodes.filter(x=>x.peak).length,sd:report47.sdCount,charaAD:report47.charaADCount,annual:report47.annualCharts,election:eventSummary47(elect47)}));
  function eventSummary47(r){return {event:r.event,rows:r.rows.length,status:r.status,tones:r.rows.reduce((m,x)=>(m[x.status]=(m[x.status]||0)+1,m),{})};}
+ const A48=require('../src/predictions/analysis/event_activation.js'),U48=require('../src/predictions/ui/event_activation_ui.js');
+ const report48=await A48.scan(c45,{mode:'year',date:'2027-06-02',ids:ids47,strength,yieldUI:async()=>{}});
+ assert.ok(['calculated','partial'].includes(report48.status),report48.error);
+ assert.equal(report48.av.status,'calculated',report48.av.reason);assert.equal(report48.av.total,337);assert.equal(report48.av.sav.reduce((a,b)=>a+b,0),337);
+ assert.equal(report48.points.length,53);assert.equal(report48.snapshotCount,53);assert.equal(report48.groups.length,12);
+ assert.ok(report48.points.every(p=>p.houses.length===12&&p.planets.length===9&&p.periods.length===4&&p.events.length===6&&p.snapshotCalls===1&&p.dt.status==='calculated'));
+ assert.ok(report48.points.every(p=>p.houses.filter(h=>h.double).map(h=>h.house).join(',')===p.dt.common.join(',')));
+ assert.ok(report48.points.every(p=>p.planets.filter(g=>g.planet==='Rahu'||g.planet==='Ketu').every(g=>g.bav==null&&g.strength==null)));
+ assert.ok(report48.points.every(p=>p.events.every(e=>e.matrix.length===4&&e.natal.divisional.length>=2&&e.base&&e.matrix.every(m=>m.start<=p.at&&p.at<m.end))));
+ assert.ok(report48.strength.rows.every(x=>x.fullRatio===null&&x.fullTotal===null));
+ const point48=report48.points[0];for(const e of point48.events){const original=life.events.find(q=>q.id===e.id),i=global.LIFETIME_EVENT_GRAPH.indexAt(life,point48.at);assert.deepEqual([e.base.support,e.base.competing,e.base.coverage],original.scores[i].slice(0,3));}
+ const direct48=await A48.scan(c45,{mode:'day',date:'2027-01-01',ids:[ids47[0]],yieldUI:async()=>{}});
+ assert.equal(direct48.points.length,1);assert.equal(direct48.points[0].at,point48.at);assert.equal(direct48.strength.rows.length,7);
+ const bad48=await A48.scan(c45,{mode:'day',date:'2027-01-01',ids:[ids47[0]],avProvider:{computeAllBAV:()=>({}),computeSAV:()=>[]},yieldUI:async()=>{}});
+ assert.equal(bad48.av.status,'undetermined');assert.equal(bad48.points[0].events[0].status,'undetermined');assert.equal(bad48.points[0].houses[0].sav,null);
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT48_ACTIVATION_SWISS.json'),JSON.stringify(report48)+'\n');
+ const scripts48=['src/predictions/analysis/event_activation.js','src/predictions/ui/event_activation_ui.js'].map(p=>'<script>'+fs.readFileSync(path.join(dir,p),'utf8').replace(/<\/script/gi,'<\\/script')+'</script>').join('');
+ const frozen48=JSON.stringify(report48).replace(/</g,'\\u003c');
+ const preview48=preview47.replace('Multi-year forecast & event verification · Agent47','Event activation & strength verification · Agent48').replace('</main>',U48.render(life,{preview:true})+'</main>').replace(/<\/body><\/html>\s*$/,scripts48+'<script>EVENT_ACTIVATION_UI.bind(document.body,fixture45.pair.a,{preview:true,fixture:'+frozen48+'});</script></body></html>');
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT48_ACTIVATION_PREVIEW.html'),preview48);
+ console.log('AGENT48 SWISS ACTIVATION PASS',JSON.stringify({samples:report48.points.length,activityRows:report48.points.reduce((sum,p)=>sum+p.events.length,0),SAV:report48.av.total,annual:report48.annualCharts,strict:report48.points.flatMap(p=>p.events).filter(e=>e.strict).length,contradictions:report48.points.flatMap(p=>p.events).filter(e=>e.contradiction).length,unknown:report48.points.flatMap(p=>p.events).filter(e=>e.status==='undetermined').length}));
+ const H49=require('../src/predictions/analysis/historical_refinement.js'),U49=require('../src/predictions/ui/historical_refinement_ui.js'),K49=global.KP_FOURTH_HOUSE_TRANSCRIPT;
+ const kp49=K49.evaluate(c45.kpData,K49.chainAt(c45.tree,+now));
+ assert.equal(kp49.status,'calculated');assert.equal(kp49.rows.length,6);assert.equal(kp49.csl,c45.kpData.cuspLords[3].subLord);assert.deepEqual(kp49.houses,c45.kpData.byPlanet[kp49.csl].houses);
+ assert.equal(kp49.periods.length,2);
+ assert.ok(K49.renderResult(kp49).includes('Source-specific checks'));
+ assert.ok(global.KUNDLI_REPORT.kpHTML(global.KUNDLI_REPORT.kpReport(natD1,{at:strengthAt,offset:life.offset,reference:+now,data:c45.kpData})).includes('Fourth-house CSL'));
+ const graph49=H49.series(life,{start:Date.UTC(2020,0,1),end:Date.UTC(2026,0,1),ids:['income','career','property'],p:H49.DEFAULT});
+ assert.equal(graph49.tracks.length,3);for(const t of graph49.tracks)for(const x of t.points)assert.deepEqual([x.baseline.support,x.baseline.competing,x.baseline.coverage],[x.candidate.support,x.candidate.competing,x.candidate.coverage]);
+ // Synthetic test labels only. These are not asserted as the native's actual events.
+ const records49=[{date:'2010-02-01',until:'2010-02-03',eventId:'income',outcome:'occurred'},{date:'2014-02-01',eventId:'career',outcome:'absent'},{date:'2020-02-01',until:'2020-02-03',eventId:'property',outcome:'occurred'},{date:'2025-03-01',eventId:'income',outcome:'absent'}];
+ const opt49={...H49.DEFAULT,split:Date.UTC(2018,0,1),asOf:+now},review49=H49.review(life,records49,opt49),locked49=H49.freeze(life,records49,opt49),later49=H49.reveal(life,locked49);
+ assert.equal(review49.rows.length,2);assert.equal(review49.laterCount,2);assert.equal(later49.rows.length,2);assert.deepEqual(review49.baseline,review49.candidate);assert.deepEqual(later49.baseline,later49.candidate);
+ assert.ok(H49.record(life,{date:'2028-01-01',eventId:'income',outcome:'occurred'},[],+now).error);
+ const custom49={...H49.DEFAULT,weights:{...H49.DEFAULT.weights,cusp:2,md:0.5}},customGraph49=H49.series(life,{start:Date.UTC(2020,0,1),end:Date.UTC(2026,0,1),ids:['income'],p:custom49});
+ assert.ok(customGraph49.tracks[0].points.some(x=>x.baseline.support!==x.candidate.support));
+ const fixture49={kp:kp49,asOf:+now,graph:graph49,customGraph:customGraph49,syntheticTest:{review:review49,later:later49},syntheticNote:'Synthetic validation labels only; not observed native events.'};
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT49_REFINEMENT_SWISS.json'),JSON.stringify(fixture49)+'\n');
+ const scripts49=['src/predictions/kp/KP_fourth_house_transcript.js','src/predictions/analysis/historical_refinement.js','src/predictions/ui/historical_refinement_ui.js'].map(p=>'<script>'+fs.readFileSync(path.join(dir,p),'utf8').replace(/<\/script/gi,'<\\/script')+'</script>').join('');
+ const section49=K49.renderResult(kp49)+U49.render(life,{preview:true,asOf:+now});
+ const preview49=preview48.replace('Event activation & strength verification · Agent48','KP fourth house & historical refinement · Agent49').replace('</main>',section49+'</main>').replace(/<\/body><\/html>\s*$/,scripts49+'<script>HISTORICAL_REFINEMENT_UI.bind(document.body,fixture45.pair.a,{preview:true,asOf:'+(+now)+'});</script></body></html>');
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT49_REFINEMENT_PREVIEW.html'),preview49);
+ console.log('AGENT49 SWISS REFINEMENT PASS',JSON.stringify({csl:kp49.csl,houses:kp49.houses,rows:kp49.rows.map(x=>[x.id,x.tone,x.hit,x.alt]),activePeriods:kp49.periods.map(x=>x.lord),graphTracks:graph49.tracks.length,graphIntervals:graph49.tracks[0].points.length,syntheticReview:review49.rows.length,syntheticLater:later49.rows.length}));
+ require('../src/predictions/kp/KP_prediction_8.js');
+ const C50=require('../src/predictions/kp/KP_cusp_coverage_audit.js'),M50=require('../src/predictions/analysis/multi_system_timing.js'),U50=require('../src/predictions/ui/multi_system_timing_ui.js');
+ const audit50=C50.evaluate(c45.kpData,{chain:K49.chainAt(c45.tree,+now)});
+ assert.equal(audit50.calculated,12);assert.equal(audit50.rows.length,12);assert.equal(audit50.totals.topics,13);assert.equal(audit50.totals.guide,14);assert.equal(audit50.totals.fourth,6);
+ assert.equal(audit50.rows.reduce((n,x)=>n+x.legacyCount,0),audit50.totals.legacy);
+ assert.ok(audit50.rows[6].topics.some(x=>x.alternateGuide?.differentCusp));assert.equal(audit50.rows[3].fourth.csl,kp49.csl);
+ assert.equal(C50.evaluate({...c45.kpData,warning:'Synthetic mismatch'}).calculated,0);
+ const cal50=await M50.scan(c45,{from:'2026-01-01',to:'2027-12-31',stepDays:14,ids:['income','career','property'],strength,chara:chara46,yieldUI:async()=>{}});
+ assert.ok(['calculated','partial'].includes(cal50.status),cal50.error);
+ assert.equal(cal50.points.length,54);assert.equal(cal50.snapshotCount,54);assert.equal(cal50.methods,11);assert.equal(cal50.years.length,2);
+ assert.ok(cal50.points.every(p=>p.events.length===3&&p.snapshotCalls===1&&p.events.every(e=>e.methods.length===11&&e.matrix.length===4)));
+ for(const p of cal50.points)for(const e of p.events){const original=life.events.find(x=>x.id===e.id),i=global.LIFETIME_EVENT_GRAPH.indexAt(life,p.at);assert.deepEqual([e.base.support,e.base.competing,e.base.coverage],original.scores[i].slice(0,3));}
+ // Synthetic labels exercise timestamp and range behavior only. Never represented as the native's actual history.
+ const hist50=await M50.scan(c45,{mode:'history',stepDays:1,asOf:+now,records:[{id:'test50-a',eventId:'income',date:'2020-02-01',time:'12:00',outcome:'occurred'},{id:'test50-b',eventId:'career',date:'2020-02-01',until:'2020-02-03',outcome:'occurred'},{id:'test50-c',eventId:'property',date:'2025-02-01',outcome:'absent'}],strength,chara:chara46,yieldUI:async()=>{}});
+ assert.equal(hist50.points.length,4);assert.equal(hist50.snapshotCount,4);assert.equal(hist50.points[0].events.length,2);assert.equal(hist50.history[0].samples,1);assert.equal(hist50.history[1].samples,3);assert.equal(hist50.history[2].samples,1);
+ assert.equal(hist50.points[0].at,Date.UTC(2020,1,1,6,30));
+ const missing50=await M50.scan(c45,{from:'2026-01-01',to:'2026-01-01',stepDays:1,ids:['income'],snapshot:()=>{throw Error('Synthetic provider failure');},strength,chara:chara46,yieldUI:async()=>{}});
+ assert.equal(missing50.status,'partial');assert.equal(missing50.points[0].events[0].strict,null);assert.equal(missing50.points[0].events[0].methods.find(x=>x.id==='sbc').tone,'undetermined');
+ const fixture50={audit:audit50,report:cal50,syntheticHistorySummary:hist50.history,syntheticNote:'Synthetic test labels only; not observed native events.'};
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT50_MULTI_SYSTEM_SWISS.json'),JSON.stringify(fixture50)+'\n');
+ const scripts50=['src/predictions/kp/KP_cusp_coverage_audit.js','src/predictions/analysis/multi_system_timing.js','src/predictions/ui/multi_system_timing_ui.js'].map(p=>'<script>'+fs.readFileSync(path.join(dir,p),'utf8').replace(/<\/script/gi,'<\\/script')+'</script>').join('');
+ const frozen50=JSON.stringify(cal50).replace(/</g,'\\u003c');
+ const preview50=preview49.replace('KP fourth house & historical refinement · Agent49','12-cusp audit & multi-system timing · Agent50').replace('</main>',U50.render(life,{preview:true,audit:audit50})+'</main>').replace(/<\/body><\/html>\s*$/,scripts50+'<script>MULTI_SYSTEM_TIMING_UI.bind(document.body,fixture45.pair.a,{preview:true,fixture:'+frozen50+'});</script></body></html>');
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT50_MULTI_SYSTEM_PREVIEW.html'),preview50);
+ console.log('AGENT50 SWISS MULTI SYSTEM PASS',JSON.stringify({cusps:audit50.calculated,coverage:audit50.totals,unmapped:audit50.unmapped,samples:cal50.points.length,activityRows:cal50.points.flatMap(p=>p.events).length,methods:cal50.methods,strict:cal50.points.flatMap(p=>p.events).filter(e=>e.strict===true).length,annualCharts:cal50.annualCharts,complete:cal50.points.flatMap(p=>p.events).filter(e=>e.known===11).length,syntheticHistorical:hist50.history.map(x=>[x.id,x.samples,x.strictKnown])}));
+
+ const R51=require('../src/predictions/kp/KP_registry_audit.js'),UI51=require('../src/predictions/ui/kp_registry_audit_ui.js');
+ const a51=R51.evaluate(c45.kpData,c45.profiles);
+ assert.equal(a51.totals.registered,406);assert.equal(a51.totals.valid,406);assert.equal(a51.totals.groups,341);assert.equal(a51.totals.conflictGroups,5);assert.equal(a51.totals.conflictingRows,14);assert.ok(a51.houses.every(x=>x.reviewed>0));assert.ok(a51.scored.every(x=>x.status!=='unknown'));
+ const reviewed51=a51.rows.filter(x=>x.eligible),selected51=reviewed51.find(x=>a51.byId[x.id].status==='full'&&x.track==='career')??reviewed51.find(x=>a51.byId[x.id].status==='full'&&x.track)??reviewed51.find(x=>a51.byId[x.id].status==='linked'&&x.track==='career')??reviewed51.find(x=>x.track==='career');
+ const from51=global.LIFETIME_TIMING_OVERLAY.localDateTime('2026-01-01','00:00',life.offset),to51=global.LIFETIME_TIMING_OVERLAY.localDateTime('2028-01-01','00:00',life.offset);
+ const interval51=R51.timeline(life,selected51,a51.byId[selected51.id],c45.profiles,{start:from51,end:to51});
+ assert.equal(interval51.coverageMs,to51-from51);assert.ok(interval51.rows.length>0&&interval51.rows.every(w=>w.levels.length===3));
+ for(const w of interval51.rows){const score=life.events.find(e=>e.id===selected51.track).scores[w.index];assert.deepEqual([w.baseline.support,w.baseline.competing,w.baseline.coverage],score.slice(0,3));}
+ const refined51=await R51.refine(c45,selected51,a51.byId[selected51.id],{day:'2027-06-02',yieldUI:async()=>{}});
+ assert.ok(['calculated','partial'].includes(refined51.status),refined51.error);
+ assert.equal(refined51.coverageMs+refined51.excludedMs,86400000);assert.ok(refined51.roots.length>0&&refined51.roots.every(q=>q.hi-q.lo<=1000));assert.ok(refined51.rows.every(q=>q.fast.rows.length===2&&q.fast.known));
+ const bad51=R51.evaluate({...c45.kpData,warning:'Synthetic cusp mismatch'},c45.profiles);assert.equal(bad51.counts.unknown,bad51.totals.reviewed);
+ const slim51={name:life.name,reference:life.reference,offset:life.offset,start:life.start,end:life.end,intervals:life.intervals,events:life.events.map(e=>({id:e.id,name:e.name,scores:e.scores.map(x=>x.slice(0,3))}))};
+ const fixture51={audit:a51,profiles:c45.profiles,life:slim51,selected:selected51.id,interval:interval51,boundary:refined51};
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT51_KP_REGISTRY_SWISS.json'),JSON.stringify(fixture51)+'\n');
+ const scripts51=['src/predictions/analysis/lifetime_timing_overlay.js','src/predictions/kp/KP_registry_audit.js','src/predictions/ui/kp_registry_audit_ui.js'].map(p=>'<script>'+fs.readFileSync(path.join(dir,p),'utf8').replace(/<\/script/gi,'<\\/script')+'</script>').join('');
+ const fixtureText51=JSON.stringify(fixture51).replace(/</g,'\\u003c');
+ const preview51='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Agent51 · Advanced KP Rule Review</title><style>body{margin:0;background:#f4f6fb;color:#1e293b;font:15px system-ui,sans-serif}main{max-width:1320px;margin:auto;padding:20px}h1{font-size:25px;margin:0} .kp51{background:white} @media(max-width:600px){main{padding:8px}}</style></head><body><main><h1>Advanced KP registry &amp; timing</h1><p>Swiss natal fixture · 7 Oct 1977, 23:45, Mumbai. Traditional symbolic rule checks only.</p>'+UI51.render(slim51,a51,{preview:true})+'</main>'+scripts51+'<script>const fixture51='+fixtureText51+'; KP_REGISTRY_AUDIT_UI.bind(document.body,fixture51.life,fixture51.audit,{profiles:fixture51.profiles,preview:true,fixture:{id:fixture51.selected,boundary:fixture51.boundary}});</script></body></html>';
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT51_KP_REGISTRY_PREVIEW.html'),preview51);
+ console.log('AGENT51 SWISS REGISTRY PASS',JSON.stringify({totals:a51.totals,counts:a51.counts,master:a51.master.status,selected:selected51.name,selectedNatal:a51.byId[selected51.id].status,windows:interval51.rows.length,full:interval51.counts.full,linked:interval51.counts.linked,roots:refined51.roots.length,segments:refined51.rows.length,calls:refined51.calls,excludedMs:refined51.excludedMs}));
+
+ const P52=require('../src/predictions/analysis/event_phaladesh_synthesis.js'),UI52=require('../src/predictions/ui/event_phaladesh_synthesis_ui.js'),ids52=['income','career','promotion','marriage','property','business'],guide52=P52.guideNatal(life,c45.kpData,c45.profiles);
+ assert.equal(Object.keys(guide52).length,15);assert.equal(guide52.business[0].cusp,10);assert.equal(guide52.business[0].trackCusp,7);assert.equal(guide52.travel[0].cusp,12);assert.equal(guide52.education.length,2);assert.equal(guide52.obligations.length,2);
+ const yr52=P52.report(life,{mode:'year',ids:ids52}),age52=P52.report(life,{mode:'age',ids:ids52});
+ assert.ok(yr52.groups.length>=120);assert.ok(age52.groups.length>=120);for(const report of [yr52,age52])assert.equal(report.groups.reduce((s,g)=>s+g.end-g.start,0),life.end-life.start);
+ const y52=yr52.groups.find(g=>g.key==='2027');assert.ok(y52&&y52.rows.length===6);assert.ok(y52.pairs.every(p=>p.ms<=y52.end-y52.start&&p.cleanMs<=p.ms));
+ const win52=P52.segments(life,{start:y52.start,end:y52.end,ids:ids52});
+ assert.equal(win52.covered,y52.end-y52.start);for(const w of win52.windows)for(const x of w.rows){const baseline=life.events.find(e=>e.id===x.id).scores[w.index];assert.deepEqual([x.support,x.competing,x.coverage],baseline.slice(0,3));}
+ // Exact period covers whole 2027; Swiss transit samples are distinct.
+ const samples52=await P52.samplePeriod(c45,y52,ids52,{stepDays:14,strength,chara:chara46,yieldUI:async()=>{}});
+ assert.ok(['calculated','partial'].includes(samples52.status),samples52.error);assert.equal(samples52.points.length,27);assert.equal(samples52.snapshotCount,27);assert.ok(samples52.points.every(x=>x.events.length===6));
+ const ss52=P52.sampleSummary(samples52,ids52,y52);assert.equal(ss52.instants,27);assert.equal(ss52.activities.length,6);assert.ok(ss52.activities.every(x=>x.samples===27));
+ const p52=ss52.points[0],w52=win52.windows.find(w=>w.start<=p52.at&&p52.at<w.end),ex52=P52.inspect(life,w52,'business',{guides:guide52,profiles:c45.profiles,legacy:a51,sample:p52});
+ assert.equal(ex52.sample.event.methods.length,11);assert.equal(ex52.guide[0].natal.cuspDifferent,true);assert.ok(ex52.divisions.some(x=>x.div===9)&&ex52.divisions.some(x=>x.div===10));assert.ok(ex52.parts.length>0);assert.ok(ex52.legacy.length>0&&ex52.legacy.every(x=>x.id.startsWith('KP8-')));assert.equal(P52.inspect(life,w52,'business',{guides:guide52,profiles:c45.profiles,sample:{...p52,at:w52.end}}).sample,null);
+ const hist52=P52.observations(life,[{eventId:'income',date:'2020-02-01',time:'12:00',outcome:'occurred'},{eventId:'career',date:'2020-02-01',until:'2020-02-03',outcome:'absent'},{eventId:'career',date:'2020-02-02',outcome:'absent'}],{asOf:+now});
+ assert.equal(hist52.rows.length,2);assert.equal(hist52.errors.length,1);assert.equal(hist52.rows[0].precision,'instant');assert.equal(hist52.rows[1].precision,'range');
+ const fixture52={life,guides:guide52,profiles:c45.profiles,legacy:a51,ids:ids52,group:'2027',samples:samples52,yearSummary:yr52.groups.map(g=>({key:g.key,start:g.start,end:g.end,rows:g.rows,pairCount:g.pairs.length,concurrencyMs:g.concurrencyMs})),ageSummary:age52.groups.map(g=>({key:g.key,start:g.start,end:g.end,rows:g.rows,pairCount:g.pairs.length})),syntheticHistorySummary:hist52,syntheticNote:'Synthetic test records only; not observed native events.'};
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT52_PHALADESH_SWISS.json'),JSON.stringify(fixture52)+'\n');
+ const scripts52=['src/predictions/analysis/lifetime_timing_overlay.js','src/predictions/analysis/lifetime_event_graph.js','src/predictions/analysis/event_verification.js','src/predictions/analysis/multi_system_timing.js','src/predictions/kp/KP_registry_audit.js','src/predictions/analysis/event_phaladesh_synthesis.js','src/predictions/ui/event_phaladesh_synthesis_ui.js'].map(p=>'<script>'+fs.readFileSync(path.join(dir,p),'utf8').replace(/<\/script/gi,'<\\/script')+'</script>').join('');
+ const fixtureText52=JSON.stringify({life,guides:guide52,profiles:c45.profiles,legacy:a51,ids:ids52,group:'2027',samples:samples52}).replace(/</g,'\\u003c');
+ const preview52='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Agent52 · Event Phaladesh Synthesis</title><style>body{margin:0;background:#f4f6fb;color:#1e293b;font:15px system-ui,sans-serif}main{max-width:1320px;margin:auto;padding:18px}h1{font-size:25px;margin:0}.ps52{background:#fff}@media(max-width:600px){main{padding:8px}}</style></head><body><main><h1>Event Phaladesh · Year and age explorer</h1><p>Swiss natal fixture · 7 Oct 1977, 23:45, Mumbai. Traditional symbolic rule checks only.</p>'+UI52.render(life,{preview:true})+'</main>'+scripts52+'<script>const fixture52='+fixtureText52+';EVENT_PHALADESH_SYNTHESIS_UI.bind(document.body,fixture52.life,{guides:fixture52.guides,profiles:fixture52.profiles,legacy:fixture52.legacy,preview:true,fixture:fixture52});</script></body></html>';
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT52_PHALADESH_PREVIEW.html'),preview52);
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT52_PHALADESH_YEAR_REPORT.csv'),P52.csv(yr52)+'\r\n');
+ console.log('AGENT52 SWISS PHALADESH PASS',JSON.stringify({years:yr52.groups.length,ages:age52.groups.length,activities:ids52.length,windows2027:win52.windows.length,pairs2027:y52.pairs.length,concurrentDays:y52.concurrencyMs/86400000,cleanConcurrentDays:y52.cleanConcurrencyMs/86400000,snapshots:samples52.snapshotCount,activityRows:samples52.points.flatMap(x=>x.events).length,strictPairs:ss52.pairs.length,guideVariants:Object.values(guide52).flat().length,syntheticHistory:hist52.rows.length}));
+
+ const J53=require('../src/predictions/analysis/joint_partner_prediction.js'),JU53=require('../src/predictions/ui/joint_partner_prediction_ui.js');
+ const joint53=J53.compare(life,p45.life),ids53=['income','career','business','property'];
+ assert.equal(joint53.coverage,100);assert.equal(joint53.windows.length,pair45.windows.length);assert.equal(joint53.windows.reduce((n,w)=>n+w.end-w.start,0),joint53.end-joint53.start);
+ const years53=J53.groups(joint53),year53=years53.find(x=>x.year===2027),sum53=J53.summarize(joint53,year53,ids53);
+ assert.equal(years53.reduce((n,g)=>n+g.end-g.start,0),joint53.end-joint53.start);
+ for(const w of J53.slice(joint53,year53.start,year53.end))for(const id of ids53){const r=J53.eventRow(joint53,w,id);assert.deepEqual([r.a.support,r.a.competing,r.a.coverage],life.events.find(e=>e.id===id).scores[w.a].slice(0,3));assert.deepEqual([r.b.support,r.b.competing,r.b.coverage],p45.life.events.find(e=>e.id===id).scores[w.b].slice(0,3));}
+ const details53={guidesA:guide52,guidesB:P52.guideNatal(p45.life,p45.kpData,p45.profiles),profilesA:c45.profiles,profilesB:p45.profiles,legacyA:a51,legacyB:R51.evaluate(p45.kpData,p45.profiles)};
+ const w53=J53.slice(joint53,year53.start,year53.end)[0],d53=J53.inspect(joint53,w53,'business',details53);assert.equal(d53.aDetail.w.md,life.intervals[w53.a].md);assert.equal(d53.bDetail.w.md,p45.life.intervals[w53.b].md);assert.ok(d53.aDetail.guide.length&&d53.bDetail.guide.length);assert.ok(d53.aDetail.legacy.length&&d53.bDetail.legacy.length);assert.ok(JU53.details(joint53,w53,'business',details53).includes('SSL houses'));
+ const from53=O45.localDateTime('2027-06-02','09:00',4),to53=from53+6*3600000,place53={lat:25.2048,lon:55.2708,offset:4};
+ const scan53=await J53.scan(c45,p45,{start:from53,end:to53,stepHours:1,ids:ids53,place:place53,electionId:'business',yieldUI:async()=>{}});
+ assert.ok(['calculated','partial'].includes(scan53.status),scan53.error);assert.equal(scan53.points.length,6);assert.equal(scan53.snapshotBudget,12);
+ for(const p of scan53.points){assert.equal(p.a.at,p.b.at);assert.equal(p.a.at,p.at);assert.ok(p.a.tara&&p.b.tara);assert.equal(p.a.tara.star,p.b.tara.star);assert.notEqual(p.a.tara.count,p.b.tara.count);assert.ok(p.a.election.checks.length&&p.b.election.checks.length);assert.equal(p.election,J53.electionStatus(p.a.election.status,p.b.election.status));assert.ok(p.a.events.every(e=>e.sbc.targets.length)&&p.b.events.every(e=>e.sbc.targets.length));assert.ok(p.a.events.every(e=>e.annual.start<=p.at&&p.at<e.annual.end));assert.ok(p.b.events.every(e=>e.annual.start<=p.at&&p.at<e.annual.end));}
+ assert.ok(scan53.points.some(p=>p.a.events[0].annual.start!==p.b.events[0].annual.start));assert.strictEqual(global.BIRTH,primary);assert.strictEqual(global.VIMSH,primaryTree);
+ const bad53=await J53.scan(c45,p45,{start:from53,end:to53,stepHours:1,ids:ids53,place:place53,electionId:'medical'});assert.equal(bad53.status,'unavailable');
+ const freeze53={a:life,b:p45.life,details:details53,scan:scan53,year:2027};
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT53_JOINT_PARTNER_SWISS.json'),JSON.stringify({...freeze53,yearReport:years53.map(g=>J53.summarize(joint53,g))})+'\n');
+ const scripts53=['src/predictions/analysis/lifetime_timing_overlay.js','src/predictions/analysis/lifetime_event_graph.js','src/predictions/analysis/event_verification.js','src/predictions/kp/KP_registry_audit.js','src/predictions/analysis/event_phaladesh_synthesis.js','src/predictions/analysis/joint_partner_prediction.js','src/predictions/ui/joint_partner_prediction_ui.js'].map(p=>'<script>'+fs.readFileSync(path.join(dir,p),'utf8').replace(/<\/script/gi,'<\\/script')+'</script>').join('');
+ const txt53=JSON.stringify(freeze53).replace(/</g,'\\u003c');
+ const prev53='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Agent53 · Combined Native &amp; Partner Prediction</title><style>body{margin:0;background:#f4f6fb;color:#1e293b;font:15px system-ui,sans-serif}main{max-width:1280px;margin:auto;padding:16px}h1{font-size:26px;margin:0}.jp53{background:white}</style></head><body><main><h1>Combined native &amp; partner prediction</h1><p>Swiss example: 7 Oct 1977, 23:45 Mumbai and 18 Sep 1981, 01:20 Mumbai. Live elections require the full app. Frozen example: 2 Jun 2027, Dubai, six hourly business samples.</p>'+JU53.render(life,{preview:true})+'</main>'+scripts53+'<script>const fixture53='+txt53+';JOINT_PARTNER_PREDICTION_UI.bind(document.body,fixture53.a,{fixture:fixture53,preview:true});</script></body></html>';
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT53_JOINT_PARTNER_PREVIEW.html'),prev53);
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT53_COMBINED_YEARWISE.csv'),J53.csv(joint53)+'\r\n');
+ console.log('AGENT53 SWISS JOINT PASS',JSON.stringify({years:years53.length,intervals:joint53.windows.length,tracks:joint53.events.length,coverage:joint53.coverage,windows2027:sum53.windows,coincidences2027:J53.coincidences(joint53,year53,ids53).length,samples:scan53.points.length,status:scan53.status,elections:scan53.points.map(p=>p.election),tara:scan53.points[0].a.tara.name+'/'+scan53.points[0].b.tara.name}));
  global.BIRTH_PLANETS=oldBP;global.BIRTH_ASC=oldBA;
 
 

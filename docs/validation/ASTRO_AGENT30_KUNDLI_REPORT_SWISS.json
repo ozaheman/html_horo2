@@ -7239,6 +7239,398 @@
     "limitations": "Traditional symbolic lord-dignity screening, not a validated prediction. Cross-check differences are not independent confirmations. D10 is career-specific and is included for comparison in other areas as requested. No diagnosis, accident, dowry, financial or safety outcome is predicted."
   },
   "kp": {
+    "fourthHouse": {
+      "status": "calculated",
+      "source": "docs/kp/kp-astrology-4th-house-transcript.md",
+      "cusp": 4,
+      "csl": "Venus",
+      "star": "Sun",
+      "ssl": "Mercury",
+      "cslStar": "Venus",
+      "cslSub": "Mercury",
+      "houses": [
+        3,
+        5,
+        12
+      ],
+      "rows": [
+        {
+          "id": "home",
+          "label": "Own home / property",
+          "ch": 3,
+          "houses": [
+            4,
+            6,
+            11,
+            12
+          ],
+          "kind": "support",
+          "note": "Any one link in the teaching chapter. H6: loan theme only; H12: expenditure. The worked example omits H6.",
+          "variant": [
+            4,
+            11,
+            12
+          ],
+          "variantChapter": 10,
+          "hit": [
+            12
+          ],
+          "alt": [
+            12
+          ],
+          "matched": true,
+          "tone": "supportive",
+          "teachingTone": "supportive",
+          "variantDisagrees": false,
+          "timing": null,
+          "periods": [
+            {
+              "lord": "Moon",
+              "start": 1791569994597.816,
+              "end": 2107145994597.816,
+              "sign": "Cancer",
+              "movable": true,
+              "venus": false,
+              "venusLinks": [],
+              "houses": [
+                1,
+                2,
+                4
+              ],
+              "vehicle": true,
+              "eventHouses": [
+                4
+              ]
+            },
+            {
+              "lord": "Moon",
+              "start": 1791569994597.816,
+              "end": 1817867994597.816,
+              "sign": "Cancer",
+              "movable": true,
+              "venus": false,
+              "venusLinks": [],
+              "houses": [
+                1,
+                2,
+                4
+              ],
+              "vehicle": true,
+              "eventHouses": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "id": "vehicle",
+          "label": "Own vehicle",
+          "ch": 4,
+          "houses": [
+            11,
+            12
+          ],
+          "kind": "support",
+          "note": "Either H11 or H12 in H4 CSL; Venus or movable-sign connection in MD/AD is an additional timing screen.",
+          "hit": [
+            12
+          ],
+          "alt": null,
+          "matched": true,
+          "tone": "supportive",
+          "teachingTone": "supportive",
+          "variantDisagrees": false,
+          "timing": {
+            "md": true,
+            "ad": true,
+            "status": "both-linked"
+          },
+          "periods": [
+            {
+              "lord": "Moon",
+              "start": 1791569994597.816,
+              "end": 2107145994597.816,
+              "sign": "Cancer",
+              "movable": true,
+              "venus": false,
+              "venusLinks": [],
+              "houses": [
+                1,
+                2,
+                4
+              ],
+              "vehicle": true,
+              "eventHouses": []
+            },
+            {
+              "lord": "Moon",
+              "start": 1791569994597.816,
+              "end": 1817867994597.816,
+              "sign": "Cancer",
+              "movable": true,
+              "venus": false,
+              "venusLinks": [],
+              "houses": [
+                1,
+                2,
+                4
+              ],
+              "vehicle": true,
+              "eventHouses": []
+            }
+          ]
+        },
+        {
+          "id": "higherEducation",
+          "label": "Higher education",
+          "ch": 5,
+          "houses": [
+            9
+          ],
+          "kind": "support",
+          "note": "H4 CSL → H9 is the particular test; H4/9/11 are the broader education group.",
+          "hit": [],
+          "alt": null,
+          "matched": false,
+          "tone": "neutral",
+          "teachingTone": "neutral",
+          "variantDisagrees": false,
+          "timing": null,
+          "periods": [
+            {
+              "lord": "Moon",
+              "start": 1791569994597.816,
+              "end": 2107145994597.816,
+              "sign": "Cancer",
+              "movable": true,
+              "venus": false,
+              "venusLinks": [],
+              "houses": [
+                1,
+                2,
+                4
+              ],
+              "vehicle": true,
+              "eventHouses": []
+            },
+            {
+              "lord": "Moon",
+              "start": 1791569994597.816,
+              "end": 1817867994597.816,
+              "sign": "Cancer",
+              "movable": true,
+              "venus": false,
+              "venusLinks": [],
+              "houses": [
+                1,
+                2,
+                4
+              ],
+              "vehicle": true,
+              "eventHouses": []
+            }
+          ]
+        },
+        {
+          "id": "studyCareer",
+          "label": "Work in field of study",
+          "ch": 6,
+          "houses": [
+            10
+          ],
+          "kind": "support",
+          "note": "H4 CSL → H10 is the study-to-career link; absence does not imply career mismatch.",
+          "hit": [],
+          "alt": null,
+          "matched": false,
+          "tone": "neutral",
+          "teachingTone": "neutral",
+          "variantDisagrees": false,
+          "timing": null,
+          "periods": [
+            {
+              "lord": "Moon",
+              "start": 1791569994597.816,
+              "end": 2107145994597.816,
+              "sign": "Cancer",
+              "movable": true,
+              "venus": false,
+              "venusLinks": [],
+              "houses": [
+                1,
+                2,
+                4
+              ],
+              "vehicle": true,
+              "eventHouses": []
+            },
+            {
+              "lord": "Moon",
+              "start": 1791569994597.816,
+              "end": 1817867994597.816,
+              "sign": "Cancer",
+              "movable": true,
+              "venus": false,
+              "venusLinks": [],
+              "houses": [
+                1,
+                2,
+                4
+              ],
+              "vehicle": true,
+              "eventHouses": []
+            }
+          ]
+        },
+        {
+          "id": "mother",
+          "label": "Relationship with mother",
+          "ch": 7,
+          "houses": [
+            3,
+            8
+          ],
+          "kind": "caution",
+          "note": "Teaching chapter: H3 or H8 as friction themes. The worked example gives H3 or H12 instead; both shown. No claim about actual relationship.",
+          "variant": [
+            3,
+            12
+          ],
+          "variantChapter": 10,
+          "hit": [
+            3
+          ],
+          "alt": [
+            3,
+            12
+          ],
+          "matched": true,
+          "tone": "challenging",
+          "teachingTone": "challenging",
+          "variantDisagrees": false,
+          "timing": null,
+          "periods": [
+            {
+              "lord": "Moon",
+              "start": 1791569994597.816,
+              "end": 2107145994597.816,
+              "sign": "Cancer",
+              "movable": true,
+              "venus": false,
+              "venusLinks": [],
+              "houses": [
+                1,
+                2,
+                4
+              ],
+              "vehicle": true,
+              "eventHouses": []
+            },
+            {
+              "lord": "Moon",
+              "start": 1791569994597.816,
+              "end": 1817867994597.816,
+              "sign": "Cancer",
+              "movable": true,
+              "venus": false,
+              "venusLinks": [],
+              "houses": [
+                1,
+                2,
+                4
+              ],
+              "vehicle": true,
+              "eventHouses": []
+            }
+          ]
+        },
+        {
+          "id": "away",
+          "label": "Success away from birthplace",
+          "ch": 11,
+          "houses": [
+            12
+          ],
+          "kind": "support",
+          "note": "H4 CSL → H12 is the source’s away-from-home theme. Does not establish success abroad or failure at home.",
+          "hit": [
+            12
+          ],
+          "alt": null,
+          "matched": true,
+          "tone": "supportive",
+          "teachingTone": "supportive",
+          "variantDisagrees": false,
+          "timing": null,
+          "periods": [
+            {
+              "lord": "Moon",
+              "start": 1791569994597.816,
+              "end": 2107145994597.816,
+              "sign": "Cancer",
+              "movable": true,
+              "venus": false,
+              "venusLinks": [],
+              "houses": [
+                1,
+                2,
+                4
+              ],
+              "vehicle": true,
+              "eventHouses": []
+            },
+            {
+              "lord": "Moon",
+              "start": 1791569994597.816,
+              "end": 1817867994597.816,
+              "sign": "Cancer",
+              "movable": true,
+              "venus": false,
+              "venusLinks": [],
+              "houses": [
+                1,
+                2,
+                4
+              ],
+              "vehicle": true,
+              "eventHouses": []
+            }
+          ]
+        }
+      ],
+      "periods": [
+        {
+          "lord": "Moon",
+          "start": 1791569994597.816,
+          "end": 2107145994597.816,
+          "sign": "Cancer",
+          "movable": true,
+          "venus": false,
+          "venusLinks": [],
+          "houses": [
+            1,
+            2,
+            4
+          ],
+          "vehicle": true
+        },
+        {
+          "lord": "Moon",
+          "start": 1791569994597.816,
+          "end": 1817867994597.816,
+          "sign": "Cancer",
+          "movable": true,
+          "venus": false,
+          "venusLinks": [],
+          "houses": [
+            1,
+            2,
+            4
+          ],
+          "vehicle": true
+        }
+      ]
+    },
     "status": "calculated",
     "mds": [
       {
