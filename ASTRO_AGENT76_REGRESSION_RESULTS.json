@@ -1,0 +1,32 @@
+{
+  "agent": 76,
+  "title": "Nakshatra x Sarvatobhadra x KP interval integration",
+  "status": "passed_unit_and_integration_tests_browser_pending",
+  "changes": [
+    "Retained compact full SBC evidence for each Agent75 midpoint window",
+    "Added Agent76 report layer that reuses Agent75 SBC snapshots",
+    "Cross-referenced registered KP event definitions per Moon-Nakshatra window",
+    "Integrated profile-scoped Placidus KP context into Advanced Timing",
+    "Added explicit method and interpretation limitations"
+  ],
+  "tests": {
+    "javascript_syntax": "passed",
+    "agent76_kp_integration": "passed",
+    "agent76_sbc_midpoint": "passed",
+    "agent75_nakshatra_timing": "passed",
+    "agent74_nakshatra": "passed",
+    "agent73_advanced_timing": "passed",
+    "agent21_to_26_sbc": "passed",
+    "zip_integrity": "passed",
+    "agent15_to_17_sbc": "passed",
+    "agent18_daily_market_core": "passed",
+    "agent18_swiss_daily": "timed_out_environment"
+  },
+  "browser_e2e": "pending",
+  "limitations": [
+    "SBC is evaluated at each Moon-Nakshatra interval midpoint, not continuously throughout the interval.",
+    "SBC whole-sign houses and KP Placidus houses are distinct systems.",
+    "Shared house numbers are comparison labels only.",
+    "No probabilities or guaranteed event forecasts are generated."
+  ]
+}

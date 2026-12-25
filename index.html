@@ -943,7 +943,8 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
     <label class="pred-label" for="predictionModeSel">Analysis method</label>
     <select id="predictionModeSel" class="pred-mode-select">
       <optgroup label="Main analyses">
-        <option value="kp" selected>KP · Significators, Dasha and event timing</option>
+        <option value="report_center" selected>Report centre · all results by topic</option>
+        <option value="kp">KP · Significators, Dasha and event timing</option>
         <option value="ai">BNN + Jaimini + Arudha · AI interpretation</option>
         <option value="gochar">Gochar · Live transits</option>
         <option value="sbc">SBC · Sarvatobhadra Chakra &amp; current transit</option>
@@ -981,7 +982,7 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
         <option value="astro">Astro Pathshala</option>
         <option value="arun_pandit">Arun Pandit</option>
         <option value="astrology_made_easy">Astrology Made Easy</option>
-        <option value="bnn">BNN reference</option>
+        <option value="bnn">BNN · detailed chains and timing</option>
         <option value="kaalpurush">Kaalpurush Astrology</option>
         <option value="tathastu">Tathastu Anubhav</option>
         <option value="professor">The Professor</option>
@@ -1338,6 +1339,40 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
 <script src="./src/predictions/ui/event_phaladesh_synthesis_ui.js"></script>
 <script src="./src/predictions/analysis/joint_partner_prediction.js"></script>
 <script src="./src/predictions/ui/joint_partner_prediction_ui.js"></script>
+<script src="./src/predictions/analysis/public_case_registry.js"></script>
+<script src="./src/predictions/analysis/case_validation.js"></script>
+<script src="./src/predictions/ui/case_validation_ui.js"></script>
+<script src="./src/predictions/analysis/a55_case_registry.js"></script>
+<script src="./src/predictions/analysis/a55_refinement.js"></script>
+<script src="./src/predictions/ui/a55_refinement_ui.js"></script>
+<script src="./src/predictions/analysis/a56_vargas.js"></script>
+<script src="./src/predictions/analysis/a56_methods.js"></script>
+<script src="./src/predictions/ui/a56_methods_ui.js"></script>
+<script src="./src/predictions/analysis/a57_unified.js"></script>
+<script src="./src/predictions/ui/a57_unified_ui.js"></script>
+<script src="./src/predictions/analysis/a58_calibration.js"></script>
+<script src="./src/predictions/ui/a58_calibration_ui.js"></script>
+<script src="./src/predictions/analysis/a59_validation.js"></script>
+<script src="./src/predictions/ui/a59_validation_ui.js"></script>
+<script src="./src/predictions/analysis/a60_event_specific.js"></script>
+<script src="./src/predictions/ui/a60_event_specific_ui.js"></script>
+<script src="./src/predictions/analysis/a62_family_travel_property.js"></script>
+<script src="./src/predictions/analysis/a63_event_stages.js"></script>
+<script src="./src/predictions/analysis/a63_observed_cases.js"></script>
+<script src="./src/predictions/analysis/a63_observed_timing.js"></script>
+<script src="./src/predictions/analysis/a61_life_event_timeline.js"></script>
+<script src="./src/predictions/analysis/a61_historical_summary.js"></script>
+<script src="./src/predictions/analysis/a64_event_sequences.js"></script>
+<script src="./src/predictions/analysis/a64_validation_summary.js"></script>
+<script src="./src/predictions/ui/a64_event_sequence_ui.js"></script>
+<script src="./src/predictions/analysis/a65_varga_transits.js"></script>
+<script src="./src/predictions/analysis/a65_validation_summary.js"></script>
+<script src="./src/predictions/ui/a65_varga_transit_ui.js"></script>
+<script src="./src/predictions/analysis/a66_intraday_transits.js"></script>
+<script src="./src/predictions/ui/a66_intraday_ui.js"></script>
+<script src="./src/predictions/analysis/a67_event_finder.js"></script>
+<script src="./src/predictions/ui/a67_event_finder_ui.js"></script>
+<script src="./src/predictions/ui/a61_life_event_timeline_ui.js"></script>
 <script src="./src/predictions/analysis/life_area_engine.js"></script>
 <script src="./src/predictions/divisional/navamsa88.js"></script>
 <!-- Yoga Analysis Files -->
@@ -1394,6 +1429,7 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
 <script src="./src/features/marriage/sahdharm_sambandh_predictor.js"></script>
 <script src="./src/predictions/analysis/disease_predictor.js"></script>
 <script src="./src/predictions/analysis/mundane_astrology.js"></script>
+<script src="./src/core/janma_karana.js"></script>
 <script src="./src/core/panchang_engine.js"></script>
 <script src="./src/core/vrat_festival_engine.js"></script>
 <script src="./src/predictions/muhurta/business_muhurta_calendar.js"></script>
@@ -1405,6 +1441,7 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
 <script src="./src/predictions/muhurta/ap_prediction_day.js"></script>
 <script src="./src/predictions/muhurta/ap_prediction_tithi.js"></script>
 <script src="./src/predictions/muhurta/ap_prediction_yoga.js"></script>
+<script src="./src/core/panchanga_deep_profile.js"></script>
 <script src="./src/predictions/divisional/navamsha_analysis.js"></script>
 <script src="./src/predictions/timing/varshaphala.js"></script>
 <script src="./src/core/step2step_panchang.js"></script>
@@ -1447,6 +1484,7 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
   <script src="./src/predictions/nakshatra/karana_ext.js"></script>
   <script src="./src/predictions/nakshatra/pancha_pakshi.js"></script>
   <script src="./src/predictions/nakshatra/nakshatra_rules_ext.js"></script>
+  <script src="./src/predictions/nakshatra/nakshatra_step2step_ext.js"></script>
   <script src="./src/predictions/nakshatra/karma_sanghatika_ext.js"></script>
   <script src="./src/predictions/analysis/end_of_life_ext.js"></script>
   <script src="./src/predictions/analysis/violent_death_ext.js"></script>

@@ -175,19 +175,11 @@ const getPlanetSafe = (name) => {
     ];
     const yogaStr = P_YOGAS[yogaZeroIndexed] || "Unknown";
 
-    // Karana Calculation
-    const karanNum = Math.floor(elong / 6) + 1;
-    const P_KARANAS = [
-      "Bava", "Balava", "Kaulava", "Taitila", "Gara", 
-      "Vanija", "Vishti", "Shakuni", "Chatushpada", "Naga", "Kintughna"
-    ];
-    let karanStr = P_KARANAS[(karanNum-1) % 7] || "Unknown";
-    if (karanNum === 1) karanStr = "Kintughna";
-    if (karanNum >= 58 && karanNum <= 60) {
-      if (karanNum === 58) karanStr = "Shakuni";
-      else if (karanNum === 59) karanStr = "Chatushpada";
-      else karanStr = "Naga";
-    }
+    // Janma Karana from the birth luminaries, not a whole-Tithi approximation.
+    const karana = window.JANMA_KARANA?.evaluate(sunLon, moonLon, {
+      planets, asc: ascendant, dasha: window.JANMA_KARANA.dashaContext(new Date())
+    });
+    const karanStr = karana?.name || "Unavailable";
 
     // Nakshatra Info
     const nakInfo = window.getNakshatra ? window.getNakshatra(moonLon) : { name: 'Unknown', pada: 1, lord: 'Unknown' };
@@ -268,40 +260,16 @@ const getPlanetSafe = (name) => {
       </div>
     `;
     // ============================================================
-    // 5B. DETAILED JANMA NAKSHATRA PROFILE & PREDICTION CARD
-    // ============================================================
-    if (nakEntry && nakEntry.name) {
-      html += `
-        <div class="pred-item" style="border-left: 3px solid var(--cyan); margin-top:15px; background:rgba(0,206,201,0.03);">
-          <div class="pred-title" style="color:var(--cyan); font-size:14px; text-align:center;">🌟 Birth Nakshatra Deep Profile — ${nakEntry.num ? nakEntry.num + '. ' : ''}${nakEntry.name}</div>
-          <div style="font-size:10px; color:var(--muted); text-align:center; margin-bottom:12px;">${nakEntry.spanText || ''} | Lord: <strong style="color:var(--gold2);">${nakEntry.lord}</strong> | Deity: <strong style="color:var(--cyan);">${nakEntry.deity}</strong></div>
-          
-          <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap:10px; font-size:10.5px; margin-bottom:12px;">
-            <div style="background:rgba(0,0,0,0.25); padding:8px 10px; border-radius:6px; border:1px solid rgba(255,255,255,0.05);">
-              <strong style="color:var(--gold);">Symbol:</strong> ${nakEntry.symbol || '—'}<br>
-              <strong style="color:var(--gold);">Gana / Nature:</strong> ${nakEntry.gana || '—'} / ${nakEntry.nature || '—'}<br>
-              <strong style="color:var(--gold);">Key Traits:</strong> ${nakEntry.keyTraits || '—'}
-            </div>
-            <div style="background:rgba(0,0,0,0.25); padding:8px 10px; border-radius:6px; border:1px solid rgba(255,255,255,0.05);">
-              <strong style="color:#00ff88;">Strengths:</strong> ${nakEntry.strengths || '—'}<br>
-              <strong style="color:#ff6b6b;">Weaknesses:</strong> ${nakEntry.weaknesses || '—'}<br>
-              <strong style="color:var(--violet);">Best Compatibility:</strong> ${nakEntry.compatibility || '—'}
-            </div>
-          </div>
-
-          <div style="background:rgba(0,0,0,0.25); padding:10px; border-radius:6px; border:1px solid rgba(255,255,255,0.05); margin-bottom:10px; font-size:10.5px; line-height:1.5;">
-            <div style="color:var(--gold2); font-weight:bold; margin-bottom:4px;">🎯 Ideal Career & Favorable Spheres:</div>
-            <div style="color:var(--text); margin-bottom:4px;"><strong>Professions:</strong> ${nakEntry.professions || '—'}</div>
-            <div style="color:var(--cyan);"><strong>Favorable Aspects:</strong> ${nakEntry.favorableAspects || '—'}</div>
-            ${nakEntry.unfavorableAspects ? `<div style="color:var(--rose); margin-top:2px;"><strong>Cautions:</strong> ${nakEntry.unfavorableAspects}</div>` : ''}
-          </div>
-
-          <div style="font-size:11px; color:var(--text); line-height:1.6; padding:10px; background:rgba(255,255,255,0.02); border-left:3px solid var(--gold); border-radius:4px;">
-            <strong style="color:var(--gold);">Detailed Analysis:</strong> ${nakEntry.profile || nakEntry.interpretation || ''}
-          </div>
-        </div>
-      `;
+    // Agent74: detailed birth Nakshatra, Pada, Navamsa and Navtara analysis.
+    try {
+      if (window.NAKSHATRA_STEP2STEP_EXT && planets && planets.Moon) {
+        html += window.NAKSHATRA_STEP2STEP_EXT.render({ planets: planets, ascendant: ascendant, birthDate: birthDate });
+      }
+    } catch (nak74Err) {
+      console.warn('Agent74 Nakshatra analysis failed:', nak74Err);
+      html += '<div class="pred-item" style="border-left:3px solid var(--rose);margin-top:12px">Nakshatra analysis could not be rendered. Check the browser console for details.</div>';
     }
+    // The birth Karana and Nakshatra cards are rendered once in the deep Panchang panel below.
     // 5C. KARMA (10th) AND SANGHATIKA (16th) NAKSHATRA (bilingual; nakshatra/karma_sanghatika_ext.js)
     try {
       if (window.KARMA_NAK_EXT && planets && ascendant) {
@@ -926,60 +894,12 @@ if (pMeta.patelStatus) {
     
     
     
-    if (window.AP_PREDICTION_DAY && window.AP_PREDICTION_TITHI && window.AP_PREDICTION_YOGA) {
-      
-      let dayKey = bCtx.date ? bCtx.date.getDay() : null;
-      if (dayKey === null && window.BIRTH && window.BIRTH.date) dayKey = window.BIRTH.date.getDay(); 
-      if (dayKey === null && dayStr !== "Unknown") {
-        const dayMap = { "Sunday": 0, "Monday": 1, "Tuesday": 2, "Wednesday": 3, "Thursday": 4, "Friday": 5, "Saturday": 6 };
-        dayKey = dayMap[dayStr];
-      }
-
-      const dayPred = window.AP_PREDICTION_DAY.get(dayKey);
-      const tithiPred = window.AP_PREDICTION_TITHI.get(tithiNum);
-      const yogaPred = window.AP_PREDICTION_YOGA.get(yogaNum);
-
-      html += `<div class="pred-item" style="border-left: 3px solid var(--violet); margin-top:20px;">
-        <div class="pred-title" style="color:var(--violet); font-size:14px; text-align:center; margin-bottom:10px;">🔮 Panchang Deep Personality Predictions</div>
-        <div style="font-size:10px; color:var(--muted); text-align:center; margin-bottom:15px;">Insights derived from traditional texts based on Day, Tithi, and Yoga</div>
-        <div style="display:grid; grid-template-columns:1fr; gap:15px;">`;
-
-      if (dayPred) {
-        html += `
-          <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.1); border-radius:8px; padding:12px;">
-            <div style="color:var(--gold); font-size:12px; margin-bottom:6px; font-weight:bold;">✨ Day of Birth: ${dayPred.name_en || dayPred.name || 'Unknown'} / ${dayPred.name_hi || ''}</div>
-            <div style="font-size:10.5px; color:var(--cyan); margin-bottom:6px;"><strong>Lord:</strong> ${dayPred.lord_en || dayPred.lord || 'N/A'} | <strong>Lucky Colors:</strong> ${dayPred.lucky_color_en || dayPred.luckyColor || 'N/A'}</div>
-            <div style="font-size:11px; color:var(--text); line-height:1.5; margin-bottom:8px;">${dayPred.prediction_en || dayPred.prediction || 'No prediction available'}</div>
-            ${dayPred.prediction_hi ? `<div style="font-size:10px; color:var(--text); font-style:italic; line-height:1.5; opacity:0.8; margin-bottom:8px;"><strong>हिंदी में:</strong> ${dayPred.prediction_hi}</div>` : ''}
-            <div style="font-size:9.5px; color:var(--gold2); border-top:1px dashed var(--border2); padding-top:6px;"><strong>Remedy:</strong> ${dayPred.remedy_en || dayPred.remedy || 'No remedy specified'}</div>
-          </div>`;
-      }
-
-      if (tithiPred) {
-        html += `
-          <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.1); border-radius:8px; padding:12px;">
-            <div style="color:var(--gold); font-size:12px; margin-bottom:6px; font-weight:bold;">🌙 Tithi: ${tithiPred.name_en || tithiPred.name || tithiName} / ${tithiPred.name_hi || ''} (${tithiPhase})</div>
-            <div style="font-size:10.5px; color:var(--cyan); margin-bottom:6px;"><strong>Presiding Deity:</strong> ${tithiPred.devata_en || tithiPred.devata || 'N/A'}</div>
-            <div style="font-size:11px; color:var(--text); line-height:1.5; margin-bottom:8px;">${tithiPred.prediction_en || tithiPred.prediction || 'No prediction available'}</div>
-            ${tithiPred.prediction_hi ? `<div style="font-size:10px; color:var(--text); font-style:italic; line-height:1.5; opacity:0.8; margin-bottom:8px;"><strong>हिंदी में:</strong> ${tithiPred.prediction_hi}</div>` : ''}
-            <div style="font-size:9.5px; color:var(--gold2); border-top:1px dashed var(--border2); padding-top:6px;"><strong>Remedy:</strong> ${tithiPred.remedy_en || tithiPred.remedy || 'No remedy specified'}</div>
-          </div>`;
-      }
-
-      if (yogaPred) {
-        html += `
-          <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.1); border-radius:8px; padding:12px;">
-            <div style="color:var(--gold); font-size:12px; margin-bottom:6px; font-weight:bold;">🧘 Yoga: ${yogaPred.name_en || yogaPred.name || yogaStr} / ${yogaPred.name_hi || ''}</div>
-            <div style="font-size:10.5px; color:var(--cyan); margin-bottom:8px; line-height:1.5;">
-              <strong>Presiding Deity:</strong> ${yogaPred.devata_en || yogaPred.devata || 'N/A'} | <strong>Kind:</strong> ${yogaPred.kind || 'N/A'}<br/>
-              <strong>Meaning:</strong> ${yogaPred.meaning || yogaStr || 'N/A'}
-            </div>
-            <div style="font-size:11px; color:var(--text); line-height:1.5; margin-bottom:8px;">${yogaPred.prediction_en || yogaPred.prediction || 'No prediction available'}</div>
-            ${yogaPred.prediction_hi ? `<div style="font-size:10px; color:var(--text); font-style:italic; line-height:1.5; opacity:0.8; margin-bottom:8px;"><strong>हिंदी में:</strong> ${yogaPred.prediction_hi}</div>` : ''}
-          </div>`;
-      }
-
-      html += `</div></div>`;
+    // Single shared renderer: all five birth limbs, Karana cross-check, then Nakshatra.
+    if (window.PANCHANGA_DEEP_PROFILE) {
+      const civilDay = bCtx.date instanceof Date ? bCtx.date.getDay() : undefined;
+      const birthAt = bCtx.date instanceof Date && Number.isFinite(bCtx.utcOff)
+        ? Date.UTC(bCtx.date.getFullYear(), bCtx.date.getMonth(), bCtx.date.getDate(), bCtx.date.getHours(), bCtx.date.getMinutes(), bCtx.date.getSeconds()) - bCtx.utcOff*3600000 : undefined;
+      html += window.PANCHANGA_DEEP_PROFILE.render({sun:sunLon,moon:moonLon,day:civilDay,karana,planets,at:birthAt,reference:Date.now()});
     }
 
     // ============================================================

@@ -1,0 +1,18 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),A60=require('../src/predictions/analysis/a60_event_specific'),A62=require('../src/predictions/analysis/a62_family_travel_property'),X=require('../src/predictions/analysis/a63_event_stages'),O=require('../src/predictions/analysis/a63_observed_cases'),A=require('../src/predictions/analysis/a61_life_event_timeline'),U=require('../src/predictions/ui/a61_life_event_timeline_ui');
+assert.equal(A.catalog.length,37);assert.equal(X.historyOnly.length,8);assert.equal(new Set([...A.catalog,...X.historyOnly].map(r=>r.id)).size,45);
+assert.equal(O.length,11);assert.equal(new Set(O.map(r=>r.id)).size,11);assert.ok(O.every(r=>X.findObserved(A.catalog,r.route)&&r.source.startsWith('https://')));
+const g={combined:[1,2,3,4,5,6,7,8,9,10,11,12],starHouses:[1,2,3,4,5,6,7,8,9,10,11,12],subHouses:[1,2,3,4,5,6,7,8,9,10,11,12],sslHouses:[1,2,3,4,5,6,7,8,9,10,11,12],star:'Sun',sub:'Sun',ssl:'Sun'},chart={cusps:Array.from({length:12},(_,i)=>({house:i+1,star:'Sun',sub:'Sun',ssl:'Sun'})),planets:{Sun:g}};
+const win={start:0,end:100},w={index:0,...win,md:'Sun',ad:'Sun',pd:'Sun'},life={intervals:[w],events:['education','travel','property','partnership','income','business','gain','children'].map(id=>({id,scores:[[90,5,100]]}))},samples=A60.OFF.map(minutes=>({minutes,chart,intervals:[w]})),profile={name:'A',life,samples},a=A.calculate(profile,win);
+assert.equal(a.length,37);assert.ok(a.every(r=>!X.historyOnly.some(x=>x.id===r.id)));
+assert.equal(A.calculate(profile,win,X.historyOnly.map(r=>r.id)).length,0);
+const sale=a.find(r=>r.id==='property_sale'),reg=a.find(r=>r.id==='property_registration'),pay=a.find(r=>r.id==='payment_receipt');
+assert.equal(reg.tone,'KP support only');assert.equal(pay.tone,'KP support only');assert.equal(reg.historical,null);assert.ok(sale.rivalEvents.some(r=>r.id==='property_registration'));assert.ok(reg.rivalEvents.some(r=>r.id==='property_booking'));assert.ok(reg.stageComparison.strictRivals>0);assert.equal(reg.stageComparison.distinctiveStrict,false);
+const one=A.calculate(profile,win,['property_registration']);assert.equal(one.length,1);assert.deepEqual(one[0].rivalEvents,reg.rivalEvents);
+assert.match(U.detail(reg,4),/Recorded stage definition/);assert.match(U.detail(reg,4),/event identity is unresolved/);assert.match(U.observedPanel(),/Court case — favorable ruling/);assert.match(U.observedPanel(),/Export records JSON/);assert.match(A.csv({rows:a}),/Observed stage definition/);
+assert.throws(()=>X.validateRecord({route:'court_win',date:'2099-01-01',subject:'X',evidence:'Y'},A.catalog),/valid past/);
+assert.throws(()=>X.validateRecord({route:'hospitalization',date:'2024-02-31',subject:'X',evidence:'Y'},A.catalog),/valid past/);
+assert.throws(()=>X.validateRecord({route:'share_market_loss',date:'2020-01-01',subject:'',evidence:'Y'},A.catalog),/Enter subject/);
+const record=X.validateRecord({route:'share_market_gain',date:'2020-01-01',subject:'X',evidence:'Net gain, documented',source:'ledger'},A.catalog);assert.equal(record.mode,'observed-only');assert.equal(record.status,'user-reported; not independently verified');assert.ok(!('score' in record));
+assert.ok(fs.readFileSync('index.html','utf8').includes('a63_observed_cases.js'));
+console.log('AGENT63 EVENT STAGE TEST PASS');

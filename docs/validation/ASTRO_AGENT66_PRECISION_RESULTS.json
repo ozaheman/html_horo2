@@ -1,0 +1,49 @@
+{
+  "checks": [
+    {
+      "day": "2027-01-01",
+      "d": 9,
+      "grid": 73,
+      "matchedCrossings": 15,
+      "direct": 15,
+      "retro": 0,
+      "unmatched": 0,
+      "maximumObservedTimingDifferenceSeconds": 0.659,
+      "maximumObservedRootAngularResidualDegrees": 0.00006299746701188269
+    },
+    {
+      "day": "2027-07-01",
+      "d": 10,
+      "grid": 73,
+      "matchedCrossings": 17,
+      "direct": 17,
+      "retro": 0,
+      "unmatched": 0,
+      "maximumObservedTimingDifferenceSeconds": 0.717,
+      "maximumObservedRootAngularResidualDegrees": 0.00007135608507269353
+    },
+    {
+      "day": "2028-05-01",
+      "d": 30,
+      "grid": 73,
+      "matchedCrossings": 9,
+      "direct": 9,
+      "retro": 0,
+      "unmatched": 0,
+      "maximumObservedTimingDifferenceSeconds": 0.409,
+      "maximumObservedRootAngularResidualDegrees": 0.00006985042898577376
+    },
+    {
+      "day": "2029-03-01",
+      "d": 144,
+      "grid": 73,
+      "matchedCrossings": 279,
+      "direct": 274,
+      "retro": 5,
+      "unmatched": 0,
+      "maximumObservedTimingDifferenceSeconds": 1.159,
+      "maximumObservedRootAngularResidualDegrees": 0.00007621865711371356
+    }
+  ],
+  "disclaimer": "Sampled bracket checks only. No bound on stationary recrossings, no claim of life-event timing accuracy; pre-specified four chart/date examples."
+}

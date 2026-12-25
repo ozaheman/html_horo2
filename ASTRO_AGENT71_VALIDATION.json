@@ -1,0 +1,149 @@
+{
+  "calculation_checks": "PASS: 240 interval samples including exact boundaries, wrap, invalid inputs, 11 readings",
+  "report_center": "PASS: 24 sections, both profiles, layout switch",
+  "profiles": [
+    {
+      "name": "Native",
+      "janma_karana": {
+        "name": "Vishti",
+        "index": 49,
+        "position": 50,
+        "type": "Movable (Chara)",
+        "elongation": 296.6307346873099,
+        "start": 294,
+        "end": 300,
+        "progress": 43.845578121831366,
+        "tithi": 25,
+        "ofPaksha": 10,
+        "paksha": "Krishna",
+        "tithiName": "Dashami",
+        "half": "Second",
+        "data": {
+          "name": "Vishti",
+          "deity": "Yama",
+          "graha": "Saturn",
+          "theme": "Discipline under pressure",
+          "nature": "Persistent, independent and drawn to demanding problems or exacting work.",
+          "work": "Research, supervision, risk review, operations and resolving difficult assignments.",
+          "relationship": "May prefer space and direct communication; shared responsibility is important.",
+          "resources": "Resource themes: sustained effort, deadlines and careful obligations; not an indication of inevitable loss.",
+          "strength": "Persistence, diligence, resilience.",
+          "caution": "Avoid excessive isolation, inflexibility and overwork; build sustainable routines.",
+          "election": "Traditionally caution for ordinary auspicious beginnings; check event-specific Bhadra rules",
+          "tone": "challenging"
+        },
+        "placement": {
+          "sign": "Leo",
+          "house": 3,
+          "topic": "skills, communication and short journeys",
+          "dignity": "Other sign"
+        },
+        "dashaAvailable": true,
+        "active": [],
+        "vishtiHouseRule": "Not matched"
+      },
+      "stats": {
+        "lifetimeEvents": 15,
+        "divisions": 23,
+        "sections": 24,
+        "matchedPromises": 5,
+        "promiseCount": 15,
+        "annual": true,
+        "sbc": true,
+        "av": 337,
+        "domains": {
+          "career_profile": "calculated",
+          "wealth_profile": "calculated",
+          "relationship_profile": "calculated",
+          "education_profile": "calculated"
+        },
+        "strength": 7,
+        "yogas": 6,
+        "bnn": {
+          "anchors": 9,
+          "sourcePairs": 70,
+          "matchedPairs": 9,
+          "careerMatched": 0,
+          "careerEvaluated": 21,
+          "careerSource": 23,
+          "areas": 12,
+          "transitSamples": 90,
+          "windows": 17
+        }
+      },
+      "errors": {}
+    },
+    {
+      "name": "Partner",
+      "janma_karana": {
+        "name": "Kaulava",
+        "index": 38,
+        "position": 39,
+        "type": "Movable (Chara)",
+        "elongation": 229.9863245146276,
+        "start": 228,
+        "end": 234,
+        "progress": 33.105408577126624,
+        "tithi": 20,
+        "ofPaksha": 5,
+        "paksha": "Krishna",
+        "tithiName": "Panchami",
+        "half": "First",
+        "data": {
+          "name": "Kaulava",
+          "deity": "Mitra",
+          "graha": "Mars",
+          "theme": "Connections and independent action",
+          "nature": "Sociable yet independent, with a practical, active style.",
+          "work": "Networking, technical assignments, tools, engineering and teamwork.",
+          "relationship": "Builds trust through shared interests; respects room for personal independence.",
+          "resources": "Resource themes: collaboration and practical skills; distinguish friendship from commercial obligations.",
+          "strength": "Initiative, rapport, technical interest.",
+          "caution": "Avoid overcommitment; verify assumptions and maintain confidentiality.",
+          "election": "Friendship and cooperative undertakings",
+          "tone": "supportive"
+        },
+        "placement": {
+          "sign": "Cancer",
+          "house": 2,
+          "topic": "family, speech and resources",
+          "dignity": "Debilitated"
+        },
+        "dashaAvailable": true,
+        "active": [],
+        "vishtiHouseRule": null
+      },
+      "stats": {
+        "lifetimeEvents": 15,
+        "divisions": 23,
+        "sections": 24,
+        "matchedPromises": 7,
+        "promiseCount": 15,
+        "annual": true,
+        "sbc": true,
+        "av": 337,
+        "domains": {
+          "career_profile": "calculated",
+          "wealth_profile": "calculated",
+          "relationship_profile": "calculated",
+          "education_profile": "calculated"
+        },
+        "strength": 7,
+        "yogas": 13,
+        "bnn": {
+          "anchors": 9,
+          "sourcePairs": 70,
+          "matchedPairs": 7,
+          "careerMatched": 4,
+          "careerEvaluated": 21,
+          "careerSource": 23,
+          "areas": 12,
+          "transitSamples": 90,
+          "windows": 22
+        }
+      },
+      "errors": {}
+    }
+  ],
+  "browser": "NOT RUN: Chromium binary absent"
+}

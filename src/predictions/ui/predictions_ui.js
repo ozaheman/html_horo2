@@ -85,9 +85,10 @@ function initPredictionsUI() {
     PREDICTIONS_UI.requestId = (PREDICTIONS_UI.requestId || 0) + 1;
     clearProgress();
     predictionsPanel.classList.toggle('sbc-expanded',predictionMode.value==='sbc');
-    predictionsPanel.classList.toggle('lifeareas-expanded', ['lifeareas','kundli_report','career_profile','wealth_profile','relationship_profile','education_profile','strength_profile','yoga_timeline','lifetime_graph','expanded_yogas','integrated_events','boundary_timeline'].includes(predictionMode.value));
+    predictionsPanel.classList.toggle('lifeareas-expanded', ['report_center','kp','ai','gochar','kp_dates','annual_report','step2step','lifeareas','kundli_report','career_profile','wealth_profile','relationship_profile','education_profile','strength_profile','yoga_timeline','lifetime_graph','expanded_yogas','integrated_events','boundary_timeline'].includes(predictionMode.value));
     const c = document.getElementById('predictionsContent');
-    if (c) c.innerHTML = '<div class="pred-empty-state">Method changed. Select <strong>Analyze</strong> to generate this report for the chosen dates.</div>';
+    if (c) c.innerHTML = '<div class="pred-empty-state">Calculating selected analysis…</div>';
+    updatePredictionsDisplay();
   });
   document.getElementById('btnBizCareerProfile')?.addEventListener('click', () => {
     if(!predictionMode)return;
@@ -386,6 +387,18 @@ window.kpSelectWorkflowTab = function (key, btn) {
 /**
  * Update predictions display with current date range
  */
+// The report centre is loaded only when opening it; preserve initial app startup budget.
+async function ensureA68ReportCentre() {
+  if(window.AGENT73_ADVANCED&&window.AGENT75_NAKSHATRA_TIMING&&window.AGENT76_SBC_NAKSHATRA&&window.AGENT69_BNN&&window.AGENT68_REPORT&&window.AGENT68_REPORT_UI)return;
+  if(!PREDICTIONS_UI.a68Load)PREDICTIONS_UI.a68Load=(async()=>{
+    for(const [key,src] of [['A69_BNN_CATALOG','./src/predictions/bnn/a69_bnn_catalog.js'],['AGENT69_BNN','./src/predictions/bnn/a69_bnn_report.js'],['AGENT73_ADVANCED','./src/predictions/analysis/a73_advanced_timing.js'],['AGENT75_NAKSHATRA_TIMING','./src/predictions/analysis/a75_nakshatra_event_timing.js'],['AGENT76_SBC_NAKSHATRA','./src/predictions/analysis/a76_sbc_nakshatra_integration.js'],['AGENT68_REPORT','./src/predictions/analysis/a68_report.js'],['AGENT68_REPORT_UI','./src/predictions/ui/a68_report_ui.js']]){
+      if(window[key])continue;
+      await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src=src;script.onload=resolve;script.onerror=()=>{script.remove();reject(new Error('Could not load '+key));};document.head.appendChild(script);});
+      if(!window[key])throw Error(key+' did not initialize.');
+    }
+  })().catch(err=>{PREDICTIONS_UI.a68Load=null;throw err;});
+  return PREDICTIONS_UI.a68Load;
+}
 async function updatePredictionsDisplay() {
   if (!window.PREDICTION_ANALYSIS || !window.PREDICTION_FORECASTING) {
     console.warn('⚠️ Prediction modules not loaded yet');
@@ -400,7 +413,7 @@ async function updatePredictionsDisplay() {
   try {
     const mode = document.getElementById('predictionModeSel')?.value || 'default';
     document.getElementById('predictionsPanel')?.classList.toggle('sbc-expanded',mode==='sbc');
-    document.getElementById('predictionsPanel')?.classList.toggle('lifeareas-expanded',['lifeareas','kundli_report','career_profile','wealth_profile','relationship_profile','education_profile','strength_profile','yoga_timeline','lifetime_graph','expanded_yogas','integrated_events','boundary_timeline'].includes(mode));
+    document.getElementById('predictionsPanel')?.classList.toggle('lifeareas-expanded',['report_center','kp','ai','gochar','kp_dates','annual_report','step2step','lifeareas','kundli_report','career_profile','wealth_profile','relationship_profile','education_profile','strength_profile','yoga_timeline','lifetime_graph','expanded_yogas','integrated_events','boundary_timeline'].includes(mode));
     if (mode === 'sbc') {
       clearProgress();
       if (!window.SBC_UI) { content.textContent = 'SBC engine is not loaded.'; return; }
@@ -438,8 +451,26 @@ async function updatePredictionsDisplay() {
     let strengthMount = null;
     let yogaMount = null;
     let lifetimeMount = null;
+    let reportMount = null;
 
-    if (mode==='lifetime_graph' || mode==='expanded_yogas') {
+    if(mode==='report_center'||mode==='bnn'){
+      await showProgress('Loading report centre…');if(!current())return;await ensureA68ReportCentre();if(!current())return;
+      const K=window.KUNDLI_REPORT,R=window.AGENT68_REPORT,U=window.AGENT68_REPORT_UI;
+      if(!K||!R||!U){html+='<p>Report centre unavailable.</p>';}
+      else{
+        await showProgress('Calculating all divisional charts, KP promises and report summaries…');if(!current())return;
+        const birth={...window.BIRTH},natal=K.selectedNatal(),at=K.birthInstant(),offset=Number(birth.utcOff);
+        const day=id=>Date.parse(document.getElementById(id)?.value+'T00:00:00Z')-offset*3600000;
+        const reference=day('pred-start'),end=day('pred-end')+86400000;
+        const report=R.build(natal,{birth,at,reference,end,name:birth.name||'Native'});let partners=[];
+        try{const saved=window.getSavedProfiles?.();if(Array.isArray(saved))partners=saved.filter(p=>p&&typeof p==='object');}catch(_){}
+        html+=U.render([report],{live:true,partners});
+        const openCalculator=id=>{const select=document.getElementById('predictionModeSel');select.value=id;select.dispatchEvent(new Event('change'));};
+        const openTiming=async()=>{const select=document.getElementById('predictionModeSel');select.value='lifetime_graph';await updatePredictionsDisplay();document.querySelector('[data-a67]')?.scrollIntoView({block:'start'});};
+        const loadPartner=async i=>{await new Promise(r=>setTimeout(r,0));const c=window.SBC_UI.partnerContext(partners[i]);return R.build({asc:c.asc,planets:c.natal},{birth:c.birth,at:Math.round((c.birthJD-2440587.5)*86400000),reference,end,name:partners[i]?.name||'Partner'});};
+        reportMount=()=>{const bound=U.bind(content,[report],{live:true,partners,current,loadPartner,openCalculator,openTiming});if(mode==='bnn')bound.show('bnn');return bound;};
+      }
+    } else if (mode==='lifetime_graph' || mode==='expanded_yogas') {
       const K=window.KUNDLI_REPORT,X=window.EXPANDED_CLASSICAL_YOGAS,F=window.LIFETIME_EVENT_GRAPH;
       if(!K||!X||!F)html+='<p>Lifetime/expanded yoga engine unavailable.</p>';
       else{
@@ -465,7 +496,15 @@ async function updatePredictionsDisplay() {
           const S=window.EVENT_PHALADESH_SYNTHESIS_UI,guide52=window.EVENT_PHALADESH_SYNTHESIS?.guideNatal(report,ctx?.kpData,ctx?.profiles??{});
           if(S&&report.intervals?.length)html+=S.render(report,{available:!!(ctx&&!ctx.error)});
           const J=window.JOINT_PARTNER_PREDICTION_UI;if(J&&report.intervals?.length)html+=J.render(report,{profiles,available:!!(ctx&&!ctx.error)});
-          lifetimeMount=()=>{const graph=F.bind(content,report,current);const timing=ctx&&!ctx.error&&U?U.bind(content,report,{ctx,graph,profiles,current}):null;const verification=V&&report.intervals?.length?V.bind(content,report,{ctx:ctx&&!ctx.error?ctx:null,overlayBinding:timing,current,chara:window.EVENT_VERIFICATION.charaContext(natal,report)}):null;if(M&&report.intervals?.length)M.bind(content,report,{ctx:ctx&&!ctx.error?ctx:null,current});if(A&&report.intervals?.length)A.bind(content,report,{ctx:ctx&&!ctx.error?ctx:null,current});const history=H&&report.intervals?.length?H.bind(content,report,{prior:verification,current}):null;if(Z&&report.intervals?.length)Z.bind(content,report,{ctx:ctx&&!ctx.error?ctx:null,prior:history,current});if(Q&&qa?.totals&&report.intervals?.length)Q.bind(content,report,qa,{ctx:ctx&&!ctx.error?ctx:null,profiles:ctx?.profiles??{},current});if(S&&report.intervals?.length)S.bind(content,report,{ctx:ctx&&!ctx.error?ctx:null,guides:guide52,profiles:ctx?.profiles??{},legacy:qa,prior:history,current});if(J&&report.intervals?.length)J.bind(content,report,{ctx:ctx&&!ctx.error?ctx:null,profiles,current});};
+          const C=window.CASE_VALIDATION_UI;if(C&&report.intervals?.length)html+=C.render(report,{profiles,available:!!(ctx&&!ctx.error)});
+          const A55=window.AGENT55_REFINEMENT_UI;if(A55&&report.intervals?.length)html+=A55.render({profiles,available:!!(ctx&&!ctx.error)});
+          const A56=window.AGENT56_METHODS_UI;if(A56&&report.intervals?.length)html+=A56.render({profiles,available:!!(ctx&&!ctx.error)});
+          const A57=window.AGENT57_UNIFIED_UI;if(A57&&report.intervals?.length)html+=A57.render({profiles,available:!!(ctx&&!ctx.error)});
+          const A58=window.AGENT58_CALIBRATION_UI;if(A58&&report.intervals?.length)html+=A58.render({profiles,available:!!(ctx&&!ctx.error)});
+          const A59=window.AGENT59_VALIDATION_UI;if(A59&&report.intervals?.length)html+=A59.render();
+          const A60=window.AGENT60_EVENT_SPECIFIC_UI;if(A60&&report.intervals?.length)html+=A60.render({available:!!(ctx&&!ctx.error)});
+          const A61=window.AGENT61_LIFE_EVENT_TIMELINE_UI;if(A61&&report.intervals?.length)html+=A61.render({profiles,available:!!(ctx&&!ctx.error)});
+          lifetimeMount=()=>{const graph=F.bind(content,report,current);const timing=ctx&&!ctx.error&&U?U.bind(content,report,{ctx,graph,profiles,current}):null;const verification=V&&report.intervals?.length?V.bind(content,report,{ctx:ctx&&!ctx.error?ctx:null,overlayBinding:timing,current,chara:window.EVENT_VERIFICATION.charaContext(natal,report)}):null;if(M&&report.intervals?.length)M.bind(content,report,{ctx:ctx&&!ctx.error?ctx:null,current});if(A&&report.intervals?.length)A.bind(content,report,{ctx:ctx&&!ctx.error?ctx:null,current});const history=H&&report.intervals?.length?H.bind(content,report,{prior:verification,current}):null;if(Z&&report.intervals?.length)Z.bind(content,report,{ctx:ctx&&!ctx.error?ctx:null,prior:history,current});if(Q&&qa?.totals&&report.intervals?.length)Q.bind(content,report,qa,{ctx:ctx&&!ctx.error?ctx:null,profiles:ctx?.profiles??{},current});if(S&&report.intervals?.length)S.bind(content,report,{ctx:ctx&&!ctx.error?ctx:null,guides:guide52,profiles:ctx?.profiles??{},legacy:qa,prior:history,current});if(J&&report.intervals?.length)J.bind(content,report,{ctx:ctx&&!ctx.error?ctx:null,profiles,current});if(C&&report.intervals?.length)C.bind(content,report,{ctx:ctx&&!ctx.error?ctx:null,profiles,current});if(A55&&report.intervals?.length)A55.bind(content,{ctx:ctx&&!ctx.error?ctx:null,profiles,current});if(A56&&report.intervals?.length)A56.bind(content,{ctx:ctx&&!ctx.error?ctx:null,profiles,current});if(A57&&report.intervals?.length)A57.bind(content,{ctx:ctx&&!ctx.error?ctx:null,profiles,current});if(A58&&report.intervals?.length)A58.bind(content,{ctx:ctx&&!ctx.error?ctx:null,profiles,current});if(A59&&report.intervals?.length)A59.bind(content,{current});if(A60&&report.intervals?.length)A60.bind(content,{ctx:ctx&&!ctx.error?ctx:null,current});if(A61&&report.intervals?.length)A61.bind(content,{ctx:ctx&&!ctx.error?ctx:null,profiles,current});};
         }
       }
     } else if (mode==='yoga_timeline') {
@@ -1166,28 +1205,6 @@ async function updatePredictionsDisplay() {
       const dbMap = { "Astrology Made Easy": { data: window.ASTROLOGY_MADE_EASY_DB || [], color: '#44FF88' } };
       const generatedHTML = window.GENERIC_ANALYZER.analyzeComprehensive(dbMap, window.CURRENT_PLANETARY_POSITIONS || window.BIRTH_PLANETS || {}, window.CURRENT_HOUSES || {}, window.CURRENT_ASCENDANT || 0, null);
       html += window.makeEditable('astro_made_easy_db', generatedHTML);
-    } else if (mode === 'bnn') {
-      // Primary: full structured natal-chart BNN analysis — the engine
-      // (bnn_logic.js) driving career/money/marriage/health via the
-      // structured combination data (bnn_prediction.js), enriched with
-      // matching raw excerpts pulled from BNN_DB (bnn_db.js).
-      if (typeof window.renderNatalBnnAnalysisHtml === 'function') {
-        html += window.renderNatalBnnAnalysisHtml(window.BIRTH_PLANETS || {}, window.BIRTH_ASC || null);
-      } else {
-        html += `<div class="pred-item"><div class="pred-title">⚠️ BNN engine unavailable</div><div class="pred-detail">bnn_logic.js / bnn_prediction.js did not load.</div></div>`;
-      }
-
-      // Secondary: broader keyword/house-driven scan of the full BNN_DB
-      // (not just the topics above) via the generic comprehensive analyzer,
-      // for anything the structured engine doesn't explicitly cover.
-      if (window.GENERIC_ANALYZER) {
-        const dbMap = { "BNN": { data: window.BNN_DB || [], color: 'var(--rose)' } };
-        const generatedHTML = window.GENERIC_ANALYZER.analyzeComprehensive(dbMap, window.CURRENT_PLANETARY_POSITIONS || window.BIRTH_PLANETS || {}, window.CURRENT_HOUSES || {}, window.CURRENT_ASCENDANT || 0, null);
-        if (generatedHTML && generatedHTML.trim()) {
-          html += `<div style="margin-top:10px;font-size:10px;font-weight:bold;color:var(--gold);padding:6px 0;border-top:1px dashed rgba(255,255,255,.1);">📜 Additional House-wise BNN Source Matches</div>`;
-          html += window.makeEditable('bnn_db', generatedHTML);
-        }
-      }
     } else if (mode === 'kaalpurush') {
       const dbMap = { "Kaalpurush Astrology": { data: window.KAALPURUSH_ASTROLOGY_DB || [], color: '#00FF88' } };
       const generatedHTML = window.GENERIC_ANALYZER.analyzeComprehensive(dbMap, window.CURRENT_PLANETARY_POSITIONS || window.BIRTH_PLANETS || {}, window.CURRENT_HOUSES || {}, window.CURRENT_ASCENDANT || 0, null);
@@ -1571,6 +1588,7 @@ async function updatePredictionsDisplay() {
     await showProgress('Rendering Prediction Dashboard...');
     if (!current()) return;
     content.innerHTML = window.I18N ? window.I18N.t(html) : html;
+    if(reportMount&&current())reportMount();
     if(strengthMount&&current())strengthMount();
     if(yogaMount&&current())yogaMount();
     if(lifetimeMount&&current())lifetimeMount();

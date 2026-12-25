@@ -1,0 +1,18 @@
+'use strict';
+const assert=require('assert/strict'),fs=require('fs'),path=require('path');
+const V=require('../src/predictions/analysis/a56_vargas.js'),X=require('../src/predictions/analysis/a65_varga_transits.js');
+require('../src/predictions/analysis/a60_event_specific.js');require('../src/predictions/analysis/a62_family_travel_property.js');require('../src/predictions/analysis/a63_event_stages.js');require('../src/predictions/analysis/a61_life_event_timeline.js');require('../src/predictions/analysis/a65_validation_summary.js');
+const U=require('../src/predictions/ui/a65_varga_transit_ui.js'),timeline=require('../src/predictions/ui/a61_life_event_timeline_ui.js');
+const n={asc:{sid:65},planets:Object.fromEntries(V.G.map((g,i)=>[g,{sid:i*30+2+i*3}]))};const p=X.profile(n);
+assert.equal(p.k.houses.length,12);assert.equal(p.k.planets.length,9);assert.equal(p.k.ak,'Saturn');assert.equal(p.k.k,V.segment(n.planets.Saturn.sid,9).sign);assert.equal(p.alt.scheme,8);
+assert.equal(Object.keys(p.charts).length,23);assert.equal(p.k.planets.find(r=>r.g===p.k.ak).karakamsha,1);assert.equal(p.k.houses.flatMap(x=>x.d9).length,9);assert.equal(p.k.houses.flatMap(x=>x.d1).length,9);
+const t=Object.fromEntries(V.G.map((g,i)=>[g,{sid:i*30+3,retro:i>5}]));const s=X.snapshot(p,t,Date.UTC(2027,0,1,8));
+for(const g of X.slow)assert.equal(s.d1[g].lagna.houses.length,['Rahu','Ketu'].includes(g)?1:4);
+assert.equal(Object.keys(s.charts[24]).length,9);assert.equal(s.charts[9].Jupiter.s,V.segment(t.Jupiter.sid,9).sign);assert.equal(s.charts[9].Jupiter.h,V.house(V.segment(t.Jupiter.sid,9).sign,p.charts[9].asc));assert.equal(s.charts[9].Jupiter.d1Projected,V.house(V.sign(t.Jupiter.sid),p.charts[9].asc));
+const r={core:[1,4,7],divisional:[1,4,9,10]},e=X.evaluate(p,s,r,'Saturn');assert.ok(e.methods.Karakamsha_D9_AD);assert.equal(e.vargas.length,3);assert.ok(e.vargas.every(v=>v.rows.length===4&&Array.isArray(v.fast)));const row={id:'r',start:s.at-1,end:s.at+3*86400000,kp:{broad:true,strict:false},routeDefinition:r,md:'Saturn',ad:'Saturn',pd:'Sun'};
+assert.equal(X.sampledWindows([s,{...s,at:s.at+86400000}],p,[row],'r')[0].samples,2);assert.equal(X.sampledWindows([s,{...s,at:s.at+2*86400000}],p,[row],'r').length,2);
+assert.equal(X.rank([{positive:true,methods:{x:true}},{positive:false,methods:{x:false}},{positive:false,methods:{x:null}}],['x']).x.balanced,.75);
+assert.equal(X.kpAlternatives({coverage:.5,broad:null,strict:null,detail:[]},r).CSL_AD_SL,null);
+const a=require('../docs/validation/ASTRO_AGENT65_RESULTS.json'),arch=require('../docs/validation/ASTRO_AGENT60_EVENT_RESULTS.json');assert.equal(a.rows.length,12);assert.equal(a.people.length,3);assert.equal(a.rows.filter(x=>!x.positive).length,7);assert.ok(a.people.every(p=>!arch.profiles.some(q=>q.name===p.name)));assert.equal(a.byRoute.academy_award.Always.balanced,.5);assert.equal(a.byRoute.academy_award.Never.balanced,.5);assert.equal(a.byRoute.nobel_prize.Always.balanced,null);
+assert.ok(U.render().includes('Moon overlay'));assert.ok(timeline.render({preview:true}).includes('data-a65'));assert.ok(fs.readFileSync(path.join(__dirname,'../index.html'),'utf8').includes('a65_varga_transit_ui.js'));
+console.log('Agent65: 23 vargas, 12 houses, 7/8 karakas, separate projection, sample boundaries, missing-control abstention, historical isolation and timeline integration PASS');

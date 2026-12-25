@@ -1,0 +1,892 @@
+{
+  "policy": {
+    "version": "Agent60.1",
+    "source": "Fixed exploratory route hypotheses. No optimization on recorded outcomes; existing archive previously inspected.",
+    "score": "40% CSL core coverage + 30% AD stellar/SL signature coverage + 20% MD/AD/PD chain core coverage + 10% PD core coverage; descriptive index, not probability.",
+    "strict": "CSL contains cusp; MD stellar/SL intersects core; AD stellar/SL contains signature; AD SSL intersects signature; PD stellar/SL intersects core; full core in MD/AD/PD chain.",
+    "controls": "Only original documented scoped absences. Rival support on a different event record is NOT a false positive. Lottery and legal outcomes excluded from scoring. Ordinal marriage shares marriage rule.",
+    "coverage": "All intervals must tile the event envelope with complete link data; mixed support abstains. Clock range over 0 and ±1,2,5 minutes; any missing scenario withholds range.",
+    "gating": "No production promotion; event-specific coverage, independent controls and prospective validation required."
+  },
+  "routes": {
+    "employment": {
+      "id": "employment",
+      "group": "Career",
+      "name": "Paid employment",
+      "cusp": 6,
+      "core": [
+        2,
+        6,
+        10
+      ],
+      "signature": [
+        6
+      ],
+      "aux": [
+        10,
+        11
+      ],
+      "vargas": [
+        1,
+        9,
+        10
+      ]
+    },
+    "career_entry": {
+      "id": "career_entry",
+      "group": "Career",
+      "name": "Professional debut / career entry",
+      "cusp": 10,
+      "core": [
+        3,
+        6,
+        10
+      ],
+      "signature": [
+        3,
+        10
+      ],
+      "aux": [
+        2,
+        11
+      ],
+      "vargas": [
+        1,
+        9,
+        10
+      ]
+    },
+    "promotion": {
+      "id": "promotion",
+      "group": "Career",
+      "name": "Internal promotion",
+      "cusp": 10,
+      "core": [
+        6,
+        10,
+        11
+      ],
+      "signature": [
+        10,
+        11
+      ],
+      "aux": [
+        2
+      ],
+      "vargas": [
+        1,
+        5,
+        10
+      ]
+    },
+    "job_change": {
+      "id": "job_change",
+      "group": "Career",
+      "name": "Employer / professional role change",
+      "cusp": 10,
+      "core": [
+        3,
+        6,
+        10,
+        12
+      ],
+      "signature": [
+        3,
+        12
+      ],
+      "aux": [
+        2,
+        11
+      ],
+      "vargas": [
+        1,
+        9,
+        10
+      ]
+    },
+    "appointment": {
+      "id": "appointment",
+      "group": "Career",
+      "name": "Formal appointment / leadership",
+      "cusp": 10,
+      "core": [
+        9,
+        10,
+        11
+      ],
+      "signature": [
+        9,
+        10
+      ],
+      "aux": [
+        1,
+        6
+      ],
+      "vargas": [
+        1,
+        5,
+        10
+      ]
+    },
+    "business_launch": {
+      "id": "business_launch",
+      "group": "Enterprise",
+      "name": "Business foundation",
+      "cusp": 7,
+      "core": [
+        2,
+        7,
+        10
+      ],
+      "signature": [
+        7
+      ],
+      "aux": [
+        3,
+        11
+      ],
+      "vargas": [
+        1,
+        9,
+        10,
+        3
+      ]
+    },
+    "product_launch": {
+      "id": "product_launch",
+      "group": "Enterprise",
+      "name": "Product or service launch / announcement",
+      "cusp": 10,
+      "core": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "signature": [
+        3,
+        5
+      ],
+      "aux": [
+        2,
+        11
+      ],
+      "vargas": [
+        1,
+        5,
+        10
+      ]
+    },
+    "business_contract": {
+      "id": "business_contract",
+      "group": "Enterprise",
+      "name": "Commercial contract / rights agreement",
+      "cusp": 7,
+      "core": [
+        3,
+        7,
+        11
+      ],
+      "signature": [
+        3,
+        7
+      ],
+      "aux": [
+        2,
+        10
+      ],
+      "vargas": [
+        1,
+        3,
+        10
+      ]
+    },
+    "design_win": {
+      "id": "design_win",
+      "group": "Enterprise",
+      "name": "Design / tender competition win",
+      "cusp": 11,
+      "core": [
+        5,
+        6,
+        10,
+        11
+      ],
+      "signature": [
+        6,
+        11
+      ],
+      "aux": [
+        3,
+        7
+      ],
+      "vargas": [
+        1,
+        5,
+        10,
+        24
+      ]
+    },
+    "project_commission": {
+      "id": "project_commission",
+      "group": "Enterprise",
+      "name": "Project commission / appointment",
+      "cusp": 7,
+      "core": [
+        7,
+        10,
+        11
+      ],
+      "signature": [
+        7,
+        10
+      ],
+      "aux": [
+        3,
+        6
+      ],
+      "vargas": [
+        1,
+        9,
+        10
+      ]
+    },
+    "acquisition": {
+      "id": "acquisition",
+      "group": "Enterprise",
+      "name": "Company acquisition / control transfer",
+      "cusp": 8,
+      "core": [
+        7,
+        8,
+        11
+      ],
+      "signature": [
+        8,
+        7
+      ],
+      "aux": [
+        2,
+        10
+      ],
+      "vargas": [
+        1,
+        2,
+        10
+      ]
+    },
+    "capital_event": {
+      "id": "capital_event",
+      "group": "Enterprise",
+      "name": "Corporate financing / merger milestone",
+      "cusp": 8,
+      "core": [
+        2,
+        8,
+        11
+      ],
+      "signature": [
+        8,
+        11
+      ],
+      "aux": [
+        7,
+        10
+      ],
+      "vargas": [
+        1,
+        2,
+        10
+      ]
+    },
+    "income_contract": {
+      "id": "income_contract",
+      "group": "Finance",
+      "name": "Compensation terms / paid contract",
+      "cusp": 2,
+      "core": [
+        2,
+        6,
+        7
+      ],
+      "signature": [
+        2,
+        6
+      ],
+      "aux": [
+        10,
+        11
+      ],
+      "vargas": [
+        1,
+        2,
+        10
+      ]
+    },
+    "earned_income": {
+      "id": "earned_income",
+      "group": "Finance",
+      "name": "Documented earned income or receipt",
+      "cusp": 2,
+      "core": [
+        2,
+        6,
+        11
+      ],
+      "signature": [
+        2,
+        11
+      ],
+      "aux": [
+        5,
+        10
+      ],
+      "vargas": [
+        1,
+        2,
+        10
+      ]
+    },
+    "wealth_milestone": {
+      "id": "wealth_milestone",
+      "group": "Finance",
+      "name": "Published accumulated-wealth estimate",
+      "cusp": 2,
+      "core": [
+        2,
+        8,
+        11
+      ],
+      "signature": [
+        2,
+        8
+      ],
+      "aux": [
+        10
+      ],
+      "vargas": [
+        1,
+        2
+      ]
+    },
+    "asset_sale": {
+      "id": "asset_sale",
+      "group": "Finance",
+      "name": "Asset or equity sale",
+      "cusp": 8,
+      "core": [
+        2,
+        8,
+        11
+      ],
+      "signature": [
+        8,
+        11
+      ],
+      "aux": [
+        4,
+        7
+      ],
+      "vargas": [
+        1,
+        2,
+        4
+      ]
+    },
+    "expense": {
+      "id": "expense",
+      "group": "Finance",
+      "name": "Documented major expenditure",
+      "cusp": 12,
+      "core": [
+        2,
+        8,
+        12
+      ],
+      "signature": [
+        8,
+        12
+      ],
+      "aux": [
+        4,
+        6
+      ],
+      "vargas": [
+        1,
+        2
+      ]
+    },
+    "property_purchase": {
+      "id": "property_purchase",
+      "group": "Property",
+      "name": "Property acquisition",
+      "cusp": 4,
+      "core": [
+        2,
+        4,
+        11
+      ],
+      "signature": [
+        4,
+        11
+      ],
+      "aux": [
+        7,
+        8
+      ],
+      "vargas": [
+        1,
+        4,
+        16
+      ]
+    },
+    "property_sale": {
+      "id": "property_sale",
+      "group": "Property",
+      "name": "Property disposal",
+      "cusp": 4,
+      "core": [
+        4,
+        8,
+        12
+      ],
+      "signature": [
+        8,
+        12
+      ],
+      "aux": [
+        2,
+        11
+      ],
+      "vargas": [
+        1,
+        4,
+        16
+      ]
+    },
+    "construction": {
+      "id": "construction",
+      "group": "Property",
+      "name": "Construction commencement / completion",
+      "cusp": 4,
+      "core": [
+        3,
+        4,
+        10
+      ],
+      "signature": [
+        3,
+        4
+      ],
+      "aux": [
+        6,
+        11
+      ],
+      "vargas": [
+        1,
+        4,
+        10
+      ]
+    },
+    "relocation": {
+      "id": "relocation",
+      "group": "Property",
+      "name": "Change of residence",
+      "cusp": 4,
+      "core": [
+        3,
+        4,
+        12
+      ],
+      "signature": [
+        4,
+        12
+      ],
+      "aux": [
+        9
+      ],
+      "vargas": [
+        1,
+        4,
+        16
+      ]
+    },
+    "marriage": {
+      "id": "marriage",
+      "group": "Family",
+      "name": "Marriage / civil union (any ordinal)",
+      "cusp": 7,
+      "core": [
+        2,
+        7,
+        11
+      ],
+      "signature": [
+        7
+      ],
+      "aux": [
+        5
+      ],
+      "vargas": [
+        1,
+        7,
+        9
+      ]
+    },
+    "divorce": {
+      "id": "divorce",
+      "group": "Family",
+      "name": "Documented union dissolution",
+      "cusp": 7,
+      "core": [
+        6,
+        7,
+        12
+      ],
+      "signature": [
+        6,
+        12
+      ],
+      "aux": [
+        8
+      ],
+      "vargas": [
+        1,
+        9
+      ]
+    },
+    "children": {
+      "id": "children",
+      "group": "Family",
+      "name": "Documented childbirth / adoption",
+      "cusp": 5,
+      "core": [
+        2,
+        5,
+        11
+      ],
+      "signature": [
+        5,
+        2
+      ],
+      "aux": [
+        4,
+        7
+      ],
+      "vargas": [
+        1,
+        7,
+        9
+      ]
+    },
+    "academy_award": {
+      "id": "academy_award",
+      "group": "Recognition",
+      "name": "Nominated Academy Award win",
+      "cusp": 11,
+      "core": [
+        5,
+        10,
+        11
+      ],
+      "signature": [
+        10,
+        11
+      ],
+      "aux": [
+        2,
+        9
+      ],
+      "vargas": [
+        1,
+        5,
+        10
+      ]
+    },
+    "nobel_prize": {
+      "id": "nobel_prize",
+      "group": "Recognition",
+      "name": "Nobel Prize (award or announcement)",
+      "cusp": 11,
+      "core": [
+        5,
+        10,
+        11
+      ],
+      "signature": [
+        10,
+        11
+      ],
+      "aux": [
+        2,
+        9
+      ],
+      "vargas": [
+        1,
+        5,
+        10,
+        24
+      ]
+    },
+    "other_award": {
+      "id": "other_award",
+      "group": "Recognition",
+      "name": "Other formal award / recognition",
+      "cusp": 11,
+      "core": [
+        5,
+        10,
+        11
+      ],
+      "signature": [
+        10,
+        11
+      ],
+      "aux": [
+        2,
+        9
+      ],
+      "vargas": [
+        1,
+        5,
+        10
+      ]
+    },
+    "public_honor": {
+      "id": "public_honor",
+      "group": "Recognition",
+      "name": "Public honour / status ceremony",
+      "cusp": 11,
+      "core": [
+        1,
+        10,
+        11
+      ],
+      "signature": [
+        1,
+        11
+      ],
+      "aux": [
+        9
+      ],
+      "vargas": [
+        1,
+        5,
+        10
+      ]
+    },
+    "higher_education": {
+      "id": "higher_education",
+      "group": "Learning",
+      "name": "Degree / qualification completion",
+      "cusp": 9,
+      "core": [
+        4,
+        5,
+        9
+      ],
+      "signature": [
+        5,
+        9
+      ],
+      "aux": [
+        3,
+        11
+      ],
+      "vargas": [
+        1,
+        9,
+        24
+      ]
+    },
+    "initiation": {
+      "id": "initiation",
+      "group": "Spirituality",
+      "name": "Formal initiation / vows",
+      "cusp": 9,
+      "core": [
+        5,
+        9,
+        12
+      ],
+      "signature": [
+        9,
+        12
+      ],
+      "aux": [
+        1
+      ],
+      "vargas": [
+        1,
+        9,
+        20
+      ]
+    },
+    "spiritual_role": {
+      "id": "spiritual_role",
+      "group": "Spirituality",
+      "name": "Formal spiritual office / leadership",
+      "cusp": 10,
+      "core": [
+        9,
+        10,
+        11
+      ],
+      "signature": [
+        9,
+        10
+      ],
+      "aux": [
+        5
+      ],
+      "vargas": [
+        1,
+        9,
+        20
+      ]
+    },
+    "ashram": {
+      "id": "ashram",
+      "group": "Spirituality",
+      "name": "Religious institution foundation",
+      "cusp": 9,
+      "core": [
+        4,
+        9,
+        11
+      ],
+      "signature": [
+        4,
+        9
+      ],
+      "aux": [
+        7,
+        10
+      ],
+      "vargas": [
+        1,
+        9,
+        20
+      ]
+    },
+    "spiritual_teaching": {
+      "id": "spiritual_teaching",
+      "group": "Spirituality",
+      "name": "Spiritual teaching / discourse",
+      "cusp": 9,
+      "core": [
+        3,
+        5,
+        9
+      ],
+      "signature": [
+        3,
+        9
+      ],
+      "aux": [
+        10,
+        11
+      ],
+      "vargas": [
+        1,
+        9,
+        20
+      ]
+    },
+    "guru_meeting": {
+      "id": "guru_meeting",
+      "group": "Spirituality",
+      "name": "Recorded meeting with teacher",
+      "cusp": 9,
+      "core": [
+        5,
+        9
+      ],
+      "signature": [
+        9
+      ],
+      "aux": [
+        3,
+        12
+      ],
+      "vargas": [
+        1,
+        9,
+        20
+      ]
+    },
+    "retreat": {
+      "id": "retreat",
+      "group": "Spirituality",
+      "name": "Spiritual retreat",
+      "cusp": 12,
+      "core": [
+        5,
+        9,
+        12
+      ],
+      "signature": [
+        9,
+        12
+      ],
+      "aux": [
+        4
+      ],
+      "vargas": [
+        1,
+        9,
+        20
+      ]
+    }
+  },
+  "corrections": {
+    "p06-e1": [
+      "appointment",
+      "Leadership milestone, not company foundation"
+    ],
+    "p18-e2": [
+      "appointment",
+      "Management role, not verified signed commercial contract"
+    ],
+    "p35-e2": [
+      "product_launch",
+      "Announcement of network plans, not company formation"
+    ],
+    "p41-e1": [
+      "appointment",
+      "Astronaut selection, not debut in flight"
+    ],
+    "p48-e1": [
+      "product_launch",
+      "Platform launch rather than documented incorporation"
+    ],
+    "p95-e1": [
+      null,
+      "Entering university is not qualification completion"
+    ],
+    "p99-e1": [
+      null,
+      "Seeking employment is not documented employment"
+    ],
+    "p20-e3": [
+      null,
+      "Statue unveiling is not personal public honour"
+    ],
+    "p119-e2": [
+      "product_launch",
+      "Network launch rather than incorporation"
+    ],
+    "p119-e3": [
+      "product_launch",
+      "Network launch rather than incorporation"
+    ],
+    "p120-e4": [
+      "product_launch",
+      "Newspaper launch rather than incorporation"
+    ],
+    "p121-e2": [
+      null,
+      "Entered an existing abbey, not founding one"
+    ]
+  }
+}

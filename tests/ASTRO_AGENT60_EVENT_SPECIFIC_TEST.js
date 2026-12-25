@@ -1,0 +1,40 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const A=require('../src/predictions/analysis/a60_event_specific'),U=require('../src/predictions/ui/a60_event_specific_ui'),D=path.join(__dirname,'../docs/validation/');
+const a=JSON.parse(fs.readFileSync(D+'ASTRO_AGENT60_EVENT_RESULTS.json'));
+assert.equal(Object.keys(A.CATALOG).length,35);
+assert.deepEqual(a.totals,{people:135,observations:411,assigned:297,scored:202,unassigned:114,excludedUntimedOrUnscoped:95,controls:36});
+assert.equal(new Set(a.rows.map(r=>r.id)).size,411);
+assert.equal(new Set(a.profiles.map(r=>r.id)).size,135);
+assert.equal(a.combined.all.methods.broad.hit,49);assert.equal(a.combined.all.methods.strict.hit,5);assert.equal(a.combined.all.methods.strictConsensus.hit,1);
+assert.deepEqual(a.combined.all.contrast,{available:161,highest:27,tie:13,rivalHigher:121,rivalAlsoStrict:10});
+assert.ok(a.rows.filter(r=>r.original==='legal_resolution'||r.category==='Lottery payout opportunity'||r.clockStatus!=='calculated').every(r=>!r.scored));
+assert.ok(a.rows.filter(r=>r.scored&&r.outcome==='absent').every(r=>r.controlScope&&r.route==='academy_award'));
+assert.equal(a.rows.find(r=>r.id==='p99-e1').route,null);
+assert.equal(a.rows.find(r=>r.id==='p119-e3').route,'product_launch');
+assert.equal(a.rows.find(r=>r.id==='p132-e3').route,'design_win');
+assert.equal(a.rows.find(r=>r.id==='p133-e1').route,'project_commission');
+assert.deepEqual(Object.keys(a.ordinals),['1','2','3','4+']);
+assert.equal(a.ordinals['4+'].recorded,5);
+assert.equal(a.combined.byRoute.property_sale.timed,0);
+assert.ok(a.rows.filter(r=>r.scored).every(r=>!r.range||r.range[0]<=r.score&&r.score<=r.range[1]));
+for(const s of [a.combined,...Object.values(a.stages)])for(const r of [s.all,...Object.values(s.byRoute)])for(const m of Object.values(r.methods)){assert.equal(m.positive,m.hit+m.miss+m.abstPos);assert.equal(m.negative,m.fp+m.tn+m.abstNeg);}
+const e=A.CATALOG.employment,g={combined:[2,6,10],starHouses:[2,6],subHouses:[6,10],sslHouses:[6],star:'Sun',sub:'Sun',ssl:'Sun'},c={cusps:[{house:6,star:'Sun',sub:'Sun',ssl:'Sun'}],planets:{Sun:g}},w={start:0,end:100,md:'Sun',ad:'Sun',pd:'Sun'};
+let v=A.evaluate(c,[w],e,{start:0,end:100},{details:true});assert.equal(v.score,100);assert.equal(v.strict,true);assert.equal(v.coverage,1);assert.equal(v.detail.length,1);
+assert.equal(A.evaluate(c,[{...w,end:30},{...w,start:40}],e,{start:0,end:100}).strict,null);
+assert.equal(A.evaluate(c,[{...w,end:60},{...w,start:40}],e,{start:0,end:100}).score,null);
+assert.equal(A.evaluate(c,[{...w,end:70}],e,{start:0,end:100}).score,null);
+const p={...g,combined:[2],starHouses:[2],subHouses:[2],sslHouses:[2]},c2={...c,planets:{Sun:p,Moon:g}},mixed=A.evaluate(c2,[{...w,end:50,md:'Moon',ad:'Moon',pd:'Moon'},{...w,start:50}],e,{start:0,end:100});assert.equal(mixed.strict,false); // CSL anchor fails on both periods.
+const c3={...c,planets:{Sun:g,Moon:p}},mixed2=A.evaluate(c3,[{...w,end:50},{...w,start:50,md:'Moon',ad:'Moon',pd:'Moon'}],e,{start:0,end:100});assert.equal(mixed2.strict,null);assert.equal(mixed2.strictExposure,.5);
+assert.equal(A.evaluate({...c,planets:{Sun:{...g,sslHouses:null}}},[w],e,{start:0,end:100}).strict,null);
+const empty=A.evaluate(null,[w],e,{start:0,end:100});assert.equal(empty.score,null);
+assert.throws(()=>A.archive([{name:'X',data:{profiles:[{id:'same'}],rows:[]}},{name:'Y',data:{profiles:[{id:'same'}],rows:[]}}]),/Person leak/);
+assert.ok(U.render({available:true}).includes('Compare active chart'));assert.ok(U.render().includes('disabled'));
+for(const r of a.rows){const s=U.caseHTML(r);assert.ok(s.includes(r.scored?'Nominal index':'Not scored'));}
+assert.ok(!U.caseHTML({...a.rows[0],name:'<img src=x onerror=alert(1)>'}).includes('<img src=x'));
+assert.ok(U.nativeHTML(c,[w],e,{start:0,end:100},[{chart:c,intervals:[w]}]).includes('100.0'));
+const html=fs.readFileSync(D+'ASTRO_AGENT60_EVENT_PREVIEW.html','utf8');let count=0;for(const s of html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)){new vm.Script(s[1]);count++;}assert.equal(count,4);assert.ok(!/<script[^>]+src=/.test(html));
+const index=fs.readFileSync(path.join(__dirname,'../index.html'),'utf8'),ui=fs.readFileSync(path.join(__dirname,'../src/predictions/ui/predictions_ui.js'),'utf8');
+assert.ok(index.includes('a60_event_specific_ui.js'));assert.ok(ui.includes('A60.render'));assert.ok(ui.includes('A60.bind'));
+assert.ok(a.combined.byRoute.academy_award.legacy.proxy.rows===50);assert.equal(a.combined.byRoute.academy_award.legacy.exact.rows,0);
+console.log('AGENT60 PASS: archive integrity, classification, scoped controls, interval gaps/overlap, clock range, route contrast, HTML rendering, escaping and integration.');

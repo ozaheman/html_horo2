@@ -1,0 +1,226 @@
+{
+  "version": "Agent63.1",
+  "caseId": "63-04",
+  "date": "2014-05-24",
+  "window": {
+    "start": 1400878800000,
+    "end": 1400965200000
+  },
+  "source": "https://www.vatican.va/content/francesco/en/homilies/2014/documents/papa-francesco_20140524_terra-santa-omelia-amman.html",
+  "birthClockScenarios": 7,
+  "nominal": {
+    "broad": true,
+    "strict": false,
+    "score": 45,
+    "details": {
+      "start": 1400878800000,
+      "end": 1400965200000,
+      "md": "Mercury",
+      "ad": "Saturn",
+      "pd": "Saturn",
+      "score": 45,
+      "anchor": true,
+      "signature": false,
+      "adSSL": true,
+      "coreComplete": false,
+      "mdGate": true,
+      "pdGate": true,
+      "broad": true,
+      "strict": false,
+      "cs": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "cusp": {
+        "house": 9,
+        "sub": "Saturn",
+        "star": "Saturn",
+        "ssl": "Moon"
+      },
+      "missingCore": [
+        5
+      ],
+      "parts": [
+        {
+          "level": "MD",
+          "planet": "Mercury",
+          "star": "Venus",
+          "sl": "Rahu",
+          "ssl": "Saturn",
+          "starHouses": [
+            4,
+            7,
+            11,
+            12
+          ],
+          "subHouses": [
+            6,
+            12
+          ],
+          "sslHouses": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "links": [
+            4,
+            6,
+            7,
+            11,
+            12
+          ]
+        },
+        {
+          "level": "AD",
+          "planet": "Saturn",
+          "star": "Jupiter",
+          "sl": "Saturn",
+          "ssl": "Rahu",
+          "starHouses": [
+            6,
+            7,
+            9
+          ],
+          "subHouses": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "sslHouses": [
+            6,
+            12
+          ],
+          "links": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "level": "PD",
+          "planet": "Saturn",
+          "star": "Jupiter",
+          "sl": "Saturn",
+          "ssl": "Rahu",
+          "starHouses": [
+            6,
+            7,
+            9
+          ],
+          "subHouses": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "sslHouses": [
+            6,
+            12
+          ],
+          "links": [
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "chain": [
+        4,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12
+      ]
+    }
+  },
+  "dasha": {
+    "md": "Mercury",
+    "ad": "Saturn",
+    "pd": "Saturn"
+  },
+  "clock": {
+    "known": 7,
+    "of": 7,
+    "broad": 5,
+    "strict": 0,
+    "scoreRange": [
+      45,
+      45
+    ],
+    "stable": false
+  },
+  "comparison": {
+    "compared": 7,
+    "broadRivals": 4,
+    "strictRivals": 0,
+    "distinctiveStrict": false
+  },
+  "rivals": [
+    {
+      "id": "relocation",
+      "theme": "Moving home / relocation",
+      "broad": false,
+      "strict": false,
+      "score": 26.666666666666668,
+      "tone": "no activated theme"
+    },
+    {
+      "id": "initiation",
+      "theme": "Spiritual / personal development",
+      "broad": true,
+      "strict": false,
+      "score": 45,
+      "tone": "KP support only"
+    },
+    {
+      "id": "short_travel",
+      "theme": "Domestic / short travel theme",
+      "broad": false,
+      "strict": false,
+      "score": 13.333333333333334,
+      "tone": "no activated theme"
+    },
+    {
+      "id": "long_travel",
+      "theme": "International / long-distance travel theme",
+      "broad": true,
+      "strict": false,
+      "score": 45,
+      "tone": "KP support only"
+    },
+    {
+      "id": "visa_application",
+      "theme": "Visa / travel paperwork",
+      "broad": true,
+      "strict": false,
+      "score": 45,
+      "tone": "KP support only"
+    },
+    {
+      "id": "visa_approval",
+      "theme": "Visa approval / immigration administration theme",
+      "broad": true,
+      "strict": false,
+      "score": 60,
+      "tone": "KP support only"
+    },
+    {
+      "id": "permanent_relocation",
+      "theme": "Permanent relocation / settlement planning",
+      "broad": false,
+      "strict": false,
+      "score": 36.666666666666664,
+      "tone": "no activated theme"
+    }
+  ],
+  "summary": "Broad KP support; strict rule missed. 5/7 broad clock scenarios; four related routes also supported.",
+  "note": "One newly dated positive event on an existing archive profile. No controls; no predictive accuracy or probability. No tuning."
+}

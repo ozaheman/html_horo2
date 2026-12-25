@@ -368,7 +368,7 @@ function findNextPanchangTransition(fromDate, valueFn, maxDays) {
 // with the numbers shown elsewhere in the panel.
 // NOTE: Karana here uses the correct classical half-Tithi formula
 // (floor of the Moon-Sun angle / 6°) rather than the existing top-level
-// getKarana(tithiNum), which is a coarser whole-Tithi simplification and
+// getKarana(sunSid, moonSid), which resolves the exact half-Tithi and
 // can't actually locate the real intra-day Karana changeover.
 function panchangValueFns() {
   return {
@@ -732,7 +732,7 @@ function render24hDialSVG(items, currentFrac = 0.5, title = "24-Hour Wheel") {
 // ============================================================================
 
 window.PANCHANG_UI_TAB = 'panchang'; // 'panchang' | 'muhurt' | 'choghadiya' | 'hora' | 'lagna'
-window.PANCHANG_UI_TAB = 'hora'; // 'hora' | 'choghadiya' | 'muhurt' | 'lagna' | 'dial'
+
 
 
 function showPanchang(dateOverride) {
@@ -745,7 +745,6 @@ function showPanchang(dateOverride) {
     return;
   }
   const jday = jd(d.getFullYear(), d.getMonth() + 1, d.getDate(), 12);
-  const pos = getPos(d);
   const p = getPos(d);
   // Dates far outside the ephemeris's supported range (or any other position-fetch
   // failure) come back with missing/NaN planet data — bail out here with a clear
@@ -756,19 +755,15 @@ function showPanchang(dateOverride) {
   }
 
   // ---- Core Panchang calculations ----
-  const tithi = getTithi(jday);
+  // getPos(d) is sampled at 12:00 UTC, not the clock time shown by other tabs.
+  const selectedKarana = window.JANMA_KARANA.calculate(p.Sun.sid, p.Moon.sid);
+  const tithi = {num:selectedKarana.tithi, phase:selectedKarana.paksha, name:selectedKarana.tithiName};
   const vara = getVara(jday);
   const yogaIdxRaw = getYoga(p.Sun.sid, p.Moon.sid) - 1;
   const yogaIdx = isNaN(yogaIdxRaw) ? 0 : Math.max(0, Math.min(yogaIdxRaw, 26));
-  const karanaVal = getKarana(tithi.num);
-
   const varaNames = ['Sunday (Ravi)', 'Monday (Som)', 'Tuesday (Mangal)', 'Wednesday (Budh)', 'Thursday (Guru)', 'Friday (Shukra)', 'Saturday (Shani)'];
-  let kIdx = 0;
-  if (tithi.num === 1 && tithi.phase === 'Shukla') kIdx = 10;
-  else { const kIdxRaw = Math.max(0, karanaVal - 1) % 11; kIdx = isNaN(kIdxRaw) ? 0 : kIdxRaw; }
-
   const yData = P_YOGAS[yogaIdx] || P_YOGAS[0];
-  const kData = P_KARANAS[kIdx] || P_KARANAS[0];
+  const kData = P_KARANAS.find(k=>k.n===selectedKarana.name || (selectedKarana.name==='Kimstughna'&&k.n==='Kintughna') || (selectedKarana.name==='Vishti'&&k.n.startsWith('Vishti'))) || {n:selectedKarana.name,t:'Mixed'};
   const yCol = yData.t === 'Auspicious' ? 'var(--green)' : yData.t === 'Mixed' ? 'var(--gold)' : 'var(--rose)';
   const kCol = kData.t === 'Auspicious' ? 'var(--green)' : kData.t === 'Mixed' ? 'var(--gold)' : 'var(--rose)';
 
@@ -832,7 +827,7 @@ function showPanchang(dateOverride) {
   // ---- Day-spanning Hora / Choghadiya / Muhurt / Lagna lists ----
   const horaList = getDetailedHoraList(jday, BIRTH.lat, BIRTH.lon, BIRTH.utcOff, BIRTH_ASC?.sign, p.Moon?.nak);
   const chogList = getChogadiya(jday, BIRTH.lat, BIRTH.lon, BIRTH.utcOff) || [];
-  const muhurtList = getDetailedMuhurtList(jday, BIRTH.lat, BIRTH.lon, BIRTH.utcOff, pos.Moon?.nak);
+  const muhurtList = getDetailedMuhurtList(jday, BIRTH.lat, BIRTH.lon, BIRTH.utcOff, p.Moon?.nak);
   const lagnaList = getDailyLagnas(jday, BIRTH.lat, BIRTH.lon, BIRTH.utcOff);
 
   // Dur Muhurt: divides sunrise-to-sunset into 15 equal parts; specific
@@ -902,7 +897,7 @@ function showPanchang(dateOverride) {
             <strong style="color:var(--text);">Paksha:</strong> <span style="color:var(--cyan)">${tithi.phase}</span><br>
             <strong style="color:var(--text);">Nakshatra:</strong> <span style="color:var(--gold)">${p.Moon.nak}</span> <span style="color:var(--muted);font-size:9px;">(Pada ${p.Moon.pada} · Navamsha Rashi ${navamshaRashiNum(p.Moon.sid != null ? p.Moon.sid : (p.Moon.sn || 0) * 30 + parseFloat(p.Moon.deg || 0))})</span><br>
             <strong style="color:var(--text);">Yoga:</strong> <span style="color:${yCol}">${yogaIdx + 1}. ${yData.n}</span> <span style="font-size:9px;background:${yCol}22;color:${yCol};padding:1px 4px;border-radius:2px;">${yData.t}</span><br>
-            <strong style="color:var(--text);">Karana:</strong> <span style="color:${kCol}">${kData.n}</span> <span style="font-size:9px;background:${kCol}22;color:${kCol};padding:1px 4px;border-radius:2px;">${kData.t}</span><br>
+            <strong style="color:var(--text);">Karana (12:00 UTC sample):</strong> <span style="color:${kCol}">${selectedKarana.name} · ${selectedKarana.position}/60</span> <span style="font-size:9px;background:${kCol}22;color:${kCol};padding:1px 4px;border-radius:2px;">${kData.t}</span><br>
             <strong style="color:var(--text);">Anand Adi Yoga:</strong> <span style="color:var(--gold)">${curAnand}</span>
           </div>
           <div>
@@ -924,7 +919,8 @@ function showPanchang(dateOverride) {
         <hr style="border:0;border-top:1px solid var(--border);margin:10px 0;">
         <strong style="color:var(--text);font-size:11px;">Current Hora:</strong> <span id="curHoraDisplay" style="font-size:10px;">Loading...</span>
         ${vratFestivalHTML}
-      </div>`;
+      </div>
+      ${window.PANCHANGA_DEEP_PROFILE.render({sun:BIRTH_PLANETS.Sun?.sid,moon:BIRTH_PLANETS.Moon?.sid,day:BIRTH.date?.getDay(),karana:window.JANMA_KARANA.evaluate(BIRTH_PLANETS.Sun?.sid,BIRTH_PLANETS.Moon?.sid,{planets:BIRTH_PLANETS,asc:BIRTH_ASC,dasha:window.JANMA_KARANA.dashaContext(d)}),selected:selectedKarana,selectedLabel:'Selected date at 12:00 UTC',planets:BIRTH_PLANETS,at:(BIRTH_JD-2440587.5)*86400000,reference:(jday-2440587.5)*86400000})}`;
 
   } else if (activeTab === 'hora') {
     const dayHoras = horaList.filter(h => h.isDay);
@@ -2154,8 +2150,8 @@ function getYoga(sunSid, moonSid) {
   let sum = norm360(sunSid + moonSid);
   return Math.floor(sum / (360 / 27)) + 1;
 }
-function getKarana(tithiNum) {
-  return Math.floor((tithiNum - 1.5) / 1) + 1; // Simplification
+function getKarana(sunSid, moonSid) {
+  return window.JANMA_KARANA.calculate(sunSid, moonSid);
 }
 function getVara(jday) {
   return (Math.floor(jday + 1.5) % 7); // 0=Sun, 1=Mon...

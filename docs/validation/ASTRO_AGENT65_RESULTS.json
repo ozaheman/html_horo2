@@ -1,0 +1,6205 @@
+{
+  "version": "65.1-frozen",
+  "policy": {
+    "version": "65.1-frozen",
+    "mapping": "Transit sidereal longitude mapped by the same Agent56 varga formula as natal chart. Houses counted from fixed natal varga Ascendant; D1 projection shown separately. Slow planet D1 Parashari aspects; projected varga occupation screen only (no imported aspects).",
+    "node": "Mean nodes; occupation only, disputed node aspects excluded.",
+    "sampling": "Daily at 12:00 Dubai UTC+4; adjacent sampled dates grouped. No exact ingress, no interpolation, no claim of day precision. Point-sampled historical test uses local noon, independent from full-day KP screen.",
+    "activation": "Each event uses its already frozen core houses and declared divisional charts, excluding D1 from varga agreement; broad KP is a separate gate. Not a probability or outcome.",
+    "karakamsha": "Seven classical karakas by within-sign degree; eight-planet alternate reverses Rahu degree. Ties explicitly flagged. AK D9 sign is reference in D9, and separately projected to D1. No combination of distinct house references.",
+    "control": "Frozen before evaluation; previous archive inspected; new-person benchmark public and analyst not blind. Compare fixed baselines; no production promotion."
+  },
+  "people": [
+    {
+      "name": "Tom Hanks",
+      "birth": "https://www.astro.com/astro-databank/Hanks%2C_Tom",
+      "ak": "Venus",
+      "k": 5,
+      "clock": {
+        "1": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "2": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "3": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          5
+        ],
+        "4": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          5,
+          5
+        ],
+        "5": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          1,
+          1
+        ],
+        "6": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          6
+        ],
+        "7": [
+          9,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          11,
+          11
+        ],
+        "8": [
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4
+        ],
+        "9": [
+          7,
+          7,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          9,
+          9
+        ],
+        "10": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "11": [
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          7
+        ],
+        "12": [
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          5,
+          5
+        ],
+        "16": [
+          5,
+          6,
+          6,
+          6,
+          7,
+          7,
+          7,
+          7,
+          7,
+          8,
+          8
+        ],
+        "20": [
+          0,
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          4,
+          5
+        ],
+        "24": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          4
+        ],
+        "27": [
+          10,
+          11,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          3,
+          4
+        ],
+        "30": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          1,
+          1
+        ],
+        "40": [
+          9,
+          11,
+          0,
+          1,
+          1,
+          2,
+          2,
+          2,
+          3,
+          6,
+          8
+        ],
+        "45": [
+          6,
+          7,
+          9,
+          10,
+          10,
+          10,
+          11,
+          11,
+          0,
+          8,
+          10
+        ],
+        "60": [
+          6,
+          8,
+          10,
+          0,
+          0,
+          1,
+          1,
+          1,
+          3,
+          6,
+          8
+        ],
+        "81": [
+          8,
+          11,
+          2,
+          3,
+          4,
+          4,
+          5,
+          6,
+          7,
+          10,
+          1
+        ],
+        "108": [
+          2,
+          6,
+          10,
+          1,
+          1,
+          2,
+          3,
+          4,
+          6,
+          10,
+          2
+        ],
+        "144": [
+          4,
+          9,
+          1,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          7,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Jodie Foster",
+      "birth": "https://www.astro.com/adbvip/adbvip_11_19.htm?lang=r&nho2=432788&nhor=1",
+      "ak": "Mars",
+      "k": 10,
+      "clock": {
+        "1": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "2": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "3": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "4": [
+          1,
+          1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "5": [
+          9,
+          9,
+          9,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "6": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          11,
+          11,
+          11,
+          11
+        ],
+        "7": [
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          7
+        ],
+        "8": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3
+        ],
+        "9": [
+          9,
+          9,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          11,
+          11
+        ],
+        "10": [
+          10,
+          10,
+          10,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          0
+        ],
+        "11": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3
+        ],
+        "12": [
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5,
+          5,
+          6
+        ],
+        "16": [
+          3,
+          3,
+          4,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5,
+          6,
+          6
+        ],
+        "20": [
+          10,
+          10,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        "24": [
+          8,
+          8,
+          9,
+          10,
+          10,
+          10,
+          10,
+          11,
+          11,
+          0,
+          1
+        ],
+        "27": [
+          4,
+          5,
+          6,
+          6,
+          6,
+          7,
+          7,
+          7,
+          8,
+          9,
+          10
+        ],
+        "30": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          7,
+          7,
+          7,
+          7
+        ],
+        "40": [
+          10,
+          11,
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          4,
+          5,
+          7
+        ],
+        "45": [
+          0,
+          1,
+          3,
+          4,
+          4,
+          4,
+          5,
+          5,
+          6,
+          8,
+          9
+        ],
+        "60": [
+          1,
+          3,
+          6,
+          7,
+          7,
+          8,
+          8,
+          9,
+          10,
+          0,
+          2
+        ],
+        "81": [
+          0,
+          3,
+          6,
+          8,
+          8,
+          9,
+          9,
+          10,
+          0,
+          3,
+          6
+        ],
+        "108": [
+          1,
+          5,
+          10,
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          11,
+          3
+        ],
+        "144": [
+          9,
+          2,
+          8,
+          11,
+          0,
+          2,
+          3,
+          5,
+          8,
+          1,
+          7
+        ]
+      }
+    },
+    {
+      "name": "John Nash",
+      "birth": "https://www.astro.com/adbvip/adbvip_06_13.htm?lang=r&nho2=31&nhor=1",
+      "ak": "Sun",
+      "k": 5,
+      "clock": {
+        "1": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "2": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "3": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "4": [
+          8,
+          8,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11
+        ],
+        "5": [
+          2,
+          2,
+          2,
+          2,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "6": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5,
+          5
+        ],
+        "7": [
+          6,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          8,
+          8
+        ],
+        "8": [
+          9,
+          9,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          11,
+          11
+        ],
+        "9": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "10": [
+          9,
+          9,
+          9,
+          9,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          11
+        ],
+        "11": [
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          7,
+          7,
+          8
+        ],
+        "12": [
+          10,
+          10,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          0,
+          0,
+          0
+        ],
+        "16": [
+          7,
+          7,
+          8,
+          8,
+          8,
+          8,
+          9,
+          9,
+          9,
+          10,
+          10
+        ],
+        "20": [
+          6,
+          6,
+          7,
+          7,
+          8,
+          8,
+          8,
+          8,
+          8,
+          9,
+          10
+        ],
+        "24": [
+          8,
+          9,
+          10,
+          11,
+          11,
+          11,
+          11,
+          11,
+          0,
+          1,
+          1
+        ],
+        "27": [
+          0,
+          1,
+          2,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          5,
+          6
+        ],
+        "30": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          6,
+          6,
+          6
+        ],
+        "40": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          8,
+          8,
+          8,
+          9,
+          11,
+          0
+        ],
+        "45": [
+          3,
+          5,
+          6,
+          7,
+          8,
+          8,
+          8,
+          9,
+          9,
+          11,
+          1
+        ],
+        "60": [
+          8,
+          10,
+          0,
+          1,
+          2,
+          2,
+          2,
+          3,
+          4,
+          6,
+          8
+        ],
+        "81": [
+          2,
+          5,
+          8,
+          10,
+          10,
+          11,
+          0,
+          0,
+          2,
+          5,
+          8
+        ],
+        "108": [
+          3,
+          7,
+          11,
+          2,
+          3,
+          4,
+          5,
+          5,
+          8,
+          11,
+          4
+        ],
+        "144": [
+          3,
+          8,
+          2,
+          5,
+          6,
+          7,
+          8,
+          9,
+          1,
+          6,
+          11
+        ]
+      }
+    }
+  ],
+  "rows": [
+    {
+      "person": "Tom Hanks",
+      "date": "1989-03-29",
+      "route": "academy_award",
+      "label": "Big",
+      "source": "https://www.oscars.org/oscars/ceremonies/1989",
+      "positive": false,
+      "controlScope": "Named individual acting nominee did not win at this ceremony, not a general no-event period",
+      "md": "Venus",
+      "ad": "Rahu",
+      "pd": "Mercury",
+      "methods": {
+        "KP_broad": false,
+        "KP_strict": false,
+        "CSL_AD_SL": false,
+        "CSL_AD_SSL": false,
+        "CSL_AD_SL_SSL": false,
+        "Jupiter_lagna": true,
+        "Saturn_lagna": true,
+        "Rahu_lagna": false,
+        "Ketu_lagna": false,
+        "Double_lagna": false,
+        "Jupiter_moon": true,
+        "Saturn_moon": false,
+        "Rahu_moon": false,
+        "Ketu_moon": false,
+        "Double_moon": false,
+        "Jupiter_projected": true,
+        "Saturn_projected": true,
+        "Rahu_projected": false,
+        "Ketu_projected": false,
+        "Double_projected": false,
+        "Karakamsha_D9_AD": false,
+        "Karakamsha_D1_AD": false,
+        "Varga_any": true,
+        "Varga_all": false,
+        "Varga_JS": false,
+        "Always": true,
+        "Never": false,
+        "Development_majority": true
+      },
+      "prior": 0.5,
+      "detail": {
+        "d1": {
+          "Jupiter_lagna": true,
+          "Saturn_lagna": true,
+          "Rahu_lagna": false,
+          "Ketu_lagna": false,
+          "Double_lagna": false,
+          "Jupiter_moon": true,
+          "Saturn_moon": false,
+          "Rahu_moon": false,
+          "Ketu_moon": false,
+          "Double_moon": false,
+          "Jupiter_projected": true,
+          "Saturn_projected": true,
+          "Rahu_projected": false,
+          "Ketu_projected": false,
+          "Double_projected": false
+        },
+        "vargas": [
+          {
+            "d": 5,
+            "rows": [
+              {
+                "g": "Jupiter",
+                "s": 5,
+                "h": 12,
+                "d1Projected": 8,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Saturn",
+                "s": 2,
+                "h": 9,
+                "d1Projected": 3,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Rahu",
+                "s": 10,
+                "h": 5,
+                "d1Projected": 5,
+                "sameNatal": [
+                  "Jupiter"
+                ],
+                "supported": true
+              },
+              {
+                "g": "Ketu",
+                "s": 10,
+                "h": 5,
+                "d1Projected": 11,
+                "sameNatal": [
+                  "Jupiter"
+                ],
+                "supported": true
+              }
+            ],
+            "fast": [
+              "Moon"
+            ],
+            "active": true,
+            "double": false
+          },
+          {
+            "d": 10,
+            "rows": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "h": 12,
+                "d1Projected": 1,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Saturn",
+                "s": 2,
+                "h": 2,
+                "d1Projected": 8,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Rahu",
+                "s": 1,
+                "h": 1,
+                "d1Projected": 10,
+                "sameNatal": [
+                  "Ketu"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Ketu",
+                "s": 7,
+                "h": 7,
+                "d1Projected": 4,
+                "sameNatal": [
+                  "Rahu"
+                ],
+                "supported": false
+              }
+            ],
+            "fast": [
+              "Moon",
+              "Mercury",
+              "Venus"
+            ],
+            "active": false,
+            "double": false
+          }
+        ],
+        "methods": {
+          "Jupiter_lagna": true,
+          "Saturn_lagna": true,
+          "Rahu_lagna": false,
+          "Ketu_lagna": false,
+          "Double_lagna": false,
+          "Jupiter_moon": true,
+          "Saturn_moon": false,
+          "Rahu_moon": false,
+          "Ketu_moon": false,
+          "Double_moon": false,
+          "Jupiter_projected": true,
+          "Saturn_projected": true,
+          "Rahu_projected": false,
+          "Ketu_projected": false,
+          "Double_projected": false,
+          "Karakamsha_D9_AD": false,
+          "Karakamsha_D1_AD": false,
+          "Varga_any": true,
+          "Varga_all": false,
+          "Varga_JS": false
+        }
+      }
+    },
+    {
+      "person": "Tom Hanks",
+      "date": "1994-03-21",
+      "route": "academy_award",
+      "label": "Philadelphia",
+      "source": "https://www.oscars.org/oscars/ceremonies/1994",
+      "positive": true,
+      "controlScope": null,
+      "md": "Venus",
+      "ad": "Saturn",
+      "pd": "Mercury",
+      "methods": {
+        "KP_broad": false,
+        "KP_strict": false,
+        "CSL_AD_SL": false,
+        "CSL_AD_SSL": false,
+        "CSL_AD_SL_SSL": false,
+        "Jupiter_lagna": true,
+        "Saturn_lagna": false,
+        "Rahu_lagna": false,
+        "Ketu_lagna": true,
+        "Double_lagna": false,
+        "Jupiter_moon": true,
+        "Saturn_moon": true,
+        "Rahu_moon": true,
+        "Ketu_moon": true,
+        "Double_moon": true,
+        "Jupiter_projected": true,
+        "Saturn_projected": false,
+        "Rahu_projected": false,
+        "Ketu_projected": false,
+        "Double_projected": false,
+        "Karakamsha_D9_AD": true,
+        "Karakamsha_D1_AD": false,
+        "Varga_any": true,
+        "Varga_all": false,
+        "Varga_JS": false,
+        "Always": true,
+        "Never": false,
+        "Development_majority": true
+      },
+      "prior": 0.5,
+      "detail": {
+        "d1": {
+          "Jupiter_lagna": true,
+          "Saturn_lagna": false,
+          "Rahu_lagna": false,
+          "Ketu_lagna": true,
+          "Double_lagna": false,
+          "Jupiter_moon": true,
+          "Saturn_moon": true,
+          "Rahu_moon": true,
+          "Ketu_moon": true,
+          "Double_moon": true,
+          "Jupiter_projected": true,
+          "Saturn_projected": false,
+          "Rahu_projected": false,
+          "Ketu_projected": false,
+          "Double_projected": false
+        },
+        "vargas": [
+          {
+            "d": 5,
+            "rows": [
+              {
+                "g": "Jupiter",
+                "s": 2,
+                "h": 9,
+                "d1Projected": 1,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Saturn",
+                "s": 8,
+                "h": 3,
+                "d1Projected": 5,
+                "sameNatal": [
+                  "Mercury"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Rahu",
+                "s": 1,
+                "h": 8,
+                "d1Projected": 2,
+                "sameNatal": [
+                  "Saturn"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "h": 8,
+                "d1Projected": 8,
+                "sameNatal": [
+                  "Saturn"
+                ],
+                "supported": false
+              }
+            ],
+            "fast": [
+              "Mercury"
+            ],
+            "active": false,
+            "double": false
+          },
+          {
+            "d": 10,
+            "rows": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "h": 12,
+                "d1Projected": 6,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Saturn",
+                "s": 2,
+                "h": 2,
+                "d1Projected": 10,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Rahu",
+                "s": 4,
+                "h": 4,
+                "d1Projected": 7,
+                "sameNatal": [
+                  "Moon",
+                  "Saturn"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Ketu",
+                "s": 10,
+                "h": 10,
+                "d1Projected": 1,
+                "sameNatal": [
+                  "Sun"
+                ],
+                "supported": true
+              }
+            ],
+            "fast": [],
+            "active": true,
+            "double": false
+          }
+        ],
+        "methods": {
+          "Jupiter_lagna": true,
+          "Saturn_lagna": false,
+          "Rahu_lagna": false,
+          "Ketu_lagna": true,
+          "Double_lagna": false,
+          "Jupiter_moon": true,
+          "Saturn_moon": true,
+          "Rahu_moon": true,
+          "Ketu_moon": true,
+          "Double_moon": true,
+          "Jupiter_projected": true,
+          "Saturn_projected": false,
+          "Rahu_projected": false,
+          "Ketu_projected": false,
+          "Double_projected": false,
+          "Karakamsha_D9_AD": true,
+          "Karakamsha_D1_AD": false,
+          "Varga_any": true,
+          "Varga_all": false,
+          "Varga_JS": false
+        }
+      }
+    },
+    {
+      "person": "Tom Hanks",
+      "date": "1995-03-27",
+      "route": "academy_award",
+      "label": "Forrest Gump",
+      "source": "https://www.oscars.org/oscars/ceremonies/1995",
+      "positive": true,
+      "controlScope": null,
+      "md": "Venus",
+      "ad": "Saturn",
+      "pd": "Sun",
+      "methods": {
+        "KP_broad": false,
+        "KP_strict": false,
+        "CSL_AD_SL": false,
+        "CSL_AD_SSL": false,
+        "CSL_AD_SL_SSL": false,
+        "Jupiter_lagna": true,
+        "Saturn_lagna": false,
+        "Rahu_lagna": false,
+        "Ketu_lagna": false,
+        "Double_lagna": false,
+        "Jupiter_moon": true,
+        "Saturn_moon": true,
+        "Rahu_moon": false,
+        "Ketu_moon": true,
+        "Double_moon": true,
+        "Jupiter_projected": true,
+        "Saturn_projected": false,
+        "Rahu_projected": false,
+        "Ketu_projected": false,
+        "Double_projected": false,
+        "Karakamsha_D9_AD": true,
+        "Karakamsha_D1_AD": false,
+        "Varga_any": true,
+        "Varga_all": false,
+        "Varga_JS": true,
+        "Always": true,
+        "Never": false,
+        "Development_majority": true
+      },
+      "prior": 0.5,
+      "detail": {
+        "d1": {
+          "Jupiter_lagna": true,
+          "Saturn_lagna": false,
+          "Rahu_lagna": false,
+          "Ketu_lagna": false,
+          "Double_lagna": false,
+          "Jupiter_moon": true,
+          "Saturn_moon": true,
+          "Rahu_moon": false,
+          "Ketu_moon": true,
+          "Double_moon": true,
+          "Jupiter_projected": true,
+          "Saturn_projected": false,
+          "Rahu_projected": false,
+          "Ketu_projected": false,
+          "Double_projected": false
+        },
+        "vargas": [
+          {
+            "d": 5,
+            "rows": [
+              {
+                "g": "Jupiter",
+                "s": 9,
+                "h": 4,
+                "d1Projected": 2,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Saturn",
+                "s": 2,
+                "h": 9,
+                "d1Projected": 5,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Rahu",
+                "s": 8,
+                "h": 3,
+                "d1Projected": 1,
+                "sameNatal": [
+                  "Mercury"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Ketu",
+                "s": 8,
+                "h": 3,
+                "d1Projected": 7,
+                "sameNatal": [
+                  "Mercury"
+                ],
+                "supported": false
+              }
+            ],
+            "fast": [],
+            "active": false,
+            "double": false
+          },
+          {
+            "d": 10,
+            "rows": [
+              {
+                "g": "Jupiter",
+                "s": 10,
+                "h": 10,
+                "d1Projected": 7,
+                "sameNatal": [
+                  "Sun"
+                ],
+                "supported": true
+              },
+              {
+                "g": "Saturn",
+                "s": 5,
+                "h": 5,
+                "d1Projected": 10,
+                "sameNatal": [],
+                "supported": true
+              },
+              {
+                "g": "Rahu",
+                "s": 10,
+                "h": 10,
+                "d1Projected": 6,
+                "sameNatal": [
+                  "Sun"
+                ],
+                "supported": true
+              },
+              {
+                "g": "Ketu",
+                "s": 4,
+                "h": 4,
+                "d1Projected": 12,
+                "sameNatal": [
+                  "Moon",
+                  "Saturn"
+                ],
+                "supported": false
+              }
+            ],
+            "fast": [
+              "Sun",
+              "Moon",
+              "Mars",
+              "Venus"
+            ],
+            "active": true,
+            "double": true
+          }
+        ],
+        "methods": {
+          "Jupiter_lagna": true,
+          "Saturn_lagna": false,
+          "Rahu_lagna": false,
+          "Ketu_lagna": false,
+          "Double_lagna": false,
+          "Jupiter_moon": true,
+          "Saturn_moon": true,
+          "Rahu_moon": false,
+          "Ketu_moon": true,
+          "Double_moon": true,
+          "Jupiter_projected": true,
+          "Saturn_projected": false,
+          "Rahu_projected": false,
+          "Ketu_projected": false,
+          "Double_projected": false,
+          "Karakamsha_D9_AD": true,
+          "Karakamsha_D1_AD": false,
+          "Varga_any": true,
+          "Varga_all": false,
+          "Varga_JS": true
+        }
+      }
+    },
+    {
+      "person": "Tom Hanks",
+      "date": "1999-03-21",
+      "route": "academy_award",
+      "label": "Saving Private Ryan",
+      "source": "https://www.oscars.org/oscars/ceremonies/1999",
+      "positive": false,
+      "controlScope": "Named individual acting nominee did not win at this ceremony, not a general no-event period",
+      "md": "Venus",
+      "ad": "Mercury",
+      "pd": "Saturn",
+      "methods": {
+        "KP_broad": false,
+        "KP_strict": false,
+        "CSL_AD_SL": false,
+        "CSL_AD_SSL": false,
+        "CSL_AD_SL_SSL": false,
+        "Jupiter_lagna": false,
+        "Saturn_lagna": true,
+        "Rahu_lagna": false,
+        "Ketu_lagna": false,
+        "Double_lagna": false,
+        "Jupiter_moon": true,
+        "Saturn_moon": true,
+        "Rahu_moon": false,
+        "Ketu_moon": false,
+        "Double_moon": false,
+        "Jupiter_projected": true,
+        "Saturn_projected": true,
+        "Rahu_projected": true,
+        "Ketu_projected": true,
+        "Double_projected": false,
+        "Karakamsha_D9_AD": true,
+        "Karakamsha_D1_AD": true,
+        "Varga_any": true,
+        "Varga_all": true,
+        "Varga_JS": false,
+        "Always": true,
+        "Never": false,
+        "Development_majority": true
+      },
+      "prior": 0.5,
+      "detail": {
+        "d1": {
+          "Jupiter_lagna": false,
+          "Saturn_lagna": true,
+          "Rahu_lagna": false,
+          "Ketu_lagna": false,
+          "Double_lagna": false,
+          "Jupiter_moon": true,
+          "Saturn_moon": true,
+          "Rahu_moon": false,
+          "Ketu_moon": false,
+          "Double_moon": false,
+          "Jupiter_projected": true,
+          "Saturn_projected": true,
+          "Rahu_projected": true,
+          "Ketu_projected": true,
+          "Double_projected": false
+        },
+        "vargas": [
+          {
+            "d": 5,
+            "rows": [
+              {
+                "g": "Jupiter",
+                "s": 11,
+                "h": 6,
+                "d1Projected": 6,
+                "sameNatal": [
+                  "Moon",
+                  "Rahu",
+                  "Ketu"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Saturn",
+                "s": 10,
+                "h": 5,
+                "d1Projected": 7,
+                "sameNatal": [
+                  "Jupiter"
+                ],
+                "supported": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "h": 2,
+                "d1Projected": 10,
+                "sameNatal": [
+                  "Venus"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Ketu",
+                "s": 7,
+                "h": 2,
+                "d1Projected": 4,
+                "sameNatal": [
+                  "Venus"
+                ],
+                "supported": false
+              }
+            ],
+            "fast": [
+              "Venus"
+            ],
+            "active": true,
+            "double": false
+          },
+          {
+            "d": 10,
+            "rows": [
+              {
+                "g": "Jupiter",
+                "s": 11,
+                "h": 11,
+                "d1Projected": 11,
+                "sameNatal": [],
+                "supported": true
+              },
+              {
+                "g": "Saturn",
+                "s": 2,
+                "h": 2,
+                "d1Projected": 12,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "h": 7,
+                "d1Projected": 3,
+                "sameNatal": [
+                  "Rahu"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "h": 1,
+                "d1Projected": 9,
+                "sameNatal": [
+                  "Ketu"
+                ],
+                "supported": false
+              }
+            ],
+            "fast": [],
+            "active": true,
+            "double": false
+          }
+        ],
+        "methods": {
+          "Jupiter_lagna": false,
+          "Saturn_lagna": true,
+          "Rahu_lagna": false,
+          "Ketu_lagna": false,
+          "Double_lagna": false,
+          "Jupiter_moon": true,
+          "Saturn_moon": true,
+          "Rahu_moon": false,
+          "Ketu_moon": false,
+          "Double_moon": false,
+          "Jupiter_projected": true,
+          "Saturn_projected": true,
+          "Rahu_projected": true,
+          "Ketu_projected": true,
+          "Double_projected": false,
+          "Karakamsha_D9_AD": true,
+          "Karakamsha_D1_AD": true,
+          "Varga_any": true,
+          "Varga_all": true,
+          "Varga_JS": false
+        }
+      }
+    },
+    {
+      "person": "Tom Hanks",
+      "date": "2001-03-25",
+      "route": "academy_award",
+      "label": "Cast Away",
+      "source": "https://www.oscars.org/oscars/ceremonies/2001",
+      "positive": false,
+      "controlScope": "Named individual acting nominee did not win at this ceremony, not a general no-event period",
+      "md": "Sun",
+      "ad": "Moon",
+      "pd": "Mercury",
+      "methods": {
+        "KP_broad": false,
+        "KP_strict": false,
+        "CSL_AD_SL": false,
+        "CSL_AD_SSL": false,
+        "CSL_AD_SL_SSL": false,
+        "Jupiter_lagna": true,
+        "Saturn_lagna": true,
+        "Rahu_lagna": true,
+        "Ketu_lagna": true,
+        "Double_lagna": true,
+        "Jupiter_moon": true,
+        "Saturn_moon": true,
+        "Rahu_moon": false,
+        "Ketu_moon": false,
+        "Double_moon": true,
+        "Jupiter_projected": true,
+        "Saturn_projected": true,
+        "Rahu_projected": true,
+        "Ketu_projected": false,
+        "Double_projected": false,
+        "Karakamsha_D9_AD": false,
+        "Karakamsha_D1_AD": true,
+        "Varga_any": true,
+        "Varga_all": false,
+        "Varga_JS": false,
+        "Always": true,
+        "Never": false,
+        "Development_majority": true
+      },
+      "prior": 0.5,
+      "detail": {
+        "d1": {
+          "Jupiter_lagna": true,
+          "Saturn_lagna": true,
+          "Rahu_lagna": true,
+          "Ketu_lagna": true,
+          "Double_lagna": true,
+          "Jupiter_moon": true,
+          "Saturn_moon": true,
+          "Rahu_moon": false,
+          "Ketu_moon": false,
+          "Double_moon": true,
+          "Jupiter_projected": true,
+          "Saturn_projected": true,
+          "Rahu_projected": true,
+          "Ketu_projected": false,
+          "Double_projected": false
+        },
+        "vargas": [
+          {
+            "d": 5,
+            "rows": [
+              {
+                "g": "Jupiter",
+                "s": 11,
+                "h": 6,
+                "d1Projected": 8,
+                "sameNatal": [
+                  "Moon",
+                  "Rahu",
+                  "Ketu"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Saturn",
+                "s": 1,
+                "h": 8,
+                "d1Projected": 8,
+                "sameNatal": [
+                  "Saturn"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Rahu",
+                "s": 8,
+                "h": 3,
+                "d1Projected": 9,
+                "sameNatal": [
+                  "Mercury"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Ketu",
+                "s": 8,
+                "h": 3,
+                "d1Projected": 3,
+                "sameNatal": [
+                  "Mercury"
+                ],
+                "supported": false
+              }
+            ],
+            "fast": [],
+            "active": false,
+            "double": false
+          },
+          {
+            "d": 10,
+            "rows": [
+              {
+                "g": "Jupiter",
+                "s": 1,
+                "h": 1,
+                "d1Projected": 1,
+                "sameNatal": [
+                  "Ketu"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Saturn",
+                "s": 10,
+                "h": 10,
+                "d1Projected": 1,
+                "sameNatal": [
+                  "Sun"
+                ],
+                "supported": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "h": 7,
+                "d1Projected": 2,
+                "sameNatal": [
+                  "Rahu"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "h": 1,
+                "d1Projected": 8,
+                "sameNatal": [
+                  "Ketu"
+                ],
+                "supported": false
+              }
+            ],
+            "fast": [
+              "Sun",
+              "Mars"
+            ],
+            "active": true,
+            "double": false
+          }
+        ],
+        "methods": {
+          "Jupiter_lagna": true,
+          "Saturn_lagna": true,
+          "Rahu_lagna": true,
+          "Ketu_lagna": true,
+          "Double_lagna": true,
+          "Jupiter_moon": true,
+          "Saturn_moon": true,
+          "Rahu_moon": false,
+          "Ketu_moon": false,
+          "Double_moon": true,
+          "Jupiter_projected": true,
+          "Saturn_projected": true,
+          "Rahu_projected": true,
+          "Ketu_projected": false,
+          "Double_projected": false,
+          "Karakamsha_D9_AD": false,
+          "Karakamsha_D1_AD": true,
+          "Varga_any": true,
+          "Varga_all": false,
+          "Varga_JS": false
+        }
+      }
+    },
+    {
+      "person": "Tom Hanks",
+      "date": "2020-02-09",
+      "route": "academy_award",
+      "label": "A Beautiful Day in the Neighborhood",
+      "source": "https://www.oscars.org/oscars/ceremonies/2020",
+      "positive": false,
+      "controlScope": "Named individual acting nominee did not win at this ceremony, not a general no-event period",
+      "md": "Mars",
+      "ad": "Mercury",
+      "pd": "Mercury",
+      "methods": {
+        "KP_broad": false,
+        "KP_strict": false,
+        "CSL_AD_SL": false,
+        "CSL_AD_SSL": false,
+        "CSL_AD_SL_SSL": false,
+        "Jupiter_lagna": true,
+        "Saturn_lagna": false,
+        "Rahu_lagna": true,
+        "Ketu_lagna": true,
+        "Double_lagna": false,
+        "Jupiter_moon": true,
+        "Saturn_moon": false,
+        "Rahu_moon": false,
+        "Ketu_moon": false,
+        "Double_moon": false,
+        "Jupiter_projected": true,
+        "Saturn_projected": true,
+        "Rahu_projected": true,
+        "Ketu_projected": false,
+        "Double_projected": false,
+        "Karakamsha_D9_AD": true,
+        "Karakamsha_D1_AD": true,
+        "Varga_any": true,
+        "Varga_all": true,
+        "Varga_JS": false,
+        "Always": true,
+        "Never": false,
+        "Development_majority": true
+      },
+      "prior": 0.5,
+      "detail": {
+        "d1": {
+          "Jupiter_lagna": true,
+          "Saturn_lagna": false,
+          "Rahu_lagna": true,
+          "Ketu_lagna": true,
+          "Double_lagna": false,
+          "Jupiter_moon": true,
+          "Saturn_moon": false,
+          "Rahu_moon": false,
+          "Ketu_moon": false,
+          "Double_moon": false,
+          "Jupiter_projected": true,
+          "Saturn_projected": true,
+          "Rahu_projected": true,
+          "Ketu_projected": false,
+          "Double_projected": false
+        },
+        "vargas": [
+          {
+            "d": 5,
+            "rows": [
+              {
+                "g": "Jupiter",
+                "s": 2,
+                "h": 9,
+                "d1Projected": 3,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Saturn",
+                "s": 1,
+                "h": 8,
+                "d1Projected": 4,
+                "sameNatal": [
+                  "Saturn"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Rahu",
+                "s": 10,
+                "h": 5,
+                "d1Projected": 9,
+                "sameNatal": [
+                  "Jupiter"
+                ],
+                "supported": true
+              },
+              {
+                "g": "Ketu",
+                "s": 10,
+                "h": 5,
+                "d1Projected": 3,
+                "sameNatal": [
+                  "Jupiter"
+                ],
+                "supported": true
+              }
+            ],
+            "fast": [],
+            "active": true,
+            "double": false
+          },
+          {
+            "d": 10,
+            "rows": [
+              {
+                "g": "Jupiter",
+                "s": 3,
+                "h": 3,
+                "d1Projected": 8,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Saturn",
+                "s": 5,
+                "h": 5,
+                "d1Projected": 9,
+                "sameNatal": [],
+                "supported": true
+              },
+              {
+                "g": "Rahu",
+                "s": 5,
+                "h": 5,
+                "d1Projected": 2,
+                "sameNatal": [],
+                "supported": true
+              },
+              {
+                "g": "Ketu",
+                "s": 11,
+                "h": 11,
+                "d1Projected": 8,
+                "sameNatal": [],
+                "supported": true
+              }
+            ],
+            "fast": [
+              "Moon"
+            ],
+            "active": true,
+            "double": false
+          }
+        ],
+        "methods": {
+          "Jupiter_lagna": true,
+          "Saturn_lagna": false,
+          "Rahu_lagna": true,
+          "Ketu_lagna": true,
+          "Double_lagna": false,
+          "Jupiter_moon": true,
+          "Saturn_moon": false,
+          "Rahu_moon": false,
+          "Ketu_moon": false,
+          "Double_moon": false,
+          "Jupiter_projected": true,
+          "Saturn_projected": true,
+          "Rahu_projected": true,
+          "Ketu_projected": false,
+          "Double_projected": false,
+          "Karakamsha_D9_AD": true,
+          "Karakamsha_D1_AD": true,
+          "Varga_any": true,
+          "Varga_all": true,
+          "Varga_JS": false
+        }
+      }
+    },
+    {
+      "person": "Jodie Foster",
+      "date": "1977-03-28",
+      "route": "academy_award",
+      "label": "Taxi Driver",
+      "source": "https://www.oscars.org/oscars/ceremonies/1977",
+      "positive": false,
+      "controlScope": "Named individual acting nominee did not win at this ceremony, not a general no-event period",
+      "md": "Venus",
+      "ad": "Jupiter",
+      "pd": "Rahu",
+      "methods": {
+        "KP_broad": false,
+        "KP_strict": false,
+        "CSL_AD_SL": false,
+        "CSL_AD_SSL": false,
+        "CSL_AD_SL_SSL": false,
+        "Jupiter_lagna": true,
+        "Saturn_lagna": true,
+        "Rahu_lagna": false,
+        "Ketu_lagna": false,
+        "Double_lagna": true,
+        "Jupiter_moon": true,
+        "Saturn_moon": false,
+        "Rahu_moon": false,
+        "Ketu_moon": false,
+        "Double_moon": false,
+        "Jupiter_projected": true,
+        "Saturn_projected": false,
+        "Rahu_projected": false,
+        "Ketu_projected": false,
+        "Double_projected": false,
+        "Karakamsha_D9_AD": false,
+        "Karakamsha_D1_AD": false,
+        "Varga_any": true,
+        "Varga_all": false,
+        "Varga_JS": false,
+        "Always": true,
+        "Never": false,
+        "Development_majority": true
+      },
+      "prior": 0.5,
+      "detail": {
+        "d1": {
+          "Jupiter_lagna": true,
+          "Saturn_lagna": true,
+          "Rahu_lagna": false,
+          "Ketu_lagna": false,
+          "Double_lagna": true,
+          "Jupiter_moon": true,
+          "Saturn_moon": false,
+          "Rahu_moon": false,
+          "Ketu_moon": false,
+          "Double_moon": false,
+          "Jupiter_projected": true,
+          "Saturn_projected": false,
+          "Rahu_projected": false,
+          "Ketu_projected": false,
+          "Double_projected": false
+        },
+        "vargas": [
+          {
+            "d": 5,
+            "rows": [
+              {
+                "g": "Jupiter",
+                "s": 1,
+                "h": 7,
+                "d1Projected": 7,
+                "sameNatal": [
+                  "Sun",
+                  "Mercury"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Saturn",
+                "s": 11,
+                "h": 5,
+                "d1Projected": 9,
+                "sameNatal": [
+                  "Saturn"
+                ],
+                "supported": true
+              },
+              {
+                "g": "Rahu",
+                "s": 0,
+                "h": 6,
+                "d1Projected": 12,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Ketu",
+                "s": 0,
+                "h": 6,
+                "d1Projected": 6,
+                "sameNatal": [],
+                "supported": false
+              }
+            ],
+            "fast": [
+              "Sun"
+            ],
+            "active": true,
+            "double": false
+          },
+          {
+            "d": 10,
+            "rows": [
+              {
+                "g": "Jupiter",
+                "s": 10,
+                "h": 12,
+                "d1Projected": 3,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Saturn",
+                "s": 4,
+                "h": 6,
+                "d1Projected": 5,
+                "sameNatal": [
+                  "Sun"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Rahu",
+                "s": 6,
+                "h": 8,
+                "d1Projected": 8,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Ketu",
+                "s": 0,
+                "h": 2,
+                "d1Projected": 2,
+                "sameNatal": [],
+                "supported": false
+              }
+            ],
+            "fast": [],
+            "active": false,
+            "double": false
+          }
+        ],
+        "methods": {
+          "Jupiter_lagna": true,
+          "Saturn_lagna": true,
+          "Rahu_lagna": false,
+          "Ketu_lagna": false,
+          "Double_lagna": true,
+          "Jupiter_moon": true,
+          "Saturn_moon": false,
+          "Rahu_moon": false,
+          "Ketu_moon": false,
+          "Double_moon": false,
+          "Jupiter_projected": true,
+          "Saturn_projected": false,
+          "Rahu_projected": false,
+          "Ketu_projected": false,
+          "Double_projected": false,
+          "Karakamsha_D9_AD": false,
+          "Karakamsha_D1_AD": false,
+          "Varga_any": true,
+          "Varga_all": false,
+          "Varga_JS": false
+        }
+      }
+    },
+    {
+      "person": "Jodie Foster",
+      "date": "1989-03-29",
+      "route": "academy_award",
+      "label": "The Accused",
+      "source": "https://www.oscars.org/oscars/ceremonies/1989",
+      "positive": true,
+      "controlScope": null,
+      "md": "Sun",
+      "ad": "Mercury",
+      "pd": "Saturn",
+      "methods": {
+        "KP_broad": false,
+        "KP_strict": false,
+        "CSL_AD_SL": false,
+        "CSL_AD_SSL": false,
+        "CSL_AD_SL_SSL": false,
+        "Jupiter_lagna": true,
+        "Saturn_lagna": true,
+        "Rahu_lagna": false,
+        "Ketu_lagna": true,
+        "Double_lagna": true,
+        "Jupiter_moon": true,
+        "Saturn_moon": true,
+        "Rahu_moon": false,
+        "Ketu_moon": false,
+        "Double_moon": false,
+        "Jupiter_projected": true,
+        "Saturn_projected": true,
+        "Rahu_projected": false,
+        "Ketu_projected": false,
+        "Double_projected": false,
+        "Karakamsha_D9_AD": false,
+        "Karakamsha_D1_AD": true,
+        "Varga_any": true,
+        "Varga_all": false,
+        "Varga_JS": false,
+        "Always": true,
+        "Never": false,
+        "Development_majority": true
+      },
+      "prior": 0.5,
+      "detail": {
+        "d1": {
+          "Jupiter_lagna": true,
+          "Saturn_lagna": true,
+          "Rahu_lagna": false,
+          "Ketu_lagna": true,
+          "Double_lagna": true,
+          "Jupiter_moon": true,
+          "Saturn_moon": true,
+          "Rahu_moon": false,
+          "Ketu_moon": false,
+          "Double_moon": false,
+          "Jupiter_projected": true,
+          "Saturn_projected": true,
+          "Rahu_projected": false,
+          "Ketu_projected": false,
+          "Double_projected": false
+        },
+        "vargas": [
+          {
+            "d": 5,
+            "rows": [
+              {
+                "g": "Jupiter",
+                "s": 5,
+                "h": 11,
+                "d1Projected": 7,
+                "sameNatal": [
+                  "Rahu",
+                  "Ketu"
+                ],
+                "supported": true
+              },
+              {
+                "g": "Saturn",
+                "s": 2,
+                "h": 8,
+                "d1Projected": 2,
+                "sameNatal": [
+                  "Venus"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Rahu",
+                "s": 10,
+                "h": 4,
+                "d1Projected": 4,
+                "sameNatal": [
+                  "Moon",
+                  "Jupiter"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Ketu",
+                "s": 10,
+                "h": 4,
+                "d1Projected": 10,
+                "sameNatal": [
+                  "Moon",
+                  "Jupiter"
+                ],
+                "supported": false
+              }
+            ],
+            "fast": [
+              "Sun",
+              "Mars",
+              "Mercury",
+              "Venus"
+            ],
+            "active": true,
+            "double": false
+          },
+          {
+            "d": 10,
+            "rows": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "h": 2,
+                "d1Projected": 3,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Saturn",
+                "s": 2,
+                "h": 4,
+                "d1Projected": 10,
+                "sameNatal": [
+                  "Rahu"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Rahu",
+                "s": 1,
+                "h": 3,
+                "d1Projected": 12,
+                "sameNatal": [
+                  "Jupiter",
+                  "Venus"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Ketu",
+                "s": 7,
+                "h": 9,
+                "d1Projected": 6,
+                "sameNatal": [
+                  "Moon",
+                  "Mars"
+                ],
+                "supported": false
+              }
+            ],
+            "fast": [],
+            "active": false,
+            "double": false
+          }
+        ],
+        "methods": {
+          "Jupiter_lagna": true,
+          "Saturn_lagna": true,
+          "Rahu_lagna": false,
+          "Ketu_lagna": true,
+          "Double_lagna": true,
+          "Jupiter_moon": true,
+          "Saturn_moon": true,
+          "Rahu_moon": false,
+          "Ketu_moon": false,
+          "Double_moon": false,
+          "Jupiter_projected": true,
+          "Saturn_projected": true,
+          "Rahu_projected": false,
+          "Ketu_projected": false,
+          "Double_projected": false,
+          "Karakamsha_D9_AD": false,
+          "Karakamsha_D1_AD": true,
+          "Varga_any": true,
+          "Varga_all": false,
+          "Varga_JS": false
+        }
+      }
+    },
+    {
+      "person": "Jodie Foster",
+      "date": "1992-03-30",
+      "route": "academy_award",
+      "label": "The Silence of the Lambs",
+      "source": "https://www.oscars.org/oscars/ceremonies/1992",
+      "positive": true,
+      "controlScope": null,
+      "md": "Moon",
+      "ad": "Rahu",
+      "pd": "Rahu",
+      "methods": {
+        "KP_broad": false,
+        "KP_strict": false,
+        "CSL_AD_SL": false,
+        "CSL_AD_SSL": false,
+        "CSL_AD_SL_SSL": false,
+        "Jupiter_lagna": true,
+        "Saturn_lagna": true,
+        "Rahu_lagna": false,
+        "Ketu_lagna": false,
+        "Double_lagna": false,
+        "Jupiter_moon": true,
+        "Saturn_moon": false,
+        "Rahu_moon": true,
+        "Ketu_moon": true,
+        "Double_moon": false,
+        "Jupiter_projected": true,
+        "Saturn_projected": false,
+        "Rahu_projected": true,
+        "Ketu_projected": true,
+        "Double_projected": false,
+        "Karakamsha_D9_AD": false,
+        "Karakamsha_D1_AD": false,
+        "Varga_any": true,
+        "Varga_all": false,
+        "Varga_JS": false,
+        "Always": true,
+        "Never": false,
+        "Development_majority": true
+      },
+      "prior": 0.5,
+      "detail": {
+        "d1": {
+          "Jupiter_lagna": true,
+          "Saturn_lagna": true,
+          "Rahu_lagna": false,
+          "Ketu_lagna": false,
+          "Double_lagna": false,
+          "Jupiter_moon": true,
+          "Saturn_moon": false,
+          "Rahu_moon": true,
+          "Ketu_moon": true,
+          "Double_moon": false,
+          "Jupiter_projected": true,
+          "Saturn_projected": false,
+          "Rahu_projected": true,
+          "Ketu_projected": true,
+          "Double_projected": false
+        },
+        "vargas": [
+          {
+            "d": 5,
+            "rows": [
+              {
+                "g": "Jupiter",
+                "s": 8,
+                "h": 2,
+                "d1Projected": 10,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Saturn",
+                "s": 9,
+                "h": 3,
+                "d1Projected": 3,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Rahu",
+                "s": 10,
+                "h": 4,
+                "d1Projected": 2,
+                "sameNatal": [
+                  "Moon",
+                  "Jupiter"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Ketu",
+                "s": 10,
+                "h": 4,
+                "d1Projected": 8,
+                "sameNatal": [
+                  "Moon",
+                  "Jupiter"
+                ],
+                "supported": false
+              }
+            ],
+            "fast": [
+              "Sun",
+              "Mercury"
+            ],
+            "active": false,
+            "double": false
+          },
+          {
+            "d": 10,
+            "rows": [
+              {
+                "g": "Jupiter",
+                "s": 8,
+                "h": 10,
+                "d1Projected": 6,
+                "sameNatal": [
+                  "Ketu"
+                ],
+                "supported": true
+              },
+              {
+                "g": "Saturn",
+                "s": 0,
+                "h": 2,
+                "d1Projected": 11,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Rahu",
+                "s": 11,
+                "h": 1,
+                "d1Projected": 10,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Ketu",
+                "s": 5,
+                "h": 7,
+                "d1Projected": 4,
+                "sameNatal": [],
+                "supported": false
+              }
+            ],
+            "fast": [
+              "Mercury"
+            ],
+            "active": true,
+            "double": false
+          }
+        ],
+        "methods": {
+          "Jupiter_lagna": true,
+          "Saturn_lagna": true,
+          "Rahu_lagna": false,
+          "Ketu_lagna": false,
+          "Double_lagna": false,
+          "Jupiter_moon": true,
+          "Saturn_moon": false,
+          "Rahu_moon": true,
+          "Ketu_moon": true,
+          "Double_moon": false,
+          "Jupiter_projected": true,
+          "Saturn_projected": false,
+          "Rahu_projected": true,
+          "Ketu_projected": true,
+          "Double_projected": false,
+          "Karakamsha_D9_AD": false,
+          "Karakamsha_D1_AD": false,
+          "Varga_any": true,
+          "Varga_all": false,
+          "Varga_JS": false
+        }
+      }
+    },
+    {
+      "person": "Jodie Foster",
+      "date": "1995-03-27",
+      "route": "academy_award",
+      "label": "Nell",
+      "source": "https://www.oscars.org/oscars/ceremonies/1995",
+      "positive": false,
+      "controlScope": "Named individual acting nominee did not win at this ceremony, not a general no-event period",
+      "md": "Moon",
+      "ad": "Saturn",
+      "pd": "Mercury",
+      "methods": {
+        "KP_broad": false,
+        "KP_strict": false,
+        "CSL_AD_SL": false,
+        "CSL_AD_SSL": false,
+        "CSL_AD_SL_SSL": false,
+        "Jupiter_lagna": true,
+        "Saturn_lagna": true,
+        "Rahu_lagna": false,
+        "Ketu_lagna": false,
+        "Double_lagna": false,
+        "Jupiter_moon": true,
+        "Saturn_moon": false,
+        "Rahu_moon": false,
+        "Ketu_moon": false,
+        "Double_moon": false,
+        "Jupiter_projected": true,
+        "Saturn_projected": true,
+        "Rahu_projected": false,
+        "Ketu_projected": false,
+        "Double_projected": true,
+        "Karakamsha_D9_AD": false,
+        "Karakamsha_D1_AD": false,
+        "Varga_any": false,
+        "Varga_all": false,
+        "Varga_JS": false,
+        "Always": true,
+        "Never": false,
+        "Development_majority": true
+      },
+      "prior": 0.5,
+      "detail": {
+        "d1": {
+          "Jupiter_lagna": true,
+          "Saturn_lagna": true,
+          "Rahu_lagna": false,
+          "Ketu_lagna": false,
+          "Double_lagna": false,
+          "Jupiter_moon": true,
+          "Saturn_moon": false,
+          "Rahu_moon": false,
+          "Ketu_moon": false,
+          "Double_moon": false,
+          "Jupiter_projected": true,
+          "Saturn_projected": true,
+          "Rahu_projected": false,
+          "Ketu_projected": false,
+          "Double_projected": true
+        },
+        "vargas": [
+          {
+            "d": 5,
+            "rows": [
+              {
+                "g": "Jupiter",
+                "s": 9,
+                "h": 3,
+                "d1Projected": 1,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Saturn",
+                "s": 2,
+                "h": 8,
+                "d1Projected": 4,
+                "sameNatal": [
+                  "Venus"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Rahu",
+                "s": 8,
+                "h": 2,
+                "d1Projected": 12,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Ketu",
+                "s": 8,
+                "h": 2,
+                "d1Projected": 6,
+                "sameNatal": [],
+                "supported": false
+              }
+            ],
+            "fast": [
+              "Sun"
+            ],
+            "active": false,
+            "double": false
+          },
+          {
+            "d": 10,
+            "rows": [
+              {
+                "g": "Jupiter",
+                "s": 10,
+                "h": 12,
+                "d1Projected": 9,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Saturn",
+                "s": 5,
+                "h": 7,
+                "d1Projected": 12,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Rahu",
+                "s": 10,
+                "h": 12,
+                "d1Projected": 8,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Ketu",
+                "s": 4,
+                "h": 6,
+                "d1Projected": 2,
+                "sameNatal": [
+                  "Sun"
+                ],
+                "supported": false
+              }
+            ],
+            "fast": [],
+            "active": false,
+            "double": false
+          }
+        ],
+        "methods": {
+          "Jupiter_lagna": true,
+          "Saturn_lagna": true,
+          "Rahu_lagna": false,
+          "Ketu_lagna": false,
+          "Double_lagna": false,
+          "Jupiter_moon": true,
+          "Saturn_moon": false,
+          "Rahu_moon": false,
+          "Ketu_moon": false,
+          "Double_moon": false,
+          "Jupiter_projected": true,
+          "Saturn_projected": true,
+          "Rahu_projected": false,
+          "Ketu_projected": false,
+          "Double_projected": true,
+          "Karakamsha_D9_AD": false,
+          "Karakamsha_D1_AD": false,
+          "Varga_any": false,
+          "Varga_all": false,
+          "Varga_JS": false
+        }
+      }
+    },
+    {
+      "person": "Jodie Foster",
+      "date": "2024-03-10",
+      "route": "academy_award",
+      "label": "Nyad",
+      "source": "https://www.oscars.org/oscars/ceremonies/2024",
+      "positive": false,
+      "controlScope": "Named individual acting nominee did not win at this ceremony, not a general no-event period",
+      "md": "Rahu",
+      "ad": "Moon",
+      "pd": "Ketu",
+      "methods": {
+        "KP_broad": false,
+        "KP_strict": false,
+        "CSL_AD_SL": false,
+        "CSL_AD_SSL": false,
+        "CSL_AD_SL_SSL": false,
+        "Jupiter_lagna": true,
+        "Saturn_lagna": true,
+        "Rahu_lagna": true,
+        "Ketu_lagna": true,
+        "Double_lagna": true,
+        "Jupiter_moon": true,
+        "Saturn_moon": false,
+        "Rahu_moon": false,
+        "Ketu_moon": false,
+        "Double_moon": false,
+        "Jupiter_projected": true,
+        "Saturn_projected": true,
+        "Rahu_projected": false,
+        "Ketu_projected": false,
+        "Double_projected": false,
+        "Karakamsha_D9_AD": false,
+        "Karakamsha_D1_AD": false,
+        "Varga_any": true,
+        "Varga_all": false,
+        "Varga_JS": false,
+        "Always": true,
+        "Never": false,
+        "Development_majority": true
+      },
+      "prior": 0.5,
+      "detail": {
+        "d1": {
+          "Jupiter_lagna": true,
+          "Saturn_lagna": true,
+          "Rahu_lagna": true,
+          "Ketu_lagna": true,
+          "Double_lagna": true,
+          "Jupiter_moon": true,
+          "Saturn_moon": false,
+          "Rahu_moon": false,
+          "Ketu_moon": false,
+          "Double_moon": false,
+          "Jupiter_projected": true,
+          "Saturn_projected": true,
+          "Rahu_projected": false,
+          "Ketu_projected": false,
+          "Double_projected": false
+        },
+        "vargas": [
+          {
+            "d": 5,
+            "rows": [
+              {
+                "g": "Jupiter",
+                "s": 2,
+                "h": 8,
+                "d1Projected": 6,
+                "sameNatal": [
+                  "Venus"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Saturn",
+                "s": 8,
+                "h": 2,
+                "d1Projected": 4,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Rahu",
+                "s": 9,
+                "h": 3,
+                "d1Projected": 5,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Ketu",
+                "s": 9,
+                "h": 3,
+                "d1Projected": 11,
+                "sameNatal": [],
+                "supported": false
+              }
+            ],
+            "fast": [
+              "Mercury"
+            ],
+            "active": false,
+            "double": false
+          },
+          {
+            "d": 10,
+            "rows": [
+              {
+                "g": "Jupiter",
+                "s": 6,
+                "h": 8,
+                "d1Projected": 2,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "h": 5,
+                "d1Projected": 12,
+                "sameNatal": [
+                  "Mercury"
+                ],
+                "supported": true
+              },
+              {
+                "g": "Rahu",
+                "s": 2,
+                "h": 4,
+                "d1Projected": 1,
+                "sameNatal": [
+                  "Rahu"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Ketu",
+                "s": 8,
+                "h": 10,
+                "d1Projected": 7,
+                "sameNatal": [
+                  "Ketu"
+                ],
+                "supported": true
+              }
+            ],
+            "fast": [
+              "Mercury"
+            ],
+            "active": true,
+            "double": false
+          }
+        ],
+        "methods": {
+          "Jupiter_lagna": true,
+          "Saturn_lagna": true,
+          "Rahu_lagna": true,
+          "Ketu_lagna": true,
+          "Double_lagna": true,
+          "Jupiter_moon": true,
+          "Saturn_moon": false,
+          "Rahu_moon": false,
+          "Ketu_moon": false,
+          "Double_moon": false,
+          "Jupiter_projected": true,
+          "Saturn_projected": true,
+          "Rahu_projected": false,
+          "Ketu_projected": false,
+          "Double_projected": false,
+          "Karakamsha_D9_AD": false,
+          "Karakamsha_D1_AD": false,
+          "Varga_any": true,
+          "Varga_all": false,
+          "Varga_JS": false
+        }
+      }
+    },
+    {
+      "person": "John Nash",
+      "date": "1994-10-11",
+      "route": "nobel_prize",
+      "label": "Economics prize announcement (not ceremony)",
+      "source": "https://assets.press.princeton.edu/chapters/s1_7238.pdf#page=2",
+      "positive": true,
+      "controlScope": null,
+      "md": "Rahu",
+      "ad": "Sun",
+      "pd": "Rahu",
+      "methods": {
+        "KP_broad": true,
+        "KP_strict": false,
+        "CSL_AD_SL": false,
+        "CSL_AD_SSL": true,
+        "CSL_AD_SL_SSL": false,
+        "Jupiter_lagna": true,
+        "Saturn_lagna": true,
+        "Rahu_lagna": true,
+        "Ketu_lagna": true,
+        "Double_lagna": true,
+        "Jupiter_moon": false,
+        "Saturn_moon": false,
+        "Rahu_moon": false,
+        "Ketu_moon": false,
+        "Double_moon": false,
+        "Jupiter_projected": true,
+        "Saturn_projected": false,
+        "Rahu_projected": false,
+        "Ketu_projected": false,
+        "Double_projected": false,
+        "Karakamsha_D9_AD": false,
+        "Karakamsha_D1_AD": false,
+        "Varga_any": true,
+        "Varga_all": false,
+        "Varga_JS": false,
+        "Always": true,
+        "Never": false,
+        "Development_majority": true
+      },
+      "prior": 1,
+      "detail": {
+        "d1": {
+          "Jupiter_lagna": true,
+          "Saturn_lagna": true,
+          "Rahu_lagna": true,
+          "Ketu_lagna": true,
+          "Double_lagna": true,
+          "Jupiter_moon": false,
+          "Saturn_moon": false,
+          "Rahu_moon": false,
+          "Ketu_moon": false,
+          "Double_moon": false,
+          "Jupiter_projected": true,
+          "Saturn_projected": false,
+          "Rahu_projected": false,
+          "Ketu_projected": false,
+          "Double_projected": false
+        },
+        "vargas": [
+          {
+            "d": 5,
+            "rows": [
+              {
+                "g": "Jupiter",
+                "s": 2,
+                "h": 9,
+                "d1Projected": 1,
+                "sameNatal": [
+                  "Mercury"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Saturn",
+                "s": 8,
+                "h": 3,
+                "d1Projected": 5,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Rahu",
+                "s": 2,
+                "h": 9,
+                "d1Projected": 1,
+                "sameNatal": [
+                  "Mercury"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Ketu",
+                "s": 2,
+                "h": 9,
+                "d1Projected": 7,
+                "sameNatal": [
+                  "Mercury"
+                ],
+                "supported": false
+              }
+            ],
+            "fast": [],
+            "active": false,
+            "double": false
+          },
+          {
+            "d": 10,
+            "rows": [
+              {
+                "g": "Jupiter",
+                "s": 1,
+                "h": 4,
+                "d1Projected": 9,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Saturn",
+                "s": 2,
+                "h": 5,
+                "d1Projected": 1,
+                "sameNatal": [
+                  "Rahu"
+                ],
+                "supported": true
+              },
+              {
+                "g": "Rahu",
+                "s": 1,
+                "h": 4,
+                "d1Projected": 9,
+                "sameNatal": [],
+                "supported": false
+              },
+              {
+                "g": "Ketu",
+                "s": 7,
+                "h": 10,
+                "d1Projected": 3,
+                "sameNatal": [],
+                "supported": true
+              }
+            ],
+            "fast": [
+              "Moon",
+              "Mars",
+              "Venus"
+            ],
+            "active": true,
+            "double": false
+          },
+          {
+            "d": 24,
+            "rows": [
+              {
+                "g": "Jupiter",
+                "s": 10,
+                "h": 12,
+                "d1Projected": 8,
+                "sameNatal": [
+                  "Venus"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Saturn",
+                "s": 2,
+                "h": 4,
+                "d1Projected": 12,
+                "sameNatal": [
+                  "Sun",
+                  "Moon"
+                ],
+                "supported": false
+              },
+              {
+                "g": "Rahu",
+                "s": 9,
+                "h": 11,
+                "d1Projected": 8,
+                "sameNatal": [],
+                "supported": true
+              },
+              {
+                "g": "Ketu",
+                "s": 9,
+                "h": 11,
+                "d1Projected": 2,
+                "sameNatal": [],
+                "supported": true
+              }
+            ],
+            "fast": [],
+            "active": true,
+            "double": false
+          }
+        ],
+        "methods": {
+          "Jupiter_lagna": true,
+          "Saturn_lagna": true,
+          "Rahu_lagna": true,
+          "Ketu_lagna": true,
+          "Double_lagna": true,
+          "Jupiter_moon": false,
+          "Saturn_moon": false,
+          "Rahu_moon": false,
+          "Ketu_moon": false,
+          "Double_moon": false,
+          "Jupiter_projected": true,
+          "Saturn_projected": false,
+          "Rahu_projected": false,
+          "Ketu_projected": false,
+          "Double_projected": false,
+          "Karakamsha_D9_AD": false,
+          "Karakamsha_D1_AD": false,
+          "Varga_any": true,
+          "Varga_all": false,
+          "Varga_JS": false
+        }
+      }
+    }
+  ],
+  "methods": {
+    "KP_broad": {
+      "p": 5,
+      "n": 7,
+      "tp": 1,
+      "tn": 7,
+      "fp": 0,
+      "fn": 4,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.6
+    },
+    "KP_strict": {
+      "p": 5,
+      "n": 7,
+      "tp": 0,
+      "tn": 7,
+      "fp": 0,
+      "fn": 5,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.5
+    },
+    "CSL_AD_SL": {
+      "p": 5,
+      "n": 7,
+      "tp": 0,
+      "tn": 7,
+      "fp": 0,
+      "fn": 5,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.5
+    },
+    "CSL_AD_SSL": {
+      "p": 5,
+      "n": 7,
+      "tp": 1,
+      "tn": 7,
+      "fp": 0,
+      "fn": 4,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.6
+    },
+    "CSL_AD_SL_SSL": {
+      "p": 5,
+      "n": 7,
+      "tp": 0,
+      "tn": 7,
+      "fp": 0,
+      "fn": 5,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.5
+    },
+    "Jupiter_lagna": {
+      "p": 5,
+      "n": 7,
+      "tp": 5,
+      "tn": 1,
+      "fp": 6,
+      "fn": 0,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.5714285714285714
+    },
+    "Saturn_lagna": {
+      "p": 5,
+      "n": 7,
+      "tp": 3,
+      "tn": 1,
+      "fp": 6,
+      "fn": 2,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.37142857142857144
+    },
+    "Rahu_lagna": {
+      "p": 5,
+      "n": 7,
+      "tp": 1,
+      "tn": 4,
+      "fp": 3,
+      "fn": 4,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.3857142857142857
+    },
+    "Ketu_lagna": {
+      "p": 5,
+      "n": 7,
+      "tp": 3,
+      "tn": 4,
+      "fp": 3,
+      "fn": 2,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.5857142857142856
+    },
+    "Double_lagna": {
+      "p": 5,
+      "n": 7,
+      "tp": 2,
+      "tn": 4,
+      "fp": 3,
+      "fn": 3,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.4857142857142857
+    },
+    "Jupiter_moon": {
+      "p": 5,
+      "n": 7,
+      "tp": 4,
+      "tn": 0,
+      "fp": 7,
+      "fn": 1,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.4
+    },
+    "Saturn_moon": {
+      "p": 5,
+      "n": 7,
+      "tp": 3,
+      "tn": 5,
+      "fp": 2,
+      "fn": 2,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.6571428571428571
+    },
+    "Rahu_moon": {
+      "p": 5,
+      "n": 7,
+      "tp": 2,
+      "tn": 7,
+      "fp": 0,
+      "fn": 3,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.7
+    },
+    "Ketu_moon": {
+      "p": 5,
+      "n": 7,
+      "tp": 3,
+      "tn": 7,
+      "fp": 0,
+      "fn": 2,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.8
+    },
+    "Double_moon": {
+      "p": 5,
+      "n": 7,
+      "tp": 2,
+      "tn": 6,
+      "fp": 1,
+      "fn": 3,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.6285714285714286
+    },
+    "Jupiter_projected": {
+      "p": 5,
+      "n": 7,
+      "tp": 5,
+      "tn": 0,
+      "fp": 7,
+      "fn": 0,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.5
+    },
+    "Saturn_projected": {
+      "p": 5,
+      "n": 7,
+      "tp": 1,
+      "tn": 1,
+      "fp": 6,
+      "fn": 4,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.17142857142857143
+    },
+    "Rahu_projected": {
+      "p": 5,
+      "n": 7,
+      "tp": 1,
+      "tn": 4,
+      "fp": 3,
+      "fn": 4,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.3857142857142857
+    },
+    "Ketu_projected": {
+      "p": 5,
+      "n": 7,
+      "tp": 1,
+      "tn": 6,
+      "fp": 1,
+      "fn": 4,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.5285714285714286
+    },
+    "Double_projected": {
+      "p": 5,
+      "n": 7,
+      "tp": 0,
+      "tn": 6,
+      "fp": 1,
+      "fn": 5,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.42857142857142855
+    },
+    "Karakamsha_D9_AD": {
+      "p": 5,
+      "n": 7,
+      "tp": 2,
+      "tn": 5,
+      "fp": 2,
+      "fn": 3,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.5571428571428572
+    },
+    "Karakamsha_D1_AD": {
+      "p": 5,
+      "n": 7,
+      "tp": 1,
+      "tn": 4,
+      "fp": 3,
+      "fn": 4,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.3857142857142857
+    },
+    "Varga_any": {
+      "p": 5,
+      "n": 7,
+      "tp": 5,
+      "tn": 1,
+      "fp": 6,
+      "fn": 0,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.5714285714285714
+    },
+    "Varga_all": {
+      "p": 5,
+      "n": 7,
+      "tp": 0,
+      "tn": 5,
+      "fp": 2,
+      "fn": 5,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.35714285714285715
+    },
+    "Varga_JS": {
+      "p": 5,
+      "n": 7,
+      "tp": 1,
+      "tn": 7,
+      "fp": 0,
+      "fn": 4,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.6
+    },
+    "Always": {
+      "p": 5,
+      "n": 7,
+      "tp": 5,
+      "tn": 0,
+      "fp": 7,
+      "fn": 0,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.5
+    },
+    "Never": {
+      "p": 5,
+      "n": 7,
+      "tp": 0,
+      "tn": 7,
+      "fp": 0,
+      "fn": 5,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.5
+    },
+    "Development_majority": {
+      "p": 5,
+      "n": 7,
+      "tp": 5,
+      "tn": 0,
+      "fp": 7,
+      "fn": 0,
+      "abst": 0,
+      "coverage": 1,
+      "balanced": 0.5
+    }
+  },
+  "byRoute": {
+    "academy_award": {
+      "KP_broad": {
+        "p": 4,
+        "n": 7,
+        "tp": 0,
+        "tn": 7,
+        "fp": 0,
+        "fn": 4,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.5
+      },
+      "KP_strict": {
+        "p": 4,
+        "n": 7,
+        "tp": 0,
+        "tn": 7,
+        "fp": 0,
+        "fn": 4,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.5
+      },
+      "CSL_AD_SL": {
+        "p": 4,
+        "n": 7,
+        "tp": 0,
+        "tn": 7,
+        "fp": 0,
+        "fn": 4,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.5
+      },
+      "CSL_AD_SSL": {
+        "p": 4,
+        "n": 7,
+        "tp": 0,
+        "tn": 7,
+        "fp": 0,
+        "fn": 4,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.5
+      },
+      "CSL_AD_SL_SSL": {
+        "p": 4,
+        "n": 7,
+        "tp": 0,
+        "tn": 7,
+        "fp": 0,
+        "fn": 4,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.5
+      },
+      "Jupiter_lagna": {
+        "p": 4,
+        "n": 7,
+        "tp": 4,
+        "tn": 1,
+        "fp": 6,
+        "fn": 0,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.5714285714285714
+      },
+      "Saturn_lagna": {
+        "p": 4,
+        "n": 7,
+        "tp": 2,
+        "tn": 1,
+        "fp": 6,
+        "fn": 2,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.3214285714285714
+      },
+      "Rahu_lagna": {
+        "p": 4,
+        "n": 7,
+        "tp": 0,
+        "tn": 4,
+        "fp": 3,
+        "fn": 4,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.2857142857142857
+      },
+      "Ketu_lagna": {
+        "p": 4,
+        "n": 7,
+        "tp": 2,
+        "tn": 4,
+        "fp": 3,
+        "fn": 2,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.5357142857142857
+      },
+      "Double_lagna": {
+        "p": 4,
+        "n": 7,
+        "tp": 1,
+        "tn": 4,
+        "fp": 3,
+        "fn": 3,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.4107142857142857
+      },
+      "Jupiter_moon": {
+        "p": 4,
+        "n": 7,
+        "tp": 4,
+        "tn": 0,
+        "fp": 7,
+        "fn": 0,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.5
+      },
+      "Saturn_moon": {
+        "p": 4,
+        "n": 7,
+        "tp": 3,
+        "tn": 5,
+        "fp": 2,
+        "fn": 1,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.7321428571428572
+      },
+      "Rahu_moon": {
+        "p": 4,
+        "n": 7,
+        "tp": 2,
+        "tn": 7,
+        "fp": 0,
+        "fn": 2,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.75
+      },
+      "Ketu_moon": {
+        "p": 4,
+        "n": 7,
+        "tp": 3,
+        "tn": 7,
+        "fp": 0,
+        "fn": 1,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.875
+      },
+      "Double_moon": {
+        "p": 4,
+        "n": 7,
+        "tp": 2,
+        "tn": 6,
+        "fp": 1,
+        "fn": 2,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.6785714285714286
+      },
+      "Jupiter_projected": {
+        "p": 4,
+        "n": 7,
+        "tp": 4,
+        "tn": 0,
+        "fp": 7,
+        "fn": 0,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.5
+      },
+      "Saturn_projected": {
+        "p": 4,
+        "n": 7,
+        "tp": 1,
+        "tn": 1,
+        "fp": 6,
+        "fn": 3,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.19642857142857142
+      },
+      "Rahu_projected": {
+        "p": 4,
+        "n": 7,
+        "tp": 1,
+        "tn": 4,
+        "fp": 3,
+        "fn": 3,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.4107142857142857
+      },
+      "Ketu_projected": {
+        "p": 4,
+        "n": 7,
+        "tp": 1,
+        "tn": 6,
+        "fp": 1,
+        "fn": 3,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.5535714285714286
+      },
+      "Double_projected": {
+        "p": 4,
+        "n": 7,
+        "tp": 0,
+        "tn": 6,
+        "fp": 1,
+        "fn": 4,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.42857142857142855
+      },
+      "Karakamsha_D9_AD": {
+        "p": 4,
+        "n": 7,
+        "tp": 2,
+        "tn": 5,
+        "fp": 2,
+        "fn": 2,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.6071428571428572
+      },
+      "Karakamsha_D1_AD": {
+        "p": 4,
+        "n": 7,
+        "tp": 1,
+        "tn": 4,
+        "fp": 3,
+        "fn": 3,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.4107142857142857
+      },
+      "Varga_any": {
+        "p": 4,
+        "n": 7,
+        "tp": 4,
+        "tn": 1,
+        "fp": 6,
+        "fn": 0,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.5714285714285714
+      },
+      "Varga_all": {
+        "p": 4,
+        "n": 7,
+        "tp": 0,
+        "tn": 5,
+        "fp": 2,
+        "fn": 4,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.35714285714285715
+      },
+      "Varga_JS": {
+        "p": 4,
+        "n": 7,
+        "tp": 1,
+        "tn": 7,
+        "fp": 0,
+        "fn": 3,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.625
+      },
+      "Always": {
+        "p": 4,
+        "n": 7,
+        "tp": 4,
+        "tn": 0,
+        "fp": 7,
+        "fn": 0,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.5
+      },
+      "Never": {
+        "p": 4,
+        "n": 7,
+        "tp": 0,
+        "tn": 7,
+        "fp": 0,
+        "fn": 4,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.5
+      },
+      "Development_majority": {
+        "p": 4,
+        "n": 7,
+        "tp": 4,
+        "tn": 0,
+        "fp": 7,
+        "fn": 0,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": 0.5
+      }
+    },
+    "nobel_prize": {
+      "KP_broad": {
+        "p": 1,
+        "n": 0,
+        "tp": 1,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "KP_strict": {
+        "p": 1,
+        "n": 0,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 1,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "CSL_AD_SL": {
+        "p": 1,
+        "n": 0,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 1,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "CSL_AD_SSL": {
+        "p": 1,
+        "n": 0,
+        "tp": 1,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "CSL_AD_SL_SSL": {
+        "p": 1,
+        "n": 0,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 1,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "Jupiter_lagna": {
+        "p": 1,
+        "n": 0,
+        "tp": 1,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "Saturn_lagna": {
+        "p": 1,
+        "n": 0,
+        "tp": 1,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "Rahu_lagna": {
+        "p": 1,
+        "n": 0,
+        "tp": 1,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "Ketu_lagna": {
+        "p": 1,
+        "n": 0,
+        "tp": 1,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "Double_lagna": {
+        "p": 1,
+        "n": 0,
+        "tp": 1,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "Jupiter_moon": {
+        "p": 1,
+        "n": 0,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 1,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "Saturn_moon": {
+        "p": 1,
+        "n": 0,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 1,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "Rahu_moon": {
+        "p": 1,
+        "n": 0,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 1,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "Ketu_moon": {
+        "p": 1,
+        "n": 0,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 1,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "Double_moon": {
+        "p": 1,
+        "n": 0,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 1,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "Jupiter_projected": {
+        "p": 1,
+        "n": 0,
+        "tp": 1,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "Saturn_projected": {
+        "p": 1,
+        "n": 0,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 1,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "Rahu_projected": {
+        "p": 1,
+        "n": 0,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 1,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "Ketu_projected": {
+        "p": 1,
+        "n": 0,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 1,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "Double_projected": {
+        "p": 1,
+        "n": 0,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 1,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "Karakamsha_D9_AD": {
+        "p": 1,
+        "n": 0,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 1,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "Karakamsha_D1_AD": {
+        "p": 1,
+        "n": 0,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 1,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "Varga_any": {
+        "p": 1,
+        "n": 0,
+        "tp": 1,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "Varga_all": {
+        "p": 1,
+        "n": 0,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 1,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "Varga_JS": {
+        "p": 1,
+        "n": 0,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 1,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "Always": {
+        "p": 1,
+        "n": 0,
+        "tp": 1,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "Never": {
+        "p": 1,
+        "n": 0,
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 1,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      },
+      "Development_majority": {
+        "p": 1,
+        "n": 0,
+        "tp": 1,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "abst": 0,
+        "coverage": 1,
+        "balanced": null
+      }
+    }
+  },
+  "previous": {
+    "marriage": {
+      "people": 26,
+      "rows": 33,
+      "methods": {
+        "KP": {
+          "p": 33,
+          "n": 0,
+          "tp": 3,
+          "tn": 0,
+          "fp": 0,
+          "fn": 30,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "Parashari": {
+          "p": 33,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 33,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "Jaimini": {
+          "p": 33,
+          "n": 0,
+          "tp": 10,
+          "tn": 0,
+          "fp": 0,
+          "fn": 23,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "SBC": {
+          "p": 33,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 3,
+          "abst": 30,
+          "coverage": 0.09090909090909091,
+          "balanced": null
+        },
+        "Varshaphala": {
+          "p": 33,
+          "n": 0,
+          "tp": 7,
+          "tn": 0,
+          "fp": 0,
+          "fn": 21,
+          "abst": 5,
+          "coverage": 0.8484848484848485,
+          "balanced": null
+        },
+        "Ashtakavarga": {
+          "p": 33,
+          "n": 0,
+          "tp": 3,
+          "tn": 0,
+          "fp": 0,
+          "fn": 23,
+          "abst": 7,
+          "coverage": 0.7878787878787878,
+          "balanced": null
+        },
+        "D1": {
+          "p": 33,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 29,
+          "abst": 4,
+          "coverage": 0.8787878787878788,
+          "balanced": null
+        },
+        "D2": {
+          "p": 33,
+          "n": 0,
+          "tp": 4,
+          "tn": 0,
+          "fp": 0,
+          "fn": 26,
+          "abst": 3,
+          "coverage": 0.9090909090909091,
+          "balanced": null
+        },
+        "D3": {
+          "p": 33,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 16,
+          "abst": 17,
+          "coverage": 0.48484848484848486,
+          "balanced": null
+        },
+        "D4": {
+          "p": 33,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 24,
+          "abst": 9,
+          "coverage": 0.7272727272727273,
+          "balanced": null
+        },
+        "D5": {
+          "p": 33,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 18,
+          "abst": 15,
+          "coverage": 0.5454545454545454,
+          "balanced": null
+        },
+        "D7": {
+          "p": 33,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 13,
+          "abst": 20,
+          "coverage": 0.3939393939393939,
+          "balanced": null
+        },
+        "D9": {
+          "p": 33,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 6,
+          "abst": 27,
+          "coverage": 0.18181818181818182,
+          "balanced": null
+        },
+        "D10": {
+          "p": 33,
+          "n": 0,
+          "tp": 1,
+          "tn": 0,
+          "fp": 0,
+          "fn": 3,
+          "abst": 29,
+          "coverage": 0.12121212121212122,
+          "balanced": null
+        },
+        "D16": {
+          "p": 33,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 33,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D20": {
+          "p": 33,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 33,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D24": {
+          "p": 33,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 33,
+          "coverage": 0,
+          "balanced": null
+        }
+      }
+    },
+    "property_purchase": {
+      "people": 5,
+      "rows": 6,
+      "methods": {
+        "KP": {
+          "p": 6,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 5,
+          "abst": 1,
+          "coverage": 0.8333333333333334,
+          "balanced": null
+        },
+        "Parashari": {
+          "p": 6,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 5,
+          "abst": 1,
+          "coverage": 0.8333333333333334,
+          "balanced": null
+        },
+        "Jaimini": {
+          "p": 6,
+          "n": 0,
+          "tp": 2,
+          "tn": 0,
+          "fp": 0,
+          "fn": 3,
+          "abst": 1,
+          "coverage": 0.8333333333333334,
+          "balanced": null
+        },
+        "SBC": {
+          "p": 6,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 6,
+          "coverage": 0,
+          "balanced": null
+        },
+        "Varshaphala": {
+          "p": 6,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 2,
+          "abst": 4,
+          "coverage": 0.3333333333333333,
+          "balanced": null
+        },
+        "Ashtakavarga": {
+          "p": 6,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 6,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D1": {
+          "p": 6,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 4,
+          "abst": 2,
+          "coverage": 0.6666666666666666,
+          "balanced": null
+        },
+        "D2": {
+          "p": 6,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 6,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "D3": {
+          "p": 6,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 4,
+          "abst": 2,
+          "coverage": 0.6666666666666666,
+          "balanced": null
+        },
+        "D4": {
+          "p": 6,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 4,
+          "abst": 2,
+          "coverage": 0.6666666666666666,
+          "balanced": null
+        },
+        "D5": {
+          "p": 6,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 3,
+          "abst": 3,
+          "coverage": 0.5,
+          "balanced": null
+        },
+        "D7": {
+          "p": 6,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 6,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D9": {
+          "p": 6,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 6,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D10": {
+          "p": 6,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 5,
+          "coverage": 0.16666666666666666,
+          "balanced": null
+        },
+        "D16": {
+          "p": 6,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 6,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D20": {
+          "p": 6,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 6,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D24": {
+          "p": 6,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 6,
+          "coverage": 0,
+          "balanced": null
+        }
+      }
+    },
+    "property_sale": {
+      "people": 0,
+      "rows": 0,
+      "methods": {
+        "KP": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "Parashari": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "Jaimini": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "SBC": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "Varshaphala": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "Ashtakavarga": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D1": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D2": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D3": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D4": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D5": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D7": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D9": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D10": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D16": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D20": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D24": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        }
+      }
+    },
+    "business_launch": {
+      "people": 10,
+      "rows": 10,
+      "methods": {
+        "KP": {
+          "p": 10,
+          "n": 0,
+          "tp": 1,
+          "tn": 0,
+          "fp": 0,
+          "fn": 7,
+          "abst": 2,
+          "coverage": 0.8,
+          "balanced": null
+        },
+        "Parashari": {
+          "p": 10,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 9,
+          "abst": 1,
+          "coverage": 0.9,
+          "balanced": null
+        },
+        "Jaimini": {
+          "p": 10,
+          "n": 0,
+          "tp": 5,
+          "tn": 0,
+          "fp": 0,
+          "fn": 4,
+          "abst": 1,
+          "coverage": 0.9,
+          "balanced": null
+        },
+        "SBC": {
+          "p": 10,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 10,
+          "coverage": 0,
+          "balanced": null
+        },
+        "Varshaphala": {
+          "p": 10,
+          "n": 0,
+          "tp": 1,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 9,
+          "coverage": 0.1,
+          "balanced": null
+        },
+        "Ashtakavarga": {
+          "p": 10,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 2,
+          "abst": 8,
+          "coverage": 0.2,
+          "balanced": null
+        },
+        "D1": {
+          "p": 10,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 7,
+          "abst": 3,
+          "coverage": 0.7,
+          "balanced": null
+        },
+        "D2": {
+          "p": 10,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 9,
+          "abst": 1,
+          "coverage": 0.9,
+          "balanced": null
+        },
+        "D3": {
+          "p": 10,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 7,
+          "abst": 3,
+          "coverage": 0.7,
+          "balanced": null
+        },
+        "D4": {
+          "p": 10,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 5,
+          "abst": 5,
+          "coverage": 0.5,
+          "balanced": null
+        },
+        "D5": {
+          "p": 10,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 4,
+          "abst": 6,
+          "coverage": 0.4,
+          "balanced": null
+        },
+        "D7": {
+          "p": 10,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 2,
+          "abst": 8,
+          "coverage": 0.2,
+          "balanced": null
+        },
+        "D9": {
+          "p": 10,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 10,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D10": {
+          "p": 10,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 2,
+          "abst": 8,
+          "coverage": 0.2,
+          "balanced": null
+        },
+        "D16": {
+          "p": 10,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 10,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D20": {
+          "p": 10,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 10,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D24": {
+          "p": 10,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 10,
+          "coverage": 0,
+          "balanced": null
+        }
+      }
+    },
+    "business_contract": {
+      "people": 1,
+      "rows": 1,
+      "methods": {
+        "KP": {
+          "p": 1,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "Parashari": {
+          "p": 1,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "Jaimini": {
+          "p": 1,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "SBC": {
+          "p": 1,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 1,
+          "coverage": 0,
+          "balanced": null
+        },
+        "Varshaphala": {
+          "p": 1,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 1,
+          "coverage": 0,
+          "balanced": null
+        },
+        "Ashtakavarga": {
+          "p": 1,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 1,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D1": {
+          "p": 1,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "D2": {
+          "p": 1,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "D3": {
+          "p": 1,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 1,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D4": {
+          "p": 1,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 1,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D5": {
+          "p": 1,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 1,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D7": {
+          "p": 1,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 1,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D9": {
+          "p": 1,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 1,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D10": {
+          "p": 1,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 1,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D16": {
+          "p": 1,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 1,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D20": {
+          "p": 1,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 1,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D24": {
+          "p": 1,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 1,
+          "coverage": 0,
+          "balanced": null
+        }
+      }
+    },
+    "employment": {
+      "people": 3,
+      "rows": 3,
+      "methods": {
+        "KP": {
+          "p": 3,
+          "n": 0,
+          "tp": 1,
+          "tn": 0,
+          "fp": 0,
+          "fn": 2,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "Parashari": {
+          "p": 3,
+          "n": 0,
+          "tp": 1,
+          "tn": 0,
+          "fp": 0,
+          "fn": 2,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "Jaimini": {
+          "p": 3,
+          "n": 0,
+          "tp": 1,
+          "tn": 0,
+          "fp": 0,
+          "fn": 2,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "SBC": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 3,
+          "coverage": 0,
+          "balanced": null
+        },
+        "Varshaphala": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 2,
+          "coverage": 0.3333333333333333,
+          "balanced": null
+        },
+        "Ashtakavarga": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 3,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D1": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 3,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "D2": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 3,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "D3": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 2,
+          "coverage": 0.3333333333333333,
+          "balanced": null
+        },
+        "D4": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 3,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D5": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 3,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D7": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 2,
+          "coverage": 0.3333333333333333,
+          "balanced": null
+        },
+        "D9": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 3,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D10": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 2,
+          "coverage": 0.3333333333333333,
+          "balanced": null
+        },
+        "D16": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 3,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D20": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 3,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D24": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 3,
+          "coverage": 0,
+          "balanced": null
+        }
+      }
+    },
+    "promotion": {
+      "people": 1,
+      "rows": 3,
+      "methods": {
+        "KP": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 3,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "Parashari": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 3,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "Jaimini": {
+          "p": 3,
+          "n": 0,
+          "tp": 2,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "SBC": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 3,
+          "coverage": 0,
+          "balanced": null
+        },
+        "Varshaphala": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 2,
+          "coverage": 0.3333333333333333,
+          "balanced": null
+        },
+        "Ashtakavarga": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 2,
+          "coverage": 0.3333333333333333,
+          "balanced": null
+        },
+        "D1": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 3,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "D2": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 3,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "D3": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 3,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D4": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 3,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D5": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 3,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D7": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 3,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D9": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 3,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D10": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 3,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D16": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 3,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D20": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 3,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D24": {
+          "p": 3,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 3,
+          "coverage": 0,
+          "balanced": null
+        }
+      }
+    },
+    "job_change": {
+      "people": 2,
+      "rows": 2,
+      "methods": {
+        "KP": {
+          "p": 2,
+          "n": 0,
+          "tp": 1,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "Parashari": {
+          "p": 2,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 2,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "Jaimini": {
+          "p": 2,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 2,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "SBC": {
+          "p": 2,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 1,
+          "coverage": 0.5,
+          "balanced": null
+        },
+        "Varshaphala": {
+          "p": 2,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 1,
+          "coverage": 0.5,
+          "balanced": null
+        },
+        "Ashtakavarga": {
+          "p": 2,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 1,
+          "coverage": 0.5,
+          "balanced": null
+        },
+        "D1": {
+          "p": 2,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 1,
+          "coverage": 0.5,
+          "balanced": null
+        },
+        "D2": {
+          "p": 2,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 2,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "D3": {
+          "p": 2,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 1,
+          "coverage": 0.5,
+          "balanced": null
+        },
+        "D4": {
+          "p": 2,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 1,
+          "coverage": 0.5,
+          "balanced": null
+        },
+        "D5": {
+          "p": 2,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 2,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D7": {
+          "p": 2,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 1,
+          "coverage": 0.5,
+          "balanced": null
+        },
+        "D9": {
+          "p": 2,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 1,
+          "coverage": 0.5,
+          "balanced": null
+        },
+        "D10": {
+          "p": 2,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 1,
+          "coverage": 0.5,
+          "balanced": null
+        },
+        "D16": {
+          "p": 2,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 2,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D20": {
+          "p": 2,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 2,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D24": {
+          "p": 2,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 2,
+          "coverage": 0,
+          "balanced": null
+        }
+      }
+    },
+    "higher_education": {
+      "people": 5,
+      "rows": 5,
+      "methods": {
+        "KP": {
+          "p": 5,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 4,
+          "abst": 1,
+          "coverage": 0.8,
+          "balanced": null
+        },
+        "Parashari": {
+          "p": 5,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 5,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "Jaimini": {
+          "p": 5,
+          "n": 0,
+          "tp": 2,
+          "tn": 0,
+          "fp": 0,
+          "fn": 2,
+          "abst": 1,
+          "coverage": 0.8,
+          "balanced": null
+        },
+        "SBC": {
+          "p": 5,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 5,
+          "coverage": 0,
+          "balanced": null
+        },
+        "Varshaphala": {
+          "p": 5,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 5,
+          "coverage": 0,
+          "balanced": null
+        },
+        "Ashtakavarga": {
+          "p": 5,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 4,
+          "coverage": 0.2,
+          "balanced": null
+        },
+        "D1": {
+          "p": 5,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 4,
+          "abst": 1,
+          "coverage": 0.8,
+          "balanced": null
+        },
+        "D2": {
+          "p": 5,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 5,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "D3": {
+          "p": 5,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 4,
+          "abst": 1,
+          "coverage": 0.8,
+          "balanced": null
+        },
+        "D4": {
+          "p": 5,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 5,
+          "abst": 0,
+          "coverage": 1,
+          "balanced": null
+        },
+        "D5": {
+          "p": 5,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 4,
+          "coverage": 0.2,
+          "balanced": null
+        },
+        "D7": {
+          "p": 5,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 2,
+          "abst": 3,
+          "coverage": 0.4,
+          "balanced": null
+        },
+        "D9": {
+          "p": 5,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 3,
+          "abst": 2,
+          "coverage": 0.6,
+          "balanced": null
+        },
+        "D10": {
+          "p": 5,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "abst": 4,
+          "coverage": 0.2,
+          "balanced": null
+        },
+        "D16": {
+          "p": 5,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 5,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D20": {
+          "p": 5,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 5,
+          "coverage": 0,
+          "balanced": null
+        },
+        "D24": {
+          "p": 5,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 5,
+          "coverage": 0,
+          "balanced": null
+        }
+      }
+    },
+    "academy_award": {
+      "people": 0,
+      "rows": 0,
+      "methods": {
+        "KP": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "Parashari": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "Jaimini": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "SBC": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "Varshaphala": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "Ashtakavarga": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D1": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D2": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D3": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D4": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D5": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D7": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D9": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D10": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D16": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D20": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D24": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        }
+      }
+    },
+    "nobel_prize": {
+      "people": 0,
+      "rows": 0,
+      "methods": {
+        "KP": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "Parashari": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "Jaimini": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "SBC": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "Varshaphala": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "Ashtakavarga": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D1": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D2": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D3": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D4": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D5": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D7": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D9": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D10": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D16": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D20": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        },
+        "D24": {
+          "p": 0,
+          "n": 0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abst": 0,
+          "coverage": null,
+          "balanced": null
+        }
+      }
+    }
+  },
+  "archive": {
+    "people": 135,
+    "observations": 411,
+    "assigned": 297,
+    "scored": 202,
+    "unassigned": 114,
+    "excludedUntimedOrUnscoped": 95,
+    "controls": 36
+  },
+  "limitations": "No independent prospective validation, no broad event-free controls, only award opportunities. Public historical cases known before evaluation; rules frozen, no performance tuning. Previous archive descriptive only."
+}

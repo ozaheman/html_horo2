@@ -17,6 +17,15 @@ if(fs.existsSync(loader)){
   paths.push(...Object.values(context.KNOWLEDGE_LOADER.paths));
 }
 
+if(html.includes('case_validation_ui.js')) paths.push('./src/predictions/analysis/public_case_results.js');
+if(html.includes('a55_refinement_ui.js')) paths.push('./src/predictions/analysis/a55_case_results.js');
+if(html.includes('a56_methods_ui.js')) paths.push('./src/predictions/analysis/a56_case_results.js');
+if(html.includes('a57_unified_ui.js')) paths.push('./src/predictions/analysis/a57_case_results.js');
+if(html.includes('a58_calibration_ui.js')) paths.push('./src/predictions/analysis/a58_case_results.js');
+
+if(html.includes('a59_validation_ui.js')) paths.push('./src/predictions/analysis/a59_case_results.js');
+if(html.includes('a60_event_specific_ui.js')) paths.push('./src/predictions/analysis/a60_case_results.js');
+
 function get(url) { return new Promise((resolve, reject) => http.get(url, res => { res.resume(); res.on('end', () => resolve(res.statusCode)); }).on('error', reject)); }
 (async () => {
   const rootStatus = await get(`${root}/index.html`); assert.strictEqual(rootStatus, 200, 'index.html must be served');

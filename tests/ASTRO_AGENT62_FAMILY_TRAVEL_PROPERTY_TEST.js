@@ -1,0 +1,13 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),A60=require('../src/predictions/analysis/a60_event_specific'),X=require('../src/predictions/analysis/a62_family_travel_property'),A=require('../src/predictions/analysis/a61_life_event_timeline'),U=require('../src/predictions/ui/a61_life_event_timeline_ui');
+assert.equal(A.catalog.length,18);assert.equal(Object.keys(A60.CATALOG).length,35);
+const r=A.catalog.find(x=>x.id==='college_admission');assert.equal(X.rule(r).cusp,9);assert.notEqual(X.NEW.short_travel.cusp,X.NEW.long_travel.cusp);assert.equal(X.rule(A.catalog.find(x=>x.id==='property_sale')).cusp,4);
+const g={combined:[1,2,3,4,8,9,11,12],starHouses:[1,2,3,4,8,9,11,12],subHouses:[1,2,3,4,8,9,11,12],sslHouses:[1,2,3,4,8,9,11,12],star:'Sun',sub:'Sun',ssl:'Sun'},chart={cusps:Array.from({length:12},(_,i)=>({house:i+1,star:'Sun',sub:'Sun',ssl:'Sun'})),planets:{Sun:g}};
+const win={start:0,end:100},w={index:0,...win,md:'Sun',ad:'Sun',pd:'Sun'},life={intervals:[w],events:['education','travel','property'].map(id=>({id,scores:[[90,5,100]]}))},samples=A60.OFF.map(minutes=>({minutes,chart,intervals:[w]})),a=A.calculate({name:'A',life,samples},win);
+assert.equal(a.length,18);const cl=a.find(x=>x.id==='college_admission');assert.equal(cl.tone,'KP support only');assert.equal(cl.routeDefinition.unvalidatedNew,true);assert.equal(cl.historical,null);
+const sal=a.find(x=>x.id==='property_sale');assert.equal(sal.tone,'KP support only');assert.equal(sal.rivalEvents.length,3);assert.match(sal.ambiguity,/unresolved/);
+const only=A.calculate({name:'A',life,samples},win,['property_sale']);assert.equal(only.length,1);assert.equal(only[0].rivalEvents.length,3);
+assert.match(U.detail(sal,4),/Competing candidate routes/);assert.match(U.detail(cl,4),/Experimental hypothesis/);assert.match(A.csv({rows:a}),/Rival route evidence/);
+assert.ok(A.catalog.find(x=>x.id==='children').resultant.includes('cannot determine pregnancy'));
+assert.match(fs.readFileSync('index.html','utf8'),/a62_family_travel_property.js/);
+console.log('AGENT62 DISTINCT EVENT ROUTES TEST PASS');

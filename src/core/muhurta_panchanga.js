@@ -105,6 +105,12 @@ window.MUHURTA_PANCHANGA = {
                  wholeBad: no === 17 || no === 27, forMarriageRejected: [17, 12, 10, 15, 9, 1, 6, 13, 19].indexOf(no) >= 0 };
     },
     karanaInfo: function (sunSid, moonSid) {
+        const shared = window.JANMA_KARANA?.calculate(sunSid, moonSid);
+        if (shared) {
+            const row = this.KARANA.find(k => k.name.indexOf(shared.name) === 0);
+            return {halfTithi:shared.position,name:shared.name,type:row.type,goodFor:row.goodFor,notes:row.notes,percentLeft:Math.round((100-shared.progress)*10)/10};
+        }
+        if (!Number.isFinite(sunSid) || !Number.isFinite(moonSid)) return {halfTithi:null,name:'Unavailable',type:'Unknown',goodFor:[],notes:'Luminaries unavailable',percentLeft:null};
         const half = Math.floor(this._n(moonSid - sunSid) / 6);          // 0..59
         let name;
         if (half === 0) name = 'Kimstughna';

@@ -3,20 +3,20 @@
   "scope": "Node + bundled real Swiss WASM; median wall time, not browser UI latency.",
   "initialScripts": {
     "before": 141,
-    "after": 183,
+    "after": 217,
     "beforeBytes": 37350393,
-    "afterBytes": 8597958
+    "afterBytes": 9316868
   },
   "varga16": {
-    "beforeMs": 2.491,
-    "afterMs": 0.33,
+    "beforeMs": 2.764,
+    "afterMs": 0.622,
     "beforeCalls": 320,
     "afterCalls": 20,
     "exactEqual": true
   },
   "dashaTree": {
-    "beforeMs": 46.26,
-    "afterMs": 0.035,
+    "beforeMs": 52.425,
+    "afterMs": 0.062,
     "fullyMaterializedExact": true,
     "serializedBytes": 5674903,
     "activePathYears": 108

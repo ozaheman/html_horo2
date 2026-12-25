@@ -57,7 +57,7 @@
   "coarseCount": 49,
   "intervalCount": 80,
   "refinedIntervals": 58,
-  "elapsedMs": 275,
+  "elapsedMs": 318,
   "toleranceMs": 60000,
   "scope": "Production Swiss/WASM + main.js calculation functions. Declared 48-hour sampling; not browser E2E or event prediction validity."
 }

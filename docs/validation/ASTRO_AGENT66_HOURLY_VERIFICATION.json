@@ -1,0 +1,26 @@
+{
+  "points": 26569,
+  "step": 3600000,
+  "start": 1797796800000,
+  "end": 1893441600000,
+  "ayan": "lahiri",
+  "node": "mean",
+  "verification": {
+    "productionGridChecks": 112,
+    "maximumProductionDifferenceDegrees": 1.1368683772161603e-13,
+    "agent65NoonChecks": 1107,
+    "offGridChecks": 630,
+    "observedInterpolationMaxErrorDegrees": {
+      "Sun": 5.487751195687451e-7,
+      "Moon": 0.00010798738503581262,
+      "Mars": 0.000003148698624499957,
+      "Mercury": 0.00004214310774841579,
+      "Jupiter": 0.0000010485978236829396,
+      "Venus": 0.000009299044222643715,
+      "Saturn": 7.863384325901279e-7,
+      "Rahu": 4.568373697111383e-7,
+      "Ketu": 4.568373697111383e-7
+    },
+    "note": "Sampled check, not a global error bound; interpolation may miss sub-hour stationary recrossings."
+  }
+}

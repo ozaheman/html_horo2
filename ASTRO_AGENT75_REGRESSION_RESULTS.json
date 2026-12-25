@@ -1,0 +1,20 @@
+{
+  "agent": "75",
+  "feature": "Nakshatra-based predictive event timing",
+  "status": "implemented_unit_tests_passed_browser_pending",
+  "checks": {
+    "javascript_syntax_agent75": "passed",
+    "javascript_syntax_agent68_report": "passed",
+    "javascript_syntax_predictions_loader": "passed",
+    "agent75_transit_tara_tests": "passed",
+    "agent73_advanced_timing_regression": "passed",
+    "agent74_nakshatra_regression": "passed",
+    "live_browser_ephemeris_verification": "pending"
+  },
+  "limits": {
+    "maximum_scan_days": 730,
+    "sample_interval_hours": 12,
+    "boundary_refinement": "approximately one minute",
+    "probability_output": false
+  }
+}

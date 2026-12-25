@@ -1,0 +1,164 @@
+{
+  "policy": "New-person retrospective. All acting nomination opportunities through 2024 for Hanks/Foster; one Nobel announcement; no scope-general negatives. AA from Astro-Databank, not direct record inspection. No date selection after testing.",
+  "people": [
+    {
+      "name": "Tom Hanks",
+      "date": "1956-07-09",
+      "time": "11:17",
+      "utcOff": -7,
+      "lat": 37.983333333333334,
+      "lon": -122.03333333333333,
+      "city": "Concord, California",
+      "rating": "AA",
+      "source": "https://www.astro.com/astro-databank/Hanks%2C_Tom",
+      "events": [
+        {
+          "date": "1989-03-29",
+          "offset": -8,
+          "endOffset": -8,
+          "noonOffset": -8,
+          "route": "academy_award",
+          "positive": false,
+          "label": "Big",
+          "source": "https://www.oscars.org/oscars/ceremonies/1989"
+        },
+        {
+          "date": "1994-03-21",
+          "offset": -8,
+          "endOffset": -8,
+          "noonOffset": -8,
+          "route": "academy_award",
+          "positive": true,
+          "label": "Philadelphia",
+          "source": "https://www.oscars.org/oscars/ceremonies/1994"
+        },
+        {
+          "date": "1995-03-27",
+          "offset": -8,
+          "endOffset": -8,
+          "noonOffset": -8,
+          "route": "academy_award",
+          "positive": true,
+          "label": "Forrest Gump",
+          "source": "https://www.oscars.org/oscars/ceremonies/1995"
+        },
+        {
+          "date": "1999-03-21",
+          "offset": -8,
+          "endOffset": -8,
+          "noonOffset": -8,
+          "route": "academy_award",
+          "positive": false,
+          "label": "Saving Private Ryan",
+          "source": "https://www.oscars.org/oscars/ceremonies/1999"
+        },
+        {
+          "date": "2001-03-25",
+          "offset": -8,
+          "endOffset": -8,
+          "noonOffset": -8,
+          "route": "academy_award",
+          "positive": false,
+          "label": "Cast Away",
+          "source": "https://www.oscars.org/oscars/ceremonies/2001"
+        },
+        {
+          "date": "2020-02-09",
+          "offset": -8,
+          "endOffset": -8,
+          "noonOffset": -8,
+          "route": "academy_award",
+          "positive": false,
+          "label": "A Beautiful Day in the Neighborhood",
+          "source": "https://www.oscars.org/oscars/ceremonies/2020"
+        }
+      ]
+    },
+    {
+      "name": "Jodie Foster",
+      "date": "1962-11-19",
+      "time": "08:14",
+      "utcOff": -8,
+      "lat": 34.05,
+      "lon": -118.25,
+      "city": "Los Angeles, California",
+      "rating": "AA",
+      "source": "https://www.astro.com/adbvip/adbvip_11_19.htm?lang=r&nho2=432788&nhor=1",
+      "events": [
+        {
+          "date": "1977-03-28",
+          "offset": -8,
+          "endOffset": -8,
+          "noonOffset": -8,
+          "route": "academy_award",
+          "positive": false,
+          "label": "Taxi Driver",
+          "source": "https://www.oscars.org/oscars/ceremonies/1977"
+        },
+        {
+          "date": "1989-03-29",
+          "offset": -8,
+          "endOffset": -8,
+          "noonOffset": -8,
+          "route": "academy_award",
+          "positive": true,
+          "label": "The Accused",
+          "source": "https://www.oscars.org/oscars/ceremonies/1989"
+        },
+        {
+          "date": "1992-03-30",
+          "offset": -8,
+          "endOffset": -8,
+          "noonOffset": -8,
+          "route": "academy_award",
+          "positive": true,
+          "label": "The Silence of the Lambs",
+          "source": "https://www.oscars.org/oscars/ceremonies/1992"
+        },
+        {
+          "date": "1995-03-27",
+          "offset": -8,
+          "endOffset": -8,
+          "noonOffset": -8,
+          "route": "academy_award",
+          "positive": false,
+          "label": "Nell",
+          "source": "https://www.oscars.org/oscars/ceremonies/1995"
+        },
+        {
+          "date": "2024-03-10",
+          "offset": -8,
+          "endOffset": -7,
+          "noonOffset": -7,
+          "route": "academy_award",
+          "positive": false,
+          "label": "Nyad",
+          "source": "https://www.oscars.org/oscars/ceremonies/2024"
+        }
+      ]
+    },
+    {
+      "name": "John Nash",
+      "date": "1928-06-13",
+      "time": "07:00",
+      "utcOff": -5,
+      "lat": 37.266666666666666,
+      "lon": -81.21666666666667,
+      "city": "Bluefield, West Virginia",
+      "rating": "AA",
+      "source": "https://www.astro.com/adbvip/adbvip_06_13.htm?lang=r&nho2=31&nhor=1",
+      "events": [
+        {
+          "date": "1994-10-11",
+          "offset": 1,
+          "endOffset": 1,
+          "noonOffset": 1,
+          "route": "nobel_prize",
+          "positive": true,
+          "label": "Economics prize announcement (not ceremony)",
+          "source": "https://assets.press.princeton.edu/chapters/s1_7238.pdf#page=2"
+        }
+      ]
+    }
+  ]
+}

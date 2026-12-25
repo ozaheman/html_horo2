@@ -1,0 +1,8 @@
+const fs=require('fs'),path=require('path');const dir=path.join(__dirname,'..');
+const registry=require('../src/predictions/analysis/public_case_registry.js'),C=require('../src/predictions/analysis/case_validation.js'),UI=require('../src/predictions/ui/case_validation_ui.js');
+const a=require('../src/predictions/analysis/public_case_results.js');
+const life={offset:5.5,events:[...new Map(registry.profiles.flatMap(p=>p.events.map(e=>[e.track,{id:e.track,name:e.track}]))).values()]};
+const scripts=['src/predictions/analysis/public_case_registry.js','src/predictions/analysis/public_case_results.js','src/predictions/analysis/case_validation.js','src/predictions/ui/case_validation_ui.js'].map(p=>'<script>'+fs.readFileSync(path.join(dir,p),'utf8').replace(/<\/script/gi,'<\\/script')+'</script>').join('');
+const pre='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Agent54 · Public astrology case-study validation</title><style>body{margin:0;background:#f4f6fb;color:#1e293b;font:15px system-ui,sans-serif}main{max-width:1280px;margin:auto;padding:16px}.cv54{background:white}h1{margin:0;font-size:26px}</style></head><body><main><h1>Public case studies · Historical evidence</h1><p>50 public figures, researched birth sources and 121 historical observations. Frozen Swiss results: no live recalculation or private diary in this preview.</p>'+UI.render(life,{preview:true})+'</main>'+scripts+'<script>CASE_VALIDATION_UI.bind(document.body,'+JSON.stringify(life)+',{preview:true,fixture:PUBLIC_CASE_RESULTS});</script></body></html>';
+fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT54_CASE_STUDY_PREVIEW.html'),pre);
+console.log('Preview created',pre.length);

@@ -542,6 +542,144 @@ const names=['Sun','Moon','Mars','Mercury','Jupiter','Venus','Saturn','Rahu','Ke
  fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT53_JOINT_PARTNER_PREVIEW.html'),prev53);
  fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT53_COMBINED_YEARWISE.csv'),J53.csv(joint53)+'\r\n');
  console.log('AGENT53 SWISS JOINT PASS',JSON.stringify({years:years53.length,intervals:joint53.windows.length,tracks:joint53.events.length,coverage:joint53.coverage,windows2027:sum53.windows,coincidences2027:J53.coincidences(joint53,year53,ids53).length,samples:scan53.points.length,status:scan53.status,elections:scan53.points.map(p=>p.election),tara:scan53.points[0].a.tara.name+'/'+scan53.points[0].b.tara.name}));
+
+ const C54=require('../src/predictions/analysis/case_validation.js'),R54=require('../src/predictions/analysis/public_case_registry.js');
+ assert.equal(R54.profiles.length,50);assert.equal(R54.profiles.flatMap(p=>p.events).length,121);
+ const report54=await C54.runRegistry(R54.profiles,{yieldUI:async()=>{},onProgress:(n,total)=>{if(n%10===0)console.log('AGENT54 progress',n,total);}});
+ assert.equal(report54.cases.length,50);assert.equal(report54.cases.filter(c=>c.status==='excluded').length,24);
+ const usable54=report54.cases.filter(c=>c.status==='calculated');assert.ok(usable54.length>=20,JSON.stringify(report54.cases.filter(c=>c.status==='unavailable')));
+ for(const c of usable54)for(const e of c.rows){if(e.status!=='calculated')continue;assert.ok(e.exposure.coverage>=0&&e.exposure.coverage<=1.000001);assert.ok(e.strictKP.qualifyingFraction<=e.strictKP.knownFraction+1e-8);if(e.precision!=='day')assert.equal(e.samples.length,0);if(e.precision==='day')assert.equal(e.samples.length,3);assert.ok(e.samples.every(s=>s.at>=e.window.start&&s.at<e.window.end));}
+ const samples54=usable54.flatMap(c=>c.rows).flatMap(e=>e.samples);assert.ok(samples54.filter(x=>x.known===11).length>=30,JSON.stringify(samples54.filter(x=>x.error).slice(0,3)));assert.strictEqual(global.BIRTH,primary);assert.strictEqual(global.VIMSH,primaryTree);
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT54_PUBLIC_CASE_RESULTS.json'),JSON.stringify(report54)+'\n');
+ fs.writeFileSync(path.join(dir,'src/predictions/analysis/public_case_results.js'),'/* Precomputed Swiss Agent54 case results (lazy loaded). */\n(function(root){root.PUBLIC_CASE_RESULTS='+JSON.stringify(report54).replace(/</g,'\\u003c')+';if(typeof module!=="undefined"&&module.exports)module.exports=root.PUBLIC_CASE_RESULTS;})(typeof window!=="undefined"?window:globalThis);\n');
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT54_PUBLIC_CASE_RESULTS.csv'),C54.csv(R54.profiles,report54)+'\r\n');
+ const personal54=await C54.evaluate(c45,[{id:'synthetic-native-54',date:'2026-01-14',offset:5.5,track:'career',label:'Synthetic observation (not a user event)',outcome:'absent'}],{yieldUI:async()=>{}});
+ const personalP54=await C54.evaluate(p45,[{id:'synthetic-partner-54',date:'2026-01-14',offset:5.5,track:'career',label:'Synthetic observation (not a user event)',outcome:'occurred'}],{yieldUI:async()=>{}});
+ assert.equal(personal54.rows[0].window.precision,'day');assert.equal(personalP54.rows[0].samples.length,3);assert.strictEqual(global.BIRTH,primary);
+ console.log('AGENT54 SWISS CASE PASS',JSON.stringify({profiles:report54.cases.length,calculated:usable54.length,excluded:report54.cases.filter(c=>c.status==='excluded').length,unavailable:report54.cases.filter(c=>c.status==='unavailable').length,events:usable54.flatMap(c=>c.rows).length,samples:samples54.length,fullSamples:samples54.filter(x=>x.known===11).length,summary:report54.summary.counts}));
+
+ const R55=require('../src/predictions/analysis/a55_case_registry.js'),A55=require('../src/predictions/analysis/a55_refinement.js');
+ assert.equal(R55.profiles.length,100);assert.equal(R55.profiles.flatMap(p=>p.events).length,264);
+ const report55=await A55.runRegistry(R55.profiles,{oldArchive:report54,yieldUI:async()=>{},onProgress:(n,total)=>{if(n%10===0)console.log('AGENT55 progress',n,total);}});
+ assert.equal(report55.cases.length,100);assert.equal(report55.status,'calculated');assert.equal(report55.houses.length,12);
+ assert.ok(report55.overall.computed>=110);assert.ok(report55.holdout.computed>=45);
+ for(const c of report55.cases)for(const r of c.rows){if(r.status!=='calculated')continue;const x=r.refined;assert.ok(x.exposure.coverage>=0&&x.exposure.coverage<=1+1e-8);assert.ok(x.periods.every(w=>w.parts.reduce((n,x)=>n+x.weight,0)===100));assert.ok(x.context.samples.every(s=>s.at>=r.window.start&&s.at<r.window.end));}
+ assert.strictEqual(global.BIRTH,primary);assert.strictEqual(global.VIMSH,primaryTree);
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT55_PUBLIC_CASE_RESULTS.json'),JSON.stringify(report55)+'\n');
+ fs.writeFileSync(path.join(dir,'src/predictions/analysis/a55_case_results.js'),'/* Frozen Swiss Agent55 audit, loaded on demand. */\n(function(root){root.AGENT55_CASE_RESULTS='+JSON.stringify(report55).replace(/</g,'\\u003c')+';if(typeof module!=="undefined"&&module.exports)module.exports=root.AGENT55_CASE_RESULTS;})(typeof window!=="undefined"?window:globalThis);\n');
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT55_PUBLIC_CASE_RESULTS.csv'),A55.csv(R55.profiles,report55));
+ console.log('AGENT55 SWISS CASE PASS',JSON.stringify({overall:report55.overall,development:report55.development,holdout:report55.holdout,houseCoverage:report55.houses.map(x=>[x.house,x.events,x.computed]),excluded:report55.cases.filter(c=>c.status==='excluded').length,unavailable:report55.cases.filter(c=>c.status==='unavailable').map(c=>[c.id,c.reason])}));
+
+ // Agent56: same archived routes, independently newly sourced cases, 23 vargas and additional systems.
+ require('../src/features/lalkitab/lalkitab.js');require('../src/predictions/analysis/a56_vargas.js');
+ const A56=require('../src/predictions/analysis/a56_methods.js'),N56=require('../src/predictions/analysis/a56_case_registry.js');
+ const new56=await A55.runRegistry(N56,{yieldUI:async()=>{},onProgress:(n,total)=>console.log('AGENT56 new',n,total)});
+ const reg56=[...R55.profiles,...N56],combined56={cases:[...report55.cases,...new56.cases]};
+ const report56=await A56.run(reg56,combined56,{onProgress:(n,total)=>{if(n%10===0||n===total)console.log('AGENT56 progress',n,total);}});
+ assert.equal(report56.profiles.length,106);assert.equal(report56.rows.length,287);assert.ok(report56.profiles.filter(p=>p.status==='calculated').length>=48);
+ for(const p of report56.profiles.filter(p=>p.status==='calculated')){assert.equal(Object.keys(p.vargas.charts).length,23);assert.equal(p.av.sav.reduce((a,b)=>a+b,0),337);}
+ // Separate native / partner contexts: synthetic date, not actual personal history.
+ for(const [cx,bd] of [[c45,'1977-10-07'],[p45,'1981-09-18']]){
+  const person={id:'synthetic56',name:'Synthetic test',cohort:'test',birth:{date:bd,rating:'user'}},profile=A56.birthProfile(cx,person);
+  const observation={id:'synthetic56-e1',date:'2026-01-14',precision:'day',subtype:'business_launch',outcome:'occurred',label:'Synthetic observation (not a real user event)'};
+  const row=A56.scoreRecord(cx,profile,person,observation,null);assert.equal(row.status,'calculated');assert.equal(Object.keys(row.varga.all).length,23);assert.equal(row.av.rows.length,3);
+ }
+ assert.equal(report56.cohorts['Agent56 new retrospective'].profiles,6);assert.strictEqual(global.BIRTH,primary);assert.strictEqual(global.VIMSH,primaryTree);
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT56_METHOD_RESULTS.json'),JSON.stringify(report56)+'\n');
+ fs.writeFileSync(path.join(dir,'src/predictions/analysis/a56_case_results.js'),'/* Frozen Swiss Agent56 multi-system archive, lazy. */\n(function(root){root.AGENT56_CASE_RESULTS='+JSON.stringify(report56).replace(/</g,'\\u003c')+';if(typeof module!=="undefined"&&module.exports)module.exports=root.AGENT56_CASE_RESULTS;})(typeof window!=="undefined"?window:globalThis);\n');
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT56_METHOD_RESULTS.csv'),A56.csv(report56));
+ console.log('AGENT56 SWISS METHOD PASS',JSON.stringify({profiles:report56.profiles.length,computed:report56.profiles.filter(p=>p.status==='calculated').length,rows:report56.rows.length,timed:report56.rows.filter(r=>r.status==='calculated').length,newMetrics:report56.cohorts['Agent56 new retrospective'].metrics,shift:report56.diagnostics.shift}));
+ // Agent57: strict event-specific rank, same records and birth-time checks.
+ const A57=require('../src/predictions/analysis/a57_unified.js');
+ const r57=await A57.run(reg56,report56,combined56,{onProgress:(n,total)=>{if(n%20===0||n===total)console.log('AGENT57 progress',n,total);}});
+ assert.equal(r57.profiles.length,106);assert.equal(r57.rows.length,287);assert.equal(r57.summary.timed,158);assert.equal(r57.summary.charts,54);
+ assert.ok(r57.rows.filter(r=>r.status==='calculated').every(r=>r.periods.length&&r.methods.Ranked));
+ assert.ok(r57.rows.filter(r=>r.status!=='calculated').every(r=>!r.methods.Ranked));
+ assert.ok(r57.rows.every(r=>r.periods.every(w=>w.kp.gate!==null||w.ranking.prediction===null)));
+ for(const [cx,bd] of [[c45,'1977-10-07'],[p45,'1981-09-18']]){
+  const pp=A56.birthProfile(cx,{birth:{date:bd},name:'Synthetic'}),rec={date:'2026-01-14',precision:'day',subtype:'business_launch'},rr=A55.review(cx,rec,null);
+  const x=A57.evaluate(cx,pp,A57.catalog.business_launch,rr.window,{clock:A57.cuspClock(rr.refined.sensitivity.variants)});
+  assert.ok(x.periods.length);assert.strictEqual(global.BIRTH,primary);
+ }
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT57_UNIFIED_RESULTS.json'),JSON.stringify(r57)+'\n');
+ fs.writeFileSync(path.join(dir,'src/predictions/analysis/a57_case_results.js'),'/* Agent57 frozen audit; lazy. */\n(function(root){root.AGENT57_CASE_RESULTS='+JSON.stringify(r57).replace(/</g,'\\u003c')+';if(typeof module!=="undefined"&&module.exports)module.exports=root.AGENT57_CASE_RESULTS;})(typeof window!=="undefined"?window:globalThis);\n');
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT57_UNIFIED_RESULTS.csv'),A57.csv(r57));
+ console.log('AGENT57 SWISS PASS',JSON.stringify(r57.summary.metrics));
+ // Agent58: newly researched disjoint retrospective sample + exact birth-clock perturbations.
+ const A58=require('../src/predictions/analysis/a58_calibration.js'),N58=require('../src/predictions/analysis/a58_case_registry.js');
+ const new58=await A55.runRegistry(N58,{yieldUI:async()=>{},onProgress:(n,t)=>console.log('AGENT58 source cases',n,t)});
+ const old56new=await A56.run(N58,new58,{onProgress:(n,t)=>console.log('AGENT58 methods',n,t)});
+ // Fixed original development frequency prior; no new outcome labels used for training.
+ for(const row of old56new.rows){const z=report56.frequencyPrior[row.subtype];row.methods.FrequencyPrior={prediction:z&&z.yes+z.no>=2?z.yes>=z.no:null,kind:'non-astrological',trainingOccurrences:z?.yes??0,trainingControls:z?.no??0};}
+ const new57=await A57.run(N58,old56new,new58);
+ const r58=await A58.run([...reg56,...N58],{profiles:[...report56.profiles,...old56new.profiles],rows:[...report56.rows,...old56new.rows]},{rows:[...r57.rows,...new57.rows]},{onProgress:(n,t)=>{if(n%10===0||n===t)console.log('AGENT58 clock audit',n,t);}});
+ assert.equal(r58.profiles.length,113);assert.equal(r58.rows.length,314);assert.equal(r58.profiles.filter(p=>p.status==='calculated').length,61);
+ assert.equal(r58.rows.filter(r=>r.status==='calculated').length,185);
+ assert.ok(r58.profiles.filter(p=>p.status==='calculated').every(p=>p.variants.length===11&&p.variants.every(s=>s.chart?.cusps.length===12&&Object.keys(s.chart.planets).length===9)));
+ for(const cx of [c45,p45]){const ss=A58.samples(cx);assert.ok(ss.every(s=>s.chart));const band=A58.yearBands(ss,A57.catalog.business_launch,120,5);assert.equal(band.length,120);assert.ok(band.some(b=>b.strength?.known===7));assert.strictEqual(global.BIRTH,primary);}
+ if(process.env.AGENT58_NATIVE_PREVIEW==='1'){
+  const ids=['marriage','property_purchase','business_launch','promotion','income_contract','earned_income','business_contract','initiation','higher_education','children'];
+  const selected=[['Native reference','1977-10-07 23:45 Mumbai',c45],['Partner reference','1981-09-18 01:20 Mumbai',p45]].map(([name,birth,cx])=>{
+   const ss=A58.samples(cx);return {name,birth,variants:ss.map(({intervals,...s})=>s),stability:Object.fromEntries(A58.RADII.map(rad=>[rad,A58.stability(ss,rad)])),events:Object.fromEntries(ids.map(id=>[id,Object.fromEntries(A58.RADII.map(rad=>[rad,A58.yearBands(ss,A57.catalog[id],120,rad)]))]))};
+  });
+  fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT58_NATIVE_SAMPLE.json'),JSON.stringify({profiles:selected,ids,note:'Private symbolic evidence example for the recorded clocks; no actual personal historical event was asserted. Values are not calibrated event probabilities.'})+'\n');
+  console.log('AGENT58 PRIVATE PREVIEW PASS',JSON.stringify({profiles:selected.length,events:ids.length,radii:A58.RADII.length,ages:120}));
+ }
+
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT58_CALIBRATION_RESULTS.json'),JSON.stringify(r58)+'\n');
+ fs.writeFileSync(path.join(dir,'src/predictions/analysis/a58_case_results.js'),'/* Agent58 frozen Swiss audit; lazy. */\n(function(root){root.AGENT58_CASE_RESULTS='+JSON.stringify(r58).replace(/</g,'\\u003c')+';if(typeof module!=="undefined"&&module.exports)module.exports=root.AGENT58_CASE_RESULTS;})(typeof window!=="undefined"?window:globalThis);\n');
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT58_CALIBRATION_RESULTS.csv'),A58.csv(r58));
+ console.log('AGENT58 SWISS PASS',JSON.stringify({profiles:r58.profiles.length,timed:r58.rows.filter(r=>r.status==='calculated').length,ranking:r58.rankings.slice(0,12),stability:r58.stability}));
+
+ // Agent59 untouched new-person cohort. No rule or parameter fitting on these outcomes.
+ const N59=require('../src/predictions/analysis/a59_case_registry.js');
+ assert.equal(N59.length,8);assert.equal(N59.flatMap(p=>p.events).length,61);assert.ok(N59.every(p=>!r58.profiles.some(x=>x.id===p.id||x.name===p.name)));
+ const h55=await A55.runRegistry(N59,{yieldUI:async()=>{},onProgress:(n,t)=>console.log('AGENT59 independent source cases',n,t)});
+ const h56=await A56.run(N59,h55,{onProgress:(n,t)=>console.log('AGENT59 method comparison',n,t)});
+ // Freeze the same original development-only prior used in Agent58.
+ for(const row of h56.rows){const z=report56.frequencyPrior[row.subtype];row.methods.FrequencyPrior={prediction:z&&z.yes+z.no>=2?z.yes>=z.no:null,kind:'non-astrological',trainingOccurrences:z?.yes??0,trainingControls:z?.no??0};}
+ const h57=await A57.run(N59,h56,h55);
+ const h58=await A58.run(N59,h56,h57,{onProgress:(n,t)=>console.log('AGENT59 birth-clock audit',n,t)});
+ assert.equal(h58.rows.length,61);assert.equal(h58.profiles.filter(p=>p.status==='calculated').length,8);assert.ok(h58.rows.every(r=>r.status==='calculated'&&r.variants.length===11));
+ for(const r of h58.rows){const event=N59.find(p=>p.id===r.person).events.find(e=>e.id===r.id);r.opportunity=event.opportunity??null;r.eventOffset=event.offset??null;}
+
+ // Nominal-clock local timing contrast: full adjacent +/-90-day opportunity band.
+ // This is not a verified non-event interval; only the observed nomination outcome is labelled.
+ for(const person of N59){
+  const cx=global.CASE_VALIDATION.cast(person),sample=A58.sample(cx,0);
+  for(const row of h58.rows.filter(r=>r.person===person.id&&r.precision==='day')){
+   const win=row.window,route=A57.catalog[row.subtype],day=86400000,wide={start:win.start-90*day,end:win.end+90*day},parts=A58.evaluate(sample,route,wide).periods,near={};
+   for(const k of ['ADSL','ADSSL','MDSSL','PDSL','PDSSL','CSL_DashaChain']){
+    const active=parts.filter(p=>p.result[k]===true),x=A58.exposure(parts,wide,k),gap=active.length?Math.min(...active.map(p=>Math.max(0,win.start-p.end,p.start-win.end)/day)):null;
+    near[k]={nearestGapDays:gap,contextExposure:x.support,contextCoverage:x.coverage};
+   }
+   row.near=near;
+  }
+ }
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT59_HOLDOUT_RAW.json'),JSON.stringify(h58)+'\n');
+ console.log('AGENT59 SWISS HOLDOUT PASS',JSON.stringify({profiles:h58.profiles.length,rows:h58.rows.length,positives:h58.rows.filter(x=>x.outcome==='occurred').length,controls:h58.rows.filter(x=>x.outcome==='absent').length}));
+
+ // Agent59 targeted extension is kept separate from the disjoint award-opportunity cohort.
+ const X59=require('../src/predictions/analysis/a59_extended_registry.js');
+ assert.equal(X59.length,14);assert.equal(X59.flatMap(x=>x.events).length,36);
+ assert.ok(X59.every(p=>![...r58.profiles,...h58.profiles].some(x=>x.id===p.id||x.name===p.name)));
+ const x55=await A55.runRegistry(X59,{yieldUI:async()=>{},onProgress:(n,t)=>console.log('AGENT59 targeted registry',n,t)});
+ const x56=await A56.run(X59,x55,{onProgress:(n,t)=>console.log('AGENT59 targeted methods',n,t)});
+ for(const row of x56.rows){const z=report56.frequencyPrior[row.subtype];row.methods.FrequencyPrior={prediction:z&&z.yes+z.no>=2?z.yes>=z.no:null,kind:'non-astrological',trainingOccurrences:z?.yes??0,trainingControls:z?.no??0};}
+ const x57=await A57.run(X59,x56,x55);
+ const x58=await A58.run(X59,x56,x57,{onProgress:(n,t)=>console.log('AGENT59 targeted chart',n,t)});
+ for(const row of x58.rows){const event=X59.find(p=>p.id===row.person).events.find(e=>e.id===row.id);for(const key of ['category','ordinal','contextOnly','scope','proxy'])row[key]=event[key]??null;}
+ for(const p of x58.profiles){p.history=X59.find(x=>x.id===p.id).history;}
+ // Do not cast a made-up natal time for Holmes. Sample positions over the local civil date; no houses or Dasha claims.
+ const holmes=X59.find(p=>p.name==='Elizabeth Holmes'),civil=Date.parse(holmes.birth.date+'T00:00:00Z')-holmes.birth.offset*3600000,planetRanges={};
+ for(let i=0;i<=24;i++){
+  const pos=global.computeAll((civil+i*3600000)/86400000+2440587.5,'lahiri',1,'swiss');
+  for(const g of A58.G){const a=pos[g]?.sid;if(Number.isFinite(a)){const l=planetRanges[g]??(planetRanges[g]=[]);l.push({hour:i,longitude:a,sign:Math.floor(((a%360+360)%360)/30)+1,nakshatra:Math.floor(((a%360+360)%360)/(40/3))+1});}}
+ }
+ assert.ok(Object.values(planetRanges).every(v=>v.length===25));assert.equal(x58.profiles.find(p=>p.name==='Elizabeth Holmes').status,'date-only');
+ x58.holmes={birth:holmes.birth,planetRanges,method:'25 hourly samples including following midnight; Lahiri sidereal, mean nodes; discrete samples not exhaustive interval bounds; no assumed Lagna, CSL, Dasha or criminality claims.'};
+ fs.writeFileSync(path.join(dir,'docs/validation/ASTRO_AGENT59_EXTENDED_RAW.json'),JSON.stringify(x58)+'\n');
+ console.log('AGENT59 EXTENDED PASS',JSON.stringify({profiles:x58.profiles.length,rows:x58.rows.length,timed:x58.rows.filter(x=>x.status==='calculated').length,holmesPlanets:Object.keys(planetRanges).length}));
  global.BIRTH_PLANETS=oldBP;global.BIRTH_ASC=oldBA;
 
 

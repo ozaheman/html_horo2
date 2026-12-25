@@ -228,6 +228,9 @@ window.PANCHANG_ENGINE = {
     },
 
     getKarana: function (sunSid, moonSid) {
+        const shared = window.JANMA_KARANA?.calculate(sunSid, moonSid);
+        if (shared) return { index:shared.index, name:shared.name, info:this.KARANA_INFO[shared.name] || '', favorable:!['Vishti','Shakuni','Chatushpada','Naga'].includes(shared.name) };
+        if (!Number.isFinite(sunSid) || !Number.isFinite(moonSid)) return {index:null,name:'Unavailable',info:'Birth or transit luminaries unavailable',favorable:false};
         const diff = this._norm360(moonSid - sunSid);
         const idx = Math.floor(diff / 6); // 0-59
         let name;

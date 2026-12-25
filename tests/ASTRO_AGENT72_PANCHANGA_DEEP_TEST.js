@@ -1,0 +1,27 @@
+'use strict';
+const A=require('assert/strict'),fs=require('fs'),path=require('path');
+global.window=global;
+require('../src/core/constant');
+const K=require('../src/core/janma_karana');
+require('../src/predictions/muhurta/ap_prediction_day');require('../src/predictions/muhurta/ap_prediction_tithi');require('../src/predictions/muhurta/ap_prediction_yoga');
+const P=require('../src/core/panchanga_deep_profile');
+const planets={Saturn:{sid:140},Sun:{sid:0},Moon:{sid:296}};
+const q=K.evaluate(0,296,{planets,asc:60,dasha:[{lord:'Saturn',level:'MD'}]});
+const at=Date.UTC(1977,9,7),reference=at+10*365.256364*86400000;
+const html=P.render({sun:0,moon:296,day:5,karana:q,planets,at,reference});
+const indices=['Panchang Deep Personality Predictions','Day of Birth:','Tithi:','Yoga:','Janma Karana · Vishti','Natal chart cross-check','Birth Nakshatra Deep Profile —','Research methods review'].map(t=>html.indexOf(t));
+A.ok(indices.every(i=>i>=0),indices.join(','));
+A.ok(indices.every((v,i)=>i===0||v>indices[i-1]));
+A.equal((html.match(/Janma Karana ·/g)||[]).length,1);
+A.equal((html.match(/Birth Nakshatra Deep Profile —/g)||[]).length,1);
+A.match(html,/H3/); A.match(html,/Direct lord link: MD/); A.match(html,/170\.000°/);
+A.match(html,/data-tone="challenging"/);
+for(let i=0;i<27;i++) A.match(P.nakCard((i+.5)*360/27),/Pada [1-4]/);
+for(let i=0;i<60;i++){const m=i*6+3,k=K.evaluate(0,m,{planets,asc:60});const p=P.render({sun:0,moon:m,day:0,karana:k});A.ok(p.includes('Janma Karana · '+k.name));}
+const one=P.preview(350,0,at,reference);A.ok(Math.abs(one.longitude-20)<1e-8);A.equal(one.offset,2);
+A.equal(P.preview(0,0,at,at-1),null);
+A.ok(P.rows.some(r=>r[0].includes('Conditional')&&r[1]==='Partial'));
+const src=fs.readFileSync(path.join(__dirname,'../src/core/step2step_panchang.js'),'utf8');
+A.equal((src.match(/PANCHANGA_DEEP_PROFILE\.render\(/g)||[]).length,1);
+A.ok(!src.includes('Birth Nakshatra Deep Profile —'));A.ok(!src.includes('JANMA_KARANA.render(karana)'));
+console.log('Agent72 PASS: order, single-card rendering, theme classes, 27 nakshatras, 60 Karana positions, PSA wrap/age, research status, and Step2Step routing.');

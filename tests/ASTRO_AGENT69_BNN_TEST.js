@@ -1,0 +1,14 @@
+'use strict';
+const A=require('assert/strict'),fs=require('fs'),vm=require('vm'),C=require('../src/predictions/bnn/a69_bnn_catalog'),B=require('../src/predictions/bnn/a69_bnn_report');
+const source=fs.readFileSync(require('path').join(__dirname,'../src/predictions/bnn/bnn_prediction.js'),'utf8');
+const original=vm.runInNewContext(source+'\nJSON.stringify({keys:Object.keys(bnnCombinationPredictions),career:Object.values(bnnProfessionSpecificCombos).flatMap(Object.keys)})');
+const raw=JSON.parse(original);A.deepEqual(Object.keys(C.pairs),raw.keys);A.deepEqual(C.rules.map(r=>r.expression),raw.career);
+const natal={planets:Object.fromEntries(B.P.map((g,i)=>[g,{sid:[2,330.5,45,16,127,244,5,180,0][i],retro:i===3?true:i===2?'R':false}]))};
+const x=B.positions(natal);A.equal(x.Moon.sign,11);A.equal(x.Mercury.retro,true);A.equal(x.Mars.retro,true);const p=B.path(x,'Sun');A.ok(p.behind.includes('Moon'));A.ok(p.ahead.includes('Mars'));A.ok(p.core.includes('Jupiter'));A.ok(p.core.includes('Venus'));A.ok(p.opposite.includes('Rahu'));A.equal(new Set(p.sequence).size,p.sequence.length);
+A.equal(B.build({}).status,'unavailable');const start=Date.UTC(2026,0,1),day=86400000;
+const report=B.build(natal,{reference:start,end:start+3*day,at:start-35*365.2425*day,transits:natal.planets,dasha:[{level:'MD',lord:'Saturn'}],provider:t=>({...natal.planets,Jupiter:{sid:t<start+day?5:35}})});
+A.equal(report.stats.anchors,9);A.equal(report.stats.areas,12);A.equal(report.stats.sourcePairs,70);A.equal(report.stats.careerSource,23);A.equal(report.stats.careerEvaluated,21);A.equal(report.scan.samples,3);A.ok(report.scan.windows.some(w=>w.g==='Jupiter'&&w.h==='Sun'&&w.relation==='Same sign'&&w.start===start&&w.end===start+day));A.equal(report.rounds.filter(r=>r.active).length,1);A.equal(report.rounds.length,6);A.ok(report.areas.some(a=>a.active.length));A.ok(B.render(report).includes('Nine planetary chains'));A.ok(!B.render(report).includes('undefined'));
+const tie=B.positions({...natal.planets,Mercury:{sid:2}});A.ok(B.path(tie,'Sun').edges.some(e=>e.from==='Sun'&&e.to==='Mercury'&&e.status==='ambiguous'));
+A.equal(B.timing(x,start,start+day,()=>null).status,'unavailable');A.equal(B.timing(x,start,start+day,null).status,'unavailable');
+A.ok(B.build(natal,{reference:start,end:start+day}).career.some(r=>r.status==='unparsed'));A.deepEqual(B.exchanges(x).flat().filter(g=>['Rahu','Ketu'].includes(g)),[]);
+console.log('Agent69 BNN PASS: supplied catalog parity, degree ordering, 12/1-5-9/2 groups, node opposition, boolean/string retrograde, tie ambiguity, whole-sign contact scan, incomplete inputs, formula parsing, 12 areas and 6 rounds.');
