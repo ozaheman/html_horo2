@@ -543,6 +543,7 @@ window.KP_PREDICTION_5 = {
             if (matches && matches.length) entry = matches[0];
         }
         if (!entry) return null;
+        if ([382,386,396].includes(entry.id)) return {entry,primaryHouse:entry.house,promised:null,referenceOnly:true,result:'Reference only. No personal prediction of incarceration, bail or release. Record an actual legal stage in Predictions → Legal event records.',reference:'Rahul Kaushik, House Signification master reference (source row #'+entry.srcNum+').'};
 
         const allCusps = P1.getAllCusps(ascSid);
         const ascSignNum = Math.floor((((ascSid % 360) + 360) % 360) / 30);
@@ -691,9 +692,9 @@ window.KP_PREDICTION_5 = {
             return;
         }
 
-        resultEl.innerHTML = `<div style="padding:8px;border-left:3px solid ${evalRes.promised ? '#00DD77' : '#FF4477'};background:rgba(201,168,255,.06);">
+        resultEl.innerHTML = `<div style="padding:8px;border-left:3px solid ${evalRes.referenceOnly ? '#9ca3af' : evalRes.promised ? '#00DD77' : '#FF4477'};background:rgba(201,168,255,.06);">
             <b>${evalRes.entry.event}</b> <span style="font-size:8.5px;color:var(--muted);">(Primary House ${evalRes.primaryHouse}, combination H${evalRes.entry.houses.join(',H')})</span>
-            <div style="font-size:9px;color:${evalRes.promised ? '#00DD77' : '#FF4477'};margin-top:4px;">${evalRes.result}</div>
+            <div style="font-size:9px;color:${evalRes.referenceOnly ? '#9ca3af' : evalRes.promised ? '#00DD77' : '#FF4477'};margin-top:4px;">${evalRes.result}</div>
             ${evalRes.entry.condition ? `<div style="font-size:8.5px;color:var(--muted);margin-top:3px;"><b>Source table condition:</b> ${evalRes.entry.condition}</div>` : ''}
             <div style="font-size:8px;color:var(--muted);margin-top:3px;">${evalRes.reference}</div>
         </div>`;

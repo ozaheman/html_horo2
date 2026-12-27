@@ -1,0 +1,4659 @@
+{
+  "version": "84.1-new-case-pilot",
+  "registrySHA256": "a99a7bb66863d82c5563af42ab025bf699257d19a19944940d2bdff0a1e5d14e",
+  "selection": "Five fixed public-person marriage events selected before chart calculation, none of these individuals appeared in the earlier Agent58/59/65 chart registries. Convenience cohort, not random. Rating AA per listed birth data source, original certificates not independently inspected. No birth-time rectification. No replacement or selection of cases after calculation.",
+  "method": "Use actual frozen Agent82 marriage route, full and anchor mode. Check documented local calendar day with half-open exact SD intervals; comparator coverage over exactly 61 local days (30 before and after). Other days are not independently documented broad marriage-free controls; do not count them as false positives. Measure candidate-day coverage and actual time exposure; no tuning or predictive accuracy conclusion.",
+  "route": {
+    "id": "marriage",
+    "cusp": 7,
+    "core": [
+      2,
+      7,
+      11
+    ],
+    "signature": [
+      7
+    ]
+  },
+  "summary": {
+    "full": {
+      "caseCount": 5,
+      "observedOverlaps": 0,
+      "abstentions": 0,
+      "candidateDays": 0,
+      "knownDays": 305,
+      "totalDays": 305,
+      "meanTimeExposure": 0
+    },
+    "anchor": {
+      "caseCount": 5,
+      "observedOverlaps": 0,
+      "abstentions": 0,
+      "candidateDays": 22,
+      "knownDays": 305,
+      "totalDays": 305,
+      "meanTimeExposure": 0.06177529581403703
+    }
+  },
+  "results": [
+    {
+      "id": "newman",
+      "name": "Paul Newman",
+      "event": {
+        "route": "marriage",
+        "description": "Marriage to Joanne Woodward",
+        "date": "1958-01-29",
+        "zone": "America/Los_Angeles",
+        "source": "https://www.history.com/this-day-in-history/january-29/paul-newman-and-joanne-woodward-marry"
+      },
+      "birth": {
+        "date": "1925-01-26",
+        "time": "06:30",
+        "lat": 41.5,
+        "lon": -81.7,
+        "utcOff": -5,
+        "city": "Cleveland, Ohio",
+        "rating": "AA",
+        "source": "https://www.astro-seek.com/birth-chart/paul-newman-horoscope"
+      },
+      "methods": {
+        "full": {
+          "actual": {
+            "hit": false,
+            "exposure": 0,
+            "first": null
+          },
+          "days": 61,
+          "known": 61,
+          "unknown": 0,
+          "candidateDays": 0,
+          "dayFraction": 0,
+          "timeExposure": 0,
+          "dayResults": [
+            {
+              "date": "1957-12-30",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1957-12-31",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-01",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-02",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-03",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-04",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-05",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-06",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-07",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-08",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-09",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-10",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-11",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-12",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-13",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-14",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-15",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-16",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-17",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-18",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-19",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-20",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-21",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-22",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-23",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-24",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-25",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-26",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-27",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-28",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-29",
+              "eventDay": true,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-30",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-31",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-01",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-02",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-03",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-04",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-05",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-06",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-07",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-08",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-09",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-10",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-11",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-12",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-13",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-14",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-15",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-16",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-17",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-18",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-19",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-20",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-21",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-22",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-23",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-24",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-25",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-26",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-27",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-28",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            }
+          ]
+        },
+        "anchor": {
+          "actual": {
+            "hit": false,
+            "exposure": 0,
+            "first": null
+          },
+          "days": 61,
+          "known": 61,
+          "unknown": 0,
+          "candidateDays": 0,
+          "dayFraction": 0,
+          "timeExposure": 0,
+          "dayResults": [
+            {
+              "date": "1957-12-30",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1957-12-31",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-01",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-02",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-03",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-04",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-05",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-06",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-07",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-08",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-09",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-10",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-11",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-12",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-13",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-14",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-15",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-16",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-17",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-18",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-19",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-20",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-21",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-22",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-23",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-24",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-25",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-26",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-27",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-28",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-29",
+              "eventDay": true,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-30",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-01-31",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-01",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-02",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-03",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-04",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-05",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-06",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-07",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-08",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-09",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-10",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-11",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-12",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-13",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-14",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-15",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-16",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-17",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-18",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-19",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-20",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-21",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-22",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-23",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-24",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-25",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-26",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-27",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1958-02-28",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            }
+          ]
+        }
+      },
+      "error": null,
+      "natal": {
+        "csl": "Jupiter",
+        "core": [
+          2,
+          7,
+          11
+        ],
+        "houseLinks": [
+          1,
+          3,
+          5,
+          6,
+          10,
+          12
+        ],
+        "full": false,
+        "anchor": false
+      }
+    },
+    {
+      "id": "monroe",
+      "name": "Marilyn Monroe",
+      "event": {
+        "route": "marriage",
+        "description": "Marriage to Joe DiMaggio",
+        "date": "1954-01-14",
+        "zone": "America/Los_Angeles",
+        "source": "https://www.mlb.com/cut4/joe-dimaggio-and-marilyn-monroe-married-on-this-day-in-1954/c-40952058"
+      },
+      "birth": {
+        "date": "1926-06-01",
+        "time": "09:30",
+        "lat": 34.05,
+        "lon": -118.25,
+        "utcOff": -8,
+        "city": "Los Angeles, California",
+        "rating": "AA",
+        "source": "https://www.astro.com/astro-databank/Monroe%2C_Marilyn"
+      },
+      "methods": {
+        "full": {
+          "actual": {
+            "hit": false,
+            "exposure": 0,
+            "first": null
+          },
+          "days": 61,
+          "known": 61,
+          "unknown": 0,
+          "candidateDays": 0,
+          "dayFraction": 0,
+          "timeExposure": 0,
+          "dayResults": [
+            {
+              "date": "1953-12-15",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-16",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-17",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-18",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-19",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-20",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-21",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-22",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-23",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-24",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-25",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-26",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-27",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-28",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-29",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-30",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-31",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-01",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-02",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-03",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-04",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-05",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-06",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-07",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-08",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-09",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-10",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-11",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-12",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-13",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-14",
+              "eventDay": true,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-15",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-16",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-17",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-18",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-19",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-20",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-21",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-22",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-23",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-24",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-25",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-26",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-27",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-28",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-29",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-30",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-31",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-01",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-02",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-03",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-04",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-05",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-06",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-07",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-08",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-09",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-10",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-11",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-12",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-13",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            }
+          ]
+        },
+        "anchor": {
+          "actual": {
+            "hit": false,
+            "exposure": 0,
+            "first": null
+          },
+          "days": 61,
+          "known": 61,
+          "unknown": 0,
+          "candidateDays": 0,
+          "dayFraction": 0,
+          "timeExposure": 0,
+          "dayResults": [
+            {
+              "date": "1953-12-15",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-16",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-17",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-18",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-19",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-20",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-21",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-22",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-23",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-24",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-25",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-26",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-27",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-28",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-29",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-30",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1953-12-31",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-01",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-02",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-03",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-04",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-05",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-06",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-07",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-08",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-09",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-10",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-11",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-12",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-13",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-14",
+              "eventDay": true,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-15",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-16",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-17",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-18",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-19",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-20",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-21",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-22",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-23",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-24",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-25",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-26",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-27",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-28",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-29",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-30",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-01-31",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-01",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-02",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-03",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-04",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-05",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-06",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-07",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-08",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-09",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-10",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-11",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-12",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-02-13",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            }
+          ]
+        }
+      },
+      "error": null,
+      "natal": {
+        "csl": "Ketu",
+        "core": [
+          2,
+          7,
+          11
+        ],
+        "houseLinks": [
+          4,
+          6,
+          9,
+          11
+        ],
+        "full": false,
+        "anchor": false
+      }
+    },
+    {
+      "id": "kelly",
+      "name": "Grace Kelly",
+      "event": {
+        "route": "marriage",
+        "description": "Civil marriage to Prince Rainier III",
+        "date": "1956-04-18",
+        "zone": "Europe/Monaco",
+        "source": "https://www.montecarlosbm.com/en/inspiration/grace-kelly-and-rainier-iii-behind-scenes-wedding-century"
+      },
+      "birth": {
+        "date": "1929-11-12",
+        "time": "05:31",
+        "lat": 39.95,
+        "lon": -75.16666666666667,
+        "utcOff": -5,
+        "city": "Philadelphia, Pennsylvania",
+        "rating": "AA",
+        "source": "https://www.astro-seek.com/birth-chart/grace-kelly-horoscope"
+      },
+      "methods": {
+        "full": {
+          "actual": {
+            "hit": false,
+            "exposure": 0,
+            "first": null
+          },
+          "days": 61,
+          "known": 61,
+          "unknown": 0,
+          "candidateDays": 0,
+          "dayFraction": 0,
+          "timeExposure": 0,
+          "dayResults": [
+            {
+              "date": "1956-03-19",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-03-20",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-03-21",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-03-22",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-03-23",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-03-24",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-03-25",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-03-26",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-03-27",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-03-28",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-03-29",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-03-30",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-03-31",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-01",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-02",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-03",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-04",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-05",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-06",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-07",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-08",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-09",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-10",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-11",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-12",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-13",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-14",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-15",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-16",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-17",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-18",
+              "eventDay": true,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-19",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-20",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-21",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-22",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-23",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-24",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-25",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-26",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-27",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-28",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-29",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-30",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-01",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-02",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-03",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-04",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-05",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-06",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-07",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-08",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-09",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-10",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-11",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-12",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-13",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-14",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-15",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-16",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-17",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-18",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            }
+          ]
+        },
+        "anchor": {
+          "actual": {
+            "hit": false,
+            "exposure": 0,
+            "first": null
+          },
+          "days": 61,
+          "known": 61,
+          "unknown": 0,
+          "candidateDays": 9,
+          "dayFraction": 0.14754098360655737,
+          "timeExposure": 0.1167819859324156,
+          "dayResults": [
+            {
+              "date": "1956-03-19",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-03-20",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-03-21",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-03-22",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-03-23",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-03-24",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-03-25",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-03-26",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-03-27",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-03-28",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-03-29",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-03-30",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-03-31",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-01",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-02",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-03",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-04",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-05",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-06",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-07",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-08",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-09",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-10",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-11",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-12",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-13",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-14",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-15",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-16",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-17",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-18",
+              "eventDay": true,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-19",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-20",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-21",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-22",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-23",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-24",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-25",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-26",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-27",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-28",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-29",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-04-30",
+              "eventDay": false,
+              "hit": true,
+              "exposure": 0.7301117321551288,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-01",
+              "eventDay": false,
+              "hit": true,
+              "exposure": 1,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-02",
+              "eventDay": false,
+              "hit": true,
+              "exposure": 1,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-03",
+              "eventDay": false,
+              "hit": true,
+              "exposure": 1,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-04",
+              "eventDay": false,
+              "hit": true,
+              "exposure": 1,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-05",
+              "eventDay": false,
+              "hit": true,
+              "exposure": 1,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-06",
+              "eventDay": false,
+              "hit": true,
+              "exposure": 1,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-07",
+              "eventDay": false,
+              "hit": true,
+              "exposure": 0.2337346220115379,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-08",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-09",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-10",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-11",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-12",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-13",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-14",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-15",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-16",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-17",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1956-05-18",
+              "eventDay": false,
+              "hit": true,
+              "exposure": 0.15985478771068432,
+              "unknown": 0
+            }
+          ]
+        }
+      },
+      "error": null,
+      "natal": {
+        "csl": "Mercury",
+        "core": [
+          2,
+          7,
+          11
+        ],
+        "houseLinks": [
+          1,
+          7,
+          9,
+          12
+        ],
+        "full": false,
+        "anchor": true
+      }
+    },
+    {
+      "id": "hepburn",
+      "name": "Audrey Hepburn",
+      "event": {
+        "route": "marriage",
+        "description": "Marriage to Mel Ferrer",
+        "date": "1954-09-25",
+        "zone": "Europe/Zurich",
+        "source": "https://people.com/all-about-audrey-hepburn-husbands-11860715"
+      },
+      "birth": {
+        "date": "1929-05-04",
+        "time": "03:00",
+        "lat": 50.833333333333336,
+        "lon": 4.366666666666666,
+        "utcOff": 1,
+        "city": "Ixelles, Belgium",
+        "rating": "AA",
+        "source": "https://www.astro.com/astro-databank/Hepburn%2C_Audrey"
+      },
+      "methods": {
+        "full": {
+          "actual": {
+            "hit": false,
+            "exposure": 0,
+            "first": null
+          },
+          "days": 61,
+          "known": 61,
+          "unknown": 0,
+          "candidateDays": 0,
+          "dayFraction": 0,
+          "timeExposure": 0,
+          "dayResults": [
+            {
+              "date": "1954-08-26",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-08-27",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-08-28",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-08-29",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-08-30",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-08-31",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-01",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-02",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-03",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-04",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-05",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-06",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-07",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-08",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-09",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-10",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-11",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-12",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-13",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-14",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-15",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-16",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-17",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-18",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-19",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-20",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-21",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-22",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-23",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-24",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-25",
+              "eventDay": true,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-26",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-27",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-28",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-29",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-30",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-01",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-02",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-03",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-04",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-05",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-06",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-07",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-08",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-09",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-10",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-11",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-12",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-13",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-14",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-15",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-16",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-17",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-18",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-19",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-20",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-21",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-22",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-23",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-24",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-25",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            }
+          ]
+        },
+        "anchor": {
+          "actual": {
+            "hit": false,
+            "exposure": 0,
+            "first": null
+          },
+          "days": 61,
+          "known": 61,
+          "unknown": 0,
+          "candidateDays": 13,
+          "dayFraction": 0.21311475409836064,
+          "timeExposure": 0.19209449313776958,
+          "dayResults": [
+            {
+              "date": "1954-08-26",
+              "eventDay": false,
+              "hit": true,
+              "exposure": 1,
+              "unknown": 0
+            },
+            {
+              "date": "1954-08-27",
+              "eventDay": false,
+              "hit": true,
+              "exposure": 1,
+              "unknown": 0
+            },
+            {
+              "date": "1954-08-28",
+              "eventDay": false,
+              "hit": true,
+              "exposure": 0.6374546195983887,
+              "unknown": 0
+            },
+            {
+              "date": "1954-08-29",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-08-30",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-08-31",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-01",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-02",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-03",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-04",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-05",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-06",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-07",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-08",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-09",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-10",
+              "eventDay": false,
+              "hit": true,
+              "exposure": 0.39067472067938913,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-11",
+              "eventDay": false,
+              "hit": true,
+              "exposure": 1,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-12",
+              "eventDay": false,
+              "hit": true,
+              "exposure": 1,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-13",
+              "eventDay": false,
+              "hit": true,
+              "exposure": 1,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-14",
+              "eventDay": false,
+              "hit": true,
+              "exposure": 1,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-15",
+              "eventDay": false,
+              "hit": true,
+              "exposure": 1,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-16",
+              "eventDay": false,
+              "hit": true,
+              "exposure": 1,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-17",
+              "eventDay": false,
+              "hit": true,
+              "exposure": 1,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-18",
+              "eventDay": false,
+              "hit": true,
+              "exposure": 1,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-19",
+              "eventDay": false,
+              "hit": true,
+              "exposure": 0.6896347411261664,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-20",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-21",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-22",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-23",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-24",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-25",
+              "eventDay": true,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-26",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-27",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-28",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-29",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-09-30",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-01",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-02",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-03",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-04",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-05",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-06",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-07",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-08",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-09",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-10",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-11",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-12",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-13",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-14",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-15",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-16",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-17",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-18",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-19",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-20",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-21",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-22",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-23",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-24",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "1954-10-25",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            }
+          ]
+        }
+      },
+      "error": null,
+      "natal": {
+        "csl": "Rahu",
+        "core": [
+          2,
+          7,
+          11
+        ],
+        "houseLinks": [
+          2,
+          7
+        ],
+        "full": false,
+        "anchor": true
+      }
+    },
+    {
+      "id": "roberts",
+      "name": "Julia Roberts",
+      "event": {
+        "route": "marriage",
+        "description": "Marriage to Danny Moder",
+        "date": "2002-07-04",
+        "zone": "America/Denver",
+        "source": "https://www.cbsnews.com/news/julia-roberts-gets-married/"
+      },
+      "birth": {
+        "date": "1967-10-28",
+        "time": "00:16",
+        "lat": 33.75,
+        "lon": -84.38333333333334,
+        "utcOff": -4,
+        "city": "Atlanta, Georgia",
+        "rating": "AA",
+        "source": "https://www.astro.com/astro-databank/Roberts%2C_Julia"
+      },
+      "methods": {
+        "full": {
+          "actual": {
+            "hit": false,
+            "exposure": 0,
+            "first": null
+          },
+          "days": 61,
+          "known": 61,
+          "unknown": 0,
+          "candidateDays": 0,
+          "dayFraction": 0,
+          "timeExposure": 0,
+          "dayResults": [
+            {
+              "date": "2002-06-04",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-05",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-06",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-07",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-08",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-09",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-10",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-11",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-12",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-13",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-14",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-15",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-16",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-17",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-18",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-19",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-20",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-21",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-22",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-23",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-24",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-25",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-26",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-27",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-28",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-29",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-30",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-01",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-02",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-03",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-04",
+              "eventDay": true,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-05",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-06",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-07",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-08",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-09",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-10",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-11",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-12",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-13",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-14",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-15",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-16",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-17",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-18",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-19",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-20",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-21",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-22",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-23",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-24",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-25",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-26",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-27",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-28",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-29",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-30",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-31",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-08-01",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-08-02",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-08-03",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            }
+          ]
+        },
+        "anchor": {
+          "actual": {
+            "hit": false,
+            "exposure": 0,
+            "first": null
+          },
+          "days": 61,
+          "known": 61,
+          "unknown": 0,
+          "candidateDays": 0,
+          "dayFraction": 0,
+          "timeExposure": 0,
+          "dayResults": [
+            {
+              "date": "2002-06-04",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-05",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-06",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-07",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-08",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-09",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-10",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-11",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-12",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-13",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-14",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-15",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-16",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-17",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-18",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-19",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-20",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-21",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-22",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-23",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-24",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-25",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-26",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-27",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-28",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-29",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-06-30",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-01",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-02",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-03",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-04",
+              "eventDay": true,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-05",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-06",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-07",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-08",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-09",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-10",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-11",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-12",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-13",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-14",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-15",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-16",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-17",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-18",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-19",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-20",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-21",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-22",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-23",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-24",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-25",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-26",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-27",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-28",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-29",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-30",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-07-31",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-08-01",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-08-02",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            },
+            {
+              "date": "2002-08-03",
+              "eventDay": false,
+              "hit": false,
+              "exposure": 0,
+              "unknown": 0
+            }
+          ]
+        }
+      },
+      "error": null,
+      "natal": {
+        "csl": "Saturn",
+        "core": [
+          2,
+          7,
+          11
+        ],
+        "houseLinks": [
+          7,
+          8,
+          9
+        ],
+        "full": false,
+        "anchor": true
+      }
+    }
+  ]
+}

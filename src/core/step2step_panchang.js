@@ -260,15 +260,6 @@ const getPlanetSafe = (name) => {
       </div>
     `;
     // ============================================================
-    // Agent74: detailed birth Nakshatra, Pada, Navamsa and Navtara analysis.
-    try {
-      if (window.NAKSHATRA_STEP2STEP_EXT && planets && planets.Moon) {
-        html += window.NAKSHATRA_STEP2STEP_EXT.render({ planets: planets, ascendant: ascendant, birthDate: birthDate });
-      }
-    } catch (nak74Err) {
-      console.warn('Agent74 Nakshatra analysis failed:', nak74Err);
-      html += '<div class="pred-item" style="border-left:3px solid var(--rose);margin-top:12px">Nakshatra analysis could not be rendered. Check the browser console for details.</div>';
-    }
     // The birth Karana and Nakshatra cards are rendered once in the deep Panchang panel below.
     // 5C. KARMA (10th) AND SANGHATIKA (16th) NAKSHATRA (bilingual; nakshatra/karma_sanghatika_ext.js)
     try {

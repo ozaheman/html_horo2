@@ -1,0 +1,2502 @@
+{
+  "version": "82.1-retrospective",
+  "policy": "Same previously inspected Agent81 day envelopes. Raw historical route formulas only; award non-wins preserved as scoped historical controls, even though named prize/other sensitive outcomes are not shown as personal forecasts. No tuning, no prospective validation. SD intervals are exact mathematical fractions; any overlap counts, not event time.",
+  "counts": {
+    "rows": 130,
+    "positive": 87,
+    "controls": 43,
+    "people": 52,
+    "excluded": 9,
+    "unavailable": 3
+  },
+  "methods": {
+    "full": {
+      "p": 87,
+      "n": 43,
+      "tp": 0,
+      "fp": 0,
+      "abst": 3,
+      "exposure": 0
+    },
+    "anchor": {
+      "p": 87,
+      "n": 43,
+      "tp": 10,
+      "fp": 1,
+      "abst": 3,
+      "exposure": 0.07745264542468079
+    }
+  },
+  "rows": [
+    {
+      "id": "p02-e1",
+      "person": "Shah Rukh Khan",
+      "route": "marriage",
+      "date": "1991-10-25",
+      "positive": true,
+      "start": 688298400000,
+      "end": 688478400000,
+      "source": "https://www.ndtv.com/photos/entertainment/still-rocking-khan-shah-rukh-turns-50-16328",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p05-e1",
+      "person": "Indira Gandhi",
+      "route": "appointment",
+      "date": "1966-01-24",
+      "positive": true,
+      "start": -124293600000,
+      "end": -124113600000,
+      "source": "https://pmml.gov.in/pm-sangrahalaya/pms-of-india",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p05-e2",
+      "person": "Indira Gandhi",
+      "route": "appointment",
+      "date": "1980-01-14",
+      "positive": true,
+      "start": 316605600000,
+      "end": 316785600000,
+      "source": "https://pmml.gov.in/pm-sangrahalaya/pms-of-india",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p09-e2",
+      "person": "Swami Vivekananda",
+      "route": "ashram",
+      "date": "1898-12-09",
+      "positive": true,
+      "start": -2242562400000,
+      "end": -2242382400000,
+      "source": "https://www.astro.com/astro-databank/Vivekananda%2C_Swami",
+      "methods": {
+        "full": false,
+        "anchor": true
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 1
+      },
+      "why": null
+    },
+    {
+      "id": "p10-e2",
+      "person": "Rahul Gandhi",
+      "route": "appointment",
+      "date": "2017-12-16",
+      "positive": true,
+      "start": 1513332000000,
+      "end": 1513512000000,
+      "source": "https://inc.in/leadership/past-party-presidents/shri-rahul-gandhi",
+      "methods": {
+        "full": false,
+        "anchor": true
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 1
+      },
+      "why": null
+    },
+    {
+      "id": "p10-e3",
+      "person": "Rahul Gandhi",
+      "route": "appointment",
+      "date": "2024-06-09",
+      "positive": true,
+      "start": 1717840800000,
+      "end": 1718020800000,
+      "source": "https://egazette.gov.in/WriteReadData/2024/254949.pdf#page=1",
+      "methods": {
+        "full": false,
+        "anchor": true
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 1
+      },
+      "why": null
+    },
+    {
+      "id": "p11-e1",
+      "person": "Rajiv Gandhi",
+      "route": "marriage",
+      "date": "1968-02-25",
+      "positive": true,
+      "start": -58456800000,
+      "end": -58276800000,
+      "source": "https://sansad.in/getFile/lsapps/MemberProfile/biodata_1_12/2731.htm?source=lsapps",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p11-e2",
+      "person": "Rajiv Gandhi",
+      "route": "appointment",
+      "date": "1984-10-31",
+      "positive": true,
+      "start": 467978400000,
+      "end": 468158400000,
+      "source": "https://www.pmindia.gov.in/en/former-prime-ministers/",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p12-e1",
+      "person": "Donald Trump",
+      "route": "appointment",
+      "date": "2017-01-20",
+      "positive": true,
+      "start": 1484820000000,
+      "end": 1485000000000,
+      "source": "https://millercenter.org/president/trump",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p12-e2",
+      "person": "Donald Trump",
+      "route": "appointment",
+      "date": "2025-01-20",
+      "positive": true,
+      "start": 1737280800000,
+      "end": 1737460800000,
+      "source": "https://www.ilsos.gov/content/dam/publications/illinois-bluebook/2025-26/president-donald-trump.pdf#page=1",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p15-e3",
+      "person": "Warren Buffett",
+      "route": "marriage",
+      "date": "2006-08-30",
+      "positive": true,
+      "start": 1156845600000,
+      "end": 1157025600000,
+      "source": "https://www.investing.com/news/stock-market-news/factboxwarren-buffett-berkshire-hathaway-at-a-glance-2812440",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p16-e1",
+      "person": "Steve Jobs",
+      "route": "business_launch",
+      "date": "1976-04-01",
+      "positive": true,
+      "start": 197114400000,
+      "end": 197294400000,
+      "source": "https://guides.loc.gov/this-month-in-business-history/april/apple-computer-founded?trk=article-ssr-frontend-pulse_little-text-block",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p24-e2",
+      "person": "Bill Gates",
+      "route": "marriage",
+      "date": "1994-01-01",
+      "positive": true,
+      "start": 757332000000,
+      "end": 757512000000,
+      "source": "https://abc17news.com/news/national-world/cnn-national/2024/10/09/bill-gates-fast-facts-4/",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p26-e2",
+      "person": "Marie Curie",
+      "route": "nobel_prize",
+      "date": "1903-12-10",
+      "positive": true,
+      "start": -2084796000000,
+      "end": -2084616000000,
+      "source": "https://journeepatrimoinemonaco.com/wp-content/uploads/2021/09/CURIE-_anglais.pdf#page=1",
+      "methods": {
+        "full": false,
+        "anchor": true
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0.9606894646647135
+      },
+      "why": null
+    },
+    {
+      "id": "p28-e2",
+      "person": "Barack Obama",
+      "route": "appointment",
+      "date": "2009-01-20",
+      "positive": true,
+      "start": 1232359200000,
+      "end": 1232539200000,
+      "source": "https://prod.millercenter.org/president/barack-obama",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p30-e2",
+      "person": "Sachin Tendulkar",
+      "route": "other_award",
+      "date": "2014-02-04",
+      "positive": true,
+      "start": 1391421600000,
+      "end": 1391601600000,
+      "source": "https://presidentofindia.nic.in/shri-pranab-mukherjee/press_releases/president-india-presents-bharat-ratna-prof-cnr-rao-and-sachin",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p31-e2",
+      "person": "Serena Williams",
+      "route": "marriage",
+      "date": "2017-11-16",
+      "positive": true,
+      "start": 1510740000000,
+      "end": 1510920000000,
+      "source": "https://www.wimbledon.com/pdf/TheWimbledon_Compendium_2019.pdf#page=97",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p32-e1",
+      "person": "Lionel Messi",
+      "route": "marriage",
+      "date": "2017-06-30",
+      "positive": true,
+      "start": 1498730400000,
+      "end": 1498910400000,
+      "source": "https://www.biography.com/athletes/lionel-messi",
+      "methods": {
+        "full": false,
+        "anchor": true
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0.7314642369479709
+      },
+      "why": null
+    },
+    {
+      "id": "p32-e2",
+      "person": "Lionel Messi",
+      "route": "job_change",
+      "date": "2021-08-10",
+      "positive": true,
+      "start": 1628503200000,
+      "end": 1628683200000,
+      "source": "https://abc17news.com/news/national-world/cnn-europe-mideast-africa/2021/08/11/lionel-messi-fast-facts-2/",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p34-e1",
+      "person": "Roger Federer",
+      "route": "marriage",
+      "date": "2009-04-11",
+      "positive": true,
+      "start": 1239357600000,
+      "end": 1239537600000,
+      "source": "https://www.swissmint.ch/dam/en/sd-web/9f3fCgui-gON/2020-1-kundenmagazin-kopfzahl-e.pdf#page=3",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p36-e3",
+      "person": "Beyoncé",
+      "route": "marriage",
+      "date": "2008-04-04",
+      "positive": true,
+      "start": 1207216800000,
+      "end": 1207396800000,
+      "source": "https://people.com/inside-beyonce-jay-z-wedding-11941874",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p44-e1",
+      "person": "Frida Kahlo",
+      "route": "marriage",
+      "date": "1929-08-21",
+      "positive": true,
+      "start": -1273845600000,
+      "end": -1273665600000,
+      "source": "https://www.museofridakahlo.org.mx/museo/?lang=en",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p49-e1",
+      "person": "Angela Merkel",
+      "route": "appointment",
+      "date": "2005-11-22",
+      "positive": true,
+      "start": 1132567200000,
+      "end": 1132747200000,
+      "source": "https://www.bundeskanzler.de/resource/blob/1832978/1850152/db090779213d936d31dd70276f402384/kanzler-pdf-data.pdf?download=1#page=2",
+      "methods": {
+        "full": null,
+        "anchor": null
+      },
+      "exposure": {
+        "full": null,
+        "anchor": null
+      },
+      "why": "Qualifying birth clock unavailable"
+    },
+    {
+      "id": "p50-e1",
+      "person": "Martin Luther King Jr.",
+      "route": "marriage",
+      "date": "1953-06-18",
+      "positive": true,
+      "start": -521992800000,
+      "end": -521812800000,
+      "source": "https://guides.lib.lsu.edu/mlk",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p54-e1",
+      "person": "Sri Aurobindo",
+      "route": "relocation",
+      "date": "1910-04-04",
+      "positive": true,
+      "start": -1885471200000,
+      "end": -1885291200000,
+      "source": "https://statistics.py.gov.in/sites/default/files/chapter-xx-sri-aurobindo-ashram-and-its-affiliated-institution.pdf#page=10",
+      "methods": {
+        "full": null,
+        "anchor": null
+      },
+      "exposure": {
+        "full": null,
+        "anchor": null
+      },
+      "why": "Qualifying birth clock unavailable"
+    },
+    {
+      "id": "p67-e1",
+      "person": "Pope Francis",
+      "route": "initiation",
+      "date": "1958-03-11",
+      "positive": true,
+      "start": -372780000000,
+      "end": -372600000000,
+      "source": "https://www.vatican.va/content/francesco/en/biography/documents/papa-francesco-biografia-bergoglio.html",
+      "methods": {
+        "full": false,
+        "anchor": true
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 1
+      },
+      "why": null
+    },
+    {
+      "id": "p67-e2",
+      "person": "Pope Francis",
+      "route": "spiritual_role",
+      "date": "1969-12-13",
+      "positive": true,
+      "start": -1692000000,
+      "end": -1512000000,
+      "source": "https://www.vatican.va/content/francesco/en/biography/documents/papa-francesco-biografia-bergoglio.html",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p67-e3",
+      "person": "Pope Francis",
+      "route": "spiritual_role",
+      "date": "2013-03-13",
+      "positive": true,
+      "start": 1363082400000,
+      "end": 1363262400000,
+      "source": "https://www.jesuits.org/about-us/who-we-are/serving-christ-and-the-pope/",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p68-e1",
+      "person": "Pope John Paul II",
+      "route": "initiation",
+      "date": "1946-11-01",
+      "positive": true,
+      "start": -731167200000,
+      "end": -730987200000,
+      "source": "https://www.usccb.org/popes/pope-john-paul-ii",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p68-e2",
+      "person": "Pope John Paul II",
+      "route": "spiritual_role",
+      "date": "1978-10-16",
+      "positive": true,
+      "start": 277293600000,
+      "end": 277473600000,
+      "source": "https://www.vatican.va/content/john-paul-ii/en/biografia/documents/hf_jp-ii_spe_20190722_biografia.html",
+      "methods": {
+        "full": false,
+        "anchor": true
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 1
+      },
+      "why": null
+    },
+    {
+      "id": "p72-e1",
+      "person": "Queen Elizabeth II",
+      "route": "marriage",
+      "date": "1947-11-20",
+      "positive": true,
+      "start": -697989600000,
+      "end": -697809600000,
+      "source": "https://www.governor.nsw.gov.au/assets/Uploads/Her-Majesty-The-Queen-Biography.pdf#page=1",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p72-e2",
+      "person": "Queen Elizabeth II",
+      "route": "appointment",
+      "date": "1952-02-06",
+      "positive": true,
+      "start": -565020000000,
+      "end": -564840000000,
+      "source": "https://www.royal.uk/queen-elizabeth-iis-accession-and-coronation",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p72-e3",
+      "person": "Queen Elizabeth II",
+      "route": "public_honor",
+      "date": "1953-06-02",
+      "positive": true,
+      "start": -523375200000,
+      "end": -523195200000,
+      "source": "https://www.royal.uk/queen-elizabeth-iis-accession-and-coronation",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p74-e1",
+      "person": "Princess Diana",
+      "route": "marriage",
+      "date": "1981-07-29",
+      "positive": true,
+      "start": 365162400000,
+      "end": 365342400000,
+      "source": "https://www.royal.uk/diana-princess-wales?__cf_chl_rt_tk=R16Sdx29CpSVPIZAT5K4BvBuA3S8MFg_1Dchx_TlAIs-1689057668-0-gaNycGzNDTs",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p74-e2",
+      "person": "Princess Diana",
+      "route": "divorce",
+      "date": "1996-08-28",
+      "positive": true,
+      "start": 841140000000,
+      "end": 841320000000,
+      "source": "https://www.royal.uk/diana-princess-wales?__cf_chl_rt_tk=R16Sdx29CpSVPIZAT5K4BvBuA3S8MFg_1Dchx_TlAIs-1689057668-0-gaNycGzNDTs",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p79-e2",
+      "person": "Kamala Harris",
+      "route": "appointment",
+      "date": "2021-01-20",
+      "positive": true,
+      "start": 1611050400000,
+      "end": 1611230400000,
+      "source": "https://history.house.gov/People/Detail/15032442523?current_search_qs=%3Ffilter%3D6%26PreviousSearch%3DSearch%252cLastName%252c%252c%252c%252c%252cFalse%252cFalse%252cTrue%252c65-66-67-68-69-70-71-72-73-74-75-76-77-78-79-80-81-82-83-84-85-86-87-88-89-90-91-92-93-94-95-96-97-98-99-100-101-102-103-104-105-106-107-108-109-110-111-112-113-114-115-116-117-118-119%252cState%26CurrentPage%3D2%26SortOrder%3DState%26ResultType%3DGrid%26Command%3D4",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p83-e1",
+      "person": "Tiger Woods",
+      "route": "career_entry",
+      "date": "1996-08-27",
+      "positive": true,
+      "start": 841053600000,
+      "end": 841233600000,
+      "source": "https://tigerwoods.com/biography/",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p84-e1",
+      "person": "Simone Biles",
+      "route": "marriage",
+      "date": "2023-04-21",
+      "positive": true,
+      "start": 1681984800000,
+      "end": 1682164800000,
+      "source": "https://www.olympics.com/ioc/news/simone-biles-timeline-key-moments-gymnastics-great",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p92-e1",
+      "person": "Ada Lovelace",
+      "route": "marriage",
+      "date": "1835-07-08",
+      "positive": true,
+      "start": -4244018400000,
+      "end": -4243838400000,
+      "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Lovelace/",
+      "methods": {
+        "full": null,
+        "anchor": null
+      },
+      "exposure": {
+        "full": null,
+        "anchor": null
+      },
+      "why": "Qualifying birth clock unavailable"
+    },
+    {
+      "id": "p101-e1",
+      "person": "George Clooney",
+      "route": "academy_award",
+      "date": "2006-03-05",
+      "positive": true,
+      "start": 1141466400000,
+      "end": 1141646400000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2006",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p101-e2",
+      "person": "George Clooney",
+      "route": "academy_award",
+      "date": "2012-02-26",
+      "positive": false,
+      "start": 1330164000000,
+      "end": 1330344000000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2012",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p101-e3",
+      "person": "George Clooney",
+      "route": "marriage",
+      "date": "2014-09-27",
+      "positive": true,
+      "start": 1411725600000,
+      "end": 1411905600000,
+      "source": "https://www.astro.com/adbvip/adbvip_05_06.htm",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p102-e1",
+      "person": "Meryl Streep",
+      "route": "academy_award",
+      "date": "2012-02-26",
+      "positive": true,
+      "start": 1330164000000,
+      "end": 1330344000000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2012",
+      "methods": {
+        "full": false,
+        "anchor": true
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0.14433226732177734
+      },
+      "why": null
+    },
+    {
+      "id": "p102-e2",
+      "person": "Meryl Streep",
+      "route": "academy_award",
+      "date": "2007-02-25",
+      "positive": false,
+      "start": 1172311200000,
+      "end": 1172491200000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2007",
+      "methods": {
+        "full": false,
+        "anchor": true
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 1
+      },
+      "why": null
+    },
+    {
+      "id": "p103-e1",
+      "person": "Bruce Springsteen",
+      "route": "academy_award",
+      "date": "1994-03-21",
+      "positive": true,
+      "start": 764157600000,
+      "end": 764337600000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1994/R",
+      "methods": {
+        "full": false,
+        "anchor": true
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 1
+      },
+      "why": null
+    },
+    {
+      "id": "p103-e3",
+      "person": "Bruce Springsteen",
+      "route": "marriage",
+      "date": "1985-05-15",
+      "positive": true,
+      "start": 484912800000,
+      "end": 485092800000,
+      "source": "https://www.astro.com/adbvip/adbvip_09_23.htm",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p104-e3",
+      "person": "Richard Nixon",
+      "route": "marriage",
+      "date": "1940-06-21",
+      "positive": true,
+      "start": -931960800000,
+      "end": -931780800000,
+      "source": "https://www.astro.com/astro-databank/Nixon%2C_Richard",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p104-e5",
+      "person": "Richard Nixon",
+      "route": "higher_education",
+      "date": "1934-06-09",
+      "positive": true,
+      "start": -1122386400000,
+      "end": -1122206400000,
+      "source": "https://www.astro.com/astro-databank/Nixon%2C_Richard",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p106-e1",
+      "person": "Winston Churchill",
+      "route": "appointment",
+      "date": "1940-05-10",
+      "positive": true,
+      "start": -935589600000,
+      "end": -935409600000,
+      "source": "https://researchbriefings.files.parliament.uk/documents/SN04256/SN04256.pdf#page=6",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p107-e3",
+      "person": "Lee Iacocca",
+      "route": "promotion",
+      "date": "1970-12-10",
+      "positive": true,
+      "start": 29584800000,
+      "end": 29764800000,
+      "source": "https://news.lehigh.edu/lee-iacocca-45-business-icon-and-a-great-son-of-lehigh-dies-at-94",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p108-e1",
+      "person": "Walt Disney",
+      "route": "business_launch",
+      "date": "1923-10-16",
+      "positive": true,
+      "start": -1458396000000,
+      "end": -1458216000000,
+      "source": "https://thewaltdisneycompany.com/news/disney100-anniversary-disney-contract/",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p110-e3",
+      "person": "George Lucas",
+      "route": "academy_award",
+      "date": "1974-04-02",
+      "positive": false,
+      "start": 134042400000,
+      "end": 134222400000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1974",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p110-e4",
+      "person": "George Lucas",
+      "route": "academy_award",
+      "date": "1978-04-03",
+      "positive": false,
+      "start": 260359200000,
+      "end": 260539200000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1978",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p110-e5",
+      "person": "George Lucas",
+      "route": "other_award",
+      "date": "1992-03-30",
+      "positive": true,
+      "start": 701863200000,
+      "end": 702043200000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1992",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p111-e1",
+      "person": "Pope Benedict XVI",
+      "route": "initiation",
+      "date": "1951-06-29",
+      "positive": true,
+      "start": -584200800000,
+      "end": -584020800000,
+      "source": "https://www.usccb.org/popes/pope-benedict-xvi",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p111-e2",
+      "person": "Pope Benedict XVI",
+      "route": "spiritual_role",
+      "date": "1977-05-28",
+      "positive": true,
+      "start": 233575200000,
+      "end": 233755200000,
+      "source": "https://www.usccb.org/popes/pope-benedict-xvi",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p111-e3",
+      "person": "Pope Benedict XVI",
+      "route": "spiritual_role",
+      "date": "2005-04-19",
+      "positive": true,
+      "start": 1113818400000,
+      "end": 1113998400000,
+      "source": "https://www.archivioradiovaticana.va/storico/2005/04/19/habemus_papam%21/en1-34199",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p113-e1",
+      "person": "Steven Spielberg",
+      "route": "academy_award",
+      "date": "1978-04-03",
+      "positive": false,
+      "start": 260359200000,
+      "end": 260539200000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1978",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p113-e3",
+      "person": "Steven Spielberg",
+      "route": "academy_award",
+      "date": "1994-03-21",
+      "positive": true,
+      "start": 764157600000,
+      "end": 764337600000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1994",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p113-e4",
+      "person": "Steven Spielberg",
+      "route": "academy_award",
+      "date": "1999-03-21",
+      "positive": true,
+      "start": 921924000000,
+      "end": 922104000000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1999",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p114-e1",
+      "person": "Denzel Washington",
+      "route": "academy_award",
+      "date": "1988-04-11",
+      "positive": false,
+      "start": 576745200000,
+      "end": 576831600000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1988",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p114-e2",
+      "person": "Denzel Washington",
+      "route": "academy_award",
+      "date": "1990-03-26",
+      "positive": true,
+      "start": 638438400000,
+      "end": 638524800000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1990",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p114-e3",
+      "person": "Denzel Washington",
+      "route": "academy_award",
+      "date": "1993-03-29",
+      "positive": false,
+      "start": 733392000000,
+      "end": 733478400000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1993",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p114-e4",
+      "person": "Denzel Washington",
+      "route": "academy_award",
+      "date": "2000-03-26",
+      "positive": false,
+      "start": 954057600000,
+      "end": 954144000000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2000",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p114-e5",
+      "person": "Denzel Washington",
+      "route": "academy_award",
+      "date": "2002-03-24",
+      "positive": true,
+      "start": 1016956800000,
+      "end": 1017043200000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2002",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p114-e6",
+      "person": "Denzel Washington",
+      "route": "academy_award",
+      "date": "2013-02-24",
+      "positive": false,
+      "start": 1361692800000,
+      "end": 1361779200000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2013",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p114-e7",
+      "person": "Denzel Washington",
+      "route": "academy_award",
+      "date": "2017-02-26",
+      "positive": false,
+      "start": 1488096000000,
+      "end": 1488182400000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2017",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p114-e8",
+      "person": "Denzel Washington",
+      "route": "academy_award",
+      "date": "2018-03-04",
+      "positive": false,
+      "start": 1520150400000,
+      "end": 1520236800000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2018",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p114-e9",
+      "person": "Denzel Washington",
+      "route": "academy_award",
+      "date": "2022-03-27",
+      "positive": false,
+      "start": 1648364400000,
+      "end": 1648450800000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2022",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p114-e10",
+      "person": "Denzel Washington",
+      "route": "marriage",
+      "date": "1983-06-25",
+      "positive": true,
+      "start": 425296800000,
+      "end": 425476800000,
+      "source": "https://people.com/see-denzel-washington-life-in-photos-11819790",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p115-e1",
+      "person": "Leonardo DiCaprio",
+      "route": "academy_award",
+      "date": "1994-03-21",
+      "positive": false,
+      "start": 764236800000,
+      "end": 764323200000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1994",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p115-e2",
+      "person": "Leonardo DiCaprio",
+      "route": "academy_award",
+      "date": "2005-02-27",
+      "positive": false,
+      "start": 1109491200000,
+      "end": 1109577600000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2005",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p115-e3",
+      "person": "Leonardo DiCaprio",
+      "route": "academy_award",
+      "date": "2007-02-25",
+      "positive": false,
+      "start": 1172390400000,
+      "end": 1172476800000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2007",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p115-e4",
+      "person": "Leonardo DiCaprio",
+      "route": "academy_award",
+      "date": "2014-03-02",
+      "positive": false,
+      "start": 1393747200000,
+      "end": 1393833600000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2014",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p115-e5",
+      "person": "Leonardo DiCaprio",
+      "route": "academy_award",
+      "date": "2016-02-28",
+      "positive": true,
+      "start": 1456646400000,
+      "end": 1456732800000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2016",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p115-e6",
+      "person": "Leonardo DiCaprio",
+      "route": "academy_award",
+      "date": "2020-02-09",
+      "positive": false,
+      "start": 1581235200000,
+      "end": 1581321600000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2020",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p116-e1",
+      "person": "Nicole Kidman",
+      "route": "academy_award",
+      "date": "2002-03-24",
+      "positive": false,
+      "start": 1016956800000,
+      "end": 1017043200000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2002",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p116-e2",
+      "person": "Nicole Kidman",
+      "route": "academy_award",
+      "date": "2003-03-23",
+      "positive": true,
+      "start": 1048406400000,
+      "end": 1048492800000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2003",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p116-e3",
+      "person": "Nicole Kidman",
+      "route": "academy_award",
+      "date": "2011-02-27",
+      "positive": false,
+      "start": 1298793600000,
+      "end": 1298880000000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2011",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p116-e4",
+      "person": "Nicole Kidman",
+      "route": "academy_award",
+      "date": "2017-02-26",
+      "positive": false,
+      "start": 1488096000000,
+      "end": 1488182400000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2017",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p116-e5",
+      "person": "Nicole Kidman",
+      "route": "academy_award",
+      "date": "2022-03-27",
+      "positive": false,
+      "start": 1648364400000,
+      "end": 1648450800000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2022",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p116-e6",
+      "person": "Nicole Kidman",
+      "route": "marriage",
+      "date": "2006-06-25",
+      "positive": true,
+      "start": 1151157600000,
+      "end": 1151244000000,
+      "source": "https://www.cbsnews.com/news/nicole-kidman-and-keith-urban-marry/",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p117-e1",
+      "person": "Robert De Niro",
+      "route": "academy_award",
+      "date": "1975-04-08",
+      "positive": true,
+      "start": 166172400000,
+      "end": 166258800000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1975",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p117-e2",
+      "person": "Robert De Niro",
+      "route": "academy_award",
+      "date": "1977-03-28",
+      "positive": false,
+      "start": 228384000000,
+      "end": 228470400000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1977",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p117-e3",
+      "person": "Robert De Niro",
+      "route": "academy_award",
+      "date": "1979-04-09",
+      "positive": false,
+      "start": 292492800000,
+      "end": 292579200000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1979",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p117-e4",
+      "person": "Robert De Niro",
+      "route": "academy_award",
+      "date": "1981-03-31",
+      "positive": true,
+      "start": 354873600000,
+      "end": 354960000000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1981",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p117-e5",
+      "person": "Robert De Niro",
+      "route": "academy_award",
+      "date": "1991-03-25",
+      "positive": false,
+      "start": 669888000000,
+      "end": 669974400000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1991",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p117-e6",
+      "person": "Robert De Niro",
+      "route": "academy_award",
+      "date": "1992-03-30",
+      "positive": false,
+      "start": 701942400000,
+      "end": 702028800000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1992",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p117-e7",
+      "person": "Robert De Niro",
+      "route": "academy_award",
+      "date": "2013-02-24",
+      "positive": false,
+      "start": 1361692800000,
+      "end": 1361779200000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2013",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p117-e8",
+      "person": "Robert De Niro",
+      "route": "academy_award",
+      "date": "2024-03-10",
+      "positive": false,
+      "start": 1710054000000,
+      "end": 1710140400000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2024",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p118-e1",
+      "person": "Martin Scorsese",
+      "route": "academy_award",
+      "date": "1981-03-31",
+      "positive": false,
+      "start": 354873600000,
+      "end": 354960000000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1981",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p118-e2",
+      "person": "Martin Scorsese",
+      "route": "academy_award",
+      "date": "1989-03-29",
+      "positive": false,
+      "start": 607161600000,
+      "end": 607248000000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1989",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p118-e3",
+      "person": "Martin Scorsese",
+      "route": "academy_award",
+      "date": "1991-03-25",
+      "positive": false,
+      "start": 669888000000,
+      "end": 669974400000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1991",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p118-e4",
+      "person": "Martin Scorsese",
+      "route": "academy_award",
+      "date": "2003-03-23",
+      "positive": false,
+      "start": 1048406400000,
+      "end": 1048492800000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2003",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p118-e5",
+      "person": "Martin Scorsese",
+      "route": "academy_award",
+      "date": "2005-02-27",
+      "positive": false,
+      "start": 1109491200000,
+      "end": 1109577600000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2005",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p118-e6",
+      "person": "Martin Scorsese",
+      "route": "academy_award",
+      "date": "2007-02-25",
+      "positive": true,
+      "start": 1172390400000,
+      "end": 1172476800000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2007",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p118-e7",
+      "person": "Martin Scorsese",
+      "route": "academy_award",
+      "date": "2012-02-26",
+      "positive": false,
+      "start": 1330243200000,
+      "end": 1330329600000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2012",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p118-e8",
+      "person": "Martin Scorsese",
+      "route": "academy_award",
+      "date": "2014-03-02",
+      "positive": false,
+      "start": 1393747200000,
+      "end": 1393833600000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2014",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p118-e9",
+      "person": "Martin Scorsese",
+      "route": "academy_award",
+      "date": "2020-02-09",
+      "positive": false,
+      "start": 1581235200000,
+      "end": 1581321600000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2020",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p118-e10",
+      "person": "Martin Scorsese",
+      "route": "academy_award",
+      "date": "2024-03-10",
+      "positive": false,
+      "start": 1710054000000,
+      "end": 1710140400000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2024",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p119-e3",
+      "person": "Ted Turner",
+      "route": "product_launch",
+      "date": "1980-06-01",
+      "positive": true,
+      "start": 328680000000,
+      "end": 328766400000,
+      "source": "https://guides.loc.gov/this-month-in-business-history/june/cnn-launched",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p120-e5",
+      "person": "Rupert Murdoch",
+      "route": "appointment",
+      "date": "2015-07-01",
+      "positive": true,
+      "start": 1435658400000,
+      "end": 1435838400000,
+      "source": "https://www.sec.gov/Archives/edgar/data/1308161/000119312515332748/d899574ddef14a.htm",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p121-e1",
+      "person": "Thomas Merton",
+      "route": "initiation",
+      "date": "1938-11-16",
+      "positive": true,
+      "start": -982332000000,
+      "end": -982152000000,
+      "source": "https://merton.org/chrono.aspx",
+      "methods": {
+        "full": false,
+        "anchor": true
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 1
+      },
+      "why": null
+    },
+    {
+      "id": "p121-e3",
+      "person": "Thomas Merton",
+      "route": "initiation",
+      "date": "1944-03-19",
+      "positive": true,
+      "start": -813852000000,
+      "end": -813672000000,
+      "source": "https://merton.org/chrono.aspx",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p121-e4",
+      "person": "Thomas Merton",
+      "route": "initiation",
+      "date": "1947-03-19",
+      "positive": true,
+      "start": -719244000000,
+      "end": -719064000000,
+      "source": "https://merton.org/chrono.aspx",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p121-e5",
+      "person": "Thomas Merton",
+      "route": "spiritual_role",
+      "date": "1949-05-26",
+      "positive": true,
+      "start": -650210400000,
+      "end": -650030400000,
+      "source": "https://merton.org/chrono.aspx",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p125-e2",
+      "person": "Linus Pauling",
+      "route": "nobel_prize",
+      "date": "1963-10-10",
+      "positive": true,
+      "start": -196563600000,
+      "end": -196477200000,
+      "source": "https://www.nobelpeaceprize.org/laureates/1962",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p127-e1",
+      "person": "François Englert",
+      "route": "nobel_prize",
+      "date": "2013-10-08",
+      "positive": true,
+      "start": 1381183200000,
+      "end": 1381269600000,
+      "source": "https://www.kva.se/en/news/nobelpriset-i-fysik-2013-2/",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p129-e1",
+      "person": "Elizabeth Taylor",
+      "route": "marriage",
+      "date": "1950-05-06",
+      "positive": true,
+      "start": -620402400000,
+      "end": -620222400000,
+      "source": "https://dameelizabethtaylor.com/faqs.html",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p129-e2",
+      "person": "Elizabeth Taylor",
+      "route": "marriage",
+      "date": "1952-02-21",
+      "positive": true,
+      "start": -563724000000,
+      "end": -563544000000,
+      "source": "https://dameelizabethtaylor.com/faqs.html",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p129-e3",
+      "person": "Elizabeth Taylor",
+      "route": "marriage",
+      "date": "1957-02-02",
+      "positive": true,
+      "start": -407512800000,
+      "end": -407332800000,
+      "source": "https://dameelizabethtaylor.com/faqs.html",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p129-e4",
+      "person": "Elizabeth Taylor",
+      "route": "marriage",
+      "date": "1959-05-12",
+      "positive": true,
+      "start": -335887200000,
+      "end": -335707200000,
+      "source": "https://dameelizabethtaylor.com/faqs.html",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p129-e5",
+      "person": "Elizabeth Taylor",
+      "route": "marriage",
+      "date": "1964-03-15",
+      "positive": true,
+      "start": -183045600000,
+      "end": -182865600000,
+      "source": "https://dameelizabethtaylor.com/faqs.html",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p129-e6",
+      "person": "Elizabeth Taylor",
+      "route": "marriage",
+      "date": "1975-10-10",
+      "positive": true,
+      "start": 182080800000,
+      "end": 182260800000,
+      "source": "https://dameelizabethtaylor.com/faqs.html",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p129-e7",
+      "person": "Elizabeth Taylor",
+      "route": "marriage",
+      "date": "1976-12-04",
+      "positive": true,
+      "start": 218455200000,
+      "end": 218635200000,
+      "source": "https://dameelizabethtaylor.com/faqs.html",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p129-e8",
+      "person": "Elizabeth Taylor",
+      "route": "marriage",
+      "date": "1991-10-06",
+      "positive": true,
+      "start": 686656800000,
+      "end": 686836800000,
+      "source": "https://dameelizabethtaylor.com/faqs.html",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p129-e9",
+      "person": "Elizabeth Taylor",
+      "route": "academy_award",
+      "date": "1961-04-17",
+      "positive": true,
+      "start": -274888800000,
+      "end": -274708800000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1961",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "p129-e10",
+      "person": "Elizabeth Taylor",
+      "route": "academy_award",
+      "date": "1967-04-10",
+      "positive": true,
+      "start": -86191200000,
+      "end": -86011200000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1967",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "a65-0-0",
+      "person": "Tom Hanks",
+      "route": "academy_award",
+      "date": "1989-03-29",
+      "positive": false,
+      "start": 607161600000,
+      "end": 607248000000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1989",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "a65-0-1",
+      "person": "Tom Hanks",
+      "route": "academy_award",
+      "date": "1994-03-21",
+      "positive": true,
+      "start": 764236800000,
+      "end": 764323200000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1994",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "a65-0-2",
+      "person": "Tom Hanks",
+      "route": "academy_award",
+      "date": "1995-03-27",
+      "positive": true,
+      "start": 796291200000,
+      "end": 796377600000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1995",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "a65-0-3",
+      "person": "Tom Hanks",
+      "route": "academy_award",
+      "date": "1999-03-21",
+      "positive": false,
+      "start": 922003200000,
+      "end": 922089600000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1999",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "a65-0-4",
+      "person": "Tom Hanks",
+      "route": "academy_award",
+      "date": "2001-03-25",
+      "positive": false,
+      "start": 985507200000,
+      "end": 985593600000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2001",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "a65-0-5",
+      "person": "Tom Hanks",
+      "route": "academy_award",
+      "date": "2020-02-09",
+      "positive": false,
+      "start": 1581235200000,
+      "end": 1581321600000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2020",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "a65-1-0",
+      "person": "Jodie Foster",
+      "route": "academy_award",
+      "date": "1977-03-28",
+      "positive": false,
+      "start": 228384000000,
+      "end": 228470400000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1977",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "a65-1-1",
+      "person": "Jodie Foster",
+      "route": "academy_award",
+      "date": "1989-03-29",
+      "positive": true,
+      "start": 607161600000,
+      "end": 607248000000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1989",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "a65-1-2",
+      "person": "Jodie Foster",
+      "route": "academy_award",
+      "date": "1992-03-30",
+      "positive": true,
+      "start": 701942400000,
+      "end": 702028800000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1992",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "a65-1-3",
+      "person": "Jodie Foster",
+      "route": "academy_award",
+      "date": "1995-03-27",
+      "positive": false,
+      "start": 796291200000,
+      "end": 796377600000,
+      "source": "https://www.oscars.org/oscars/ceremonies/1995",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "a65-1-4",
+      "person": "Jodie Foster",
+      "route": "academy_award",
+      "date": "2024-03-10",
+      "positive": false,
+      "start": 1710057600000,
+      "end": 1710140400000,
+      "source": "https://www.oscars.org/oscars/ceremonies/2024",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    },
+    {
+      "id": "a65-2-0",
+      "person": "John Nash",
+      "route": "nobel_prize",
+      "date": "1994-10-11",
+      "positive": true,
+      "start": 781830000000,
+      "end": 781916400000,
+      "source": "https://assets.press.princeton.edu/chapters/s1_7238.pdf#page=2",
+      "methods": {
+        "full": false,
+        "anchor": false
+      },
+      "exposure": {
+        "full": 0,
+        "anchor": 0
+      },
+      "why": null
+    }
+  ]
+}

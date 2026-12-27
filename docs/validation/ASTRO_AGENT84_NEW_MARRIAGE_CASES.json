@@ -1,0 +1,1952 @@
+{
+  "version": "84.1-new-case-pilot",
+  "selection": "Five fixed public-person marriage events selected before chart calculation, none of these individuals appeared in the earlier Agent58/59/65 chart registries. Convenience cohort, not random. Rating AA per listed birth data source, original certificates not independently inspected. No birth-time rectification. No replacement or selection of cases after calculation.",
+  "method": "Use actual frozen Agent82 marriage route, full and anchor mode. Check documented local calendar day with half-open exact SD intervals; comparator coverage over exactly 61 local days (30 before and after). Other days are not independently documented broad marriage-free controls; do not count them as false positives. Measure candidate-day coverage and actual time exposure; no tuning or predictive accuracy conclusion.",
+  "cases": [
+    {
+      "id": "newman",
+      "name": "Paul Newman",
+      "birth": {
+        "date": "1925-01-26",
+        "time": "06:30",
+        "lat": 41.5,
+        "lon": -81.7,
+        "utcOff": -5,
+        "city": "Cleveland, Ohio",
+        "rating": "AA",
+        "source": "https://www.astro-seek.com/birth-chart/paul-newman-horoscope"
+      },
+      "event": {
+        "route": "marriage",
+        "description": "Marriage to Joanne Woodward",
+        "date": "1958-01-29",
+        "zone": "America/Los_Angeles",
+        "source": "https://www.history.com/this-day-in-history/january-29/paul-newman-and-joanne-woodward-marry"
+      },
+      "days": [
+        {
+          "date": "1957-12-30",
+          "start": -378835200000,
+          "end": -378748800000,
+          "eventDay": false
+        },
+        {
+          "date": "1957-12-31",
+          "start": -378748800000,
+          "end": -378662400000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-01",
+          "start": -378662400000,
+          "end": -378576000000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-02",
+          "start": -378576000000,
+          "end": -378489600000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-03",
+          "start": -378489600000,
+          "end": -378403200000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-04",
+          "start": -378403200000,
+          "end": -378316800000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-05",
+          "start": -378316800000,
+          "end": -378230400000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-06",
+          "start": -378230400000,
+          "end": -378144000000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-07",
+          "start": -378144000000,
+          "end": -378057600000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-08",
+          "start": -378057600000,
+          "end": -377971200000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-09",
+          "start": -377971200000,
+          "end": -377884800000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-10",
+          "start": -377884800000,
+          "end": -377798400000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-11",
+          "start": -377798400000,
+          "end": -377712000000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-12",
+          "start": -377712000000,
+          "end": -377625600000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-13",
+          "start": -377625600000,
+          "end": -377539200000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-14",
+          "start": -377539200000,
+          "end": -377452800000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-15",
+          "start": -377452800000,
+          "end": -377366400000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-16",
+          "start": -377366400000,
+          "end": -377280000000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-17",
+          "start": -377280000000,
+          "end": -377193600000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-18",
+          "start": -377193600000,
+          "end": -377107200000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-19",
+          "start": -377107200000,
+          "end": -377020800000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-20",
+          "start": -377020800000,
+          "end": -376934400000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-21",
+          "start": -376934400000,
+          "end": -376848000000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-22",
+          "start": -376848000000,
+          "end": -376761600000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-23",
+          "start": -376761600000,
+          "end": -376675200000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-24",
+          "start": -376675200000,
+          "end": -376588800000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-25",
+          "start": -376588800000,
+          "end": -376502400000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-26",
+          "start": -376502400000,
+          "end": -376416000000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-27",
+          "start": -376416000000,
+          "end": -376329600000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-28",
+          "start": -376329600000,
+          "end": -376243200000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-29",
+          "start": -376243200000,
+          "end": -376156800000,
+          "eventDay": true
+        },
+        {
+          "date": "1958-01-30",
+          "start": -376156800000,
+          "end": -376070400000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-01-31",
+          "start": -376070400000,
+          "end": -375984000000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-01",
+          "start": -375984000000,
+          "end": -375897600000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-02",
+          "start": -375897600000,
+          "end": -375811200000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-03",
+          "start": -375811200000,
+          "end": -375724800000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-04",
+          "start": -375724800000,
+          "end": -375638400000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-05",
+          "start": -375638400000,
+          "end": -375552000000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-06",
+          "start": -375552000000,
+          "end": -375465600000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-07",
+          "start": -375465600000,
+          "end": -375379200000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-08",
+          "start": -375379200000,
+          "end": -375292800000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-09",
+          "start": -375292800000,
+          "end": -375206400000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-10",
+          "start": -375206400000,
+          "end": -375120000000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-11",
+          "start": -375120000000,
+          "end": -375033600000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-12",
+          "start": -375033600000,
+          "end": -374947200000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-13",
+          "start": -374947200000,
+          "end": -374860800000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-14",
+          "start": -374860800000,
+          "end": -374774400000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-15",
+          "start": -374774400000,
+          "end": -374688000000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-16",
+          "start": -374688000000,
+          "end": -374601600000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-17",
+          "start": -374601600000,
+          "end": -374515200000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-18",
+          "start": -374515200000,
+          "end": -374428800000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-19",
+          "start": -374428800000,
+          "end": -374342400000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-20",
+          "start": -374342400000,
+          "end": -374256000000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-21",
+          "start": -374256000000,
+          "end": -374169600000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-22",
+          "start": -374169600000,
+          "end": -374083200000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-23",
+          "start": -374083200000,
+          "end": -373996800000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-24",
+          "start": -373996800000,
+          "end": -373910400000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-25",
+          "start": -373910400000,
+          "end": -373824000000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-26",
+          "start": -373824000000,
+          "end": -373737600000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-27",
+          "start": -373737600000,
+          "end": -373651200000,
+          "eventDay": false
+        },
+        {
+          "date": "1958-02-28",
+          "start": -373651200000,
+          "end": -373564800000,
+          "eventDay": false
+        }
+      ]
+    },
+    {
+      "id": "monroe",
+      "name": "Marilyn Monroe",
+      "birth": {
+        "date": "1926-06-01",
+        "time": "09:30",
+        "lat": 34.05,
+        "lon": -118.25,
+        "utcOff": -8,
+        "city": "Los Angeles, California",
+        "rating": "AA",
+        "source": "https://www.astro.com/astro-databank/Monroe%2C_Marilyn"
+      },
+      "event": {
+        "route": "marriage",
+        "description": "Marriage to Joe DiMaggio",
+        "date": "1954-01-14",
+        "zone": "America/Los_Angeles",
+        "source": "https://www.mlb.com/cut4/joe-dimaggio-and-marilyn-monroe-married-on-this-day-in-1954/c-40952058"
+      },
+      "days": [
+        {
+          "date": "1953-12-15",
+          "start": -506361600000,
+          "end": -506275200000,
+          "eventDay": false
+        },
+        {
+          "date": "1953-12-16",
+          "start": -506275200000,
+          "end": -506188800000,
+          "eventDay": false
+        },
+        {
+          "date": "1953-12-17",
+          "start": -506188800000,
+          "end": -506102400000,
+          "eventDay": false
+        },
+        {
+          "date": "1953-12-18",
+          "start": -506102400000,
+          "end": -506016000000,
+          "eventDay": false
+        },
+        {
+          "date": "1953-12-19",
+          "start": -506016000000,
+          "end": -505929600000,
+          "eventDay": false
+        },
+        {
+          "date": "1953-12-20",
+          "start": -505929600000,
+          "end": -505843200000,
+          "eventDay": false
+        },
+        {
+          "date": "1953-12-21",
+          "start": -505843200000,
+          "end": -505756800000,
+          "eventDay": false
+        },
+        {
+          "date": "1953-12-22",
+          "start": -505756800000,
+          "end": -505670400000,
+          "eventDay": false
+        },
+        {
+          "date": "1953-12-23",
+          "start": -505670400000,
+          "end": -505584000000,
+          "eventDay": false
+        },
+        {
+          "date": "1953-12-24",
+          "start": -505584000000,
+          "end": -505497600000,
+          "eventDay": false
+        },
+        {
+          "date": "1953-12-25",
+          "start": -505497600000,
+          "end": -505411200000,
+          "eventDay": false
+        },
+        {
+          "date": "1953-12-26",
+          "start": -505411200000,
+          "end": -505324800000,
+          "eventDay": false
+        },
+        {
+          "date": "1953-12-27",
+          "start": -505324800000,
+          "end": -505238400000,
+          "eventDay": false
+        },
+        {
+          "date": "1953-12-28",
+          "start": -505238400000,
+          "end": -505152000000,
+          "eventDay": false
+        },
+        {
+          "date": "1953-12-29",
+          "start": -505152000000,
+          "end": -505065600000,
+          "eventDay": false
+        },
+        {
+          "date": "1953-12-30",
+          "start": -505065600000,
+          "end": -504979200000,
+          "eventDay": false
+        },
+        {
+          "date": "1953-12-31",
+          "start": -504979200000,
+          "end": -504892800000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-01",
+          "start": -504892800000,
+          "end": -504806400000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-02",
+          "start": -504806400000,
+          "end": -504720000000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-03",
+          "start": -504720000000,
+          "end": -504633600000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-04",
+          "start": -504633600000,
+          "end": -504547200000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-05",
+          "start": -504547200000,
+          "end": -504460800000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-06",
+          "start": -504460800000,
+          "end": -504374400000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-07",
+          "start": -504374400000,
+          "end": -504288000000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-08",
+          "start": -504288000000,
+          "end": -504201600000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-09",
+          "start": -504201600000,
+          "end": -504115200000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-10",
+          "start": -504115200000,
+          "end": -504028800000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-11",
+          "start": -504028800000,
+          "end": -503942400000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-12",
+          "start": -503942400000,
+          "end": -503856000000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-13",
+          "start": -503856000000,
+          "end": -503769600000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-14",
+          "start": -503769600000,
+          "end": -503683200000,
+          "eventDay": true
+        },
+        {
+          "date": "1954-01-15",
+          "start": -503683200000,
+          "end": -503596800000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-16",
+          "start": -503596800000,
+          "end": -503510400000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-17",
+          "start": -503510400000,
+          "end": -503424000000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-18",
+          "start": -503424000000,
+          "end": -503337600000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-19",
+          "start": -503337600000,
+          "end": -503251200000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-20",
+          "start": -503251200000,
+          "end": -503164800000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-21",
+          "start": -503164800000,
+          "end": -503078400000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-22",
+          "start": -503078400000,
+          "end": -502992000000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-23",
+          "start": -502992000000,
+          "end": -502905600000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-24",
+          "start": -502905600000,
+          "end": -502819200000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-25",
+          "start": -502819200000,
+          "end": -502732800000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-26",
+          "start": -502732800000,
+          "end": -502646400000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-27",
+          "start": -502646400000,
+          "end": -502560000000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-28",
+          "start": -502560000000,
+          "end": -502473600000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-29",
+          "start": -502473600000,
+          "end": -502387200000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-30",
+          "start": -502387200000,
+          "end": -502300800000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-01-31",
+          "start": -502300800000,
+          "end": -502214400000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-02-01",
+          "start": -502214400000,
+          "end": -502128000000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-02-02",
+          "start": -502128000000,
+          "end": -502041600000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-02-03",
+          "start": -502041600000,
+          "end": -501955200000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-02-04",
+          "start": -501955200000,
+          "end": -501868800000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-02-05",
+          "start": -501868800000,
+          "end": -501782400000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-02-06",
+          "start": -501782400000,
+          "end": -501696000000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-02-07",
+          "start": -501696000000,
+          "end": -501609600000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-02-08",
+          "start": -501609600000,
+          "end": -501523200000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-02-09",
+          "start": -501523200000,
+          "end": -501436800000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-02-10",
+          "start": -501436800000,
+          "end": -501350400000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-02-11",
+          "start": -501350400000,
+          "end": -501264000000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-02-12",
+          "start": -501264000000,
+          "end": -501177600000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-02-13",
+          "start": -501177600000,
+          "end": -501091200000,
+          "eventDay": false
+        }
+      ]
+    },
+    {
+      "id": "kelly",
+      "name": "Grace Kelly",
+      "birth": {
+        "date": "1929-11-12",
+        "time": "05:31",
+        "lat": 39.95,
+        "lon": -75.16666666666667,
+        "utcOff": -5,
+        "city": "Philadelphia, Pennsylvania",
+        "rating": "AA",
+        "source": "https://www.astro-seek.com/birth-chart/grace-kelly-horoscope"
+      },
+      "event": {
+        "route": "marriage",
+        "description": "Civil marriage to Prince Rainier III",
+        "date": "1956-04-18",
+        "zone": "Europe/Monaco",
+        "source": "https://www.montecarlosbm.com/en/inspiration/grace-kelly-and-rainier-iii-behind-scenes-wedding-century"
+      },
+      "days": [
+        {
+          "date": "1956-03-19",
+          "start": -435114000000,
+          "end": -435027600000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-03-20",
+          "start": -435027600000,
+          "end": -434941200000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-03-21",
+          "start": -434941200000,
+          "end": -434854800000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-03-22",
+          "start": -434854800000,
+          "end": -434768400000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-03-23",
+          "start": -434768400000,
+          "end": -434682000000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-03-24",
+          "start": -434682000000,
+          "end": -434595600000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-03-25",
+          "start": -434595600000,
+          "end": -434509200000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-03-26",
+          "start": -434509200000,
+          "end": -434422800000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-03-27",
+          "start": -434422800000,
+          "end": -434336400000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-03-28",
+          "start": -434336400000,
+          "end": -434250000000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-03-29",
+          "start": -434250000000,
+          "end": -434163600000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-03-30",
+          "start": -434163600000,
+          "end": -434077200000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-03-31",
+          "start": -434077200000,
+          "end": -433990800000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-01",
+          "start": -433990800000,
+          "end": -433904400000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-02",
+          "start": -433904400000,
+          "end": -433818000000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-03",
+          "start": -433818000000,
+          "end": -433731600000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-04",
+          "start": -433731600000,
+          "end": -433645200000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-05",
+          "start": -433645200000,
+          "end": -433558800000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-06",
+          "start": -433558800000,
+          "end": -433472400000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-07",
+          "start": -433472400000,
+          "end": -433386000000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-08",
+          "start": -433386000000,
+          "end": -433299600000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-09",
+          "start": -433299600000,
+          "end": -433213200000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-10",
+          "start": -433213200000,
+          "end": -433126800000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-11",
+          "start": -433126800000,
+          "end": -433040400000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-12",
+          "start": -433040400000,
+          "end": -432954000000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-13",
+          "start": -432954000000,
+          "end": -432867600000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-14",
+          "start": -432867600000,
+          "end": -432781200000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-15",
+          "start": -432781200000,
+          "end": -432694800000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-16",
+          "start": -432694800000,
+          "end": -432608400000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-17",
+          "start": -432608400000,
+          "end": -432522000000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-18",
+          "start": -432522000000,
+          "end": -432435600000,
+          "eventDay": true
+        },
+        {
+          "date": "1956-04-19",
+          "start": -432435600000,
+          "end": -432349200000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-20",
+          "start": -432349200000,
+          "end": -432262800000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-21",
+          "start": -432262800000,
+          "end": -432176400000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-22",
+          "start": -432176400000,
+          "end": -432090000000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-23",
+          "start": -432090000000,
+          "end": -432003600000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-24",
+          "start": -432003600000,
+          "end": -431917200000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-25",
+          "start": -431917200000,
+          "end": -431830800000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-26",
+          "start": -431830800000,
+          "end": -431744400000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-27",
+          "start": -431744400000,
+          "end": -431658000000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-28",
+          "start": -431658000000,
+          "end": -431571600000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-29",
+          "start": -431571600000,
+          "end": -431485200000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-04-30",
+          "start": -431485200000,
+          "end": -431398800000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-05-01",
+          "start": -431398800000,
+          "end": -431312400000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-05-02",
+          "start": -431312400000,
+          "end": -431226000000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-05-03",
+          "start": -431226000000,
+          "end": -431139600000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-05-04",
+          "start": -431139600000,
+          "end": -431053200000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-05-05",
+          "start": -431053200000,
+          "end": -430966800000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-05-06",
+          "start": -430966800000,
+          "end": -430880400000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-05-07",
+          "start": -430880400000,
+          "end": -430794000000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-05-08",
+          "start": -430794000000,
+          "end": -430707600000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-05-09",
+          "start": -430707600000,
+          "end": -430621200000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-05-10",
+          "start": -430621200000,
+          "end": -430534800000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-05-11",
+          "start": -430534800000,
+          "end": -430448400000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-05-12",
+          "start": -430448400000,
+          "end": -430362000000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-05-13",
+          "start": -430362000000,
+          "end": -430275600000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-05-14",
+          "start": -430275600000,
+          "end": -430189200000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-05-15",
+          "start": -430189200000,
+          "end": -430102800000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-05-16",
+          "start": -430102800000,
+          "end": -430016400000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-05-17",
+          "start": -430016400000,
+          "end": -429930000000,
+          "eventDay": false
+        },
+        {
+          "date": "1956-05-18",
+          "start": -429930000000,
+          "end": -429843600000,
+          "eventDay": false
+        }
+      ]
+    },
+    {
+      "id": "hepburn",
+      "name": "Audrey Hepburn",
+      "birth": {
+        "date": "1929-05-04",
+        "time": "03:00",
+        "lat": 50.833333333333336,
+        "lon": 4.366666666666666,
+        "utcOff": 1,
+        "city": "Ixelles, Belgium",
+        "rating": "AA",
+        "source": "https://www.astro.com/astro-databank/Hepburn%2C_Audrey"
+      },
+      "event": {
+        "route": "marriage",
+        "description": "Marriage to Mel Ferrer",
+        "date": "1954-09-25",
+        "zone": "Europe/Zurich",
+        "source": "https://people.com/all-about-audrey-hepburn-husbands-11860715"
+      },
+      "days": [
+        {
+          "date": "1954-08-26",
+          "start": -484448400000,
+          "end": -484362000000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-08-27",
+          "start": -484362000000,
+          "end": -484275600000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-08-28",
+          "start": -484275600000,
+          "end": -484189200000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-08-29",
+          "start": -484189200000,
+          "end": -484102800000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-08-30",
+          "start": -484102800000,
+          "end": -484016400000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-08-31",
+          "start": -484016400000,
+          "end": -483930000000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-01",
+          "start": -483930000000,
+          "end": -483843600000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-02",
+          "start": -483843600000,
+          "end": -483757200000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-03",
+          "start": -483757200000,
+          "end": -483670800000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-04",
+          "start": -483670800000,
+          "end": -483584400000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-05",
+          "start": -483584400000,
+          "end": -483498000000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-06",
+          "start": -483498000000,
+          "end": -483411600000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-07",
+          "start": -483411600000,
+          "end": -483325200000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-08",
+          "start": -483325200000,
+          "end": -483238800000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-09",
+          "start": -483238800000,
+          "end": -483152400000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-10",
+          "start": -483152400000,
+          "end": -483066000000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-11",
+          "start": -483066000000,
+          "end": -482979600000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-12",
+          "start": -482979600000,
+          "end": -482893200000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-13",
+          "start": -482893200000,
+          "end": -482806800000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-14",
+          "start": -482806800000,
+          "end": -482720400000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-15",
+          "start": -482720400000,
+          "end": -482634000000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-16",
+          "start": -482634000000,
+          "end": -482547600000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-17",
+          "start": -482547600000,
+          "end": -482461200000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-18",
+          "start": -482461200000,
+          "end": -482374800000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-19",
+          "start": -482374800000,
+          "end": -482288400000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-20",
+          "start": -482288400000,
+          "end": -482202000000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-21",
+          "start": -482202000000,
+          "end": -482115600000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-22",
+          "start": -482115600000,
+          "end": -482029200000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-23",
+          "start": -482029200000,
+          "end": -481942800000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-24",
+          "start": -481942800000,
+          "end": -481856400000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-25",
+          "start": -481856400000,
+          "end": -481770000000,
+          "eventDay": true
+        },
+        {
+          "date": "1954-09-26",
+          "start": -481770000000,
+          "end": -481683600000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-27",
+          "start": -481683600000,
+          "end": -481597200000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-28",
+          "start": -481597200000,
+          "end": -481510800000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-29",
+          "start": -481510800000,
+          "end": -481424400000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-09-30",
+          "start": -481424400000,
+          "end": -481338000000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-10-01",
+          "start": -481338000000,
+          "end": -481251600000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-10-02",
+          "start": -481251600000,
+          "end": -481165200000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-10-03",
+          "start": -481165200000,
+          "end": -481078800000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-10-04",
+          "start": -481078800000,
+          "end": -480992400000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-10-05",
+          "start": -480992400000,
+          "end": -480906000000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-10-06",
+          "start": -480906000000,
+          "end": -480819600000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-10-07",
+          "start": -480819600000,
+          "end": -480733200000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-10-08",
+          "start": -480733200000,
+          "end": -480646800000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-10-09",
+          "start": -480646800000,
+          "end": -480560400000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-10-10",
+          "start": -480560400000,
+          "end": -480474000000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-10-11",
+          "start": -480474000000,
+          "end": -480387600000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-10-12",
+          "start": -480387600000,
+          "end": -480301200000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-10-13",
+          "start": -480301200000,
+          "end": -480214800000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-10-14",
+          "start": -480214800000,
+          "end": -480128400000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-10-15",
+          "start": -480128400000,
+          "end": -480042000000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-10-16",
+          "start": -480042000000,
+          "end": -479955600000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-10-17",
+          "start": -479955600000,
+          "end": -479869200000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-10-18",
+          "start": -479869200000,
+          "end": -479782800000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-10-19",
+          "start": -479782800000,
+          "end": -479696400000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-10-20",
+          "start": -479696400000,
+          "end": -479610000000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-10-21",
+          "start": -479610000000,
+          "end": -479523600000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-10-22",
+          "start": -479523600000,
+          "end": -479437200000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-10-23",
+          "start": -479437200000,
+          "end": -479350800000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-10-24",
+          "start": -479350800000,
+          "end": -479264400000,
+          "eventDay": false
+        },
+        {
+          "date": "1954-10-25",
+          "start": -479264400000,
+          "end": -479178000000,
+          "eventDay": false
+        }
+      ]
+    },
+    {
+      "id": "roberts",
+      "name": "Julia Roberts",
+      "birth": {
+        "date": "1967-10-28",
+        "time": "00:16",
+        "lat": 33.75,
+        "lon": -84.38333333333334,
+        "utcOff": -4,
+        "city": "Atlanta, Georgia",
+        "rating": "AA",
+        "source": "https://www.astro.com/astro-databank/Roberts%2C_Julia"
+      },
+      "event": {
+        "route": "marriage",
+        "description": "Marriage to Danny Moder",
+        "date": "2002-07-04",
+        "zone": "America/Denver",
+        "source": "https://www.cbsnews.com/news/julia-roberts-gets-married/"
+      },
+      "days": [
+        {
+          "date": "2002-06-04",
+          "start": 1023170400000,
+          "end": 1023256800000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-05",
+          "start": 1023256800000,
+          "end": 1023343200000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-06",
+          "start": 1023343200000,
+          "end": 1023429600000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-07",
+          "start": 1023429600000,
+          "end": 1023516000000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-08",
+          "start": 1023516000000,
+          "end": 1023602400000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-09",
+          "start": 1023602400000,
+          "end": 1023688800000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-10",
+          "start": 1023688800000,
+          "end": 1023775200000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-11",
+          "start": 1023775200000,
+          "end": 1023861600000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-12",
+          "start": 1023861600000,
+          "end": 1023948000000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-13",
+          "start": 1023948000000,
+          "end": 1024034400000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-14",
+          "start": 1024034400000,
+          "end": 1024120800000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-15",
+          "start": 1024120800000,
+          "end": 1024207200000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-16",
+          "start": 1024207200000,
+          "end": 1024293600000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-17",
+          "start": 1024293600000,
+          "end": 1024380000000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-18",
+          "start": 1024380000000,
+          "end": 1024466400000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-19",
+          "start": 1024466400000,
+          "end": 1024552800000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-20",
+          "start": 1024552800000,
+          "end": 1024639200000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-21",
+          "start": 1024639200000,
+          "end": 1024725600000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-22",
+          "start": 1024725600000,
+          "end": 1024812000000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-23",
+          "start": 1024812000000,
+          "end": 1024898400000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-24",
+          "start": 1024898400000,
+          "end": 1024984800000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-25",
+          "start": 1024984800000,
+          "end": 1025071200000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-26",
+          "start": 1025071200000,
+          "end": 1025157600000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-27",
+          "start": 1025157600000,
+          "end": 1025244000000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-28",
+          "start": 1025244000000,
+          "end": 1025330400000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-29",
+          "start": 1025330400000,
+          "end": 1025416800000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-06-30",
+          "start": 1025416800000,
+          "end": 1025503200000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-01",
+          "start": 1025503200000,
+          "end": 1025589600000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-02",
+          "start": 1025589600000,
+          "end": 1025676000000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-03",
+          "start": 1025676000000,
+          "end": 1025762400000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-04",
+          "start": 1025762400000,
+          "end": 1025848800000,
+          "eventDay": true
+        },
+        {
+          "date": "2002-07-05",
+          "start": 1025848800000,
+          "end": 1025935200000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-06",
+          "start": 1025935200000,
+          "end": 1026021600000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-07",
+          "start": 1026021600000,
+          "end": 1026108000000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-08",
+          "start": 1026108000000,
+          "end": 1026194400000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-09",
+          "start": 1026194400000,
+          "end": 1026280800000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-10",
+          "start": 1026280800000,
+          "end": 1026367200000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-11",
+          "start": 1026367200000,
+          "end": 1026453600000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-12",
+          "start": 1026453600000,
+          "end": 1026540000000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-13",
+          "start": 1026540000000,
+          "end": 1026626400000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-14",
+          "start": 1026626400000,
+          "end": 1026712800000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-15",
+          "start": 1026712800000,
+          "end": 1026799200000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-16",
+          "start": 1026799200000,
+          "end": 1026885600000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-17",
+          "start": 1026885600000,
+          "end": 1026972000000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-18",
+          "start": 1026972000000,
+          "end": 1027058400000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-19",
+          "start": 1027058400000,
+          "end": 1027144800000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-20",
+          "start": 1027144800000,
+          "end": 1027231200000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-21",
+          "start": 1027231200000,
+          "end": 1027317600000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-22",
+          "start": 1027317600000,
+          "end": 1027404000000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-23",
+          "start": 1027404000000,
+          "end": 1027490400000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-24",
+          "start": 1027490400000,
+          "end": 1027576800000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-25",
+          "start": 1027576800000,
+          "end": 1027663200000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-26",
+          "start": 1027663200000,
+          "end": 1027749600000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-27",
+          "start": 1027749600000,
+          "end": 1027836000000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-28",
+          "start": 1027836000000,
+          "end": 1027922400000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-29",
+          "start": 1027922400000,
+          "end": 1028008800000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-30",
+          "start": 1028008800000,
+          "end": 1028095200000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-07-31",
+          "start": 1028095200000,
+          "end": 1028181600000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-08-01",
+          "start": 1028181600000,
+          "end": 1028268000000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-08-02",
+          "start": 1028268000000,
+          "end": 1028354400000,
+          "eventDay": false
+        },
+        {
+          "date": "2002-08-03",
+          "start": 1028354400000,
+          "end": 1028440800000,
+          "eventDay": false
+        }
+      ]
+    }
+  ]
+}

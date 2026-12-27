@@ -1109,6 +1109,8 @@ function runMarriageAnalysis() {
   
   // 1. Initialize and run core probability dashboard (Prepends content)
   runCompleteMarriageTiming();
+  try { if(window.AGENT76_TYPES) el.insertAdjacentHTML('afterbegin',window.AGENT76_TYPES.selected('spouse',{includeSource:true})); } catch(e) { console.warn('Spouse types unavailable',e); }
+  try { if(!window.AGENT76_TYPES&&window.AGENT75_KP) el.insertAdjacentHTML('afterbegin',window.AGENT75_KP.renderSelected(['marriage'])); } catch(e) { console.warn('Source guide unavailable',e); }
   
   // 2. Generate Refined Research-Based Report (Sections 1-8)
   el.innerHTML += generateRefinedResearchReport(BIRTH_PLANETS, BIRTH_ASC);

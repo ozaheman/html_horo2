@@ -1,0 +1,1755 @@
+{
+  "version": "Agent76-field-screen-v1",
+  "registry": "Agent55.1",
+  "rule": "Retrospective known broad fields. Excluded biography-only birth data. All top-rank ties retained; top 3 score ranks with >=2 matches, not three predictions. Frequency baseline trained on development within quality and same candidate count. No tuning or proof of astrology accuracy.",
+  "summary": [
+    {
+      "quality": "primary",
+      "cohort": "development",
+      "n": 14,
+      "complete": 14,
+      "firstHit": 3,
+      "firstSize": 32,
+      "firstCovered": 14,
+      "threeHit": 9,
+      "threeSize": 118,
+      "baselineSizeMatched": 7,
+      "baselineTop3SizeMatched": 14,
+      "uniformExpected": 2,
+      "prior": [
+        "public",
+        "arts",
+        "engineering",
+        "sports",
+        "spiritual",
+        "technology",
+        "architecture",
+        "business",
+        "finance",
+        "law",
+        "medicine",
+        "education",
+        "media",
+        "logistics",
+        "hospitality",
+        "service"
+      ]
+    },
+    {
+      "quality": "primary",
+      "cohort": "new holdout",
+      "n": 8,
+      "complete": 8,
+      "firstHit": 2,
+      "firstSize": 26,
+      "firstCovered": 8,
+      "threeHit": 4,
+      "threeSize": 60,
+      "baselineSizeMatched": 5,
+      "baselineTop3SizeMatched": 7,
+      "uniformExpected": 1.625,
+      "prior": [
+        "public",
+        "arts",
+        "engineering",
+        "sports",
+        "spiritual",
+        "technology",
+        "architecture",
+        "business",
+        "finance",
+        "law",
+        "medicine",
+        "education",
+        "media",
+        "logistics",
+        "hospitality",
+        "service"
+      ]
+    },
+    {
+      "quality": "exploratory",
+      "cohort": "development",
+      "n": 12,
+      "complete": 12,
+      "firstHit": 0,
+      "firstSize": 36,
+      "firstCovered": 12,
+      "threeHit": 4,
+      "threeSize": 87,
+      "baselineSizeMatched": 5,
+      "baselineTop3SizeMatched": 10,
+      "uniformExpected": 2.25,
+      "prior": [
+        "business",
+        "public",
+        "spiritual",
+        "sports",
+        "arts",
+        "media",
+        "service",
+        "technology",
+        "architecture",
+        "engineering",
+        "finance",
+        "law",
+        "medicine",
+        "education",
+        "logistics",
+        "hospitality"
+      ]
+    },
+    {
+      "quality": "exploratory",
+      "cohort": "new holdout",
+      "n": 14,
+      "complete": 14,
+      "firstHit": 2,
+      "firstSize": 39,
+      "firstCovered": 14,
+      "threeHit": 7,
+      "threeSize": 94,
+      "baselineSizeMatched": 5,
+      "baselineTop3SizeMatched": 10,
+      "uniformExpected": 2.4375,
+      "prior": [
+        "business",
+        "public",
+        "spiritual",
+        "sports",
+        "arts",
+        "media",
+        "service",
+        "technology",
+        "architecture",
+        "engineering",
+        "finance",
+        "law",
+        "medicine",
+        "education",
+        "logistics",
+        "hospitality"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "p02",
+      "name": "Shah Rukh Khan",
+      "cohort": "development",
+      "quality": "exploratory",
+      "rating": "A",
+      "expected": "arts",
+      "field": "acting",
+      "first": [
+        "finance",
+        "medicine",
+        "law",
+        "spiritual"
+      ],
+      "upTo3": [
+        "finance",
+        "medicine",
+        "law",
+        "spiritual"
+      ],
+      "rank": 2,
+      "status": "calculated",
+      "match": false,
+      "match3": false,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Khan%2C_Shah_Rukh"
+    },
+    {
+      "id": "p05",
+      "name": "Indira Gandhi",
+      "cohort": "development",
+      "quality": "exploratory",
+      "rating": "A",
+      "expected": "public",
+      "field": "politics",
+      "first": [
+        "engineering",
+        "medicine",
+        "logistics"
+      ],
+      "upTo3": [
+        "engineering",
+        "medicine",
+        "logistics",
+        "architecture",
+        "law",
+        "education",
+        "technology"
+      ],
+      "rank": null,
+      "status": "calculated",
+      "match": false,
+      "match3": false,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Gandhi%2C_Indira?nhor=2160835&pa=nmo"
+    },
+    {
+      "id": "p06",
+      "name": "Elon Musk",
+      "cohort": "development",
+      "quality": "exploratory",
+      "rating": "B",
+      "expected": "business",
+      "field": "business",
+      "first": [
+        "finance",
+        "medicine"
+      ],
+      "upTo3": [
+        "finance",
+        "medicine",
+        "public",
+        "architecture",
+        "arts",
+        "engineering",
+        "business",
+        "hospitality",
+        "media"
+      ],
+      "rank": 2,
+      "status": "calculated",
+      "match": false,
+      "match3": true,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Musk%2C_Elon"
+    },
+    {
+      "id": "p08",
+      "name": "Osho Rajneesh",
+      "cohort": "development",
+      "quality": "exploratory",
+      "rating": "A",
+      "expected": "spiritual",
+      "field": "spirituality",
+      "first": [
+        "engineering"
+      ],
+      "upTo3": [
+        "engineering",
+        "public",
+        "architecture",
+        "finance",
+        "technology"
+      ],
+      "rank": 3,
+      "status": "calculated",
+      "match": false,
+      "match3": false,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Rajneesh%2C_Bhagwan_Shree"
+    },
+    {
+      "id": "p09",
+      "name": "Swami Vivekananda",
+      "cohort": "development",
+      "quality": "primary",
+      "rating": "AA",
+      "expected": "spiritual",
+      "field": "spirituality",
+      "first": [
+        "architecture",
+        "arts",
+        "engineering",
+        "education",
+        "media"
+      ],
+      "upTo3": [
+        "architecture",
+        "arts",
+        "engineering",
+        "education",
+        "media",
+        "public",
+        "service",
+        "hospitality",
+        "law",
+        "spiritual",
+        "technology",
+        "logistics"
+      ],
+      "rank": 2,
+      "status": "calculated",
+      "match": false,
+      "match3": true,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Vivekananda%2C_Swami"
+    },
+    {
+      "id": "p10",
+      "name": "Rahul Gandhi",
+      "cohort": "development",
+      "quality": "primary",
+      "rating": "AA",
+      "expected": "public",
+      "field": "politics",
+      "first": [
+        "public",
+        "business"
+      ],
+      "upTo3": [
+        "public",
+        "business",
+        "architecture",
+        "arts",
+        "engineering",
+        "hospitality",
+        "sports",
+        "logistics",
+        "media"
+      ],
+      "rank": 1,
+      "status": "calculated",
+      "match": true,
+      "match3": true,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Gandhi%2C_Rahul"
+    },
+    {
+      "id": "p11",
+      "name": "Rajiv Gandhi",
+      "cohort": "development",
+      "quality": "primary",
+      "rating": "AA",
+      "expected": "public",
+      "field": "politics",
+      "first": [
+        "public",
+        "business",
+        "medicine",
+        "spiritual"
+      ],
+      "upTo3": [
+        "public",
+        "business",
+        "medicine",
+        "spiritual"
+      ],
+      "rank": 1,
+      "status": "calculated",
+      "match": true,
+      "match3": true,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/adbvip/adbvip_08_20.htm?lang=e&nhor=1btyp%3Dacc"
+    },
+    {
+      "id": "p12",
+      "name": "Donald Trump",
+      "cohort": "development",
+      "quality": "primary",
+      "rating": "AA",
+      "expected": "public",
+      "field": "politics",
+      "first": [
+        "logistics"
+      ],
+      "upTo3": [
+        "logistics",
+        "medicine",
+        "hospitality"
+      ],
+      "rank": 3,
+      "status": "calculated",
+      "match": false,
+      "match3": false,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Trump%2C_Donald"
+    },
+    {
+      "id": "p15",
+      "name": "Warren Buffett",
+      "cohort": "development",
+      "quality": "exploratory",
+      "rating": "A",
+      "expected": "business",
+      "field": "business",
+      "first": [
+        "engineering"
+      ],
+      "upTo3": [
+        "engineering",
+        "finance",
+        "medicine",
+        "law",
+        "education",
+        "technology",
+        "logistics",
+        "media"
+      ],
+      "rank": 3,
+      "status": "calculated",
+      "match": false,
+      "match3": false,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Buffett%2C%20Warren"
+    },
+    {
+      "id": "p16",
+      "name": "Steve Jobs",
+      "cohort": "development",
+      "quality": "primary",
+      "rating": "AA",
+      "expected": "technology",
+      "field": "technology",
+      "first": [
+        "architecture"
+      ],
+      "upTo3": [
+        "architecture",
+        "law",
+        "technology",
+        "arts",
+        "engineering",
+        "finance",
+        "medicine",
+        "hospitality",
+        "media"
+      ],
+      "rank": 2,
+      "status": "calculated",
+      "match": false,
+      "match3": true,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/adbvip/adbvip_02_24.htm?lang=r&nho2=57&nhor=1"
+    },
+    {
+      "id": "p20",
+      "name": "Sadhguru Jaggi Vasudev",
+      "cohort": "development",
+      "quality": "exploratory",
+      "rating": "B",
+      "expected": "spiritual",
+      "field": "spirituality",
+      "first": [
+        "arts",
+        "engineering",
+        "technology",
+        "logistics",
+        "media"
+      ],
+      "upTo3": [
+        "arts",
+        "engineering",
+        "technology",
+        "logistics",
+        "media"
+      ],
+      "rank": null,
+      "status": "calculated",
+      "match": false,
+      "match3": false,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Vasudev%2C_Jaggi"
+    },
+    {
+      "id": "p24",
+      "name": "Bill Gates",
+      "cohort": "development",
+      "quality": "exploratory",
+      "rating": "A",
+      "expected": "technology",
+      "field": "technology",
+      "first": [
+        "architecture"
+      ],
+      "upTo3": [
+        "architecture",
+        "public",
+        "arts",
+        "engineering",
+        "business",
+        "medicine",
+        "spiritual",
+        "sports",
+        "media"
+      ],
+      "rank": 3,
+      "status": "calculated",
+      "match": false,
+      "match3": false,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Gates%2C_Bill?nho2=3454298btyp%3Dacx&pa=nmo"
+    },
+    {
+      "id": "p25",
+      "name": "Albert Einstein",
+      "cohort": "development",
+      "quality": "primary",
+      "rating": "AA",
+      "expected": "engineering",
+      "field": "science",
+      "first": [
+        "law"
+      ],
+      "upTo3": [
+        "law",
+        "public",
+        "arts",
+        "service",
+        "business",
+        "finance",
+        "education",
+        "logistics",
+        "media",
+        "engineering",
+        "medicine",
+        "spiritual",
+        "sports",
+        "technology"
+      ],
+      "rank": 3,
+      "status": "calculated",
+      "match": false,
+      "match3": true,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Einstein%2C_Albert?nho2=101btyp%3Dacl"
+    },
+    {
+      "id": "p26",
+      "name": "Marie Curie",
+      "cohort": "development",
+      "quality": "primary",
+      "rating": "AA",
+      "expected": "engineering",
+      "field": "science",
+      "first": [
+        "medicine"
+      ],
+      "upTo3": [
+        "medicine",
+        "engineering",
+        "business",
+        "law"
+      ],
+      "rank": 2,
+      "status": "calculated",
+      "match": false,
+      "match3": true,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Curie%2C_Marie?nhor=164ract%3Dxx68747470733a2f2f7777772e617374726f2e636f6d2f6367692f686b2e6367693f6c616e673d65setpreflgif%3D1&pa=nmo"
+    },
+    {
+      "id": "p28",
+      "name": "Barack Obama",
+      "cohort": "development",
+      "quality": "primary",
+      "rating": "AA",
+      "expected": "public",
+      "field": "politics",
+      "first": [
+        "engineering",
+        "technology"
+      ],
+      "upTo3": [
+        "engineering",
+        "technology",
+        "finance",
+        "medicine",
+        "spiritual"
+      ],
+      "rank": 3,
+      "status": "calculated",
+      "match": false,
+      "match3": false,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/adbvip/adbvip_08_04.htm?lang=j&nho2=4&pa=nmo"
+    },
+    {
+      "id": "p30",
+      "name": "Sachin Tendulkar",
+      "cohort": "development",
+      "quality": "exploratory",
+      "rating": "A",
+      "expected": "sports",
+      "field": "sport",
+      "first": [
+        "public",
+        "architecture",
+        "engineering"
+      ],
+      "upTo3": [
+        "public",
+        "architecture",
+        "engineering",
+        "medicine",
+        "sports",
+        "education",
+        "media"
+      ],
+      "rank": 2,
+      "status": "calculated",
+      "match": false,
+      "match3": true,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Tendulkar%2C_Sachin?nho2=432579&nhor=432579"
+    },
+    {
+      "id": "p31",
+      "name": "Serena Williams",
+      "cohort": "development",
+      "quality": "primary",
+      "rating": "AA",
+      "expected": "sports",
+      "field": "sport",
+      "first": [
+        "public",
+        "service"
+      ],
+      "upTo3": [
+        "public",
+        "service",
+        "finance",
+        "architecture",
+        "arts",
+        "medicine",
+        "law",
+        "spiritual",
+        "technology",
+        "logistics",
+        "media"
+      ],
+      "rank": null,
+      "status": "calculated",
+      "match": false,
+      "match3": false,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/adbvip/adbvip_09_26.htm?lang=r&nho2=426794&nhor=1"
+    },
+    {
+      "id": "p32",
+      "name": "Lionel Messi",
+      "cohort": "development",
+      "quality": "primary",
+      "rating": "AA",
+      "expected": "sports",
+      "field": "sport",
+      "first": [
+        "hospitality",
+        "media"
+      ],
+      "upTo3": [
+        "hospitality",
+        "media",
+        "arts",
+        "logistics",
+        "public",
+        "service",
+        "business",
+        "finance",
+        "spiritual"
+      ],
+      "rank": 4,
+      "status": "calculated",
+      "match": false,
+      "match3": false,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/adbvip/adbvip_06_24.htm?lang=e&nho2=2"
+    },
+    {
+      "id": "p34",
+      "name": "Roger Federer",
+      "cohort": "development",
+      "quality": "exploratory",
+      "rating": "A",
+      "expected": "sports",
+      "field": "sport",
+      "first": [
+        "public",
+        "architecture",
+        "service",
+        "business",
+        "medicine",
+        "hospitality"
+      ],
+      "upTo3": [
+        "public",
+        "architecture",
+        "service",
+        "business",
+        "medicine",
+        "hospitality"
+      ],
+      "rank": 2,
+      "status": "calculated",
+      "match": false,
+      "match3": false,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/adbvip/adbvip_08_08.htm?lang=h&pa=nmomsyn%3Dsggnd1%3Dmbtyp%3Dsyngnd2%3Dfzod2%3D6zod1%3D2lang%3Deact%3Dtext4"
+    },
+    {
+      "id": "p35",
+      "name": "Oprah Winfrey",
+      "cohort": "development",
+      "quality": "exploratory",
+      "rating": "A",
+      "expected": "media",
+      "field": "media",
+      "first": [
+        "public",
+        "arts",
+        "business",
+        "medicine",
+        "sports"
+      ],
+      "upTo3": [
+        "public",
+        "arts",
+        "business",
+        "medicine",
+        "sports"
+      ],
+      "rank": 2,
+      "status": "calculated",
+      "match": false,
+      "match3": false,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/adbvip/adbvip_01_29.htm?lang=s&nho2=860235&nhor=1"
+    },
+    {
+      "id": "p36",
+      "name": "Beyoncé",
+      "cohort": "development",
+      "quality": "primary",
+      "rating": "AA",
+      "expected": "arts",
+      "field": "music",
+      "first": [
+        "law"
+      ],
+      "upTo3": [
+        "law",
+        "public",
+        "service",
+        "finance",
+        "architecture",
+        "arts",
+        "engineering",
+        "business",
+        "medicine",
+        "hospitality",
+        "spiritual",
+        "sports",
+        "education",
+        "media"
+      ],
+      "rank": 3,
+      "status": "calculated",
+      "match": false,
+      "match3": true,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/adbvip/adbvip_09_04.htm?nho2=2nhor%3D1...gbtyp%3Dsynlang%3Deact%3Dtext3"
+    },
+    {
+      "id": "p41",
+      "name": "Neil Armstrong",
+      "cohort": "development",
+      "quality": "primary",
+      "rating": "AA",
+      "expected": "engineering",
+      "field": "science",
+      "first": [
+        "public"
+      ],
+      "upTo3": [
+        "public",
+        "arts",
+        "engineering",
+        "finance",
+        "technology",
+        "media"
+      ],
+      "rank": 2,
+      "status": "calculated",
+      "match": false,
+      "match3": true,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Armstrong%2C%20Neil"
+    },
+    {
+      "id": "p43",
+      "name": "Pablo Picasso",
+      "cohort": "development",
+      "quality": "primary",
+      "rating": "AA",
+      "expected": "arts",
+      "field": "arts",
+      "first": [
+        "public",
+        "architecture",
+        "medicine",
+        "technology"
+      ],
+      "upTo3": [
+        "public",
+        "architecture",
+        "medicine",
+        "technology",
+        "service",
+        "engineering",
+        "finance",
+        "law",
+        "spiritual",
+        "sports"
+      ],
+      "rank": 3,
+      "status": "calculated",
+      "match": false,
+      "match3": false,
+      "sourceExact": [
+        "architect"
+      ],
+      "birthSource": "https://www.astro.com/astro-databank/Picasso%2C_Pablo"
+    },
+    {
+      "id": "p44",
+      "name": "Frida Kahlo",
+      "cohort": "development",
+      "quality": "primary",
+      "rating": "AA",
+      "expected": "arts",
+      "field": "arts",
+      "first": [
+        "public",
+        "architecture",
+        "arts",
+        "service",
+        "media"
+      ],
+      "upTo3": [
+        "public",
+        "architecture",
+        "arts",
+        "service",
+        "media",
+        "business",
+        "hospitality",
+        "logistics"
+      ],
+      "rank": 1,
+      "status": "calculated",
+      "match": true,
+      "match3": true,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/adbvip/adbvip_07_06.htm?lang=r&nho2=427624&nhor=427624"
+    },
+    {
+      "id": "p49",
+      "name": "Angela Merkel",
+      "cohort": "development",
+      "quality": "exploratory",
+      "rating": "B",
+      "expected": "public",
+      "field": "politics",
+      "first": [
+        "business"
+      ],
+      "upTo3": [
+        "business",
+        "public",
+        "architecture",
+        "arts",
+        "finance",
+        "hospitality",
+        "education",
+        "media"
+      ],
+      "rank": 2,
+      "status": "calculated",
+      "match": false,
+      "match3": true,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/adbvip/adbvip_07_17.htm?nho2=7&pa=nmo"
+    },
+    {
+      "id": "p50",
+      "name": "Martin Luther King Jr.",
+      "cohort": "development",
+      "quality": "exploratory",
+      "rating": "A",
+      "expected": "service",
+      "field": "humanitarian",
+      "first": [
+        "public",
+        "arts",
+        "business",
+        "media"
+      ],
+      "upTo3": [
+        "public",
+        "arts",
+        "business",
+        "media",
+        "service",
+        "finance",
+        "law",
+        "education",
+        "technology",
+        "engineering",
+        "medicine",
+        "hospitality",
+        "spiritual",
+        "logistics"
+      ],
+      "rank": 2,
+      "status": "calculated",
+      "match": false,
+      "match3": true,
+      "sourceExact": [
+        "journalism"
+      ],
+      "birthSource": "https://www.astro.com/adbvip/adbvip_01_15.htm?lang=t&nho2=40&nhor=1"
+    },
+    {
+      "id": "p54",
+      "name": "Sri Aurobindo",
+      "cohort": "new holdout",
+      "quality": "exploratory",
+      "rating": "B",
+      "expected": "spiritual",
+      "field": "spiritual / religious leadership",
+      "first": [
+        "engineering",
+        "sports"
+      ],
+      "upTo3": [
+        "engineering",
+        "sports"
+      ],
+      "rank": null,
+      "status": "calculated",
+      "match": false,
+      "match3": false,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Aurobindo%2C_Sri"
+    },
+    {
+      "id": "p57",
+      "name": "Jiddu Krishnamurti",
+      "cohort": "new holdout",
+      "quality": "exploratory",
+      "rating": "B",
+      "expected": "spiritual",
+      "field": "spiritual / religious leadership",
+      "first": [
+        "public",
+        "engineering",
+        "law"
+      ],
+      "upTo3": [
+        "public",
+        "engineering",
+        "law",
+        "service",
+        "spiritual",
+        "technology"
+      ],
+      "rank": 2,
+      "status": "calculated",
+      "match": false,
+      "match3": true,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Krishnamurti%2C_Jiddu?lang=n&nho2=2&nhor=7va%3DSconho2"
+    },
+    {
+      "id": "p61",
+      "name": "Sri Sri Ravi Shankar",
+      "cohort": "new holdout",
+      "quality": "exploratory",
+      "rating": "B",
+      "expected": "spiritual",
+      "field": "spiritual / religious leadership",
+      "first": [
+        "public",
+        "architecture",
+        "engineering",
+        "business",
+        "medicine",
+        "hospitality"
+      ],
+      "upTo3": [
+        "public",
+        "architecture",
+        "engineering",
+        "business",
+        "medicine",
+        "hospitality"
+      ],
+      "rank": 2,
+      "status": "calculated",
+      "match": false,
+      "match3": false,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Shankar%2C_Ravi_%281956%29"
+    },
+    {
+      "id": "p64",
+      "name": "Anandamayi Ma",
+      "cohort": "new holdout",
+      "quality": "exploratory",
+      "rating": "B",
+      "expected": "spiritual",
+      "field": "spiritual / religious leadership",
+      "first": [
+        "engineering"
+      ],
+      "upTo3": [
+        "engineering",
+        "arts",
+        "business",
+        "finance",
+        "hospitality",
+        "law",
+        "education",
+        "technology",
+        "logistics",
+        "public",
+        "service",
+        "media"
+      ],
+      "rank": 4,
+      "status": "calculated",
+      "match": false,
+      "match3": false,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Ma%2C_Anandamayi"
+    },
+    {
+      "id": "p67",
+      "name": "Pope Francis",
+      "cohort": "new holdout",
+      "quality": "primary",
+      "rating": "AA",
+      "expected": "spiritual",
+      "field": "spiritual / religious leadership",
+      "first": [
+        "business"
+      ],
+      "upTo3": [
+        "business",
+        "law"
+      ],
+      "rank": 3,
+      "status": "calculated",
+      "match": false,
+      "match3": false,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Pope_Francis"
+    },
+    {
+      "id": "p68",
+      "name": "Pope John Paul II",
+      "cohort": "new holdout",
+      "quality": "exploratory",
+      "rating": "A",
+      "expected": "spiritual",
+      "field": "spiritual / religious leadership",
+      "first": [
+        "law"
+      ],
+      "upTo3": [
+        "law",
+        "public",
+        "engineering",
+        "business",
+        "finance",
+        "education"
+      ],
+      "rank": 3,
+      "status": "calculated",
+      "match": false,
+      "match3": false,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Pope_John_Paul_II?lang=g&nho2=2&nhor=1%2F"
+    },
+    {
+      "id": "p71",
+      "name": "Abraham Lincoln",
+      "cohort": "new holdout",
+      "quality": "exploratory",
+      "rating": "B",
+      "expected": "public",
+      "field": "politics / public leadership",
+      "first": [
+        "public",
+        "architecture",
+        "engineering",
+        "finance",
+        "spiritual"
+      ],
+      "upTo3": [
+        "public",
+        "architecture",
+        "engineering",
+        "finance",
+        "spiritual",
+        "service",
+        "business",
+        "law",
+        "education"
+      ],
+      "rank": 1,
+      "status": "calculated",
+      "match": true,
+      "match3": true,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/adbvip/adbvip_02_12.htm?lang=r&nhor=1.evo"
+    },
+    {
+      "id": "p72",
+      "name": "Queen Elizabeth II",
+      "cohort": "new holdout",
+      "quality": "primary",
+      "rating": "AA",
+      "expected": "public",
+      "field": "politics / public leadership",
+      "first": [
+        "public",
+        "engineering",
+        "medicine",
+        "education"
+      ],
+      "upTo3": [
+        "public",
+        "engineering",
+        "medicine",
+        "education",
+        "architecture",
+        "service",
+        "business",
+        "finance",
+        "sports"
+      ],
+      "rank": 1,
+      "status": "calculated",
+      "match": true,
+      "match3": true,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/adbvip/adbvip_04_21.htm?pa=nmomsyn%3Dsggnd1%3Dmbtyp%3Dsyngnd2%3Dfzod2%3D6zod1%3D2lang%3Deact%3Dtext2"
+    },
+    {
+      "id": "p74",
+      "name": "Princess Diana",
+      "cohort": "new holdout",
+      "quality": "exploratory",
+      "rating": "A",
+      "expected": "public",
+      "field": "politics / public leadership",
+      "first": [
+        "engineering"
+      ],
+      "upTo3": [
+        "engineering",
+        "public",
+        "business",
+        "medicine",
+        "law",
+        "sports",
+        "architecture",
+        "service",
+        "finance",
+        "spiritual",
+        "education"
+      ],
+      "rank": 2,
+      "status": "calculated",
+      "match": false,
+      "match3": true,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Diana%2C_Princess_of_Wales?lang=e&nho2=20"
+    },
+    {
+      "id": "p76",
+      "name": "Margaret Thatcher",
+      "cohort": "new holdout",
+      "quality": "exploratory",
+      "rating": "A",
+      "expected": "public",
+      "field": "politics / public leadership",
+      "first": [
+        "arts",
+        "service",
+        "engineering",
+        "spiritual",
+        "education",
+        "technology"
+      ],
+      "upTo3": [
+        "arts",
+        "service",
+        "engineering",
+        "spiritual",
+        "education",
+        "technology"
+      ],
+      "rank": 2,
+      "status": "calculated",
+      "match": false,
+      "match3": false,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/adbvip/adbvip_10_13.htm?lang=e&nho2=23&pa=nmo"
+    },
+    {
+      "id": "p79",
+      "name": "Kamala Harris",
+      "cohort": "new holdout",
+      "quality": "primary",
+      "rating": "AA",
+      "expected": "public",
+      "field": "politics / public leadership",
+      "first": [
+        "service",
+        "medicine"
+      ],
+      "upTo3": [
+        "service",
+        "medicine",
+        "engineering",
+        "finance",
+        "spiritual",
+        "technology",
+        "public",
+        "architecture",
+        "business",
+        "law",
+        "education",
+        "logistics"
+      ],
+      "rank": 3,
+      "status": "calculated",
+      "match": false,
+      "match3": true,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Harris%2C_Kamala"
+    },
+    {
+      "id": "p80",
+      "name": "Hillary Clinton",
+      "cohort": "new holdout",
+      "quality": "primary",
+      "rating": "AA",
+      "expected": "public",
+      "field": "politics / public leadership",
+      "first": [
+        "public",
+        "engineering",
+        "finance",
+        "medicine",
+        "law",
+        "education"
+      ],
+      "upTo3": [
+        "public",
+        "engineering",
+        "finance",
+        "medicine",
+        "law",
+        "education"
+      ],
+      "rank": 1,
+      "status": "calculated",
+      "match": true,
+      "match3": true,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/adbvip/adbvip_10_26.htm?lang=e&nho2=2"
+    },
+    {
+      "id": "p81",
+      "name": "Muhammad Ali",
+      "cohort": "new holdout",
+      "quality": "primary",
+      "rating": "AA",
+      "expected": "sports",
+      "field": "sports",
+      "first": [
+        "architecture",
+        "engineering",
+        "finance",
+        "medicine"
+      ],
+      "upTo3": [
+        "architecture",
+        "engineering",
+        "finance",
+        "medicine",
+        "arts",
+        "business",
+        "hospitality",
+        "technology"
+      ],
+      "rank": 3,
+      "status": "calculated",
+      "match": false,
+      "match3": false,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Ali%2C_Muhammad?pa=nmobtyp%3Dsynact%3Dtext1zod1%3D2zod2%3D8lang%3De"
+    },
+    {
+      "id": "p82",
+      "name": "Michael Jordan",
+      "cohort": "new holdout",
+      "quality": "primary",
+      "rating": "AA",
+      "expected": "sports",
+      "field": "sports",
+      "first": [
+        "engineering"
+      ],
+      "upTo3": [
+        "engineering",
+        "public",
+        "architecture",
+        "law",
+        "spiritual"
+      ],
+      "rank": 3,
+      "status": "calculated",
+      "match": false,
+      "match3": false,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/adbvip/adbvip_02_17.htm?lang=s&nho2=2154839&nhor=1"
+    },
+    {
+      "id": "p83",
+      "name": "Tiger Woods",
+      "cohort": "new holdout",
+      "quality": "primary",
+      "rating": "AA",
+      "expected": "sports",
+      "field": "sports",
+      "first": [
+        "public",
+        "engineering"
+      ],
+      "upTo3": [
+        "public",
+        "engineering",
+        "arts",
+        "business",
+        "sports",
+        "education"
+      ],
+      "rank": 2,
+      "status": "calculated",
+      "match": false,
+      "match3": true,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Woods%2C_Tiger?lang=s&nhor=3va%3DArisde.cgiilink1ract%3Dxx2f6367692f6177642e6367693f6c616e673d6e2676613d4172697364652e636769696c696e6b31266e686f323d32"
+    },
+    {
+      "id": "p84",
+      "name": "Simone Biles",
+      "cohort": "new holdout",
+      "quality": "primary",
+      "rating": "AA",
+      "expected": "sports",
+      "field": "sports",
+      "first": [
+        "public",
+        "service",
+        "engineering",
+        "business",
+        "finance",
+        "medicine"
+      ],
+      "upTo3": [
+        "public",
+        "service",
+        "engineering",
+        "business",
+        "finance",
+        "medicine",
+        "architecture",
+        "law",
+        "spiritual",
+        "education",
+        "technology",
+        "logistics"
+      ],
+      "rank": 3,
+      "status": "calculated",
+      "match": false,
+      "match3": false,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Biles%2C_Simone"
+    },
+    {
+      "id": "p88",
+      "name": "Richard Branson",
+      "cohort": "new holdout",
+      "quality": "exploratory",
+      "rating": "A",
+      "expected": "business",
+      "field": "business",
+      "first": [
+        "public",
+        "architecture"
+      ],
+      "upTo3": [
+        "public",
+        "architecture"
+      ],
+      "rank": null,
+      "status": "calculated",
+      "match": false,
+      "match3": false,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Branson%2C_Richard"
+    },
+    {
+      "id": "p91",
+      "name": "Nikola Tesla",
+      "cohort": "new holdout",
+      "quality": "exploratory",
+      "rating": "B",
+      "expected": "engineering",
+      "field": "science / mathematics",
+      "first": [
+        "law"
+      ],
+      "upTo3": [
+        "law",
+        "medicine",
+        "education",
+        "technology",
+        "public",
+        "architecture",
+        "engineering",
+        "finance"
+      ],
+      "rank": 3,
+      "status": "calculated",
+      "match": false,
+      "match3": true,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Tesla%2C_Nikola"
+    },
+    {
+      "id": "p92",
+      "name": "Ada Lovelace",
+      "cohort": "new holdout",
+      "quality": "exploratory",
+      "rating": "B",
+      "expected": "engineering",
+      "field": "science / mathematics",
+      "first": [
+        "finance",
+        "medicine"
+      ],
+      "upTo3": [
+        "finance",
+        "medicine",
+        "service",
+        "engineering",
+        "business",
+        "public",
+        "architecture",
+        "hospitality",
+        "spiritual",
+        "technology"
+      ],
+      "rank": 2,
+      "status": "calculated",
+      "match": false,
+      "match3": true,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Lovelace%2C_Ada"
+    },
+    {
+      "id": "p93",
+      "name": "Alan Turing",
+      "cohort": "new holdout",
+      "quality": "exploratory",
+      "rating": "A",
+      "expected": "engineering",
+      "field": "science / mathematics",
+      "first": [
+        "public",
+        "architecture",
+        "engineering",
+        "hospitality"
+      ],
+      "upTo3": [
+        "public",
+        "architecture",
+        "engineering",
+        "hospitality"
+      ],
+      "rank": 1,
+      "status": "calculated",
+      "match": true,
+      "match3": true,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Turing%2C%20Alan"
+    },
+    {
+      "id": "p97",
+      "name": "Jane Austen",
+      "cohort": "new holdout",
+      "quality": "exploratory",
+      "rating": "A",
+      "expected": "media",
+      "field": "literature",
+      "first": [
+        "education"
+      ],
+      "upTo3": [
+        "education",
+        "arts",
+        "engineering",
+        "law",
+        "technology",
+        "media",
+        "architecture",
+        "logistics"
+      ],
+      "rank": 2,
+      "status": "calculated",
+      "match": false,
+      "match3": true,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Austen%2C_Jane?nho2=432448nhor%3D432448btyp%3Datxlang%3Ds"
+    },
+    {
+      "id": "p99",
+      "name": "Lata Mangeshkar",
+      "cohort": "new holdout",
+      "quality": "exploratory",
+      "rating": "B",
+      "expected": "arts",
+      "field": "music",
+      "first": [
+        "engineering",
+        "finance",
+        "medicine",
+        "spiritual"
+      ],
+      "upTo3": [
+        "engineering",
+        "finance",
+        "medicine",
+        "spiritual"
+      ],
+      "rank": 2,
+      "status": "calculated",
+      "match": false,
+      "match3": false,
+      "sourceExact": [],
+      "birthSource": "https://www.astro.com/astro-databank/Mangeshkar%2C_Late"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "p01",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p03",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p04",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p07",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p13",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p14",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p17",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p18",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p19",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p21",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p22",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p23",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p27",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p29",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p33",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p37",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p38",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p39",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p40",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p42",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p45",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p46",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p47",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p48",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p51",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p52",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p53",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p55",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p56",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p58",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p59",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p60",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p62",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p63",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p65",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p66",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p69",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p70",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p73",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p75",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p77",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p78",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p85",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p86",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p87",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p89",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p90",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p94",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p95",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p96",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p98",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    },
+    {
+      "id": "p100",
+      "reason": "Uncertain/untimed birth or unmapped field"
+    }
+  ]
+}

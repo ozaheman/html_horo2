@@ -24,6 +24,13 @@ const definitions=[
  ['pilgrimage','Pilgrimage / religious journey','Spiritual','travel',9,[5,9,12],[9,12],[3],[1,9,20],'Documented start of pilgrimage or participation; not general tourism.','travel']
 ];
 const historicalDefs=[
+ ['custody_entry','Actual custody entry / remand or imprisonment','Legal','Record actual custody entry and legal status; do not infer conviction.'],
+ ['bail_application','Bail application filed','Legal','Record filing, not a decision.'],
+ ['bail_granted','Bail granted / order issued','Legal','Record court order, not physical release.'],
+ ['bail_refused','Bail refused','Legal','Record actual decision and date.'],
+ ['bail_release','Actual release on bail','Legal','Record actual physical release; an order alone does not establish release.'],
+ ['bail_revoked','Bail revoked / remand order','Legal','Record the order; actual custody entry is separate.'],
+ ['custody_release','Actual release from jail / prison','Legal','Record physical release and known status; do not infer acquittal or completed sentence.'],
  ['court_win','Court case — favorable ruling','Legal','Record the party, date, court and scope of a favorable ruling; not a prediction of legal success.'],
  ['court_loss','Court case — adverse ruling','Legal','Record the party, date, court and scope of an adverse ruling; no forecast of litigation.'],
  ['court_mixed','Court case — mixed / partial ruling','Legal','Record distinct resolved claims or partial relief; do not collapse into a full win or loss.'],
@@ -68,6 +75,6 @@ function validateRecord(r,catalog){
  if(!subject||!evidence)throw Error('Enter subject and actual observed evidence. No future predictions are stored.');
  return {route:r.route,date,subject,evidence,source,mode:route.mode??'observed-stage',status:'user-reported; not independently verified'};
 }
-root.AGENT63_EVENT_STAGES=Object.freeze({version:'Agent63.1',symbolicNew,historyOnly,extend,rivals,findObserved,validateRecord});
+root.AGENT63_EVENT_STAGES=Object.freeze({version:'Agent63.2',symbolicNew,historyOnly,extend,rivals,findObserved,validateRecord});
 if(typeof module!=='undefined'&&module.exports)module.exports=root.AGENT63_EVENT_STAGES;
 })(typeof window!=='undefined'?window:globalThis);

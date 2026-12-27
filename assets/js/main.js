@@ -8740,6 +8740,8 @@ function runBusinessAnalysis() {
   if (!el) { console.error("bizContent element not found"); return; }
   el.innerHTML = '';
   refreshBusinessSBC();
+  try { if(window.AGENT76_TYPES) el.innerHTML += window.AGENT76_TYPES.selected('profession',{includeSource:true}); } catch(e) { console.warn('Profession types unavailable',e); }
+  try { if(!window.AGENT76_TYPES&&window.AGENT75_KP) el.innerHTML += window.AGENT75_KP.renderSelected(['business','profession']); } catch(e) { console.warn('Source guide unavailable',e); }
 
   // KP 249-division book: 10th cusp profession, 4th spouse profession, Lagna nature.
   if (window.KP_PREDICTION_11?.renderForBusinessPanel) {

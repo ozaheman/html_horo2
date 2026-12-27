@@ -362,6 +362,8 @@ window.MUNDANE_ASTROLOGY = (function () {
     });
     html += `</table>`;
 
+    if(window.AGENT75_KURMA) html += window.AGENT75_KURMA.render({countryKey:chart.countryKey,transits:result.transits?.planets});
+
     // Natal houses summary
     html += `<div class="sec-title" style="color:var(--gold,#a67c00);font-size:11px;margin:14px 0 6px;">NATIONAL CHART — HOUSES</div>
       <table style="width:100%;font-size:10px;border-collapse:collapse;">

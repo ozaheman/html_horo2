@@ -487,11 +487,11 @@
     { name: "Gain of money/wealth", primary_house: 11, houses: [2,6,11], requiredPlanets: [] , polarity: "positive" },
     { name: "Absconding", primary_house: 12, houses: [3,8,12], requiredPlanets: ["Saturn", "Rahu"] , polarity: "negative", note: "The source reference actually reads these houses from the absconding/missing person's own chart, not the querent's \u2014 outside what a single-native reading here can check; shown against the loaded chart's own houses for reference only." },
     { name: "Bad luck in the form of any loss", primary_house: 12, houses: [5,8,12], requiredPlanets: ["Saturn", "Mars"] , polarity: "negative" },
-    { name: "Getting bail", primary_house: 12, houses: [6,10,11,12], requiredPlanets: [] , polarity: "neutral" },
+    { name: "Getting bail", referenceOnly: true, primary_house: 12, houses: [6,10,11,12], requiredPlanets: [] , polarity: "neutral" },
     { name: "Going abroad for job/business", primary_house: 12, houses: [3,6,9,10,12], requiredPlanets: ["Saturn"] , polarity: "positive" },
     { name: "Having bed comfort with one's spouse", primary_house: 12, houses: [1,5,7,12], requiredPlanets: [] , polarity: "positive" },
     { name: "House detention", primary_house: 12, houses: [4,8,12], requiredPlanets: [] , polarity: "negative" },
-    { name: "Imprisonment", primary_house: 12, houses: [3,8,12], requiredPlanets: ["Saturn", "Rahu"] , polarity: "negative" },
+    { name: "Imprisonment", referenceOnly: true, primary_house: 12, houses: [3,8,12], requiredPlanets: ["Saturn", "Rahu"] , polarity: "negative" },
     { name: "Insanity", primary_house: 12, houses: [6,8,12], requiredPlanets: ["Moon", "Saturn", "Rahu"] , polarity: "negative" },
     { name: "Loss in investment", primary_house: 12, houses: [1,5,8,12], requiredPlanets: [] , polarity: "negative" },
     { name: "Mind to commit crime", primary_house: 12, houses: [6,8,10,12], requiredPlanets: ["Rahu", "Mars"] , polarity: "negative" },
@@ -501,7 +501,7 @@
     { name: "Renunciation", primary_house: 12, houses: [1,4,12], requiredPlanets: ["Saturn", "Ketu"] , polarity: "neutral" },
     { name: "Stay in mother land", primary_house: 12, houses: [2,4,8,11,12], requiredPlanets: [] , polarity: "neutral" },
     { name: "Purchase of a house", primary_house: 12, houses: [4,6,9,12], requiredPlanets: [] , polarity: "positive" },
-    { name: "Release from jail", primary_house: 12, houses: [2,4,11,12], requiredPlanets: [] , polarity: "positive" },
+    { name: "Release from jail", referenceOnly: true, primary_house: 12, houses: [2,4,11,12], requiredPlanets: [] , polarity: "positive" },
     { name: "Disease causing defect in body", primary_house: 12, houses: [6,8,12], requiredPlanets: [] , polarity: "negative" },
     { name: "Foreign going", primary_house: 12, houses: [3,9,12], requiredPlanets: [] , polarity: "neutral" },
     { name: "Foreign settlement", primary_house: 12, houses: [3,9,12], requiredPlanets: ["Moon", "Mars"] , polarity: "neutral" },
@@ -974,7 +974,7 @@
     return shown.map(function (e, idx) {
       var realIdx = EVENT_LIBRARY.indexOf(e);
       return '<div class="kpdx8-lib-row' + (st.pickedIdx === realIdx ? ' picked' : '') + '" onclick="window.KP8_showDetail(\'' + instanceId + '\',' + realIdx + ')">' +
-        '<div><span class="kpdx8-polarity-dot kpdx8-polarity-' + (e.polarity || 'neutral') + '" title="' + (e.polarity || 'neutral') + '"></span>' + e.name + (e.requiredPlanets && e.requiredPlanets.length ? ' <span class="kpdx8-lib-planets">(' + e.requiredPlanets.join(', ') + ')</span>' : '') + '</div>' +
+        '<div><span class="kpdx8-polarity-dot kpdx8-polarity-' + (e.referenceOnly ? 'neutral' : e.polarity || 'neutral') + '" title="' + (e.referenceOnly ? 'neutral' : e.polarity || 'neutral') + '"></span>' + e.name + (e.requiredPlanets && e.requiredPlanets.length ? ' <span class="kpdx8-lib-planets">(' + e.requiredPlanets.join(', ') + ')</span>' : '') + '</div>' +
         '<div class="kpdx8-lib-combo">' + e.houses.join('-') + '</div>' +
         '<div class="kpdx8-lib-badge">H' + e.primary_house + ' CSL</div>' +
         '</div>';
@@ -1000,6 +1000,10 @@
       listEl.innerHTML = renderLibRows(instanceId, searchEl ? searchEl.value : '');
     }
     if (!detailEl) return;
+    if (event.referenceOnly) {
+      detailEl.innerHTML='<div class="kpdx8-lib-detail-title">'+event.name+' · Reference only</div><div class="kpdx8-lib-detail-rule">Primary H'+event.primary_house+'; source houses '+event.houses.join('-')+'</div><div class="kpdx8-lib-note">No personal legal verdict or timing. Use Predictions → Legal event records for documented stages.</div>';
+      return;
+    }
 
     var info = cuspInfo(event.primary_house, st.natalPlanets, st.natalAsc);
     var v = computeVerdict(event, st.houseData, info.starLord, info.subLord);
