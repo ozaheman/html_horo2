@@ -16,8 +16,14 @@ function point(ctx,t){
  const out={at:t,period:take(w,['md','ad','pd','sd']),transitError,transit:null,bnn:null,annual:null,sbc:null,errors:{}};
  if(tr){try{out.transit=V()?.snapshot(ctx.static.v,tr,t)??null;}catch(e){out.errors.transit=e.message;}
   try{const p=B()?.positions(tr);if(ctx.static.bnn?.positions&&p)out.bnn=B().hits(ctx.static.bnn.positions,p);}catch(e){out.errors.bnn=e.message;}
-  try{const s=root.SARVATOBHADRA_ENGINE?.evaluate({natal:ctx.natal.planets,asc:ctx.natal.asc,transits:tr,dasha:periodRows(w),options:{motion:'rau',nature:'rau',anchorBasis:'birth'}});
-   if(s?.evidence)out.sbc={status:s.status,gaps:s.gaps??[],anchors:s.anchors?.filter(x=>x.cell).map(x=>x.name)??[],rows:s.evidence.filter(x=>x.mechanism==='Vedha'&&s.anchors.some(a=>a.cell===x.cellId)).map(x=>take(x,['id','planet','target','direction','houses','nature','dasha','natureRule']))};
+  try{let sbcTr=tr;
+   // The generic transit provider has positions and retro flags but no longitude speed.
+   // Reuse SBC's already configured speed provider, preserving the original point longitudes.
+   if(ctx.birth&&root.SBC_UI?.transitAt&&['Mars','Mercury','Jupiter','Venus','Saturn'].some(g=>!F(tr[g]?.speed))){
+    try{const v=root.SBC_UI.transitAt(new Date(t),{birth:ctx.birth});sbcTr=Object.fromEntries(Object.entries(tr).map(([g,x])=>[g,F(v?.[g]?.speed)?{...x,speed:v[g].speed,speedSource:v[g].speedSource}:x]));}catch(e){out.errors.sbcSpeed=e.message;}
+   }
+   const s=root.SARVATOBHADRA_ENGINE?.evaluate({natal:ctx.natal.planets,asc:ctx.natal.asc,transits:sbcTr,dasha:periodRows(w),options:{motion:'rau',nature:'rau',anchorBasis:'birth'}});
+   if(s?.evidence)out.sbc={status:s.status,speeds:s.points?.map(x=>({g:x.planet,speed:x.speed,source:sbcTr[x.planet]?.speedSource??null}))??[],gaps:s.gaps??[],anchors:s.anchors?.filter(x=>x.cell).map(x=>x.name)??[],rows:s.evidence.filter(x=>x.mechanism==='Vedha'&&s.anchors.some(a=>a.cell===x.cellId)).map(x=>take(x,['id','planet','target','direction','houses','nature','dasha','natureRule']))};
    else out.errors.sbc=s?.reason??'SBC unavailable';
   }catch(e){out.errors.sbc=e.message;}
  }
@@ -29,7 +35,7 @@ function build({a82,natal,birth,bnn,av,chara,provider,annualAt}){
  const st=staticProfile({natal,bnn,av,chara});if(!st)return {status:'unavailable',reason:'Natal varga profile unavailable'};
  const from=a82.start,to=Math.min(a82.end,from+90*DAY),ws=A().partitions(a82.tree,from,to),dates=[a82.reference,Math.floor(a82.reference/60000)*60000,...ws.map(w=>(w.start+w.end)/2)].filter(t=>F(t)&&t>=a82.min&&t<a82.max),unique=[...new Map(dates.map(t=>[key(t),t])).values()];
  const d={status:'calculated',profile:st,from,to,requestedEnd:a82.end,prepared:{},cap:CAP,capped:unique.length>CAP,source:'Swiss Ephemeris via existing transit provider',nodeMode:root.NODE_MODE??'Configured engine',counts:null};
- const ctx={static:st,natal,tree:a82.tree,provider,annualAt,cache:new Map()};contexts.set(d,ctx);
+ const ctx={static:st,natal,birth,tree:a82.tree,provider,annualAt,cache:new Map()};contexts.set(d,ctx);
  for(const t of unique.slice(0,CAP))d.prepared[key(t)]=point(ctx,t);
  const pts=Object.values(d.prepared);d.counts={points:pts.length,transit:pts.filter(s=>s.transit).length,bnn:pts.filter(s=>Array.isArray(s.bnn)).length,annual:pts.filter(s=>s.annual).length,sbc:pts.filter(s=>s.sbc).length};
  return d;
