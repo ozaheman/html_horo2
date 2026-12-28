@@ -5,7 +5,11 @@ const TITLES=['Identity, nature and profession','Resources, family and speech','
 const THEMES=['self-expression, initiative and sense of identity','communication, family responsibilities and resources','initiative, skills, correspondence and journeys','domestic priorities, home, property and support systems','creativity, study, mentoring and children-related themes','service, routine, problem solving and boundaries','cooperation, commitments and partnerships','shared responsibilities, continuity and change','learning, values, teachers and long journeys','work, accountability, enterprise and public roles','networks, aspirations and collective objectives','reflection, retreat, expenses and closure'];
 const DISPOSITIONS=['initiative and directness','stability and tangible resources','curiosity and exchange','belonging and care','visibility and leadership','analysis and practical service','balance and negotiation','depth and transformation','exploration and learning','structure and responsibility','networks and innovation','imagination and reflection'];
 const TOPICS=[
- ['overview','Overview','Start here'],['event_promise','Event promise & result','Start here'],['event_cascade','Event shortlist · promise & timing','Start here'],['timing_validation','Timing calendar & validation','Start here'],['chronological','Chronological summary','Start here'],
+ ['evidence_result','Event evidence · result & conflicts','Start here'],
+ ['rule_refinement','KP rule refinement · why a gate fails','Methods & evidence'],
+ ['sbc_timing_scan','KP + SBC · event timing scan','Start here'],
+ ['kp_sbc','KP + SBC · integrated result','Start here'],
+ ['ordered_events','Event sequences · ordered timing','Start here'],['event_resultant','Combined events · AD & resultant','Start here'],['significator_promises','Planet significators · promise & AD timing','Start here'],['activity_matrix','All activities · 12-house matrix','Start here'],['overview','Overview','Start here'],['event_promise','Event promise & result','Start here'],['event_cascade','Event shortlist · promise & timing','Start here'],['timing_validation','Timing calendar & validation','Start here'],['chronological','Chronological summary','Start here'],
  ['type_profiles','Profession type','Life areas'],['business_types','Business type & work model','Life areas'],['career_refinement','Spouse type','Life areas'],['career_profile','Career & activity timing','Life areas'],['relationship_profile','Marriage & family','Life areas'],['wealth_profile','Wealth & property','Life areas'],['education_profile','Education & spirituality','Life areas'],
  ['integrated_events','Integrated event timing','Event timing'],['unified_timing','Unified event windows','Event timing'],['boundary_timeline','Event timeline · KP / SBC','Event timing'],['lifetime_graph','Lifetime graph (0–120)','Event timing'],['advanced_timing','Advanced Dasha, PSA & Bindu','Event timing'],['annual_report','Varshaphal · annual Dasha','Event timing'],['legal_records','Legal event records','Event timing'],
  ['kundli_report','Natal Kundli','Natal & charts'],['lifeareas','12 houses / life areas','Natal & charts'],['vargas','23 divisional charts','Natal & charts'],['panchanga','Panchanga · Janma Karana','Natal & charts'],['step2step','Step-by-step / rotated charts','Natal & charts'],
@@ -107,6 +111,15 @@ function build(natal,{birth,at,reference,end,name='Selected native',transits=nul
  section('timing_validation',a81?.status==='calculated'?root.AGENT81_TIMING_VALIDATION.print(a81):unavailable(r,'Timing calendar and validation'));
  const a82=attempt('Event promise period cascade',()=>root.AGENT82_EVENT_CASCADE.build({name,natal,birth,at,reference,end,data,kp,tree,a80}),errors);r.a82=a82;
  if(a82?.status==='calculated'){a82.evidence=attempt('Synchronized existing evidence',()=>root.AGENT83_SYNCED_EVIDENCE.build({a82,natal,birth,bnn:b69,av,chara,provider:t=>I.transitProvider(t,birth).positions,annualAt:t=>annualProvider.at(t)}),errors);}
+ r.a89=attempt('Planet house significators',()=>root.AGENT89_SIGNIFICATORS.capture(data,kp),errors);
+ section('evidence_result',r.a89?.status==='calculated'&&root.AGENT94_EVIDENCE?root.AGENT94_EVIDENCE.printReport(r):unavailable(r,'Evidence result'));
+ section('rule_refinement',r.a89?.status==='calculated'&&root.AGENT95_PANEL?root.AGENT95_PANEL.printReport(r):unavailable(r,'Rule refinement'));
+ section('sbc_timing_scan',r.a89?.status==='calculated'&&root.AGENT93_TIMING?root.AGENT93_TIMING.printReport(r):unavailable(r,'SBC timing scan'));
+ section('kp_sbc',r.a89?.status==='calculated'&&root.AGENT92_KP_SBC?root.AGENT92_KP_SBC.printReport(r):unavailable(r,'Joint KP/SBC'));
+ section('ordered_events',r.a89?.status==='calculated'&&root.AGENT91_ORDERED?root.AGENT91_ORDERED.printReport(r):unavailable(r,'Ordered event sequences'));
+ section('event_resultant',r.a89?.status==='calculated'&&root.AGENT90_RESULTANT?root.AGENT90_RESULTANT.printReport(r):unavailable(r,'Combined event resultant'));
+ section('significator_promises',r.a89?.status==='calculated'?root.AGENT89_SIGNIFICATORS.printReport(r):unavailable(r,'Planet significators'));
+ section('activity_matrix',note('Open the interactive activity matrix to compare all registered routes, legal and contextual topics, and exact date windows.'));
  section('event_cascade',a82?.status==='calculated'?root.AGENT82_EVENT_CASCADE.print(a82):unavailable(r,'Event promise period cascade'));
  const activeText=dasha.map(x=>x.level+' '+x.lord).join(' · ')||'Dasha unavailable';
  const activeTab=t(['Level','Lord','Start','End exclusive'],dasha.map(x=>dashaRow(x,offset)));
