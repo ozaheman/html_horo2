@@ -1,5 +1,5 @@
 const assert=require('node:assert/strict'),fs=require('fs'),P=require('path').join(__dirname,'../src/predictions/analysis/');
-for(const f of ['a82_event_cascade','a83_synced_evidence','a89_significators','a92_kp_sbc','a99_ashtakavarga','a100_av_phaladesh','a102_event_rank','a95_audit_data','a95_refinement','a103_catalog','a103_event_finder','a101_feature_guide','a68_report'])require(P+f);
+for(const f of ['a82_event_cascade','a83_synced_evidence','a89_significators','a92_kp_sbc','a99_ashtakavarga','a100_av_phaladesh','a102_event_rank','a95_audit_data','a95_refinement','a103_catalog','a106_progressive','a103_event_finder','a101_feature_guide','a68_report'])require(P+f);
 require('../src/predictions/ui/a103_event_finder_ui.js');
 const reports=JSON.parse(fs.readFileSync(process.argv[2]??'agent103_report_fixture.json','utf8')),M=global.AGENT103_FINDER,D=global.AGENT103_CATALOG,C=global.AGENT82_EVENT_CASCADE;
 assert.equal(D.kp.length,480);assert.equal(D.bnn.length,522);for(let h=1;h<=12;h++)assert.equal(D.kp.filter(q=>q.cusp===h).length,40);

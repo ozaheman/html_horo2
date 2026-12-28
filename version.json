@@ -1,26 +1,31 @@
 {
   "application": "Vedic Jyotish Engine",
-  "version": "104.0.0",
-  "release": "Agent104",
+  "version": "106.0.0",
+  "release": "Agent106",
   "date": "2026-12-28",
   "reportSections": 53,
   "guideEntries": 104,
   "timedRoutes": 48,
   "recordOnlyRoutes": 24,
-  "predecessor": "Agent103",
+  "predecessor": "Agent105",
   "changes": [
-    "Past event review and historical observation search",
-    "17,979 Swiss-derived noon GST samples, 1977-10-08 to 2026-12-28",
-    "BNN/AV independent of exact KP MD/AD/PD/SD point and day",
-    "56 mapped event routes",
-    "Explicit event/control record log, frozen counts and CSV"
+    "Progressive minimum-one MD sub-lord gate and cumulative SL house coverage at AD/PD/SD",
+    "Typed event finder defaults to progressive full CSL; optional progressive anchor and older methods preserved",
+    "Residential standard, financed and alternative purchase, possession, sale and agreement routes kept separate",
+    "Historical reverse trace, sample review, exact intervals and CSV evidence use new method; old records not silently rescored",
+    "BNN, Ashtakavarga, transit, SBC, divisional and annual observations unchanged"
   ],
   "validation": {
     "profilesTested": 2,
     "referenceEntries": 1002,
     "archivedLongitudesCompared": 225,
     "newIndependentCases": 0,
-    "browser": "System Chromium executable unavailable; Node tests and UI mocks"
+    "browser": "System Chromium executable unavailable; Node tests and UI mocks",
+    "annualCharts": 96,
+    "muddaPeriods": 864,
+    "reverseRoutesTested": 10,
+    "depths": 4,
+    "intervalMethods": 8
   },
   "referenceEntries": 1002,
   "kpQuestions": 480,
@@ -33,5 +38,17 @@
     "timezone": "Asia/Dubai",
     "time": "12:00",
     "interpolation": false
+  },
+  "annualArchive": {
+    "native": 50,
+    "partner": 46,
+    "total": 96,
+    "muddaPeriods": 864,
+    "method": "Existing Swiss solar returns, fixed birth location",
+    "startYears": [
+      1977,
+      1981
+    ],
+    "lastYear": 2026
   }
 }

@@ -2,7 +2,7 @@
    No inference of actual outcomes, no interpolation, no calibrated accuracy or personal risk inference. */
 (function(root){'use strict';
 const M=()=>root.AGENT103_FINDER,C=()=>root.AGENT82_EVENT_CASCADE,A=()=>root.AGENT99_AV,DAY=86400000,OFF=14400000,NOON=43200000,F=Number.isFinite;
-const METHODS=Object.freeze({bnn:'BNN natal-chain transit contact',bav:'BNN contact + own BAV ≥5',sav:'BNN contact + SAV ≥28',kaksha:'BNN contact + BAV ≥5 + Kaksha bindu',kpFull:'KP full route (chosen depth)',kpAnchor:'KP exploratory anchor (chosen depth)',sbc:'SBC supportive at same instant',varga:'Relevant divisional contact'});
+const METHODS=Object.freeze({bnn:'BNN natal-chain transit contact',bav:'BNN contact + own BAV ≥5',sav:'BNN contact + SAV ≥28',kaksha:'BNN contact + BAV ≥5 + Kaksha bindu',kpProgressive:'KP progressive SL (MD eligibility / deeper coverage)',kpFull:'KP full route (chosen depth)',kpAnchor:'KP exploratory anchor (chosen depth)',sbc:'SBC supportive at same instant',varga:'Relevant divisional contact'});
 let decoded=null;
 const allowed=e=>e&&['timed','variant'].includes(e.kind);
 function archive(r){const a=root.AGENT104_NOON_ARCHIVE;return a&&r.a99?.status==='calculated'&&r.a99.ayan===a.ayan&&r.a99.nodeMode===a.nodeMode&&r.a99.ephemeris===a.ephemeris?a:null;}
@@ -48,7 +48,7 @@ function inspect(r,e,opt={}){
   let layers=null;try{if(w)layers=root.AGENT95_REFINEMENT?.inspect(r.a89,c.route,w,c)?.methods??null;}catch(_){}
   return {label,c,full,anchor,fullDay:daily('full'),anchorDay:daily('anchor'),kpFull:val(full,n),kpAnchor:val(anchor,n),p,layers};
  });
- const lane=results[laneIndex],methods={bnn:bn.bnn,bav:bn.bav,sav:bn.sav,kaksha:bn.kaksha,kpFull:lane?.kpFull??null,kpAnchor:lane?.kpAnchor??null,sbc:lane?.p?.sbc??null,varga:lane?.p?.varga??null};
+ const lane=results[laneIndex],methods={bnn:bn.bnn,bav:bn.bav,sav:bn.sav,kaksha:bn.kaksha,kpProgressive:lane&&w?root.AGENT106_PROGRESSIVE?.evaluate(lane.c,w,level)?.searchMatch??null:null,kpFull:lane?.kpFull??null,kpAnchor:lane?.kpAnchor??null,sbc:lane?.p?.sbc??null,varga:lane?.p?.varga??null};
  return {e,i,w,calendar,av,bn,lanes:results,laneIndex,methods,recordOnly:false,level};
 }
 function bounds(r,opt){const start=parseDay(opt.start),limit=asOf(r,opt.asof),end=Math.min(parseDay(opt.end)+DAY,limit),step=Number(opt.step);if(![1,7,30].includes(step)||end<=start||start>=limit)throw Error('Choose a valid historical range and cadence.');const a=Math.max(start+NOON,Math.ceil((r.a82.min+OFF-NOON)/DAY)*DAY-OFF+NOON);const n=Math.max(0,Math.ceil((end-a)/(step*DAY)));if(n>2500)throw Error('Choose a shorter date range or a wider sampling cadence (maximum 2,500 observations).');if(opt.live&&!archive(r)&&n>366)throw Error('For a live-only profile limit the scan to 366 observations.');return {a,end,step,n};}
@@ -56,7 +56,7 @@ async function scan(r,e,opt,{current=()=>true,progress=()=>{}}={}){
  if(!allowed(e))throw Error('This topic is for documented records only; historical event candidates are not inferred.');
  const o=bounds(r,opt),lanes=M().compileLanes(r,e),lane=lanes[Math.max(0,Math.min(lanes.length-1,Number(opt.lane)||0))],n=M().LEVEL[opt.level??'SD'];if(!n)throw Error('Invalid Dasha depth.');
  const rows=[];let i=0;for(let t=o.a;t<o.end;t+=o.step*DAY){if(!current())return null;const av=archivePoint(r,t)??avAt(r,t,opt.live),bn=bnnMethods(r,e,av),w=C().active(r.a82.tree,t);
-  rows.push({t,w,hasAv:!!av,bn,methods:{bnn:bn.bnn,bav:bn.bav,sav:bn.sav,kaksha:bn.kaksha,kpFull:lane&&w?val(C().evaluate(lane.c,w,'full'),n):null,kpAnchor:lane&&w?val(C().evaluate(lane.c,w,'anchor'),n):null}});
+  rows.push({t,w,hasAv:!!av,bn,methods:{bnn:bn.bnn,bav:bn.bav,sav:bn.sav,kaksha:bn.kaksha,kpProgressive:lane&&w?root.AGENT106_PROGRESSIVE?.evaluate(lane.c,w,opt.level??'SD')?.searchMatch??null:null,kpFull:lane&&w?val(C().evaluate(lane.c,w,'full'),n):null,kpAnchor:lane&&w?val(C().evaluate(lane.c,w,'anchor'),n):null}});
   if(++i%50===0){progress(i+' / '+o.n+' observations');await new Promise(ok=>setTimeout(ok,0));}}
  return {rows,lane:lane?.label??null,level:opt.level??'SD',cadence:o.step,known:rows.filter(x=>x.hasAv).length};
 }
@@ -64,7 +64,8 @@ function allAt(r,opt={}){
  const i=instant(r,opt.day,opt.time,asOf(r,opt.asof)),av=avAt(r,i.t,opt.live),w=C().active(r.a82.tree,i.t),n=M().LEVEL[opt.level??'SD'];if(!n)throw Error('Invalid KP depth.');
  const rows=M().intents(r).filter(e=>allowed(e)&&!e.id.startsWith('kp')&&M().links(r,e).length).map(e=>{
  const bn=bnnMethods(r,e,av),lane=M().compileLanes(r,e)[0],kpFull=lane&&w?val(C().evaluate(lane.c,w,'full'),n):null,kpAnchor=lane&&w?val(C().evaluate(lane.c,w,'anchor'),n):null;
- return {id:e.id,label:e.label,rule:lane?.label??null,bnn:bn.bnn,bav:bn.bav,sav:bn.sav,kaksha:bn.kaksha,kpFull,kpAnchor};});
+ const ls=M().compileLanes(r,e),pl=ls[root.AGENT106_PROGRESSIVE?.defaultLane(e,ls)??0];
+ return {id:e.id,label:e.label,rule:lane?.label??null,progressiveRule:pl?.label??null,kpProgressive:pl&&w?root.AGENT106_PROGRESSIVE?.evaluate(pl.c,w,opt.level??'SD')?.searchMatch??null:null,bnn:bn.bnn,bav:bn.bav,sav:bn.sav,kaksha:bn.kaksha,kpFull,kpAnchor};});
  return {i,av,w,rows};}
 function summarize(records){const out={};for(const [key,label] of Object.entries(METHODS)){const counts={label,event:{matched:0,known:0,unknown:0},control:{matched:0,known:0,unknown:0}};
  for(const rec of records){const c=counts[rec.outcome==='control'?'control':'event'],v=rec.methods?.[key];if(v===true){c.matched++;c.known++;}else if(v===false)c.known++;else c.unknown++;}out[key]=counts;}return out;}

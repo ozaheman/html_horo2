@@ -1,6 +1,6 @@
 'use strict';
 const fs=require('fs'),assert=require('assert/strict'),path=require('path'),P=path.join(__dirname,'../src/predictions/analysis/');
-for(const f of ['a56_vargas','a65_varga_transits','a82_event_cascade','a83_synced_evidence','a89_significators','a92_kp_sbc','a99_ashtakavarga','a100_av_phaladesh','a102_event_rank','a95_audit_data','a95_refinement','a103_catalog','a103_event_finder','a104_noon_archive','a104_history'])require(P+f);
+for(const f of ['a56_vargas','a65_varga_transits','a82_event_cascade','a83_synced_evidence','a89_significators','a92_kp_sbc','a99_ashtakavarga','a100_av_phaladesh','a102_event_rank','a95_audit_data','a95_refinement','a103_catalog','a106_progressive','a103_event_finder','a104_noon_archive','a104_history'])require(P+f);
 require('../src/predictions/ui/a104_history_ui');
 const rs=JSON.parse(fs.readFileSync(process.argv[2]??'agent104_report_fixture.json')),M=global.AGENT103_FINDER,U=global.AGENT104_HISTORY_UI,storage=new Map();
 global.localStorage={getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)};
@@ -18,7 +18,7 @@ click('inspect');assert.ok(get('inspectout').innerHTML.includes('noon GST'));ass
 click('add');assert.ok(get('ledger').innerHTML.includes('Synthetic test fixture'));assert.ok(get('stats').innerHTML.includes('1 saved records'));
 click('add');assert.ok(get('message').textContent.includes('already has a record'));
 get('day').value='2010-06-02';get('outcome').value='control';click('add');assert.ok(get('stats').innerHTML.includes('2 saved records'));
-click('all');assert.ok(get('allout').innerHTML.includes('56 screened activities'));
+click('all');assert.ok(get('allout').innerHTML.includes('61 screened activities'));
 click('run');for(let i=0;i<100&&!get('progress').textContent.includes('Search complete');i++)await new Promise(r=>setTimeout(r,25));assert.ok(get('scanout').innerHTML.includes('sampled dates'));
 get('query').value='winning lottery';click('find');click('inspect');assert.ok(get('inspectout').innerHTML.includes('Records / source reference only'));assert.ok(!get('inspectout').innerHTML.includes('BNN + Ashtakavarga'));
 assert.ok(panel.print().includes('Frozen method comparison'));
