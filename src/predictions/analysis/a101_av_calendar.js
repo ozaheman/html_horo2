@@ -1,0 +1,29 @@
+/* Agent101 calendar: exact KP partitions + independent, exact-instant sampled context. */
+(function(root){'use strict';
+const C=()=>root.AGENT82_EVENT_CASCADE,A=()=>root.AGENT99_AV,X=()=>root.AGENT100_AV,B=()=>root.AGENT83_SYNCED_EVIDENCE;
+const H=3600000,DAY=24*H,OFF=4*H,F=Number.isFinite;
+function routes(r){return (r?.a82?.compiled??[]).filter(c=>!c.recordOnly&&Array.isArray(c.route?.core));}
+function date(t){return F(t)?new Date(t+OFF).toISOString().slice(0,10):'';}
+function fmt(t){return F(t)?new Date(Math.floor(t)+OFF).toISOString().slice(0,23).replace('T',' '):'Unavailable';}
+function defaults(r){const start=A()?.midnight(r.reference)??r.reference;return {start,end:Math.min(start+14*DAY,A()?.midnight(r.end)??r.end),id:routes(r)[0]?.route.id,mode:'full',step:24,live:false,sbcLive:false};}
+function validate(r,o){if(r?.a99?.status!=='calculated'||r?.a100?.status!=='calculated'||r?.a82?.status!=='calculated')throw Error('A calculated KP and Ashtakavarga report is required.');if(!F(o.start)||!F(o.end)||o.end<=o.start||o.end-o.start>91*DAY)throw Error('Select a valid range of 1–91 days (end exclusive).');if(![24,6].includes(o.step)||o.step===6&&o.end-o.start>14*DAY)throw Error('6-hour scans are limited to 14 days.');if(!C().MODES.includes(o.mode))throw Error('Unknown KP rule mode.');const c=routes(r).find(x=>x.route.id===o.id);if(!c)throw Error('Choose an eligible event route. Legal records are not forecast routes.');return c;}
+function partitions(r,o,c){return C().partitions(r.a82.tree,o.start,o.end).map(w=>({...w,gate:C().evaluate(c,w,o.mode)}));}
+function point(r,o,c,t){
+ const w=C().active(r.a82.tree,t),gate=C().evaluate(c,w,o.mode),p=A().get(r.a99,t,!!o.live),snap=X().snapshot(r,t,p,o.mode,o.id),k=snap?.period;
+ const grahas=(snap?.rows??[]).map(z=>({g:z.g,sign:z.t?.sign??null,degree:z.t?.degree??null,points:z.t?.points??null,sav:z.t?.sav??null,kaksha:z.t?.kaksha??null,kakshaBindu:z.t?.kakshaBindu??null,qualified:z.qualified??null,contributors:z.t?.givers??null}));
+ const j=k?.slow?.find(z=>z.g==='Jupiter'),s=k?.slow?.find(z=>z.g==='Saturn');
+ const shared=Array.isArray(j?.hit)&&Array.isArray(s?.hit)?j.hit.filter(h=>s.hit.includes(h)):null;
+ const ep=B()?.get(r.a82.evidence,t,!!o.sbcLive),sb=ep&&B().evidence(r.a82.evidence,ep,c,w,t)?.sbc;
+ // House mapping uses the existing Pinda targets, never creates a new event gate.
+ const contacts=(snap?.contacts??[]).filter(z=>c.route.core.includes(z.h)&&(z.signHits?.length||z.nakHits?.length)).map(z=>({id:z.id,label:z.label,h:z.h,signHits:z.signHits,nakHits:z.nakHits}));
+ return {at:t,available:!!p,source:p?.source??null,w,gate,grahas,factors:k?.factors??[],shared,jupiter:j??null,saturn:s??null,core:k?.core??[],focalLord:k?.lord??null,focalPoints:k?.points??null,focalQualified:k?.qualified??null,contacts,sbc:sb?{positive:sb.positive,negative:sb.negative,status:sb.status,gaps:sb.gaps,rows:sb.rows}:null};
+}
+function changes(prev,next){if(!prev?.available||!next?.available)return [];return next.grahas.flatMap(z=>{const a=prev.grahas.find(g=>g.g===z.g);return a?.kaksha&&z.kaksha&&(a.sign!==z.sign||a.kaksha!==z.kaksha)?[{g:z.g,start:prev.at,end:next.at,fromSign:a.sign,toSign:z.sign,from:a.kaksha,to:z.kaksha,fromBindu:a.kakshaBindu,toBindu:z.kakshaBindu}]:[];});}
+function finish(r,o,c,ws,rows){const brackets=rows.flatMap((p,i)=>i?changes(rows[i-1],p):[]);return {event:c.route,options:o,windows:ws,coverage:C().coverage(ws,o.start,o.end),rows,brackets,stats:{intervals:ws.length,matched:ws.filter(w=>w.gate.matched).length,unknown:ws.filter(w=>w.gate.state==='unknown').length,observations:rows.length,available:rows.filter(x=>x.available).length,sbc:rows.filter(x=>x.sbc).length,shared:rows.filter(x=>x.shared?.length).length,brackets:brackets.length}};}
+function scan(r,o){const c=validate(r,o),ws=partitions(r,o,c),rows=[];for(let t=o.start;t<o.end;t+=o.step*H)rows.push(point(r,o,c,t));return finish(r,o,c,ws,rows);}
+async function scanAsync(r,o,{current=()=>true,progress=()=>{}}={}){const c=validate(r,o),ws=partitions(r,o,c),rows=[],n=Math.ceil((o.end-o.start)/(o.step*H));for(let t=o.start;t<o.end;t+=o.step*H){if(!current())return null;rows.push(point(r,o,c,t));if(rows.length%4===0){progress(rows.length,n);await new Promise(ok=>setTimeout(ok,0));}}return finish(r,o,c,ws,rows);}
+const csvCell=x=>'"'+String(x??'').replace(/"/g,'""')+'"';
+function csv(z){const headings=['GST observation','UTC epoch ms','Event','Mode','MD','AD','PD','SD','KP gate','First nonpassing gate','Exact BAV available','Jupiter points','Saturn points','Shared core houses','SBC supportive active','SBC challenging active','SBC status','SBC gaps',...A().ALL.flatMap(g=>[g+' BAV',g+' SAV',g+' sign',g+' Kaksha',g+' giver',g+' qualified'])];return [headings,...z.rows.map(x=>[fmt(x.at),x.at,z.event.id,z.options.mode,x.w?.md,x.w?.ad,x.w?.pd,x.w?.sd,x.gate.state,x.gate.first,x.available,x.jupiter?.points,x.saturn?.points,x.shared?.join(' '),x.sbc?.positive,x.sbc?.negative,x.sbc?.status,x.sbc?.gaps?.join('; '),...A().ALL.flatMap(g=>{const v=x.grahas.find(a=>a.g===g);return [v?.points,v?.sav,v?.sign==null?'':A().SIGNS[v.sign],v?.kaksha,v?.kakshaBindu,v?.qualified];})])].map(row=>row.map(csvCell).join(',')).join('\r\n');}
+const note=()=>'<p>Choose the event and a date range in the interactive calendar. Exact KP MD/AD/PD/SD partitions remain separate from daily or six-hour observations. No sample is interpolated, and no event probability is calculated. Historical pilot evidence remains in Ashtakavarga · Phaladesh, Pinda &amp; timing.</p>';
+root.AGENT101_CALENDAR=Object.freeze({routes,date,fmt,defaults,validate,partitions,point,changes,scan,scanAsync,csv,note,DAY,OFF});if(typeof module!=='undefined'&&module.exports)module.exports=root.AGENT101_CALENDAR;
+})(typeof window!=='undefined'?window:globalThis);

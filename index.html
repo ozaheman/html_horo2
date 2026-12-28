@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vedic Jyotish · Precision Horoscope Engine</title>
+<title>Vedic Jyotish v102.0.0 · Precision Horoscope Engine</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="./assets/css/main.css">
 <style>
@@ -43,7 +43,7 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
 <div class="top-bar">
   <div class="tb1">
     <div style="display:flex;align-items:baseline;gap:12px;white-space:nowrap;">
-      <div class="app-title">Vedic Jyotish Engine</div>
+      <div class="app-title">Vedic Jyotish Engine <span title="Application release">v102.0.0</span></div>
       <div class="app-sub" id="appSub">Loading…</div>
     </div>
     <button class="btn active" id="btnBirthForm" style="border-color:var(--gold);color:var(--gold)">✎ Birth Details</button>
@@ -106,6 +106,7 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
     <button class="btn" id="btnPrint" title="Print Report">⎙ PRINT</button>
     <span class="tool-group-label">Timing &amp; forecasts</span>
     <button class="btn sky" id="btnActivated" title="Show Activated House">⊕ ACTIVATED</button>
+    <button class="btn cyan" id="btnFeatureGuide" title="Search the application guide">HELP / SEARCH</button>
     <button class="btn violet" id="btnPredictions" title="Show Predictions & Forecasts">🔮 PREDICTIONS</button>
     <span class="tool-group-label">Life &amp; relationships</span>
     <button class="btn" id="btnBizAnalysis" title="Business & Career Analysis (D1/D2/D9/D10)" style="border-color:rgba(200,168,75,.4);color:rgba(200,168,75,.6);">💼 BUSINESS</button>
@@ -1461,6 +1462,26 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
 <script src="./src/predictions/analysis/a95_audit_data.js"></script>
 <script src="./src/predictions/analysis/a95_refinement.js"></script>
 <script src="./src/predictions/ui/a95_comparison_ui.js"></script>
+<script src="./src/predictions/analysis/a96_promise.js"></script>
+<script src="./src/predictions/analysis/a96_audit_data.js"></script>
+<script src="./src/predictions/ui/a96_compiled_ui.js"></script>
+<script src="./src/predictions/analysis/a97_unified.js"></script>
+<script src="./src/predictions/ui/a97_unified_ui.js"></script>
+<script src="./src/predictions/analysis/a98_event_specific.js"></script>
+<script src="./src/predictions/analysis/a98_case_data.js"></script>
+<script src="./src/predictions/ui/a98_event_ui.js"></script>
+<script src="./src/predictions/analysis/a99_ashtakavarga.js"></script>
+<script src="./src/predictions/ui/a99_av_ui.js"></script>
+<script src="./src/predictions/analysis/a100_av_phaladesh.js"></script>
+<script src="./src/predictions/analysis/a100_av_audit_data.js"></script>
+<script src="./src/predictions/ui/a100_av_phaladesh_ui.js"></script>
+<script src="./src/predictions/analysis/a101_feature_guide.js"></script>
+<script src="./src/predictions/ui/a101_help_ui.js"></script>
+<script src="./src/predictions/analysis/a101_av_calendar.js"></script>
+<script src="./src/predictions/ui/a101_av_calendar_ui.js"></script>
+<script src="./src/predictions/analysis/a102_event_rank.js"></script>
+<script src="./src/predictions/analysis/a102_validation.js"></script>
+<script src="./src/predictions/ui/a102_event_rank_ui.js"></script>
 <script src="./src/predictions/analysis/a84_priority.js"></script>
 <script src="./src/predictions/analysis/a75_kurma.js"></script>
 <script src="./src/predictions/analysis/mundane_astrology.js"></script>
