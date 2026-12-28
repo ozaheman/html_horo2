@@ -1,0 +1,18 @@
+# Vedic Jyotish Engine — Agent103 v103.0.0
+
+## Start here
+Open the full calculator as before, then Predictions → Report centre → Type an event · past & upcoming. The standalone opens this report for the two prepared profiles. Type an event, select precise intent where ambiguous, choose a range and Dasha depth, and inspect the result. BNN + Ashtakavarga + Transit is the first evidence view; KP remains a separate independent comparison. Original Agent102 modules are retained.
+
+## New and preserved
+- 1,002 user-source reference entries: 480 KP question rows (40 per primary house), 450 BNN karaka patterns (50 per planet) and 72 natural-sign overlays (6 per sign). The BNN patterns retain the supplied structural combinations, with neutral karaka topics instead of reproducing or treating deterministic interpretations as facts. Special underspecified support tests remain unavailable.
+- 48 existing timed routes, 24 existing record-only routes; 13 new record intents and 115 exploratory user-source variants (including 107 selected activity reference rows plus 8 explicit variants). Remaining 373 KP reference rows are searchable but have no forward forecast. Records may be checked against a known date; they do not imply an outcome.
+- Separate H4 purchase, H4 vehicle, H4/H3 office lease, H4 office purchase alternatives, distinct D4, D16 and D10 context. H12 not assumed harmful. Mortgage and financing approval remain records-only.
+- BNN: natal event-specific same sign/5th/9th pair checks, exact prepared Jupiter/Saturn transits to those linked karakas, their own BAV/SAV and Kaksha contribution. No interpolation, no calibrated event probability or claim an event will occur. Full app can sample exact dates at a 30-day cadence for a chosen range of up to 10 years using the existing provider; prepared standalone cannot fetch new transits.
+- KP: original A82 full and anchor pathways and original routes unchanged, source variants separate. User-created formulas use the A82 gate geometry: explicit signature for seven specialist variants plus house-anchor/first-core assumption for selected question reference entries. Compare MD/AD/PD/SD and inspect exact gate/layers. The selected range can span the calculated lifetime. Dates are Dubai GST and intervals half-open. The chosen day is a civil date; through date inclusive.
+- Historical component audit: existing A94, A95, A98, A100 and A102 reports remain available. No new independent prospective cases or documented event-free periods were added. No evidence ranking by real-world predictive accuracy is asserted.
+
+## Validation
+33 natural-language query examples × 2 prepared profiles; both pathways for original and specialist routes, exact gate checks, 1,002 reference records and both UI simulated workflows passed. BNN contacts use sign geometry and observed BAV; no assertion of improved predictive accuracy. System Chromium executable missing; real browser end-to-end validation was not available. Source tests are in tests/ASTRO_AGENT103_*.js (supply the prepared report fixture path). No old source data deleted; package includes runtime and existing guides plus the new compact data files in docs/agent103.
+
+## Important limitations
+Traditional astrology is not an empirically reliable method for determining personal medical, legal, financial or other high-stakes outcomes. Records-only includes illness/recovery, custody/bail/court verdicts, fertility/childbirth, death, theft/recovery, specific lottery, investment and immigration decisions. The tool recognizes them without predicting them. Birth-time sensitivity is not eliminated: a sign may change near a boundary, and Ashtakavarga uses Ascendant contributions. Use independent practical information for decisions.

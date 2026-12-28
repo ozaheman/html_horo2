@@ -1,1 +1,37 @@
-{"application":"Vedic Jyotish Engine","version":"102.0.0","release":"Agent102","date":"2026-12-28","reportSections":51,"guideEntries":102,"timedRoutes":48,"recordOnlyRoutes":24,"predecessor":"Agent101","changes":["Automatic event window review","Exact shared profile intersections","Color-coded review order and timeline","Point evidence drilldown","Frozen outcome validation comparison","Versioned searchable guide"],"validation":{"exactGateComparisons":10752,"rankedWindowsAcrossFixtureModesAndLevels":228,"exactSharedIntersectionsAcrossFixtureModesAndLevels":33,"newIndependentCases":0}}
+{
+  "application": "Vedic Jyotish Engine",
+  "version": "104.0.0",
+  "release": "Agent104",
+  "date": "2026-12-28",
+  "reportSections": 53,
+  "guideEntries": 104,
+  "timedRoutes": 48,
+  "recordOnlyRoutes": 24,
+  "predecessor": "Agent103",
+  "changes": [
+    "Past event review and historical observation search",
+    "17,979 Swiss-derived noon GST samples, 1977-10-08 to 2026-12-28",
+    "BNN/AV independent of exact KP MD/AD/PD/SD point and day",
+    "56 mapped event routes",
+    "Explicit event/control record log, frozen counts and CSV"
+  ],
+  "validation": {
+    "profilesTested": 2,
+    "referenceEntries": 1002,
+    "archivedLongitudesCompared": 225,
+    "newIndependentCases": 0,
+    "browser": "System Chromium executable unavailable; Node tests and UI mocks"
+  },
+  "referenceEntries": 1002,
+  "kpQuestions": 480,
+  "bnnCombinations": 450,
+  "bnnOverlays": 72,
+  "historicalArchive": {
+    "start": "1977-10-08",
+    "end": "2026-12-28",
+    "count": 17979,
+    "timezone": "Asia/Dubai",
+    "time": "12:00",
+    "interpolation": false
+  }
+}

@@ -1,0 +1,26 @@
+'use strict';
+const fs=require('fs'),assert=require('assert/strict'),path=require('path'),P=path.join(__dirname,'../src/predictions/analysis/');
+for(const f of ['a56_vargas','a65_varga_transits','a82_event_cascade','a83_synced_evidence','a89_significators','a92_kp_sbc','a99_ashtakavarga','a100_av_phaladesh','a102_event_rank','a95_audit_data','a95_refinement','a103_catalog','a103_event_finder','a104_noon_archive','a104_history'])require(P+f);
+require('../src/predictions/ui/a104_history_ui');
+const rs=JSON.parse(fs.readFileSync(process.argv[2]??'agent104_report_fixture.json')),M=global.AGENT103_FINDER,U=global.AGENT104_HISTORY_UI,storage=new Map();
+global.localStorage={getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)};
+(async()=>{for(const r of rs){
+const nodes=new Map(),events={};
+class N{constructor(){this.value='';this.innerHTML='';this.textContent='';this.events={};}addEventListener(k,f){this.events[k]=f;}scrollIntoView(){}}
+function get(k){if(!nodes.has(k))nodes.set(k,new N());return nodes.get(k)}
+const box={querySelector:s=>get(s.match(/data-a104-([^\]]+)/)[1]),addEventListener:(k,f)=>events[k]=f};
+const host={querySelector:()=>box};
+assert.ok(U.frame(r).includes('Verify an actual past event'));
+for(const [k,v] of Object.entries({event:'marriage',level:'SD',asof:M.date(r.reference),start:'2000-01-01',end:'2002-01-01',step:'30',day:'2010-06-01',time:'',outcome:'event',source:'Synthetic test fixture'}))get(k).value=v;
+const panel=U.bind(host,r);
+function click(k,dataset={}){events.click({target:{closest:()=>({hasAttribute:s=>s==='data-a104-'+k,dataset})}})}
+click('inspect');assert.ok(get('inspectout').innerHTML.includes('noon GST'));assert.ok(get('inspectout').innerHTML.includes('Active MD / AD / PD / SD'));
+click('add');assert.ok(get('ledger').innerHTML.includes('Synthetic test fixture'));assert.ok(get('stats').innerHTML.includes('1 saved records'));
+click('add');assert.ok(get('message').textContent.includes('already has a record'));
+get('day').value='2010-06-02';get('outcome').value='control';click('add');assert.ok(get('stats').innerHTML.includes('2 saved records'));
+click('all');assert.ok(get('allout').innerHTML.includes('56 screened activities'));
+click('run');for(let i=0;i<100&&!get('progress').textContent.includes('Search complete');i++)await new Promise(r=>setTimeout(r,25));assert.ok(get('scanout').innerHTML.includes('sampled dates'));
+get('query').value='winning lottery';click('find');click('inspect');assert.ok(get('inspectout').innerHTML.includes('Records / source reference only'));assert.ok(!get('inspectout').innerHTML.includes('BNN + Ashtakavarga'));
+assert.ok(panel.print().includes('Frozen method comparison'));
+console.log(r.name,'past review, explicit event/control storage, duplicate rejection, all activity view, search, record-only UI PASS');
+}})().catch(e=>{console.error(e);process.exit(1)});
