@@ -1,6 +1,6 @@
 'use strict';
 const assert=require('assert/strict'),fs=require('fs'),path=require('path'),P=path.join(__dirname,'../src/predictions/analysis/');
-for(const f of ['a82_event_cascade','a83_synced_evidence','a89_significators','a92_kp_sbc','a99_ashtakavarga','a100_av_phaladesh','a102_event_rank','a95_audit_data','a95_refinement','a103_catalog','a106_progressive','a103_event_finder','a104_noon_archive','a104_history','a105_reverse_trace'])require(P+f);
+for(const f of ['a82_event_cascade','a83_synced_evidence','a89_significators','a92_kp_sbc','a99_ashtakavarga','a100_av_phaladesh','a102_event_rank','a95_audit_data','a95_refinement','a103_catalog','a106_progressive','a107_request','a103_event_finder','a104_noon_archive','a104_history','a105_reverse_trace'])require(P+f);
 const A=global.AGENT106_PROGRESSIVE,M=global.AGENT103_FINDER,C=global.AGENT82_EVENT_CASCADE,R=global.AGENT105_REVERSE,H=global.AGENT104_HISTORY;
 const w={md:'Mars',ad:'Venus',pd:'Mercury',sd:'Jupiter'};
 function make(sl,core=[4,11,12],natal=true){

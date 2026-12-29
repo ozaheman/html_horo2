@@ -1,7 +1,10 @@
 'use strict';
 const fs=require('fs'),assert=require('assert/strict'),path=require('path'),P=path.join(__dirname,'../src/predictions/analysis/');
-for(const f of ['a56_vargas','a65_varga_transits','a82_event_cascade','a83_synced_evidence','a89_significators','a92_kp_sbc','a99_ashtakavarga','a100_av_phaladesh','a102_event_rank','a95_audit_data','a95_refinement','a103_catalog','a106_progressive','a103_event_finder','a104_noon_archive','a104_history'])require(P+f);
-require('../src/predictions/ui/a104_history_ui');
+for(const f of ['a56_vargas','a65_varga_transits','a82_event_cascade','a83_synced_evidence','a89_significators','a92_kp_sbc','a99_ashtakavarga','a100_av_phaladesh','a102_event_rank','a95_audit_data','a95_refinement','a103_catalog','a106_progressive','a107_request','a103_event_finder','a104_noon_archive','a104_history'])require(P+f);
+require('../src/predictions/ui/a104_history_ui');require('../src/predictions/ui/a107_request_ui');
+require('../src/predictions/analysis/a108_differentiation');require('../src/predictions/analysis/a108_pilot');require('../src/predictions/ui/a108_differentiation_ui');
+require('../src/predictions/analysis/a110_score');require('../src/predictions/analysis/a110_pilot');require('../src/predictions/ui/a110_score_ui');
+require('../src/predictions/analysis/a111_calibration');require('../src/predictions/analysis/a111_pilot');require('../src/predictions/ui/a111_calibration_ui');
 const rs=JSON.parse(fs.readFileSync(process.argv[2]??'agent104_report_fixture.json')),M=global.AGENT103_FINDER,U=global.AGENT104_HISTORY_UI,storage=new Map();
 global.localStorage={getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)};
 (async()=>{for(const r of rs){
@@ -14,8 +17,8 @@ assert.ok(U.frame(r).includes('Verify an actual past event'));
 for(const [k,v] of Object.entries({event:'marriage',level:'SD',asof:M.date(r.reference),start:'2000-01-01',end:'2002-01-01',step:'30',day:'2010-06-01',time:'',outcome:'event',source:'Synthetic test fixture'}))get(k).value=v;
 const panel=U.bind(host,r);
 function click(k,dataset={}){events.click({target:{closest:()=>({hasAttribute:s=>s==='data-a104-'+k,dataset})}})}
-click('inspect');assert.ok(get('inspectout').innerHTML.includes('noon GST'));assert.ok(get('inspectout').innerHTML.includes('Active MD / AD / PD / SD'));
-click('add');assert.ok(get('ledger').innerHTML.includes('Synthetic test fixture'));assert.ok(get('stats').innerHTML.includes('1 saved records'));
+click('inspect');assert.ok(get('inspectout').innerHTML.includes('Event strength · dates and evidence'));assert.ok(get('inspectout').innerHTML.includes('Timing calibration'));assert.ok(get('inspectout').innerHTML.includes('Event differentiation')&&get('inspectout').innerHTML.includes('noon GST'),get('inspectout').innerHTML.slice(0,400));assert.ok(get('inspectout').innerHTML.includes('Active MD / AD / PD / SD'));
+click('add');assert.ok(get('ledger').innerHTML.includes('Synthetic test fixture'));assert.ok(get('stats').innerHTML.includes('1 saved records')&&get('stats').innerHTML.includes('Frozen differentiation evidence'));assert.ok([...storage.values()].some(v=>JSON.parse(v).some(x=>x.differentiation?.version==='108.0'&&x.score?.version==='110.0'&&x.calibration?.version==='111.0')));
 click('add');assert.ok(get('message').textContent.includes('already has a record'));
 get('day').value='2010-06-02';get('outcome').value='control';click('add');assert.ok(get('stats').innerHTML.includes('2 saved records'));
 click('all');assert.ok(get('allout').innerHTML.includes('61 screened activities'));

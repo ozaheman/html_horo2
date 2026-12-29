@@ -1,3 +1,181 @@
+# Agent112 · Marriage timing research (112.0.0)
+
+Open **Predictions → Type an event · past & upcoming → marriage → Historical evidence and calibration → Agent112 · Marriage timing research**.
+
+Fixed research example only. Input charts: Mumbai, A 1977-10-07 23:45 and B 1981-09-18 01:20. Recorded event 2010-11-18, afternoon. Sampled daily 15:00 IST from 1999-09-18 through 2026-12-29, Lahiri / mean nodes / Swiss. Traditional aspects by sign include occupancy; Jupiter 5/7/9, Saturn 3/7/10, Venus 7. Jaimini sign aspects and seven-karaka DK. D9 aspects exploratory. Each candidate must pass alternative NL/SL/SSL independently per native (minimum one MD core, cumulative H2/7/11), then the explicitly listed experimental groups; no claim of independently validated probability.
+
+The six dates are 12 and 15–19 November 2010. Requiring an additional benefic SBC contact in both charts retains only 16 Nov, excluding the recorded 18 Nov. The SBC protection test refers to natal star/rashi and Janma Latta, not a full Muhurta classification (natal Tithi and spoken name checks are separate). Raw BAV uses ≥5 plus active Kakshya bindu for at least one relevant Jupiter, Venus or Saturn; low values remain visible. Strict double and extended double are not identical: the latter can contact a 7th lord, natal Venus or DK; nodes can occupy H7. The geometry filter requires Jupiter contact natal Venus, DK activation, seventh lord activation; D9 requires one Jupiter or Venus contact. Five grouped contacts are used for each chart: geometry, D9, slow-transit, BAV/Kakshya and positive SBC protection. These overlap and are not probabilities.
+
+No default rule is changed. The two reused Agent111 comparison cases (Tony Blair and Jennifer Aniston; sources preserved in a111_case_registry.json) pass an alternate KP layer but miss the geometry gate. Nearby dates are unverified, not known event-free controls. The couple study was constructed after the date was known; candidate compression is not predictive accuracy. Exact SD timing is sensitive to birth time. No actual spoken name was supplied.
+
+Audit:
+- docs/agent112/study.json: compact report, exact data, 22 sensitivity results and compared cases.
+- docs/agent112/daily_flags.csv: all 9,965 sampled dates; flags not probabilities.
+- tools/agent112_marriage_scan.js and tools/agent112_marriage_sensitivity.js: reproduce using bundled WebAssembly and Node; outputs default to docs/agent112/recomputed (or A112_OUTPUT). Run with TZ=UTC.
+- tests/ASTRO_AGENT112_MARRIAGE_TEST.js: integrity, funnel and UI checks.
+
+Validation: Agent112 data/UI integrity checks passed. Agent111 calibration tested using the prior report fixture with recalculated annual returns (1,568 production/weight parity checks); Agent103 and Agent104 UI mock regression tests passed for both profiles. The existing archive is preserved. No full browser interaction test was performed.
+
+---
+
+# Agent111 — Event-specific timing calibration
+Version 111.0.0 · 29 December 2026
+
+## Open and use
+**Predictions → Type an event · past & upcoming**. Select profile, type the event, choose an exact rule geometry and date range. Existing Agent110 ranked Dasha windows and score remain available unchanged. Expand **Timing calibration · independent evidence**:
+- Compare NL, SL and SSL independently (one core MD contact; AD/PD/SD cumulatively complete the selected core). An opposing or neutral house is not silently given positive points. Production full-CSL / progressive SL gate is shown separately.
+- Expand **One-by-one natal weighting sensitivity** to compare original, equal, NL-heavy, SL-heavy, SSL-heavy and CSL-only weights. All are research-only. Static natal weights add a constant to each interval on a fixed chart/route, so cannot improve the ordering of dates by themselves.
+- Inspect BNN natal chains, Jupiter/Saturn contact and individual BAV/SAV, Kaksha, D1 double transit, Rahu/Ketu occupation, each relevant divisional chart and annual/Mudda evidence. These are distinct, correlated symbolic indicators, not independent measures of probability.
+- Choose a range of up to 366 calendar days and press **Check prepared dates**. The panel checks exact daily 12:00 GST observations. **Calculate daily dates where available** invokes the configured live/Swiss provider for missing observations if available. Transit observation does not replace exact Dasha boundaries. Only SL-eligible days with all five context flags known are ranked by supporting flags (BAV, D1 double, nodes, relevant varga, annual Mudda), then existing strength, then date. Partial observations shown separately; missing information never equals zero. Top 30 complete and first 30 incomplete displayed, with totals.
+- Standalone now includes 1,464 exact shared daily transit samples from 29 Dec 2026 through 31 Dec 2030 (Swiss, existing app Lahiri, mean nodes, noon GST); matches only same settings. The original 17,979 historical samples are unchanged. Both prepared profiles include annual return years 2027–2030 (8 additional annual charts / 72 Mudda periods), computed at existing fixed birth location with exact 2026 parity. Full app can compute annual context live. Dates beyond available ephemeris/annual coverage remain unknown.
+- **Past events · verify & explore** now shows independent calibration and freezes the new method flags, raw score profiles, sampled time and source into factual event/control records; older records remain unknown. Export historical CSV.
+- **Historical evidence and calibration** shows independent validation, method-by-event counts, uncertainty, tied date ranks and source links.
+
+## Frozen new-person historical comparison
+Five new AA-rated reported birth records; separate documented event dates; public convenience sample (not blinded, not randomly sampled; certificates not independently inspected). Dates and rules frozen; no rectification or tuning. One date/person and 60 nearby civil dates/person sampled at source-local noon. Nearby dates are NOT verified event-free controls. No production changes.
+
+| Method | Event-day noon / 5 | Nearby noon / 300 |
+|---|---:|---:|
+| Production | 0 | 0 |
+| Independent SL | 0 | 17 |
+| Independent NL | 1 | 60 |
+| Independent SSL | 2 | 163 |
+| BNN chain + contact | 0 | 30 |
+| BNN + BAV ≥5 | 0 | 0 |
+| Jupiter/Saturn same D1 core contact | 3 | 140 |
+| Rahu/Ketu D1 core occupation | 2 | 120 |
+| Any relevant divisional contact | 4 | 223 |
+| Annual Mudda core occupation | 2 | 85 |
+| SL + BAV | 0 | 0 |
+| SL + double transit | 0 | 10 |
+| SL + varga | 0 | 5 |
+| SL + Mudda | 0 | 8 |
+
+Full source-local civil day, exact period boundary comparison: production 0/5 vs 0/300, research SL candidate windows 0/5 vs 18/300. All five event dates had known data. Broad methods trigger frequently around the event. No method demonstrated reliable timing discrimination in this small set. Natal weight alternatives preserved exactly the rank span of all five events; many scores tied across dozens of days. No accuracy estimate, no probability calibration, no claim of causal prediction.
+
+Case dates and provenance:
+- Jacques Chirac: 17 May 1995 presidential investiture (Élysée).
+- Michael Bloomberg: 1 January 2002 mayoral inauguration (NYC).
+- Giorgio Armani: 24 July 1975 company establishment (company timeline), alternate source H2/H7/H10/H11 business route.
+- Tony Blair: 29 March 1980 wedding (Independent).
+- Jennifer Aniston: 29 July 2000 wedding (History).
+Registry contains primary source links and birth-information links. Prior bundled case names checked.
+
+Separate Jennifer Aniston Bel-Air property purchase source specifies only January 2012, so count the 31 day observations within that month, NOT 31 true events and not one known event date. 0 production days, 9 research SL candidate days (whole-day boundary). Independent SL 7/31 vs 15/60 adjacent noon dates; Mudda 22/31 vs 9/60 adjacent noon dates. No exact-day prediction validated. Same person as wedding case; not an additional independent person. No exact-day vehicle acquisition or ordinary employment case in this release.
+
+## Implementation and checks
+Independent research module and source registry with SHA-256 digests; deterministic case replay using bundled Swiss WASM. Daily archive matches older archive's settings and format. The standalone includes only pre-existing native/partner profiles with appended annual data, while the full application package contains shared geocentric samples and general modules; no additional embedded private annual profile archive in the ZIP. User-selected live calculation can extend annual timing. Regression, synthetic point checks, exact-time guards, annual continuity, two-profile production-gate parity, archive and HTML syntax/ZIP CRC check. Full visual browser validation unavailable (no working executable).
+
+---
+
+# Agent110 — Event-strength ranges and independent rule comparison
+Version 110.0.0 · 29 December 2026
+
+## How to use
+1. Open **Predictions → Type an event · past & upcoming**. Select Native or Partner. Type the exact activity, e.g. buying new house, buying new vehicle, marriage, business launch, getting job, promotion, buying office, renting office.
+2. Select the start/end dates, reference date, event-specific geometry and MD/AD/PD/SD depth. Choose **SD** for finest calculated period boundaries. MD alone gives eligibility, not completion. Existing production KP, BNN/BAV and related contexts are retained.
+3. The **Event strength · dates and evidence** card displays the score, production gate, exact date ranges, positive/negative/net points, and covered/missing houses. Up to 8 per past, ongoing and upcoming phase, ranked by score and then start date. Export every eligible ranked interval via CSV. Date boundaries use Dubai GST and an exclusive end. These are symbolic interval matches, not forecast dates.
+4. Expand natal promise, MD→AD→PD→SD activation, and resultant. Select lanes separately; never merge purchase and sale, property and vehicle, career and business, or loan and outlay. The independent comparison uses the selected reference date/depth.
+5. **Past events · verify & explore**: select actual date/time, check score and evidence, and save a documented event or genuinely verified no-event control. A date-only check is noon GST. Records freeze the score policy, layers and gates; older records remain unknown and are never rewritten.
+
+## Scoring method (research only)
+Each distinct core house = +2; each distinct auxiliary house = +1; each explicitly opposing house = −2. Core and auxiliary classifications take precedence over opposing classifications; H12 is protected as purchase outlay for property/vehicle. Unlisted opposition is never invented. The score for each layer is 100 × net points / maximum positive points, clipped to 0–100.
+- Natal: separate combined CSL, its NL, SL and SSL house lists. Weighted 40/30/20/10 respectively. Full CSL, primary cusp anchor and any core are separate diagnostic gates. These house lists may be correlated.
+- Activation: one core MD SL house suffices to begin. AD, PD and SD accumulate additional distinct required houses. At a finer selected depth, all core houses must be covered. Activation index = 100 × distinct core covered / core required.
+- Resultant: signed points on the union of available period SL house lists. NL and SSL shown separately, not counted again in the same resultant. If an opposing group has not been defined, this is support-only; direction is unassessed.
+- Rule strength = 35% natal + 45% activation + 20% resultant. Unknown inputs withhold the aggregate. These weights are analyst-chosen and uncalibrated; green ≥70, amber 50–69.9, red <50 are display bands, not evidence of real event probability. An eligible research range can have a failed production gate, and no match does not mean the event cannot happen. No medical/legal/financial/other record-only forecast is enabled.
+
+Example, house purchase source core H4/H11/H12: MD H4, AD H11, PD H12, SD H3. Three core houses +6; competing H3 −2; net +4. Activation 100%; the actual combined score also depends on natal and auxiliary evidence. H6 can be a core in financed purchase lane; it is not automatically substituted for a core of the unfinanced rule.
+
+## Frozen new-person validation
+Four new individuals with AA-rated reported birth times and separately sourced event dates; the source certificates were not independently inspected. The dates and rules were frozen before calculation; no birth-time rectification. Prior registry names checked. Julia Child marriage date conflict excluded before computation; her separate documented TV series debut is used.
+- Full CSL production: 0/4 event days; 0/240 comparison days.
+- Primary-cusp anchor: 1/4; 57/240.
+- Any-core CSL: 1/4; 57/240.
+- Ranked research window (MD minimum, completed SL union, known score, no full natal requirement): 1/4; 60/240.
+- ≥50 strength: 1/4; 57/240. ≥70: 0/4; 0/240.
+Comparison days are ±30 source-local civil dates, not verified event-free controls. This is a small convenience cohort, not proof of independence or predictive accuracy. No new independently documented property, vehicle or business launch case was found in this stage. No calibration or change to production defaults. See source-linked case registry and pilot.
+- Lucille Ball — marriage, 1940-11-30.
+- Gordon Brown — appointment as Prime Minister, 2007-06-27.
+- Nicola Sturgeon — formal swearing-in as First Minister, 2014-11-20 (peak eligible score 62.1%).
+- Julia Child — regular TV series launch, 1963-02-11.
+
+## Prepared-profile example
+Using pre-existing profile birth data, GST, 29 Dec 2026–31 Dec 2030, SD:
+- Native: no eligible ranked dates under the selected standard source property purchase route; this is a rule result, not denial of ownership.
+- Partner: illustrative top property-purchase source research interval 21 May 2027 11:14:54 to 29 May 2027 23:47:18 GST, Rahu/Venus/Ketu/Jupiter; 62.2% rule strength, +6/−4/net +2, cumulative H4/H11/H12 100%; production not met. Not a probability or purchase recommendation.
+
+## Technical
+No change to original production gates, ephemeris, 1,002-reference catalog, annual archive or historical archive. Separate score module, UI, frozen pilot, versioned reference guide and tests. Standalone is the prepared two-profile HTML; full ZIP retains the editable application.
+
+---
+
+# Agent109 — Event timing diagnostics and research comparison
+Version 109.0.0 · 29 December 2026
+
+## What changed
+Open **Predictions → Type an event · past & upcoming**, select native or partner, enter an activity, choose the time range, reference date, exact event geometry and depth. After the consolidated answer and event differentiation, the new **Timing diagnosis** card displays:
+- Natal CSL full, primary-cusp anchor, or any-core research gate; actual CSL and required/missing houses.
+- Independent MD, AD, PD, SD NL/SL/SSL contacts, newly added SL houses, cumulative missing houses.
+- First blocking requirement (including missing data). An MD with one required core SL match is eligible; later levels combine their own SL houses. No false zero-MD rescue and no requirement to add a new house at every subsequent level.
+- Expand all 11 fixed hypotheses; click **Compare rule windows across selected range** for exact matched, not-met and unknown days, and expand past/upcoming interval lists (up to 8 past + 16 active/future per method). MD results only mean eligibility. Production default and all legacy paths remain unchanged.
+- Independent exact BNN/BAV, annual/Mudda, divisional and SBC context where available. These never override KP or establish outcomes. No nearby astronomy sample substitutes for exact time.
+- **Past events · verify & explore**: check a real documented date. The prior reverse trace and differentiation remain; save an actual event or a genuinely verified event-free control with a source. The new diagnosis is frozen in the local ledger and its CSV; older records are unknown for the new methods, not silently recomputed.
+
+## Eleven rules, frozen before historical calculation
+Existing: progressive SL full CSL, progressive SL primary-cusp CSL, NL-led full CSL, NL-led primary-cusp CSL, original strict cascade, original anchor cascade.
+New research only: full CSL + cumulative NL/SL union; primary-cusp CSL + cumulative NL/SL union; any CSL core contact + cumulative SL; any CSL core contact + cumulative NL/SL union. A fifth (no natal gate + cumulative NL/SL) diagnoses the ceiling when the CSL gate is removed: never present it as a promise. Union means known house sets combined within the same hypothesis. If a layer is missing, known evidence can establish a positive contact; absence is unknown until the relevant inputs are complete. SSL remains displayed, not silently pooled. All high-stakes record-only routes remain record-only. No new prediction routes or rule weights.
+
+## Historical findings (prior cases, NOT independent validation)
+Fixed Agent98 cohort: 4 people, five unconflicted event-days and one disputed event-date. Agent84: five previously inspected wedding cases. Use the actual event source's local civil date, exact half-open SD partition, fixed default event geometry, and ±7 calendar days. **The 154 nearby days are unverified comparison dates, not confirmed negatives.** The disputed case is separate. A day matches if any instant matches; exposure is total matched duration, not a probability. Source links are preserved from earlier case data; they were not independently reverified this release.
+
+| Method | A98 event-days | A84 event-days | Total usable events | Nearby days met / 154 |
+|---|---:|---:|---:|---:|
+| Production SL full CSL | 0/5 | 0/5 | 0/10 | 0 |
+| SL primary-cusp CSL | 0/5 | 2/5 | 2/10 | 28 |
+| NL full CSL | 0/5 | 0/5 | 0/10 | 0 |
+| NL primary-cusp CSL | 0/5 | 0/5 | 0/10 | 0 |
+| Original strict | 0/5 | 0/5 | 0/10 | 0 |
+| Original anchor | 0/5 | 0/5 | 0/10 | 2 |
+| Full CSL + NL/SL | 0/5 | 0/5 | 0/10 | 0 |
+| Primary-cusp CSL + NL/SL | 0/5 | 2/5 | 2/10 | 28 |
+| Any-core CSL + SL | 1/5 | 2/5 | 3/10 | 42 |
+| Any-core CSL + NL/SL | 1/5 | 2/5 | 3/10 | 42 |
+| No natal gate + NL/SL (diagnostic only) | 2/5 | 2/5 | 4/10 | 58 |
+
+Production first blocker: *full natal CSL gate on all 10 usable event-days*; it blocked every instant of each event day. Some missed cases had raw MD SL contact and complete accumulated SL at civil noon, so the issue was not automatically MD or SD. The any-core screen matched Buzz Aldrin's appointment and the Grace Kelly and Audrey Hepburn marriages, but also matched 42 nearby days. No evidence supports promoting it to production. No-natal union is not a validated alternative. BNN natal-chain transit with own BAV ≥5 at civil noon: 0/5 A98, 1/5 A84, 14/154 nearby observations. This is an independent contextual observation, not the actual event time, not a predictor score. No new independent holdout or true controls were collected; no accuracy ranking, percentages of real events, or causal claims. Next validation requires unseen cases and independently verified no-event periods plus a non-astrological baseline.
+
+## Verification and limitations
+- Production planet profile parity: nine previously used case charts; combined, NL, SL and SSL lists compared using the same natal KP data and configured Swiss sidereal calculation.
+- 1,568 route/depth checks on prepared Native and Partner profiles against the existing progressive and NL-led screens; legacy tests preserved. New code tests tri-state handling, no-rescue, exact boundary exposure, record-only exclusion, UI bindings and frozen snapshots.
+- Browser binary unavailable; Node/DOM mock tests, embedded-script syntax and ZIP integrity are checked. Standalone has previously prepared native/partner ephemeris and annual archives; full package runs against the existing local server/Swiss engine. Exact live observations depend on the configured provider.
+
+---
+
+See docs/AGENT109_USER_GUIDE.md.
+
+---
+
+# Agent108 — Event resultant and differentiation (108.0.0)
+Released 29 December 2026.
+
+Use Predictions → Type an event · past & upcoming → Event differentiation. Compare alternative activities at the same reference instant, select a geometry and timing pathway, expand Karaka/Varga context and compare exact rule-window exposure. The historical review stores separate frozen differentiation results while earlier records stay unknown for the new field.
+
+The Agent106 and Agent107 gates remain unchanged. The five new user-source geometries are optional separate lanes; prior defaults preserved. Source rules and stage interpretations are hypotheses, not reliable forecasts. Overlap never proves either event or the absence of alternatives. Identical core+cusp progressive rules cannot distinguish stages; for legacy rules AD signatures also matter. Exact interval durations are not real-event probabilities.
+
+Existing Agent98 pilot reanalysis: four people, five unconflicted documented event-days and one conflicted date; 0/5 at SD under each of six pathways. Eighty-four unverified nearby comparison dates excluded from event-free-control claims. No new independent cases. See docs/AGENT108_USER_GUIDE.md.
+
+---
+
+# Agent107 — Complete Native Request Analysis (107.0.0)
+Released 29 December 2026.
+
+Open Predictions → Type an event · past & upcoming. A consolidated answer appears first: matched question and rule, natal CSL, NL-led topic, retained SL progressive timing, period-wise result direction and SSL, past/active/upcoming exact rule windows, independent context at the reference instant and competing activities. The original Agent106 rule is still the default. In Past events · verify & explore, the same report reconstructs a user-documented date.
+
+Agent107 adds a distinct exploratory hypothesis, not a claim that the supplied notes specify the cumulative timing algorithm or that astrology predicts outcomes. Natal full-core and anchor options remain separate. Notes-specific adverse context is implemented for mapped marriage and residential purchase routes; other adverse groups remain unspecified. All existing high-stakes record-only restrictions remain. No independent validation outcomes added. See docs/AGENT107_USER_GUIDE.md.
+
+---
+
 # Agent106 — Progressive KP sub-lord coverage (106.0.0)
 Released 28 December 2026.
 
@@ -29,3 +207,26 @@ Predictions → Report centre → Past events · verify & explore. Choose Native
 The application is an exploratory astrology reference, not an empirically validated prediction or causal model. No forecast of medical, legal, fertility, investment, lottery, death, theft or other high-stakes outcomes. Record-only and unknown statuses remain unchanged; they cannot trigger the reverse inference or interval search. Full calculator supports live annual computation with original ephemeris provider; standalone has prepared annual data only for the two profiles and date coverage described above. Current date 2026-12-28; no evidence of future occurrence is supplied.
 
 See docs/AGENT104_RELEASE_README.md for the preserved historical workflow.
+
+## Agent113 · v113.0.0 — Historical event validation
+User-reported civil registration (1 Jun 2010), wedding (18 Nov 2010), A's December 2010 job change, first car purchase (13 May 2013), and childbirth (13 Jul 2015). Open Predictions → Event Timing Explorer and search Marriage, Job change, Buying new vehicle or Childbirth; each relevant result displays a fixed historical audit. The child route remains record-only.
+- Compare independent KP NL, SL and SSL with the research-only cumulative union: any core house in MD, then accumulate missing houses in AD/PD/SD. Never treat the union as an event guarantee.
+- Inspect original and alternate groupings, CSL/NL/SL/SSL natal sets, exact Dasha boundaries, D1 and relevant varga contacts, BAV/SAV/Kaksha, SBC, annual Mudda and BNN.
+- A's original independent job-change chain matches 1 Dec 08:17–9 Dec 20:49 IST; 9/31 December noon samples and 0/60 nearby samples. Actual day unknown. The car and child union recovers three missed chart observations but is broad and admits competing events.
+- All event dates are user reported; unknown hours sampled at noon IST, whole day/month Dasha intervals calculated. Nearby days are unverified, not controls. Annual charts use birthplace. Car treated as A primary/B context. No rule weights, production routes, or probability estimates changed.
+- Data: docs/agent113/study.json and daily.json. Reproduce: TZ=UTC node tools/agent113_event_study.js. Tests: node tests/ASTRO_AGENT113_EVENT_TEST.js and Agent103 UI mock with the external fixture. No full browser run.
+
+## Agent114 · v114.0.0 — Career transition and company formation
+Four additional historical events for Native A: first registration 25 Jun 2025; resignation 5 Jul; trade licence 7–19 Oct 2025; second registration 26 Jan 2026. Fixed case only; search Job resignation, Company registration or Trade licence in Predictions → Event Timing Explorer. Related existing employment, job change, business launch and commercial contract results also link to the historical case audit. All 16 new comparison lanes are historical only.
+- Resignation H5/8/9/12: independent SL coverage 5 July 00:00–15:25 GST; H1/5/9 is exploratory union only. No cause or voluntary status inferred.
+- Registration dates: H2/7/10/11 independent SSL matches full reported days; nearby matches 27/60 and 60/60 respectively.
+- Licence range: experimental H3/7/10/11 and prior enterprise H2/7/10/11 complete after Ketu → Venus AD on 9 Oct 16:19 GST. No actual issue date inferred.
+- Compare BAV/SAV/Kaksha, D10/D3/D9, D1 slow-planet contacts, annual Mudda, SBC and BNN separately. Unvalidated generic topic Saham excluded here.
+- User-reported dates, event timezone assumed GST (alternate IST day checks for precise dates); nearby dates not confirmed controls. No production rule/weight changes, no validated event probabilities.
+- Tests: ASTRO_AGENT114_CAREER_TEST, ASTRO_AGENT113_EVENT_TEST, ASTRO_AGENT103_UI_MOCK_TEST for both fixture profiles; full browser test not run. Source and data: docs/agent114 and tools/agent114_career_study.js.
+
+## Agent115 · v115.0.0 — Varga Kundali historical verification
+Native A career history, four Agent114 envelopes. Open Predictions → Event Timing Explorer → Job resignation / Company registration / Trade licence. New fixed historical panel includes D1/D3/D9/D10 North Indian diagrams, separate natal Dasha occupation/lordship, optional aspects, divisional transit occupation, D1 projection and Rashi Tulya. D2 Hora partitions and D5/D30 context. No scoring changes, no new predictions. D10 Scorpio baseline Ascendant; Sun H10 lord H1, Moon H9 lord H10, Mercury/Saturn H11. D10 common exploratory Jupiter/Saturn ray to H5 for resignation; occupation-only misses. 26 Jan D3 natal Dasha occupancy/lordship covers H2/7/10/11, D10 common H11 ray. Compare all reported noon samples and 60 unverified adjacent days; no validated probability. Eleven birth-clock variants expose D9 and D10 Ascendant changes and altered subperiods. Tests: Agent115, Agent114, Agent103 UI mocks for both profiles; no full browser test.
+
+## Agent116 · v116.0.0 — BNN + Ashtakavarga historical verification
+Open Predictions → Event Timing Explorer → Job resignation / Company registration / Trade licence. Below Agent115 Varga Kundali, the Agent116 fixed Native A evidence panel shows independent natal BNN chains, exact sidereal positions, raw BAV/SAV, planet-specific Kaksha contributors, same-sign/trine, directional, opposition and node contacts, 16 reported noon samples and 240 adjacent comparison exposures. It preserves earlier rules and does not convert symbolic evidence to probability. See docs/agent116.

@@ -1,0 +1,1687 @@
+{
+  "act": {
+    "date": "2010-11-18",
+    "t": 1290072600000,
+    "a": {
+      "strict": false,
+      "kp": {
+        "NL": false,
+        "SL": false,
+        "SSL": true
+      },
+      "kpAny": true,
+      "flags": {
+        "strictDouble": false,
+        "extendedDouble": true,
+        "venusJupiter": true,
+        "dkActive": true,
+        "lordActive": true,
+        "venusTransit": true,
+        "d9Jupiter": false,
+        "d9Venus": true,
+        "nodes": true,
+        "avSupport": true,
+        "sbcSupport": true,
+        "sbcProtected": true
+      },
+      "groups": {
+        "geometry": true,
+        "navamsa": true,
+        "slowTransit": true,
+        "av": true,
+        "sbc": true
+      },
+      "groupCount": 5,
+      "avFriction": true,
+      "sbcFriction": true,
+      "lords": [
+        "Venus",
+        "Rahu",
+        "Mars",
+        "Ketu"
+      ]
+    },
+    "b": {
+      "strict": true,
+      "kp": {
+        "NL": false,
+        "SL": true,
+        "SSL": false
+      },
+      "kpAny": true,
+      "flags": {
+        "strictDouble": false,
+        "extendedDouble": false,
+        "venusJupiter": true,
+        "dkActive": true,
+        "lordActive": true,
+        "venusTransit": true,
+        "d9Jupiter": true,
+        "d9Venus": true,
+        "nodes": true,
+        "avSupport": true,
+        "sbcSupport": false,
+        "sbcProtected": true
+      },
+      "groups": {
+        "geometry": true,
+        "navamsa": true,
+        "slowTransit": true,
+        "av": true,
+        "sbc": false
+      },
+      "groupCount": 4,
+      "avFriction": true,
+      "sbcFriction": true,
+      "lords": [
+        "Mars",
+        "Venus",
+        "Venus",
+        "Rahu"
+      ]
+    },
+    "strict": false,
+    "kp": true,
+    "slssl": true,
+    "geometry": true,
+    "navamsa": true,
+    "slow": true,
+    "av": true,
+    "protected": true,
+    "sbc": false,
+    "total": 9
+  },
+  "whole": {
+    "all": {
+      "n": 9965,
+      "hit": true
+    },
+    "strict": {
+      "n": 0,
+      "hit": false
+    },
+    "kp": {
+      "n": 6105,
+      "hit": true
+    },
+    "geometry": {
+      "n": 360,
+      "hit": true
+    },
+    "navamsa": {
+      "n": 228,
+      "hit": true
+    },
+    "slow": {
+      "n": 147,
+      "hit": true
+    },
+    "av": {
+      "n": 77,
+      "hit": true
+    },
+    "protected": {
+      "n": 6,
+      "hit": true
+    },
+    "sbc": {
+      "n": 1,
+      "hit": false
+    },
+    "posthocLayer": {
+      "n": 77,
+      "hit": true
+    }
+  },
+  "year": {
+    "all": {
+      "n": 365,
+      "hit": true
+    },
+    "strict": {
+      "n": 0,
+      "hit": false
+    },
+    "kp": {
+      "n": 365,
+      "hit": true
+    },
+    "geometry": {
+      "n": 156,
+      "hit": true
+    },
+    "navamsa": {
+      "n": 105,
+      "hit": true
+    },
+    "slow": {
+      "n": 105,
+      "hit": true
+    },
+    "av": {
+      "n": 50,
+      "hit": true
+    },
+    "protected": {
+      "n": 6,
+      "hit": true
+    },
+    "sbc": {
+      "n": 1,
+      "hit": false
+    },
+    "posthocLayer": {
+      "n": 50,
+      "hit": true
+    }
+  },
+  "near": {
+    "all": {
+      "n": 61,
+      "hit": true
+    },
+    "strict": {
+      "n": 0,
+      "hit": false
+    },
+    "kp": {
+      "n": 61,
+      "hit": true
+    },
+    "geometry": {
+      "n": 35,
+      "hit": true
+    },
+    "navamsa": {
+      "n": 25,
+      "hit": true
+    },
+    "slow": {
+      "n": 25,
+      "hit": true
+    },
+    "av": {
+      "n": 25,
+      "hit": true
+    },
+    "protected": {
+      "n": 6,
+      "hit": true
+    },
+    "sbc": {
+      "n": 1,
+      "hit": false
+    },
+    "posthocLayer": {
+      "n": 25,
+      "hit": true
+    }
+  },
+  "rank": {
+    "candidates": 147,
+    "greater": 1,
+    "equal": 9,
+    "score": 9
+  },
+  "windows": [
+    {
+      "start": "2009-12-20",
+      "end": "2010-01-05",
+      "days": 17
+    },
+    {
+      "start": "2010-01-09",
+      "end": "2010-01-10",
+      "days": 2
+    },
+    {
+      "start": "2010-01-14",
+      "end": "2010-01-16",
+      "days": 3
+    },
+    {
+      "start": "2010-01-25",
+      "end": "2010-01-26",
+      "days": 2
+    },
+    {
+      "start": "2010-01-30",
+      "end": "2010-02-03",
+      "days": 5
+    },
+    {
+      "start": "2010-02-05",
+      "end": "2010-02-19",
+      "days": 15
+    },
+    {
+      "start": "2010-02-25",
+      "end": "2010-02-27",
+      "days": 3
+    },
+    {
+      "start": "2010-03-03",
+      "end": "2010-03-07",
+      "days": 5
+    },
+    {
+      "start": "2010-03-14",
+      "end": "2010-03-15",
+      "days": 2
+    },
+    {
+      "start": "2010-03-18",
+      "end": "2010-04-17",
+      "days": 31
+    },
+    {
+      "start": "2010-04-20",
+      "end": "2010-04-25",
+      "days": 6
+    },
+    {
+      "start": "2010-05-01",
+      "end": "2010-05-01",
+      "days": 1
+    },
+    {
+      "start": "2010-11-07",
+      "end": "2010-12-01",
+      "days": 25
+    },
+    {
+      "start": "2011-05-08",
+      "end": "2011-06-06",
+      "days": 30
+    }
+  ],
+  "avWindows": [
+    {
+      "start": "2010-02-10",
+      "end": "2010-02-11",
+      "days": 2
+    },
+    {
+      "start": "2010-02-15",
+      "end": "2010-02-15",
+      "days": 1
+    },
+    {
+      "start": "2010-02-25",
+      "end": "2010-02-27",
+      "days": 3
+    },
+    {
+      "start": "2010-03-27",
+      "end": "2010-04-10",
+      "days": 15
+    },
+    {
+      "start": "2010-04-17",
+      "end": "2010-04-17",
+      "days": 1
+    },
+    {
+      "start": "2010-04-20",
+      "end": "2010-04-22",
+      "days": 3
+    },
+    {
+      "start": "2010-11-07",
+      "end": "2010-12-01",
+      "days": 25
+    },
+    {
+      "start": "2011-05-11",
+      "end": "2011-06-06",
+      "days": 27
+    }
+  ],
+  "protectedWindows": [
+    {
+      "start": "2010-11-12",
+      "end": "2010-11-12",
+      "days": 1
+    },
+    {
+      "start": "2010-11-15",
+      "end": "2010-11-19",
+      "days": 5
+    }
+  ],
+  "cases": [
+    {
+      "name": "Tony Blair",
+      "date": "1980-03-29",
+      "actual": {
+        "strict": false,
+        "kp": {
+          "NL": false,
+          "SL": false,
+          "SSL": true
+        },
+        "kpAny": true,
+        "flags": {
+          "strictDouble": false,
+          "extendedDouble": false,
+          "venusJupiter": false,
+          "dkActive": true,
+          "lordActive": true,
+          "venusTransit": false,
+          "d9Jupiter": true,
+          "d9Venus": true,
+          "nodes": false,
+          "avSupport": true,
+          "sbcSupport": true,
+          "sbcProtected": false
+        },
+        "groups": {
+          "geometry": false,
+          "navamsa": true,
+          "slowTransit": false,
+          "av": true,
+          "sbc": false
+        },
+        "groupCount": 2,
+        "avFriction": true,
+        "sbcFriction": true,
+        "lords": [
+          "Rahu",
+          "Moon",
+          "Saturn",
+          "Saturn"
+        ]
+      },
+      "comparison": {
+        "kp": {
+          "hit": true,
+          "nearby": 60
+        },
+        "kg": {
+          "hit": false,
+          "nearby": 0
+        },
+        "kgn": {
+          "hit": false,
+          "nearby": 0
+        },
+        "kgns": {
+          "hit": false,
+          "nearby": 0
+        },
+        "kgnsa": {
+          "hit": false,
+          "nearby": 0
+        },
+        "kgnsap": {
+          "hit": false,
+          "nearby": 0
+        }
+      }
+    },
+    {
+      "name": "Jennifer Aniston",
+      "date": "2000-07-29",
+      "actual": {
+        "strict": false,
+        "kp": {
+          "NL": true,
+          "SL": false,
+          "SSL": false
+        },
+        "kpAny": true,
+        "flags": {
+          "strictDouble": true,
+          "extendedDouble": true,
+          "venusJupiter": false,
+          "dkActive": true,
+          "lordActive": true,
+          "venusTransit": false,
+          "d9Jupiter": true,
+          "d9Venus": true,
+          "nodes": false,
+          "avSupport": false,
+          "sbcSupport": false,
+          "sbcProtected": false
+        },
+        "groups": {
+          "geometry": false,
+          "navamsa": true,
+          "slowTransit": true,
+          "av": false,
+          "sbc": false
+        },
+        "groupCount": 2,
+        "avFriction": true,
+        "sbcFriction": true,
+        "lords": [
+          "Sun",
+          "Mercury",
+          "Mars",
+          "Mercury"
+        ]
+      },
+      "comparison": {
+        "kp": {
+          "hit": true,
+          "nearby": 60
+        },
+        "kg": {
+          "hit": false,
+          "nearby": 0
+        },
+        "kgn": {
+          "hit": false,
+          "nearby": 0
+        },
+        "kgns": {
+          "hit": false,
+          "nearby": 0
+        },
+        "kgnsa": {
+          "hit": false,
+          "nearby": 0
+        },
+        "kgnsap": {
+          "hit": false,
+          "nearby": 0
+        }
+      }
+    }
+  ],
+  "sensitivity": [
+    {
+      "p": "A",
+      "delta": -15,
+      "lagna": 2,
+      "d9Lagna": 10,
+      "kp": {
+        "NL": false,
+        "SL": false,
+        "SSL": true
+      },
+      "kpAny": true,
+      "strict": false,
+      "groups": {
+        "geometry": true,
+        "navamsa": true,
+        "slowTransit": true,
+        "av": true,
+        "sbc": true
+      },
+      "protected": true,
+      "lords": [
+        "Venus",
+        "Rahu",
+        "Moon",
+        "Venus"
+      ],
+      "sdStart": 1289922226573.1348,
+      "sdEnd": 1291237126573.1348
+    },
+    {
+      "p": "A",
+      "delta": -10,
+      "lagna": 2,
+      "d9Lagna": 10,
+      "kp": {
+        "NL": false,
+        "SL": false,
+        "SSL": true
+      },
+      "kpAny": true,
+      "strict": false,
+      "groups": {
+        "geometry": true,
+        "navamsa": true,
+        "slowTransit": true,
+        "av": true,
+        "sbc": true
+      },
+      "protected": true,
+      "lords": [
+        "Venus",
+        "Rahu",
+        "Mars",
+        "Mars"
+      ],
+      "sdStart": 1289883017135.5625,
+      "sdEnd": 1290205167635.5625
+    },
+    {
+      "p": "A",
+      "delta": -5,
+      "lagna": 2,
+      "d9Lagna": 10,
+      "kp": {
+        "NL": false,
+        "SL": false,
+        "SSL": true
+      },
+      "kpAny": true,
+      "strict": false,
+      "groups": {
+        "geometry": true,
+        "navamsa": true,
+        "slowTransit": true,
+        "av": true,
+        "sbc": true
+      },
+      "protected": true,
+      "lords": [
+        "Venus",
+        "Rahu",
+        "Mars",
+        "Saturn"
+      ],
+      "sdStart": 1290021170323.5315,
+      "sdEnd": 1290895578823.5315
+    },
+    {
+      "p": "A",
+      "delta": -2,
+      "lagna": 2,
+      "d9Lagna": 10,
+      "kp": {
+        "NL": false,
+        "SL": false,
+        "SSL": true
+      },
+      "kpAny": true,
+      "strict": false,
+      "groups": {
+        "geometry": true,
+        "navamsa": true,
+        "slowTransit": true,
+        "av": true,
+        "sbc": true
+      },
+      "protected": true,
+      "lords": [
+        "Venus",
+        "Rahu",
+        "Mars",
+        "Mercury"
+      ],
+      "sdStart": 1289846271718.5684,
+      "sdEnd": 1290628637218.5684
+    },
+    {
+      "p": "A",
+      "delta": -1,
+      "lagna": 2,
+      "d9Lagna": 11,
+      "kp": {
+        "NL": false,
+        "SL": false,
+        "SSL": true
+      },
+      "kpAny": true,
+      "strict": false,
+      "groups": {
+        "geometry": true,
+        "navamsa": true,
+        "slowTransit": true,
+        "av": true,
+        "sbc": true
+      },
+      "protected": true,
+      "lords": [
+        "Venus",
+        "Rahu",
+        "Mars",
+        "Mercury"
+      ],
+      "sdStart": 1289496492662.0562,
+      "sdEnd": 1290278858162.0562
+    },
+    {
+      "p": "A",
+      "delta": 0,
+      "lagna": 2,
+      "d9Lagna": 11,
+      "kp": {
+        "NL": false,
+        "SL": false,
+        "SSL": true
+      },
+      "kpAny": true,
+      "strict": false,
+      "groups": {
+        "geometry": true,
+        "navamsa": true,
+        "slowTransit": true,
+        "av": true,
+        "sbc": true
+      },
+      "protected": true,
+      "lords": [
+        "Venus",
+        "Rahu",
+        "Mars",
+        "Ketu"
+      ],
+      "sdStart": 1289929070097.816,
+      "sdEnd": 1290251220597.816
+    },
+    {
+      "p": "A",
+      "delta": 1,
+      "lagna": 2,
+      "d9Lagna": 11,
+      "kp": {
+        "NL": false,
+        "SL": false,
+        "SSL": true
+      },
+      "kpAny": true,
+      "strict": false,
+      "groups": {
+        "geometry": true,
+        "navamsa": true,
+        "slowTransit": true,
+        "av": true,
+        "sbc": true
+      },
+      "protected": true,
+      "lords": [
+        "Venus",
+        "Rahu",
+        "Mars",
+        "Venus"
+      ],
+      "sdStart": 1289901426814.422,
+      "sdEnd": 1290821856814.422
+    },
+    {
+      "p": "A",
+      "delta": 2,
+      "lagna": 2,
+      "d9Lagna": 11,
+      "kp": {
+        "NL": false,
+        "SL": false,
+        "SSL": true
+      },
+      "kpAny": true,
+      "strict": false,
+      "groups": {
+        "geometry": true,
+        "navamsa": true,
+        "slowTransit": true,
+        "av": true,
+        "sbc": true
+      },
+      "protected": true,
+      "lords": [
+        "Venus",
+        "Rahu",
+        "Mars",
+        "Venus"
+      ],
+      "sdStart": 1289551626842.1943,
+      "sdEnd": 1290472056842.1943
+    },
+    {
+      "p": "A",
+      "delta": 5,
+      "lagna": 2,
+      "d9Lagna": 11,
+      "kp": {
+        "NL": false,
+        "SL": false,
+        "SSL": true
+      },
+      "kpAny": true,
+      "strict": false,
+      "groups": {
+        "geometry": true,
+        "navamsa": true,
+        "slowTransit": true,
+        "av": true,
+        "sbc": true
+      },
+      "protected": true,
+      "lords": [
+        "Venus",
+        "Rahu",
+        "Mars",
+        "Moon"
+      ],
+      "sdStart": 1289698753720.4785,
+      "sdEnd": 1290158968720.4785
+    },
+    {
+      "p": "A",
+      "delta": 10,
+      "lagna": 2,
+      "d9Lagna": 11,
+      "kp": {
+        "NL": false,
+        "SL": false,
+        "SSL": true
+      },
+      "kpAny": true,
+      "strict": false,
+      "groups": {
+        "geometry": true,
+        "navamsa": true,
+        "slowTransit": true,
+        "av": true,
+        "sbc": true
+      },
+      "protected": true,
+      "lords": [
+        "Venus",
+        "Jupiter",
+        "Jupiter",
+        "Saturn"
+      ],
+      "sdStart": 1289905860978.372,
+      "sdEnd": 1291682436978.372
+    },
+    {
+      "p": "A",
+      "delta": 15,
+      "lagna": 2,
+      "d9Lagna": 0,
+      "kp": {
+        "NL": false,
+        "SL": false,
+        "SSL": true
+      },
+      "kpAny": true,
+      "strict": false,
+      "groups": {
+        "geometry": true,
+        "navamsa": true,
+        "slowTransit": true,
+        "av": true,
+        "sbc": true
+      },
+      "protected": true,
+      "lords": [
+        "Venus",
+        "Jupiter",
+        "Jupiter",
+        "Mercury"
+      ],
+      "sdStart": 1289933113146.9023,
+      "sdEnd": 1291522681146.9023
+    },
+    {
+      "p": "B",
+      "delta": -15,
+      "lagna": 2,
+      "d9Lagna": 11,
+      "kp": {
+        "NL": false,
+        "SL": true,
+        "SSL": false
+      },
+      "kpAny": true,
+      "strict": false,
+      "groups": {
+        "geometry": true,
+        "navamsa": true,
+        "slowTransit": true,
+        "av": true,
+        "sbc": false
+      },
+      "protected": true,
+      "lords": [
+        "Mars",
+        "Ketu",
+        "Jupiter",
+        "Mercury"
+      ],
+      "sdStart": 1289943284071.0618,
+      "sdEnd": 1290186686671.0618
+    },
+    {
+      "p": "B",
+      "delta": -10,
+      "lagna": 2,
+      "d9Lagna": 11,
+      "kp": {
+        "NL": false,
+        "SL": true,
+        "SSL": false
+      },
+      "kpAny": true,
+      "strict": false,
+      "groups": {
+        "geometry": true,
+        "navamsa": true,
+        "slowTransit": true,
+        "av": true,
+        "sbc": false
+      },
+      "protected": true,
+      "lords": [
+        "Mars",
+        "Ketu",
+        "Saturn",
+        "Moon"
+      ],
+      "sdStart": 1289938963806.0452,
+      "sdEnd": 1290108987681.0452
+    },
+    {
+      "p": "B",
+      "delta": -5,
+      "lagna": 2,
+      "d9Lagna": 11,
+      "kp": {
+        "NL": false,
+        "SL": true,
+        "SSL": false
+      },
+      "kpAny": true,
+      "strict": false,
+      "groups": {
+        "geometry": true,
+        "navamsa": true,
+        "slowTransit": true,
+        "av": true,
+        "sbc": false
+      },
+      "protected": true,
+      "lords": [
+        "Mars",
+        "Ketu",
+        "Mercury",
+        "Saturn"
+      ],
+      "sdStart": 1289948121274.7698,
+      "sdEnd": 1290237161862.2698
+    },
+    {
+      "p": "B",
+      "delta": -2,
+      "lagna": 2,
+      "d9Lagna": 0,
+      "kp": {
+        "NL": false,
+        "SL": true,
+        "SSL": false
+      },
+      "kpAny": true,
+      "strict": false,
+      "groups": {
+        "geometry": true,
+        "navamsa": true,
+        "slowTransit": true,
+        "av": true,
+        "sbc": false
+      },
+      "protected": true,
+      "lords": [
+        "Mars",
+        "Venus",
+        "Venus",
+        "Sun"
+      ],
+      "sdStart": 1289823221841.0981,
+      "sdEnd": 1290130031841.0981
+    },
+    {
+      "p": "B",
+      "delta": -1,
+      "lagna": 2,
+      "d9Lagna": 0,
+      "kp": {
+        "NL": false,
+        "SL": true,
+        "SSL": false
+      },
+      "kpAny": true,
+      "strict": true,
+      "groups": {
+        "geometry": true,
+        "navamsa": true,
+        "slowTransit": true,
+        "av": true,
+        "sbc": false
+      },
+      "protected": true,
+      "lords": [
+        "Mars",
+        "Venus",
+        "Venus",
+        "Moon"
+      ],
+      "sdStart": 1289651156320.5767,
+      "sdEnd": 1290162506320.5767
+    },
+    {
+      "p": "B",
+      "delta": 0,
+      "lagna": 2,
+      "d9Lagna": 0,
+      "kp": {
+        "NL": false,
+        "SL": true,
+        "SSL": false
+      },
+      "kpAny": true,
+      "strict": true,
+      "groups": {
+        "geometry": true,
+        "navamsa": true,
+        "slowTransit": true,
+        "av": true,
+        "sbc": false
+      },
+      "protected": true,
+      "lords": [
+        "Mars",
+        "Venus",
+        "Venus",
+        "Rahu"
+      ],
+      "sdStart": 1290041577991.5632,
+      "sdEnd": 1290962007991.5632
+    },
+    {
+      "p": "B",
+      "delta": 1,
+      "lagna": 2,
+      "d9Lagna": 0,
+      "kp": {
+        "NL": false,
+        "SL": true,
+        "SSL": false
+      },
+      "kpAny": true,
+      "strict": true,
+      "groups": {
+        "geometry": true,
+        "navamsa": true,
+        "slowTransit": true,
+        "av": true,
+        "sbc": false
+      },
+      "protected": true,
+      "lords": [
+        "Mars",
+        "Venus",
+        "Venus",
+        "Rahu"
+      ],
+      "sdStart": 1289562706856.5923,
+      "sdEnd": 1290483136856.5923
+    },
+    {
+      "p": "B",
+      "delta": 2,
+      "lagna": 2,
+      "d9Lagna": 0,
+      "kp": {
+        "NL": false,
+        "SL": true,
+        "SSL": false
+      },
+      "kpAny": true,
+      "strict": true,
+      "groups": {
+        "geometry": true,
+        "navamsa": true,
+        "slowTransit": true,
+        "av": true,
+        "sbc": false
+      },
+      "protected": true,
+      "lords": [
+        "Mars",
+        "Venus",
+        "Venus",
+        "Jupiter"
+      ],
+      "sdStart": 1290004267916.8723,
+      "sdEnd": 1290822427916.8723
+    },
+    {
+      "p": "B",
+      "delta": 5,
+      "lagna": 2,
+      "d9Lagna": 0,
+      "kp": {
+        "NL": false,
+        "SL": true,
+        "SSL": false
+      },
+      "kpAny": true,
+      "strict": true,
+      "groups": {
+        "geometry": true,
+        "navamsa": true,
+        "slowTransit": true,
+        "av": true,
+        "sbc": false
+      },
+      "protected": true,
+      "lords": [
+        "Mars",
+        "Venus",
+        "Venus",
+        "Saturn"
+      ],
+      "sdStart": 1289385840410.799,
+      "sdEnd": 1290357405410.799
+    },
+    {
+      "p": "B",
+      "delta": 10,
+      "lagna": 2,
+      "d9Lagna": 0,
+      "kp": {
+        "NL": false,
+        "SL": true,
+        "SSL": true
+      },
+      "kpAny": true,
+      "strict": false,
+      "groups": {
+        "geometry": true,
+        "navamsa": true,
+        "slowTransit": true,
+        "av": true,
+        "sbc": false
+      },
+      "protected": true,
+      "lords": [
+        "Mars",
+        "Venus",
+        "Sun",
+        "Saturn"
+      ],
+      "sdStart": 1290064774573.3833,
+      "sdEnd": 1290356244073.3833
+    },
+    {
+      "p": "B",
+      "delta": 15,
+      "lagna": 2,
+      "d9Lagna": 1,
+      "kp": {
+        "NL": false,
+        "SL": false,
+        "SSL": false
+      },
+      "kpAny": false,
+      "strict": false,
+      "groups": {
+        "geometry": true,
+        "navamsa": true,
+        "slowTransit": true,
+        "av": true,
+        "sbc": false
+      },
+      "protected": true,
+      "lords": [
+        "Mars",
+        "Venus",
+        "Moon",
+        "Saturn"
+      ],
+      "sdStart": 1289940945078.528,
+      "sdEnd": 1290426727578.528
+    }
+  ],
+  "shortlist": [
+    {
+      "date": "2010-11-12",
+      "t": 1289554200000,
+      "a": {
+        "strict": false,
+        "kp": {
+          "NL": false,
+          "SL": false,
+          "SSL": true
+        },
+        "kpAny": true,
+        "flags": {
+          "strictDouble": false,
+          "extendedDouble": true,
+          "venusJupiter": true,
+          "dkActive": true,
+          "lordActive": true,
+          "venusTransit": true,
+          "d9Jupiter": false,
+          "d9Venus": true,
+          "nodes": true,
+          "avSupport": true,
+          "sbcSupport": true,
+          "sbcProtected": true
+        },
+        "groups": {
+          "geometry": true,
+          "navamsa": true,
+          "slowTransit": true,
+          "av": true,
+          "sbc": true
+        },
+        "groupCount": 5,
+        "avFriction": true,
+        "sbcFriction": false,
+        "lords": [
+          "Venus",
+          "Rahu",
+          "Mars",
+          "Mercury"
+        ]
+      },
+      "b": {
+        "strict": true,
+        "kp": {
+          "NL": false,
+          "SL": true,
+          "SSL": false
+        },
+        "kpAny": true,
+        "flags": {
+          "strictDouble": false,
+          "extendedDouble": false,
+          "venusJupiter": true,
+          "dkActive": true,
+          "lordActive": true,
+          "venusTransit": true,
+          "d9Jupiter": true,
+          "d9Venus": true,
+          "nodes": true,
+          "avSupport": true,
+          "sbcSupport": false,
+          "sbcProtected": true
+        },
+        "groups": {
+          "geometry": true,
+          "navamsa": true,
+          "slowTransit": true,
+          "av": true,
+          "sbc": false
+        },
+        "groupCount": 4,
+        "avFriction": true,
+        "sbcFriction": false,
+        "lords": [
+          "Mars",
+          "Venus",
+          "Venus",
+          "Moon"
+        ]
+      },
+      "strict": false,
+      "kp": true,
+      "slssl": true,
+      "geometry": true,
+      "navamsa": true,
+      "slow": true,
+      "av": true,
+      "protected": true,
+      "sbc": false,
+      "total": 9
+    },
+    {
+      "date": "2010-11-15",
+      "t": 1289813400000,
+      "a": {
+        "strict": false,
+        "kp": {
+          "NL": false,
+          "SL": false,
+          "SSL": true
+        },
+        "kpAny": true,
+        "flags": {
+          "strictDouble": false,
+          "extendedDouble": true,
+          "venusJupiter": true,
+          "dkActive": true,
+          "lordActive": true,
+          "venusTransit": true,
+          "d9Jupiter": false,
+          "d9Venus": true,
+          "nodes": true,
+          "avSupport": true,
+          "sbcSupport": true,
+          "sbcProtected": true
+        },
+        "groups": {
+          "geometry": true,
+          "navamsa": true,
+          "slowTransit": true,
+          "av": true,
+          "sbc": true
+        },
+        "groupCount": 5,
+        "avFriction": true,
+        "sbcFriction": false,
+        "lords": [
+          "Venus",
+          "Rahu",
+          "Mars",
+          "Mercury"
+        ]
+      },
+      "b": {
+        "strict": true,
+        "kp": {
+          "NL": false,
+          "SL": true,
+          "SSL": false
+        },
+        "kpAny": true,
+        "flags": {
+          "strictDouble": false,
+          "extendedDouble": false,
+          "venusJupiter": true,
+          "dkActive": true,
+          "lordActive": true,
+          "venusTransit": true,
+          "d9Jupiter": true,
+          "d9Venus": true,
+          "nodes": true,
+          "avSupport": true,
+          "sbcSupport": false,
+          "sbcProtected": true
+        },
+        "groups": {
+          "geometry": true,
+          "navamsa": true,
+          "slowTransit": true,
+          "av": true,
+          "sbc": false
+        },
+        "groupCount": 4,
+        "avFriction": true,
+        "sbcFriction": false,
+        "lords": [
+          "Mars",
+          "Venus",
+          "Venus",
+          "Mars"
+        ]
+      },
+      "strict": false,
+      "kp": true,
+      "slssl": true,
+      "geometry": true,
+      "navamsa": true,
+      "slow": true,
+      "av": true,
+      "protected": true,
+      "sbc": false,
+      "total": 9
+    },
+    {
+      "date": "2010-11-16",
+      "t": 1289899800000,
+      "a": {
+        "strict": false,
+        "kp": {
+          "NL": false,
+          "SL": false,
+          "SSL": true
+        },
+        "kpAny": true,
+        "flags": {
+          "strictDouble": false,
+          "extendedDouble": true,
+          "venusJupiter": true,
+          "dkActive": true,
+          "lordActive": true,
+          "venusTransit": true,
+          "d9Jupiter": false,
+          "d9Venus": true,
+          "nodes": true,
+          "avSupport": true,
+          "sbcSupport": true,
+          "sbcProtected": true
+        },
+        "groups": {
+          "geometry": true,
+          "navamsa": true,
+          "slowTransit": true,
+          "av": true,
+          "sbc": true
+        },
+        "groupCount": 5,
+        "avFriction": true,
+        "sbcFriction": false,
+        "lords": [
+          "Venus",
+          "Rahu",
+          "Mars",
+          "Mercury"
+        ]
+      },
+      "b": {
+        "strict": true,
+        "kp": {
+          "NL": false,
+          "SL": true,
+          "SSL": false
+        },
+        "kpAny": true,
+        "flags": {
+          "strictDouble": false,
+          "extendedDouble": false,
+          "venusJupiter": true,
+          "dkActive": true,
+          "lordActive": true,
+          "venusTransit": true,
+          "d9Jupiter": true,
+          "d9Venus": true,
+          "nodes": true,
+          "avSupport": true,
+          "sbcSupport": true,
+          "sbcProtected": true
+        },
+        "groups": {
+          "geometry": true,
+          "navamsa": true,
+          "slowTransit": true,
+          "av": true,
+          "sbc": true
+        },
+        "groupCount": 5,
+        "avFriction": true,
+        "sbcFriction": false,
+        "lords": [
+          "Mars",
+          "Venus",
+          "Venus",
+          "Mars"
+        ]
+      },
+      "strict": false,
+      "kp": true,
+      "slssl": true,
+      "geometry": true,
+      "navamsa": true,
+      "slow": true,
+      "av": true,
+      "protected": true,
+      "sbc": true,
+      "total": 10
+    },
+    {
+      "date": "2010-11-17",
+      "t": 1289986200000,
+      "a": {
+        "strict": false,
+        "kp": {
+          "NL": false,
+          "SL": false,
+          "SSL": true
+        },
+        "kpAny": true,
+        "flags": {
+          "strictDouble": false,
+          "extendedDouble": true,
+          "venusJupiter": true,
+          "dkActive": true,
+          "lordActive": true,
+          "venusTransit": true,
+          "d9Jupiter": false,
+          "d9Venus": true,
+          "nodes": true,
+          "avSupport": true,
+          "sbcSupport": true,
+          "sbcProtected": true
+        },
+        "groups": {
+          "geometry": true,
+          "navamsa": true,
+          "slowTransit": true,
+          "av": true,
+          "sbc": true
+        },
+        "groupCount": 5,
+        "avFriction": true,
+        "sbcFriction": true,
+        "lords": [
+          "Venus",
+          "Rahu",
+          "Mars",
+          "Ketu"
+        ]
+      },
+      "b": {
+        "strict": true,
+        "kp": {
+          "NL": false,
+          "SL": true,
+          "SSL": false
+        },
+        "kpAny": true,
+        "flags": {
+          "strictDouble": false,
+          "extendedDouble": false,
+          "venusJupiter": true,
+          "dkActive": true,
+          "lordActive": true,
+          "venusTransit": true,
+          "d9Jupiter": true,
+          "d9Venus": true,
+          "nodes": true,
+          "avSupport": true,
+          "sbcSupport": false,
+          "sbcProtected": true
+        },
+        "groups": {
+          "geometry": true,
+          "navamsa": true,
+          "slowTransit": true,
+          "av": true,
+          "sbc": false
+        },
+        "groupCount": 4,
+        "avFriction": true,
+        "sbcFriction": true,
+        "lords": [
+          "Mars",
+          "Venus",
+          "Venus",
+          "Mars"
+        ]
+      },
+      "strict": false,
+      "kp": true,
+      "slssl": true,
+      "geometry": true,
+      "navamsa": true,
+      "slow": true,
+      "av": true,
+      "protected": true,
+      "sbc": false,
+      "total": 9
+    },
+    {
+      "date": "2010-11-18",
+      "t": 1290072600000,
+      "a": {
+        "strict": false,
+        "kp": {
+          "NL": false,
+          "SL": false,
+          "SSL": true
+        },
+        "kpAny": true,
+        "flags": {
+          "strictDouble": false,
+          "extendedDouble": true,
+          "venusJupiter": true,
+          "dkActive": true,
+          "lordActive": true,
+          "venusTransit": true,
+          "d9Jupiter": false,
+          "d9Venus": true,
+          "nodes": true,
+          "avSupport": true,
+          "sbcSupport": true,
+          "sbcProtected": true
+        },
+        "groups": {
+          "geometry": true,
+          "navamsa": true,
+          "slowTransit": true,
+          "av": true,
+          "sbc": true
+        },
+        "groupCount": 5,
+        "avFriction": true,
+        "sbcFriction": true,
+        "lords": [
+          "Venus",
+          "Rahu",
+          "Mars",
+          "Ketu"
+        ]
+      },
+      "b": {
+        "strict": true,
+        "kp": {
+          "NL": false,
+          "SL": true,
+          "SSL": false
+        },
+        "kpAny": true,
+        "flags": {
+          "strictDouble": false,
+          "extendedDouble": false,
+          "venusJupiter": true,
+          "dkActive": true,
+          "lordActive": true,
+          "venusTransit": true,
+          "d9Jupiter": true,
+          "d9Venus": true,
+          "nodes": true,
+          "avSupport": true,
+          "sbcSupport": false,
+          "sbcProtected": true
+        },
+        "groups": {
+          "geometry": true,
+          "navamsa": true,
+          "slowTransit": true,
+          "av": true,
+          "sbc": false
+        },
+        "groupCount": 4,
+        "avFriction": true,
+        "sbcFriction": true,
+        "lords": [
+          "Mars",
+          "Venus",
+          "Venus",
+          "Rahu"
+        ]
+      },
+      "strict": false,
+      "kp": true,
+      "slssl": true,
+      "geometry": true,
+      "navamsa": true,
+      "slow": true,
+      "av": true,
+      "protected": true,
+      "sbc": false,
+      "total": 9
+    },
+    {
+      "date": "2010-11-19",
+      "t": 1290159000000,
+      "a": {
+        "strict": false,
+        "kp": {
+          "NL": false,
+          "SL": false,
+          "SSL": true
+        },
+        "kpAny": true,
+        "flags": {
+          "strictDouble": false,
+          "extendedDouble": true,
+          "venusJupiter": true,
+          "dkActive": true,
+          "lordActive": true,
+          "venusTransit": true,
+          "d9Jupiter": false,
+          "d9Venus": true,
+          "nodes": true,
+          "avSupport": true,
+          "sbcSupport": false,
+          "sbcProtected": true
+        },
+        "groups": {
+          "geometry": true,
+          "navamsa": true,
+          "slowTransit": true,
+          "av": true,
+          "sbc": false
+        },
+        "groupCount": 4,
+        "avFriction": true,
+        "sbcFriction": true,
+        "lords": [
+          "Venus",
+          "Rahu",
+          "Mars",
+          "Ketu"
+        ]
+      },
+      "b": {
+        "strict": true,
+        "kp": {
+          "NL": false,
+          "SL": true,
+          "SSL": false
+        },
+        "kpAny": true,
+        "flags": {
+          "strictDouble": false,
+          "extendedDouble": false,
+          "venusJupiter": true,
+          "dkActive": true,
+          "lordActive": true,
+          "venusTransit": true,
+          "d9Jupiter": true,
+          "d9Venus": true,
+          "nodes": true,
+          "avSupport": true,
+          "sbcSupport": true,
+          "sbcProtected": true
+        },
+        "groups": {
+          "geometry": true,
+          "navamsa": true,
+          "slowTransit": true,
+          "av": true,
+          "sbc": true
+        },
+        "groupCount": 5,
+        "avFriction": true,
+        "sbcFriction": true,
+        "lords": [
+          "Mars",
+          "Venus",
+          "Venus",
+          "Rahu"
+        ]
+      },
+      "strict": false,
+      "kp": true,
+      "slssl": true,
+      "geometry": true,
+      "navamsa": true,
+      "slow": true,
+      "av": true,
+      "protected": true,
+      "sbc": false,
+      "total": 9
+    }
+  ],
+  "policy": "Retrospective exploratory marriage audit. The couple and outcome were known before the rule geometry was chosen; the two celebrity cases are reused from Agent111, not independent holdout proof. Candidate-date counts are not accuracy, probability, or false-positive rates. Nearby dates are not verified event-free controls. No production rules changed."
+}

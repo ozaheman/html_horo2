@@ -1,0 +1,11 @@
+# Agent116 — BNN + Ashtakavarga career-history verification
+
+Fixed retrospective Native A (1977-10-07 23:45 IST Mumbai), with 16 reported local-noon samples across four registration, resignation and licensing envelopes, and 60 surrounding unverified samples for each envelope (240 exposures, not necessarily unique dates). Lahiri, mean nodes, bundled Swiss Ephemeris. GST noon assumed; neither event clock nor city was confirmed.
+
+The prior Agent114 pairs remain fixed: registration/licence Saturn–Mercury, Saturn–Venus, Mercury–Sun; resignation Saturn–Ketu, Saturn–Moon, Saturn–Mercury. In the established strict screen a natal core link (1/5/9) must exist, and Jupiter or Saturn must share a core sign relation to an anchor with BAV >=5. An additional diagnostic requires its active Kaksha contributor, without modifying the original rule. 2nd/12th adjacent links, same-sign nodes and 7th opposition are separate contextual diagnostics. Close conjunctions <=5° are listed descriptively; three fixed <=3° explorations tally the degree contacts Jupiter/Jupiter, Jupiter/Mars and Ketu/Venus, not fitted production criteria. Nearby samples are not confirmed negative controls.
+
+All seven BAVs and classical SAV (337 fixed total) use the original Agent99 engine. Node BAV not assigned. BAV bands 0–3 low, 4 mixed, 5–8 supportive, SAV <25 low, 25–29 medium, >=30 strong follow the user's uploaded Ashtakavarga guide; they are not event probabilities. Kaksha uses the natal contributor list and exact transit longitude. Degree contact, sign link, transit points, and natal varga evidence are distinct.
+
+Result: strict BNN + BAV matches zero of four envelopes (0/16 noon samples), including zero nearby. The broader Jupiter 6/8 and Saturn 3/8 condition persists at all 16 reported samples and all 240 adjacent exposures. Node same-sign and J/S opposition also persist across all. Jupiter within 3° of natal Jupiter occurs first registration and resignation; Jupiter within 3° of natal Mars in all 13 October samples, but also 36/60 adjacent October samples; further independent validation needed. No production changes.
+
+Run TZ=UTC node tools/agent116_bnn_av_study.js; full data docs/agent116/study.json. Test node tests/ASTRO_AGENT116_BNN_AV_TEST.js.
