@@ -10,6 +10,6 @@ function extract(name){let i=source.indexOf('function '+name+'('),c=source.index
  ${source.match(/const SWE_PDB = \{[^\n]+\};/)[0]}
  ${['getAyanamsa','toSid','isRetrograde','computeAll'].map(extract).join('\n')} return computeAll;`;
  const computeAll=new Function(code)();let n=0,max=0;
- for(let i=0;i<a.count;i+=Math.floor(a.count/24)){const j=(a.start+i*86400000)/86400000+2440587.5,z=computeAll(j,'lahiri',1,'swiss');for(let k=0;k<names.length;k++){const p=names[k],s=b.readDoubleLE(i*a.stride+k*8),retro=!!(b.readUInt16LE(i*a.stride+72)&(1<<k));let err=Math.abs(s-z[p].sid);max=Math.max(max,err);assert.ok(err<1e-9,p+' '+i+' '+err);assert.equal(retro,z[p].retro);n++;}}
- console.log('PASS',n,'archived longitudes + retro flags match production Swiss calculateAll; max degree difference',max);
+ for(let i=0;i<a.count;i+=Math.floor(a.count/24)){const j=(a.start+i*86400000)/86400000+2440587.5,z=computeAll(j,'lahiri',1,'swiss');for(let k=0;k<names.length;k++){const p=names[k],s=b.readDoubleLE(i*a.stride+k*8),retro=a.nodeMode==='mean'&&['Rahu','Ketu'].includes(p)?true:!!(b.readUInt16LE(i*a.stride+72)&(1<<k));let err=Math.abs(s-z[p].sid);max=Math.max(max,err);assert.ok(err<1e-9,p+' '+i+' '+err);assert.equal(retro,z[p].retro);n++;}}
+ console.log('PASS',n,'archived longitudes + effective retro flags (mean-node normalization) match production Swiss calculateAll; max degree difference',max);
 })().catch(e=>{console.error(e);process.exit(1)});

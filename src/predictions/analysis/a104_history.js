@@ -8,7 +8,7 @@ const allowed=e=>e&&['timed','variant'].includes(e.kind);
 function archive(r){const a=root.AGENT104_NOON_ARCHIVE;return a&&r.a99?.status==='calculated'&&r.a99.ayan===a.ayan&&r.a99.nodeMode===a.nodeMode&&r.a99.ephemeris===a.ephemeris?a:null;}
 function archivePoint(r,t){const a=archive(r);if(!a||!F(t)||t<a.start||t>a.last||(t-a.start)%DAY!==0)return null;
  if(!decoded){const raw=typeof root.atob==='function'?root.atob(a.data):null;if(raw===null)return null;const b=Uint8Array.from(raw,c=>c.charCodeAt(0));if(b.byteLength!==a.count*a.stride)throw Error('Historical archive size mismatch');decoded=new DataView(b.buffer);}
- const i=(t-a.start)/DAY,offset=i*a.stride,flags=decoded.getUint16(offset+72,true),positions=Object.fromEntries(a.names.map((g,k)=>[g,{sid:decoded.getFloat64(offset+k*8,true),retro:!!(flags&(1<<k))}]));
+ const i=(t-a.start)/DAY,offset=i*a.stride,flags=decoded.getUint16(offset+72,true),positions=Object.fromEntries(a.names.map((g,k)=>[g,{sid:decoded.getFloat64(offset+k*8,true),retro:a.nodeMode==='mean'&&['Rahu','Ketu'].includes(g)?true:!!(flags&(1<<k))}]));
  return {at:t,positions,source:a.source,archive:true};
 }
 function avAt(r,t,live){if(!F(t))return null;let p;try{p=A()?.get(r.a99,t,!!live);}catch(_){}return p?.at===t?p:archivePoint(r,t);}

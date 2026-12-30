@@ -18,7 +18,7 @@ const AL={
  construction:'starting new construction for home|start construction|construct home|constructing new house|building a house|home construction|home renovation',
  property_sale:'selling house|sell house|property sell|property sale|sell property',
  property_booking:'book property|property booking',purchase_agreement:'home purchase agreement|property agreement',property_registration:'property registration|registration of house',property_possession:'possession of home|get keys|property possession',
- relocation:'move house|moving home|relocation|change residence',business_launch:'starting business|start business|business launch|new business',
+ relocation:'move house|moving home|relocation|change residence|residential relocation|moving residence|moving to new home|moving to another city|relocate|change of residence',business_launch:'starting business|start business|business launch|new business',
  business_contract:'sign contract|sign agreement|business deal|business contract|commercial agreement',
  project_award:'get project|winning big project|project award|tender award|getting project',project_commission:'client appointment|project commission',
  staff_recruitment:'hiring staff|recruit staff|staff recruitment|hire employees|getting staff',
@@ -32,14 +32,14 @@ const AL={
  college_enrollment:'college enrollment|college enrolment',examination:'exam|examination|sit exam|taking exam',higher_education:'graduation|degree completion|higher education',
  children:'child birth|childbirth|birth of child|have a baby|have a child|getting pregnant|pregnancy|conception',
  hospitalization:'hospitalization|hospitalisation|hospital admission|being hospitalized|be hospitalized|going to hospital',
- recovery:'getting recovery coming from hospital|recovery|recover from illness|recovery from hospital|medical recovery',
+ recovery:'getting recovery coming from hospital|recovery|recover from illness|recovery from hospital|medical recovery|hospitalization recovery|hospitalisation recovery|post hospitalization recovery|recovery after hospitalization|hospital recovery|recovery from hospitalization',
  hospital_discharge:'hospital discharge|getting discharged|return home from hospital|getting out of hospital',
- custody_entry:'going to jail|go to jail|jail|prison|arrest|imprisonment|going to prison',custody_release:'getting out of jail|get out of jail|jail release|prison release|release from prison',
+ custody_entry:'going to jail|go to jail|jail|prison|arrest|imprisonment|going to prison|jail admission|custody entry|jail entry|prison entry',custody_release:'getting out of jail|get out of jail|jail release|prison release|release from prison',
  bail_granted:'getting bail|get bail|bail|bail granted',bail_application:'bail application|apply for bail',bail_release:'release on bail',bail_refused:'bail refused|bail denied',bail_revoked:'bail revoked',
- court_win:'winning court case|win court case|court win|winning a court case',court_loss:'losing court case|lose court case|court loss',
+ court_win:'winning court case|win court case|court win|winning a court case|court case winning|court case win|favorable ruling',court_loss:'losing court case|lose court case|court loss|losing a court case|court case losing|court case loosing|court case loss|adverse ruling|loosing court case',court_mixed:'court case mixed|mixed court ruling|partial court victory|mixed ruling',
  share_market_gain:'share market gain|stock profit|sharemarket gain|stock market gain',share_market_loss:'sharemarket loss|share market loss|stock market loss',
  divorce:'divorce|separation from spouse',visa_approval:'visa approval|get visa|visa approved',visa_application:'visa application|visa paperwork',
- permanent_relocation:'move abroad|settlement planning|permanent relocation',other_award:'award|recognition',family_ceremony:'family function|family ceremony'
+ permanent_relocation:'move abroad|settlement planning|permanent relocation|overseas relocation|permanent settlement|international relocation',other_award:'award|recognition',family_ceremony:'family function|family ceremony'
 };
 // Additional user-sourced variants: compare strict and anchor screens using unchanged A82 gate algorithm.
 // Core/signature choices are explicit implementation assumptions, not classical proof.

@@ -1,0 +1,16 @@
+{
+  "version": 120,
+  "frozenBeforeCalculation": true,
+  "selection": "Four new people not found by name in existing src/predictions/analysis JS/JSON case data; convenience selection before calculation. No study result used to select them. AA = quoted birth record; A = news report. Astro-Databank indexed results available, direct page open challenged by site; birth certificates not inspected. Event date sources separate.",
+  "excluded": [
+    {"name":"Grace Kelly","reason":"Already present in earlier Agent84/85/109 data"},
+    {"name":"Julia Roberts","reason":"Already present in earlier Agent84/85/109 data"},
+    {"name":"Bette Midler","reason":"Contemporaneous UPI report dated Dec 16 says Saturday (Dec 15); later interview reports anniversary Dec 16. Exact date inconsistent."}
+  ],
+  "cases":[
+    {"id":"streisand","name":"Barbra Streisand","date":"1942-04-24","time":"05:08","utcOff":-4,"lat":40.6333333333,"lon":-73.9333333333,"city":"Brooklyn, New York","rating":"AA","source":"https://www.astro.com/adbvip/adbvip_04_24.htm?lang=p&nho2=860353","event":{"route":"marriage","date":"1998-07-01","zone":"America/Los_Angeles","description":"Wedding to James Brolin, Malibu","source":"https://time.com/archive/6920283/mr-and-mrs-barbra-streisand/"}},
+    {"id":"harrison-ford","name":"Harrison Ford","date":"1942-07-13","time":"11:41","utcOff":-5,"lat":41.85,"lon":-87.65,"city":"Chicago, Illinois","rating":"AA","source":"https://www.astro.com/adbvip/adbvip_07_13.htm?lang=r&nho2=188&nhor=188&pa=nmo","event":{"route":"marriage","date":"2010-06-15","zone":"America/Denver","description":"Wedding to Calista Flockhart, Santa Fe","source":"https://www.cbsnews.com/news/nm-gov-harrison-ford-marries-calista-flockhart/"}},
+    {"id":"gerald-ford","name":"Gerald Ford","date":"1913-07-14","time":"00:43","utcOff":-6,"lat":41.2666666667,"lon":-95.9333333333,"city":"Omaha, Nebraska","rating":"AA","source":"https://www.astro.com/astro-databank/Ford%2C_Gerald?lang=p&nho2=427770&nhor=427770","event":{"route":"appointment","date":"1974-08-09","zone":"America/New_York","description":"Swearing-in as 38th US President","source":"https://www.inaugural.senate.gov/swearing-in-of-ford/","controlScope":"Unique first accession to this specific presidency; surrounding dates are non-accension dates for this named office only, not general career-event-free days."}},
+    {"id":"trudeau","name":"Justin Trudeau","date":"1971-12-25","time":"21:27","utcOff":-5,"lat":45.4166666667,"lon":-75.7,"city":"Ottawa, Ontario","rating":"A","source":"https://www.astro.com/astro-databank/Trudeau%2C_Justin","event":{"route":"appointment","date":"2015-11-04","zone":"America/Toronto","description":"Commencement of 29th Canadian ministry as Prime Minister","source":"https://www.ourcommons.ca/procedure/procedure-and-practice-3/app06-e.html","controlScope":"Unique start of the named ministry; nearby dates do not start that ministry, but may contain other career events."}}
+  ]
+}

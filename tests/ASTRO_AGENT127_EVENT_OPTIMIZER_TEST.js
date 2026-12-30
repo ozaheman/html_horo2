@@ -1,0 +1,41 @@
+'use strict';
+const A=require('assert/strict');global.window=global;
+const O=require('../src/predictions/analysis/a127_event_optimizer'),d=require('../docs/agent127/study.json');
+A.equal(d.development.length,18);A.equal(d.holdout.length,35);A.equal(d.errors.length,0);
+const names=new Set(d.development.map(x=>x.name));A.ok(d.holdout.every(x=>!names.has(x.name)));A.equal(d.productionWeightsChanged,false);
+for(const c of [...d.development,...d.holdout]){A.equal(c.rows.length,7);A.equal(c.rows.filter(x=>x.inside).length,1);A.ok(c.rows.every(x=>new Date(x.t).getUTCHours()===12));}
+A.deepEqual(O.audit(d.development,d.holdout),d.summary);
+A.equal(d.summary.marriage.chosen,'kpNL');A.equal(d.summary.marriage.holdoutComparison.eventHits,2);A.equal(d.summary.marriage.holdoutComparison.baseHits,6);
+A.equal(d.summary.career.chosen,'mudda');A.equal(d.summary.career.holdoutComparison.eventHits,4);A.equal(d.summary.career.holdoutComparison.baseHits,4);
+A.equal(d.summary.property.chosen,'kpSL');A.equal(d.summary.vehicle.holdoutComparison.n,0);A.equal(d.summary.business.chosen,'kpSL');
+// No holdout influence on selection and equal cluster weighting.
+A.equal(O.audit(d.development,[]).marriage.chosen,d.summary.marriage.chosen);
+A.equal(O.apply({kpSL:false,gochar:null},'slGochar'),false);A.equal(O.apply({kpSL:true,gochar:null},'slGochar'),null);A.equal(O.apply({kpSL:true,gochar:null,varga:true},'slEither'),true);A.equal(O.apply({kpSL:true,gochar:null,varga:false},'slEither'),null);
+A.throws(()=>O.apply({},'unknown'));
+const make=(id,cluster,a,b)=>({id,cluster,group:'marriage',rows:[{inside:true,flags:{kpSL:a,kpNL:b}},...Array.from({length:6},()=>({inside:false,flags:{kpSL:false,kpNL:false}}))]});
+const pairs=[make('a','family',false,true),make('b','family',false,true),make('c','other',true,false)];A.equal(O.compare(pairs,'kpNL').delta,0);A.equal(O.select(pairs).chosen,'kpSL');
+const unknown=make('x','x',null,true);A.equal(O.compare([unknown],'kpNL').n,0);
+const t=Date.parse('2026-12-30T00:00:00+04:00'),DAY=86400000;
+const c={route:{cusp:7,core:[2,7,11],id:'marriage'},planets:{}},p={core:[2,7,11],aux:[],negative:[1,6],direction:true,source:'test'},n={full:false,anyCore:true,lords:{CSL:'Venus'},sets:{CSL:[7]},layers:{CSL:{core:[7],negative:[]}}},item={id:'marriage',label:'Marriage',lane:{c,label:'Test lane'},e:{kind:'timed'},p,n},r={reference:t,a82:{tree:[]}};
+global.AGENT122_CALENDAR={allowed:()=>['marriage'],catalog:()=>({items:[item]})};
+global.AGENT125_PRECISE={PLANETS:[],context:()=>({})};global.AGENT82_EVENT_CASCADE={active:()=>({md:'Jupiter',ad:'Venus',pd:'Saturn',sd:'Mercury'})};
+global.AGENT110_SCORE={policy:()=>p,natal:()=>n,evaluate:()=>({production:false})};
+const chain={match:true,covered:[2,7,11],missing:[],resultant:{positive:6,penalty:-2,net:4},rows:['MD','AD','PD','SD'].map(level=>({level,houses:[7],added:[7]}))};
+global.AGENT111_CALIBRATION={noon:x=>Math.floor((x+14400000)/DAY)*DAY-14400000+DAY/2,observe:()=>({chains:{SL:chain,NL:chain,SSL:chain},methods:{bnn:true,bav:false,varga:true,mudda:true},production:false}),chain:()=>chain,pointAt:(_r,time)=>({at:time,source:'Synthetic'})};
+global.AGENT126_GOCHAR={evaluate:()=>({flags:{double:true,composite:false,pinda:true}})};
+A.equal(O.context(r,{...item,id:'hospitalization'}),null);A.equal(O.context(r,{...item,e:{historicalOnly:true}}),null);
+const x=O.observe(r,item,t,{at:t,source:'Synthetic'},true,true);A.equal(x.flags.gochar,true);A.equal(x.stage.chains.SL.resultant.net,4);
+const miss=O.observe(r,item,t,null);A.equal(miss.flags.gochar,null);A.equal(miss.flags.kpSL,true);
+global.AGENT127_AUDIT_DATA=d;require('../src/predictions/ui/a127_event_optimizer_ui');const U=global.AGENT127_UI;
+A.match(U.groupAudit('marriage'),/Reserved archived cases/);A.match(U.detail(item,x,'kpSL'),/Resultant house evidence/);A.match(U.frame(r),/Find matching dates/);
+(async()=>{const z=await O.scan(r,item,t,t+4*DAY,'slGochar',{provider:time=>({at:time,source:'Synthetic'})});A.equal(z.summary.matched,4);A.equal(z.summary.total,4);A.match(O.csv(z),/Production gate/);
+await A.rejects(O.scan(r,item,t,t+367*DAY,'kpSL'));await A.rejects(O.scan(r,item,t,t+DAY,'kpSL',{cancel:()=>true}));
+ // UI mock exercises input, run, drill-down and cancellation.
+ const vals={item:'marriage',query:'',start:'2026-12-30',end:'2027-01-03',recipe:'kpSL',filter:'met'},elements={};
+ const el=k=>elements[k]??={value:vals[k]??'',innerHTML:'',textContent:'',disabled:false,listeners:{},addEventListener(n,f){this.listeners[n]=f;}};
+ const host={isConnected:true,querySelector(sel){return el(sel.match(/data-o="([^"]+)"/)[1]);}};
+ const panel=U.mount(host,r,{live:true});A.ok(panel);await el('run').listeners.click();A.match(el('results').innerHTML,/Daily samples/);A.equal(el('csv').disabled,false);
+ el('results').listeners.click({target:{closest:()=>({dataset:{oInspect:String(t+DAY/2)}})}});A.match(el('detail').innerHTML,/Natal promise/);
+ el('cancel').listeners.click();A.match(el('status').textContent,/Stopped/);A.equal(el('csv').disabled,true);
+ console.log('PASS Agent127 18 development / 35 reserved archive records, frozen recipe parity, grouped selection, unknown handling, route guards, sampled scan, CSV and interactive UI mock');
+})().catch(e=>{console.error(e);process.exitCode=1;});

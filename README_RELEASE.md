@@ -1,3 +1,144 @@
+# Agent135 — Event discrimination and timing precision
+Version 135.0.0 · 31 December 2026
+
+Predictions → Type an event · past & upcoming → Event timing explorer → Differentiate similar activities. Select the activity and comparison, date range, separate baseline/alternate formulas, a timing layer (SL/NL/SSL), MD/AD/PD/SD depth, and independent natal gate. Review shared versus distinguishing houses, compare exact intervals and their exposure, inspect period lord evidence and separate D1/karaka/varga/BNN/BAV/Kaksha/Mudda observations, and export CSV. Precise Gochar/SBC handoff uses the selected baseline event geometry. Practical milestone questions are unscored. No original prediction rule, weight, or historical-only route policy changed.
+
+Eight newly sourced dated records: three primary AA-rated asset purchases, four stage/proxy records, and one A-rated secondary purchase. One person (Nixon) is already in the wider registry; the asset dates are new to this study. Five Agent134 records replayed, 793 event-day/nearby-day observations, 88 birth-clock scenarios, 14 native/partner smoke observations. Original and alternative KP SL/NL/SSL full-SD rules miss all three primary asset dates. Jupiter varga selected-only matches two, Saturn varga one, but nearby exposures are broad (91/180 and 58/180). No new calibrated probability or production change.
+
+Validation: 25 executable regression scripts pass; 12 legacy scripts require missing report fixtures or command-line fixture paths. Agent104 historical archive test now mirrors the existing mean-node normalized retro flags; 225 longitude/flag checks pass (no production code changed). Graphical browser testing was unavailable. See docs/agent135/README.md.
+
+---
+
+# Agent134 — Event-specific KP rule refinement
+Version 134.0.0 · 30 December 2026
+
+Predictions → Type an event · past & upcoming → Event timing explorer → Compare event-specific KP house rules. Choose one of eight activities; compare the existing core with fixed source-derived or explicitly exploratory alternatives. Select an independent timing layer/depth and natal gate, inspect exact matched/not-met/unknown intervals and noon transit cross-checks; export all intervals.
+
+Five newly sourced exact-day records from four AA-rated birth profiles, 305 observations, plus separate replay of 652 previous observations. No new production or baseline SL full SD matches on these five dates; baseline SSL full SD matches two. A broad alternate career group hits one appointment but also all comparison dates for the same person. No empirical evidence that a revised house set improves timing. No new exact property/vehicle dates; ranges remain exposure-only. See docs/agent134/README.md for source provenance and full audit. Original production gates untouched.
+
+---
+
+# Agent133 — Exact-day missed-event diagnosis
+Version 133.0.0 · 30 December 2026
+
+Predictions → Type an event · past & upcoming → Event timing explorer → Why did an event match or miss? · exact Dasha diagnosis. Reuse the activity and dates, choose a fixed comparison and inspect each exact Dasha partition, natal evidence and the separate noon transits. Export matched and unknown hours as CSV; use the existing precise Gochar/SBC handoff to examine shorter intervals.
+
+All nine exact recorded dates fail the original natal full-CSL gate. SL, NL and SSL full SD chains match 2, 1 and 3 of nine dates respectively; one-core SL MD eligibility is 8/9 but broad in adjacent dates. Relaxing core coverage does not establish a better timing method. The two previously inspected cohorts remain separate. No new independently verified dates, weights, forecast probabilities or production gates. See docs/agent133/README.md for the audit and reproduction.
+
+---
+
+# Agent132 — Ashtakavarga event-specific timing refinement
+Version 132.0.0 · 30 December 2026
+
+Predictions → Type an event · past & upcoming → Event timing explorer → Ashtakavarga timing refinement. Compare 19 fixed recipes by MD/AD/PD/SD and NL/SL/SSL on shared exact GST-noon observations. Inspect independent planetary BAV, Kaksha, same-anchor Jupiter/Saturn and BNN/Gochar; keep matched, excluded and unknown dates visible. Open precise Gochar/SBC from a sampled date; six optional boundary filters use existing Kaksha crossings and live ephemeris. No production gating or weights changed.
+
+Fresh four profiles, four exact-day observations and two imprecise ranges; 316 daily observations, plus 336 separately rerun Agent131 samples. Primary BAV+Kaksha retained 1/4 fresh actual dates and reduced named-instance pre-event matches from 22/120 to 17/120; sample too small for estimated probabilities. See docs/agent132/README.md for sources, measurement and test limitations.
+
+---
+
+# Agent131 — Ashtakavarga v5 Phaladesh & independent pilot
+Version 131.0.0 · 30 December 2026
+
+Open **Predictions → Ashtakavarga · Phaladesh, Pinda & timing**. Load a date/time and, optionally, an event. The existing detailed report contains the new V5 Dasha qualification, Gochar/Vedha/Kaksha, Sade Sati, 12-house profile, expanded planet interpretations, separate Lagna 49/386 scheme, relative gains, directions, life phases, formation checks, V5 Pinda and historical audit. Print from the existing report controls. The original 337 SAV and production event gates are unchanged.
+
+See `docs/agent131/README.md` for the rule coverage, source-specific alternatives, results, caveats and reproduction command. Agent130's five-person legal research is preserved in `docs/agent130/`. Clinical/legal/mortality/fertility/financial-outcome claims are not presented as personal predictions. Childbirth historical evidence is record-only. No validated prediction percentages.
+
+---
+
+# Agent129 — Adaptive three-stage event timing
+Version 129.0.0 · 30 December 2026
+
+- Predictions → Type an event · past & upcoming → Event timing explorer. Shared activity search/date range, adaptive exact MD–AD–PD–SD intervals, full and partial core status, supporting and opposing house points, separate natal CSL/NL/SL/SSL and production gate, five non-vetoing family confirmations, baseline/adaptive rank comparison. Click Inspect → Open precise Gochar / SBC for a prefilled seven-day neighborhood. Legacy daily recipes remain in the same explorer.
+- Reused 53 dated archival records, 3,233 UTC-noon comparison dates, 371 prior-rule parity comparisons. MD-eligible recorded dates: 16 full and 24 partial; 13 outside. Among 40 ranked cases, 19 improve, 16 worsen, five tie. This is not a fresh holdout and no original production weighting changed. See docs/agent129/README.md.
+
+---
+
+# Agent128 — Event-specific transit timing refinement
+Version 128.0.0 · 30 December 2026
+
+- Predictions → Gochar · Live transits → Open Gochar event timing and guide validation → Precise Gochar timing → Event-specific transit refinement. Load event planets/varga, compare all screens, optionally require selected filters, resolve up to 31 days. Inspect individual Jupiter, Saturn, Rahu/Ketu, same-anchor pairs, projected event varga and fast-planet/karaka triggers. MD–AD–PD–SD duration comparison and existing local SBC shortlist are available. 
+- 53 reused exact-date archival records, 371 UTC calendar days, 66,630 direct flag parity checks, two separately evaluated range-only records and D7 retrospective family-event observations. Strict filters reduce window exposure but miss recorded dates. No production scoring changes or predicted probabilities. See docs/agent128/README.md.
+
+---
+
+# Agent127 — Event-specific evidence optimization
+Version 127.0.0 · 30 December 2026
+
+- Predictions → Type an event · past & upcoming → Event-specific evidence report. Search ordinary activities, select the date range and one of 19 comparison recipes, examine positive and competing houses by natal and Dasha level, inspect separate BNN, BAV, Gochar double transit, relevant varga, composite, Pinda and annual Mudda flags. Daily GST-noon samples, not exact continuous intervals; CSV and held-out audit included.
+- 18 reused development profile-event records and 35 reserved archived profile-event records. Frozen development selection; reserved marriage results 2/15 vs 6/15 baseline, career 4/15 vs 4/15. No genuinely new independent cases or verified non-event days; no production rules changed. See docs/agent127/README.md.
+
+---
+
+# Agent126 — Advanced Gochar and Ashtakavarga integration
+Version 126.0.0 · 30 December 2026
+
+See docs/agent126/README.md for workflow, rule conventions, historical comparison and validation. Gochar precise explorer now includes Guide v2 composite, Pinda, D9 SAV overlay, expanded slow-transit screens, long-range month shortlist, and optional boundary-aware filters. Production prediction rules and weights remain unchanged.
+
+# Agent125 — Boundary-refined Gochar event timing
+Version 125.0.0 · 30 December 2026
+
+- Predictions → Gochar · Live transits → Open Gochar event timing and guide validation → Precise Gochar timing. Select ordinary activity, up to 31 days, selected transit planets, varga, aspect orb, KP layer/depth and natal gate. Resolves bracketed Rashi, Nakshatra/Pada, SL/SSL, Kaksha, varga and natal karaka aspect-orb crossings (≤30 seconds, risk of missed brief reversals), exact Dasha partitions, rule-matching durations, interval inspection, crossings/interval CSV.
+- Darakaraka for relationship routes (seven classical grahas, smallest sign degree, arcsecond tie unresolved), separate natural karaka contacts and direct Jupiter/Saturn focal house aspects. Inspect a candidate and explicitly select actual place/activity for optional existing SBC Muhurta midpoint or 30-minute first-24-hour samples.
+- 16 reused recorded dates + two partner observations, 108 nearby unverified profile-days. 1,002 real crossing brackets; 1,810 interval pieces, 6,968 exact query calls, 17,270 rule-state comparisons with no mismatch in 1,727 direct 15-minute event-day observations. No independent calibration, no new production weights. See docs/agent125/README.md and report.html.
+
+---
+
+# Agent124 — Gochar transit and guide validation
+Version 124.0.0 · 30 December 2026
+
+- Predictions → Gochar · Live transits → **Open Gochar event timing and guide validation**, or Report centre → Gochar · selected transit. Select event, exact instant/period, KP NL/SL/SSL, MD–SD, natal gate and node aspect convention. Inspect and filter 6/12/24-hour observations with CSV and print.
+- AD-lord natal occupation/ownership/aspects/D9 and 16 vargas; exact natal star versus AD-ruled star; focal-house lord/Jupiter contacts and same-target double transits; natal/transit overlay, dual Lagna/Moon, SAV/BAV/Kaksha, BNN, Mudda, divisional and SBC flags. No new production weighting or predictive probabilities.
+- Calculated guide example (22 May 2024; noon IST assumed; Aquarius Lagna assumed) confirms Mars/Rahu Pisces, Jupiter Taurus and Saturn Aquarius. Corrected mean-node retrograde and measured true-node motion.
+- 16 reused exact historical records, 960 nearby unverified days, 490 profile-specific marriage samples; 1,466 KP, 39,582 subdivision and 13,194 D9 parity checks, 180 node-motion checks. No new independent events. See `docs/agent124/README.md` and `report.html`.
+
+---
+
+# Agent123 — Event sequence and resultant analysis
+Version 123.0.0 · 30 December 2026
+
+- Predictions → **Event sequences · ordered timing** → Stage-by-stage event sequence. Choose a loaded profile, six workflow templates, GST dates (up to 366 days), KP layer, depth, natal screen and minimum/maximum gap. Scan exact Dasha partitions; compare each stage's independent rule windows against those compatible with the modeled sequence.
+- Unmodeled/record-only milestones remain unassessed. Equivalent and nested rules are marked rather than counted as independent support. Enter optional observed stage dates, inspect the exact selected interval's KP and available Agent117 context, print or export CSV. Legacy Agent91 remains under an expandable stricter non-overlap mode.
+- Retrospective civil/wedding: Native A SSL and Native B SL match both known Mumbai dates; the same broad marriage geometry covers all 245 comparison days in those layers, so it does not narrow the dates. These are reused reports, not validated stage-specific timing. Four archived company/career records reviewed without inferring causal linkage or future outcomes.
+- 1,500 brute-force feasibility checks, 42 profile calculations, six workflow templates. See `docs/agent123/README.md` and `report.html`. No production weights or rules changed and no calibrated event probabilities.
+
+---
+
+# Agent122 — Simultaneous life-event calendar
+Version 122.0.0 · 30 December 2026
+
+- Predictions → Automatic event window review → **Simultaneous life-event calendar**. Compare one loaded profile at a time, 50 ordinary activity labels, up to 366 days, using the same exact Dasha intervals. Choose NL/SL/SSL, MD/AD/PD/SD and natal screen; use presets or custom selection, chronological filter and monthly exposure.
+- Separate identical/nested rule geometry, non-nested co-matches, opposing links and unknowns. Inspect exact interval evidence, midpoint multi-system context, route durations and CSV. No change to production rules or weights.
+- Retrospective: 16 exact and two range records reused; no new independent cases. SSL recorded-rule match 7/16, but non-nested co-matches occur on 16/16 exact dates and 901/960 unverified nearby dates. No verified simultaneous outcomes or calibrated probabilities.
+- See `docs/agent122/README.md`, reproducible study and standalone report.
+
+---
+
+# Agent121 — Event discrimination and timing refinement
+Version 121.0.0 · 30 December 2026
+
+- Predictions → Event Timing Explorer → select an ordinary supported activity → **Which related activity is supported?** Select cohort, KP layer, depth and up to 366 days. Compare exact candidate windows, inspect distinct/shared links and multi-system context at the selected interval midpoint. Dates are GST; end is exclusive.
+- Eight groups, fixed comparator routes; no changes to production rules. Same core / both match, unresolved, selected-only weak and distinct rules are shown separately; an MD match is eligibility only. Medical/legal and consequential outcome routes remain documented-history only. Employment resignation, company registration and trade licence are only included in the retrospective study, as in Agent117.
+- Audit of 19 previously recorded dated events and three ranges; no new independent cases. SL 3/19 distinct, 1/19 overlap; SL distinct 122/1140 nearby days. SSL 5/19 distinct, 273/1140 nearby. No method put the actual day in the margin top decile. Nearby days are not verified negatives; no validated probabilities.
+- Standalone `docs/agent121/report.html`; raw `docs/agent121/daily.json`; reproduce with `TZ=UTC node tools/agent121_event_discrimination_study.js`. Read `docs/agent121/README.md` for limitations.
+
+---
+
+# Agent120 — Event rule discrimination
+Version 120.0.0 · 30 December 2026
+
+- Open `index.html` using the existing local server workflow. In Predictions → Event Timing Explorer, select an activity; the historical evidence section now shows Agent120 with paired natal gates, KP geometry, NL/SL/SSL, MD/AD/PD/SD and clock-sensitivity details.
+- Separate four new retrospective public cases, 19 exact records and 3 interval records; 171 sensitivity scenarios. Compare date rank and daily exposure, not probability. A standalone audit is in `docs/agent120/report.html`.
+- A user-confirmed past comparison interval audit is available on supported ordinary event routes. Health and legal milestones remain historical-record-only. No production weights, route rules or numeric future-event probabilities changed.
+- All raw reported metrics reproduced by Node tests; Agent112–120 regression suites passed. Browser executable unavailable for full UI testing. See `docs/agent120/README.md` for reproduction and limitations.
+
+---
+
+# Agent119 · Historical method comparison (119.0.0)
+
+See [Agent119 study and instructions](docs/agent119/README.md). Added explicit event stages, retrospective method rankings, tied-date discrimination and paired leave-one-group-out testing. No change to fixed weights or production rules; medical and legal outcomes remain documented history only.
+
+---
+
 # Agent112 · Marriage timing research (112.0.0)
 
 Open **Predictions → Type an event · past & upcoming → marriage → Historical evidence and calibration → Agent112 · Marriage timing research**.

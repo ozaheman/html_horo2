@@ -1,0 +1,518 @@
+{
+  "development": [
+    {
+      "id": "ball",
+      "name": "Lucille Ball",
+      "route": "marriage",
+      "date": "1940-11-30",
+      "cluster": "Lucille Ball"
+    },
+    {
+      "id": "brown",
+      "name": "Gordon Brown",
+      "route": "appointment",
+      "date": "2007-06-27",
+      "cluster": "Gordon Brown"
+    },
+    {
+      "id": "sturgeon",
+      "name": "Nicola Sturgeon",
+      "route": "appointment",
+      "date": "2014-11-20",
+      "cluster": "Nicola Sturgeon"
+    },
+    {
+      "id": "child",
+      "name": "Julia Child",
+      "route": "product_launch",
+      "date": "1963-02-11",
+      "cluster": "Julia Child"
+    },
+    {
+      "id": "chirac",
+      "name": "Jacques Chirac",
+      "route": "appointment",
+      "date": "1995-05-17",
+      "cluster": "Jacques Chirac"
+    },
+    {
+      "id": "bloomberg",
+      "name": "Michael Bloomberg",
+      "route": "appointment",
+      "date": "2002-01-01",
+      "cluster": "Michael Bloomberg"
+    },
+    {
+      "id": "armani",
+      "name": "Giorgio Armani",
+      "route": "business_launch",
+      "date": "1975-07-24",
+      "cluster": "Giorgio Armani"
+    },
+    {
+      "id": "blair",
+      "name": "Tony Blair",
+      "route": "marriage",
+      "date": "1980-03-29",
+      "cluster": "Tony Blair"
+    },
+    {
+      "id": "aniston",
+      "name": "Jennifer Aniston",
+      "route": "marriage",
+      "date": "2000-07-29",
+      "cluster": "Jennifer Aniston"
+    },
+    {
+      "id": "native-0",
+      "name": "Native A",
+      "route": "marriage",
+      "date": "2010-06-01",
+      "cluster": "Native family"
+    },
+    {
+      "id": "native-1",
+      "name": "Native A",
+      "route": "marriage",
+      "date": "2010-11-18",
+      "cluster": "Native family"
+    },
+    {
+      "id": "native-2",
+      "name": "Native A",
+      "route": "new_vehicle",
+      "date": "2013-05-13",
+      "cluster": "Native family"
+    },
+    {
+      "id": "streisand",
+      "name": "Barbra Streisand",
+      "route": "marriage",
+      "date": "1998-07-01",
+      "cluster": "Barbra Streisand"
+    },
+    {
+      "id": "harrison-ford",
+      "name": "Harrison Ford",
+      "route": "marriage",
+      "date": "2010-06-15",
+      "cluster": "Harrison Ford"
+    },
+    {
+      "id": "gerald-ford",
+      "name": "Gerald Ford",
+      "route": "appointment",
+      "date": "1974-08-09",
+      "cluster": "Gerald Ford"
+    },
+    {
+      "id": "trudeau",
+      "name": "Justin Trudeau",
+      "route": "appointment",
+      "date": "2015-11-04",
+      "cluster": "Justin Trudeau"
+    },
+    {
+      "id": "native-0-B",
+      "name": "Native B",
+      "route": "marriage",
+      "date": "2010-06-01",
+      "cluster": "Native family"
+    },
+    {
+      "id": "native-1-B",
+      "name": "Native B",
+      "route": "marriage",
+      "date": "2010-11-18",
+      "cluster": "Native family"
+    }
+  ],
+  "holdout": [
+    {
+      "id": "hold-p02-p02-e1",
+      "name": "Shah Rukh Khan",
+      "route": "marriage",
+      "date": "1991-10-25",
+      "cluster": "Shah Rukh Khan",
+      "source": "https://www.ndtv.com/photos/entertainment/still-rocking-khan-shah-rukh-turns-50-16328",
+      "birthSource": "https://www.astro.com/astro-databank/Khan%2C_Shah_Rukh",
+      "rating": "A",
+      "label": "Married Gauri Chibber"
+    },
+    {
+      "id": "hold-p05-p05-e1",
+      "name": "Indira Gandhi",
+      "route": "appointment",
+      "date": "1966-01-24",
+      "cluster": "Gandhi family",
+      "source": "https://pmml.gov.in/pm-sangrahalaya/pms-of-india",
+      "birthSource": "https://www.astro.com/astro-databank/Gandhi%2C_Indira?nhor=2160835&pa=nmo",
+      "rating": "A",
+      "label": "First term as prime minister began"
+    },
+    {
+      "id": "hold-p05-p05-e2",
+      "name": "Indira Gandhi",
+      "route": "appointment",
+      "date": "1980-01-14",
+      "cluster": "Gandhi family",
+      "source": "https://pmml.gov.in/pm-sangrahalaya/pms-of-india",
+      "birthSource": "https://www.astro.com/astro-databank/Gandhi%2C_Indira?nhor=2160835&pa=nmo",
+      "rating": "A",
+      "label": "Second period as prime minister began"
+    },
+    {
+      "id": "hold-p10-p10-e2",
+      "name": "Rahul Gandhi",
+      "route": "appointment",
+      "date": "2017-12-16",
+      "cluster": "Gandhi family",
+      "source": "https://inc.in/leadership/past-party-presidents/shri-rahul-gandhi",
+      "birthSource": "https://www.astro.com/astro-databank/Gandhi%2C_Rahul",
+      "rating": "AA",
+      "label": "Assumed presidency of Congress"
+    },
+    {
+      "id": "hold-p10-p10-e3",
+      "name": "Rahul Gandhi",
+      "route": "appointment",
+      "date": "2024-06-09",
+      "cluster": "Gandhi family",
+      "source": "https://egazette.gov.in/WriteReadData/2024/254949.pdf#page=1",
+      "birthSource": "https://www.astro.com/astro-databank/Gandhi%2C_Rahul",
+      "rating": "AA",
+      "label": "Effective date as Lok Sabha opposition leader"
+    },
+    {
+      "id": "hold-p11-p11-e1",
+      "name": "Rajiv Gandhi",
+      "route": "marriage",
+      "date": "1968-02-25",
+      "cluster": "Gandhi family",
+      "source": "https://sansad.in/getFile/lsapps/MemberProfile/biodata_1_12/2731.htm?source=lsapps",
+      "birthSource": "https://www.astro.com/adbvip/adbvip_08_20.htm?lang=e&nhor=1btyp%3Dacc",
+      "rating": "AA",
+      "label": "Married Sonia Gandhi"
+    },
+    {
+      "id": "hold-p11-p11-e2",
+      "name": "Rajiv Gandhi",
+      "route": "appointment",
+      "date": "1984-10-31",
+      "cluster": "Gandhi family",
+      "source": "https://www.pmindia.gov.in/en/former-prime-ministers/",
+      "birthSource": "https://www.astro.com/adbvip/adbvip_08_20.htm?lang=e&nhor=1btyp%3Dacc",
+      "rating": "AA",
+      "label": "Became prime minister"
+    },
+    {
+      "id": "hold-p12-p12-e1",
+      "name": "Donald Trump",
+      "route": "appointment",
+      "date": "2017-01-20",
+      "cluster": "Donald Trump",
+      "source": "https://millercenter.org/president/trump",
+      "birthSource": "https://www.astro.com/astro-databank/Trump%2C_Donald",
+      "rating": "AA",
+      "label": "First presidential inauguration"
+    },
+    {
+      "id": "hold-p12-p12-e2",
+      "name": "Donald Trump",
+      "route": "appointment",
+      "date": "2025-01-20",
+      "cluster": "Donald Trump",
+      "source": "https://www.ilsos.gov/content/dam/publications/illinois-bluebook/2025-26/president-donald-trump.pdf#page=1",
+      "birthSource": "https://www.astro.com/astro-databank/Trump%2C_Donald",
+      "rating": "AA",
+      "label": "Second presidential inauguration"
+    },
+    {
+      "id": "hold-p15-p15-e3",
+      "name": "Warren Buffett",
+      "route": "marriage",
+      "date": "2006-08-30",
+      "cluster": "Warren Buffett",
+      "source": "https://www.investing.com/news/stock-market-news/factboxwarren-buffett-berkshire-hathaway-at-a-glance-2812440",
+      "birthSource": "https://www.astro.com/astro-databank/Buffett%2C%20Warren",
+      "rating": "A",
+      "label": "Married Astrid Menks"
+    },
+    {
+      "id": "hold-p16-p16-e1",
+      "name": "Steve Jobs",
+      "route": "business_launch",
+      "date": "1976-04-01",
+      "cluster": "Steve Jobs",
+      "source": "https://guides.loc.gov/this-month-in-business-history/april/apple-computer-founded?trk=article-ssr-frontend-pulse_little-text-block",
+      "birthSource": "https://www.astro.com/adbvip/adbvip_02_24.htm?lang=r&nho2=57&nhor=1",
+      "rating": "AA",
+      "label": "Co-founded Apple Computer"
+    },
+    {
+      "id": "hold-p24-p24-e2",
+      "name": "Bill Gates",
+      "route": "marriage",
+      "date": "1994-01-01",
+      "cluster": "Bill Gates",
+      "source": "https://abc17news.com/news/national-world/cnn-national/2024/10/09/bill-gates-fast-facts-4/",
+      "birthSource": "https://www.astro.com/astro-databank/Gates%2C_Bill?nho2=3454298btyp%3Dacx&pa=nmo",
+      "rating": "A",
+      "label": "Married Melinda French"
+    },
+    {
+      "id": "hold-p28-p28-e2",
+      "name": "Barack Obama",
+      "route": "appointment",
+      "date": "2009-01-20",
+      "cluster": "Barack Obama",
+      "source": "https://prod.millercenter.org/president/barack-obama",
+      "birthSource": "https://www.astro.com/adbvip/adbvip_08_04.htm?lang=j&nho2=4&pa=nmo",
+      "rating": "AA",
+      "label": "Presidential inauguration"
+    },
+    {
+      "id": "hold-p31-p31-e2",
+      "name": "Serena Williams",
+      "route": "marriage",
+      "date": "2017-11-16",
+      "cluster": "Serena Williams",
+      "source": "https://www.wimbledon.com/pdf/TheWimbledon_Compendium_2019.pdf#page=97",
+      "birthSource": "https://www.astro.com/adbvip/adbvip_09_26.htm?lang=r&nho2=426794&nhor=1",
+      "rating": "AA",
+      "label": "Married Alexis Ohanian"
+    },
+    {
+      "id": "hold-p32-p32-e1",
+      "name": "Lionel Messi",
+      "route": "marriage",
+      "date": "2017-06-30",
+      "cluster": "Lionel Messi",
+      "source": "https://www.biography.com/athletes/lionel-messi",
+      "birthSource": "https://www.astro.com/adbvip/adbvip_06_24.htm?lang=e&nho2=2",
+      "rating": "AA",
+      "label": "Married Antonela Roccuzzo"
+    },
+    {
+      "id": "hold-p32-p32-e2",
+      "name": "Lionel Messi",
+      "route": "job_change",
+      "date": "2021-08-10",
+      "cluster": "Lionel Messi",
+      "source": "https://abc17news.com/news/national-world/cnn-europe-mideast-africa/2021/08/11/lionel-messi-fast-facts-2/",
+      "birthSource": "https://www.astro.com/adbvip/adbvip_06_24.htm?lang=e&nho2=2",
+      "rating": "AA",
+      "label": "Joined Paris Saint-Germain"
+    },
+    {
+      "id": "hold-p34-p34-e1",
+      "name": "Roger Federer",
+      "route": "marriage",
+      "date": "2009-04-11",
+      "cluster": "Roger Federer",
+      "source": "https://www.swissmint.ch/dam/en/sd-web/9f3fCgui-gON/2020-1-kundenmagazin-kopfzahl-e.pdf#page=3",
+      "birthSource": "https://www.astro.com/adbvip/adbvip_08_08.htm?lang=h&pa=nmomsyn%3Dsggnd1%3Dmbtyp%3Dsyngnd2%3Dfzod2%3D6zod1%3D2lang%3Deact%3Dtext4",
+      "rating": "A",
+      "label": "Married Mirka Vavrinec"
+    },
+    {
+      "id": "hold-p36-p36-e3",
+      "name": "Beyoncé",
+      "route": "marriage",
+      "date": "2008-04-04",
+      "cluster": "Beyoncé",
+      "source": "https://people.com/inside-beyonce-jay-z-wedding-11941874",
+      "birthSource": "https://www.astro.com/adbvip/adbvip_09_04.htm?nho2=2nhor%3D1...gbtyp%3Dsynlang%3Deact%3Dtext3",
+      "rating": "AA",
+      "label": "Married Jay-Z"
+    },
+    {
+      "id": "hold-p44-p44-e1",
+      "name": "Frida Kahlo",
+      "route": "marriage",
+      "date": "1929-08-21",
+      "cluster": "Frida Kahlo",
+      "source": "https://www.museofridakahlo.org.mx/museo/?lang=en",
+      "birthSource": "https://www.astro.com/adbvip/adbvip_07_06.htm?lang=r&nho2=427624&nhor=427624",
+      "rating": "AA",
+      "label": "Married Diego Rivera"
+    },
+    {
+      "id": "hold-p50-p50-e1",
+      "name": "Martin Luther King Jr.",
+      "route": "marriage",
+      "date": "1953-06-18",
+      "cluster": "Martin Luther King Jr.",
+      "source": "https://guides.lib.lsu.edu/mlk",
+      "birthSource": "https://www.astro.com/adbvip/adbvip_01_15.htm?lang=t&nho2=40&nhor=1",
+      "rating": "A",
+      "label": "Married Coretta Scott"
+    },
+    {
+      "id": "hold-p72-p72-e1",
+      "name": "Queen Elizabeth II",
+      "route": "marriage",
+      "date": "1947-11-20",
+      "cluster": "British royal family",
+      "source": "https://www.governor.nsw.gov.au/assets/Uploads/Her-Majesty-The-Queen-Biography.pdf#page=1",
+      "birthSource": "https://www.astro.com/adbvip/adbvip_04_21.htm?pa=nmomsyn%3Dsggnd1%3Dmbtyp%3Dsyngnd2%3Dfzod2%3D6zod1%3D2lang%3Deact%3Dtext2",
+      "rating": "AA",
+      "label": "Married Prince Philip"
+    },
+    {
+      "id": "hold-p72-p72-e2",
+      "name": "Queen Elizabeth II",
+      "route": "appointment",
+      "date": "1952-02-06",
+      "cluster": "British royal family",
+      "source": "https://www.royal.uk/queen-elizabeth-iis-accession-and-coronation",
+      "birthSource": "https://www.astro.com/adbvip/adbvip_04_21.htm?pa=nmomsyn%3Dsggnd1%3Dmbtyp%3Dsyngnd2%3Dfzod2%3D6zod1%3D2lang%3Deact%3Dtext2",
+      "rating": "AA",
+      "label": "Acceded to throne"
+    },
+    {
+      "id": "hold-p74-p74-e1",
+      "name": "Princess Diana",
+      "route": "marriage",
+      "date": "1981-07-29",
+      "cluster": "British royal family",
+      "source": "https://www.royal.uk/diana-princess-wales?__cf_chl_rt_tk=R16Sdx29CpSVPIZAT5K4BvBuA3S8MFg_1Dchx_TlAIs-1689057668-0-gaNycGzNDTs",
+      "birthSource": "https://www.astro.com/astro-databank/Diana%2C_Princess_of_Wales?lang=e&nho2=20",
+      "rating": "A",
+      "label": "Married Prince Charles"
+    },
+    {
+      "id": "hold-p79-p79-e2",
+      "name": "Kamala Harris",
+      "route": "appointment",
+      "date": "2021-01-20",
+      "cluster": "Kamala Harris",
+      "source": "https://history.house.gov/People/Detail/15032442523?current_search_qs=%3Ffilter%3D6%26PreviousSearch%3DSearch%252cLastName%252c%252c%252c%252c%252cFalse%252cFalse%252cTrue%252c65-66-67-68-69-70-71-72-73-74-75-76-77-78-79-80-81-82-83-84-85-86-87-88-89-90-91-92-93-94-95-96-97-98-99-100-101-102-103-104-105-106-107-108-109-110-111-112-113-114-115-116-117-118-119%252cState%26CurrentPage%3D2%26SortOrder%3DState%26ResultType%3DGrid%26Command%3D4",
+      "birthSource": "https://www.astro.com/astro-databank/Harris%2C_Kamala",
+      "rating": "AA",
+      "label": "Took office as vice president"
+    },
+    {
+      "id": "hold-p83-p83-e1",
+      "name": "Tiger Woods",
+      "route": "career_entry",
+      "date": "1996-08-27",
+      "cluster": "Tiger Woods",
+      "source": "https://tigerwoods.com/biography/",
+      "birthSource": "https://www.astro.com/astro-databank/Woods%2C_Tiger?lang=s&nhor=3va%3DArisde.cgiilink1ract%3Dxx2f6367692f6177642e6367693f6c616e673d6e2676613d4172697364652e636769696c696e6b31266e686f323d32",
+      "rating": "AA",
+      "label": "Turned professional"
+    },
+    {
+      "id": "hold-p83-p83-e2",
+      "name": "Tiger Woods",
+      "route": "earned_income",
+      "date": "1996-10-06",
+      "cluster": "Tiger Woods",
+      "source": "https://pgatourmedia.pgatourhq.com/static-assets/page/files/tours/2017/pgatour/shrinershospitalsforchildrenopen/eventMediaGuide/shriners-hospitals-for-children-open-media-guide-2016-final.pdf#page=77",
+      "birthSource": "https://www.astro.com/astro-databank/Woods%2C_Tiger?lang=s&nhor=3va%3DArisde.cgiilink1ract%3Dxx2f6367692f6177642e6367693f6c616e673d6e2676613d4172697364652e636769696c696e6b31266e686f323d32",
+      "rating": "AA",
+      "label": "Won first professional tournament prize money"
+    },
+    {
+      "id": "hold-p84-p84-e1",
+      "name": "Simone Biles",
+      "route": "marriage",
+      "date": "2023-04-21",
+      "cluster": "Simone Biles",
+      "source": "https://www.olympics.com/ioc/news/simone-biles-timeline-key-moments-gymnastics-great",
+      "birthSource": "https://www.astro.com/astro-databank/Biles%2C_Simone",
+      "rating": "AA",
+      "label": "Civil marriage to Jonathan Owens"
+    },
+    {
+      "id": "hold-p106-p106-e1",
+      "name": "Winston Churchill",
+      "route": "appointment",
+      "date": "1940-05-10",
+      "cluster": "Winston Churchill",
+      "source": "https://researchbriefings.files.parliament.uk/documents/SN04256/SN04256.pdf#page=6",
+      "birthSource": "https://www.astro.com/astro-databank/Churchill%2C_Winston",
+      "rating": "A",
+      "label": "Formed government as Prime Minister"
+    },
+    {
+      "id": "hold-p107-p107-e3",
+      "name": "Lee Iacocca",
+      "route": "promotion",
+      "date": "1970-12-10",
+      "cluster": "Lee Iacocca",
+      "source": "https://news.lehigh.edu/lee-iacocca-45-business-icon-and-a-great-son-of-lehigh-dies-at-94",
+      "birthSource": "https://www.astro.com/astro-databank/Iacocca%2C_Lee",
+      "rating": "AA",
+      "label": "Named Ford Motor Company president"
+    },
+    {
+      "id": "hold-p108-p108-e1",
+      "name": "Walt Disney",
+      "route": "business_launch",
+      "date": "1923-10-16",
+      "cluster": "Walt Disney",
+      "source": "https://thewaltdisneycompany.com/news/disney100-anniversary-disney-contract/",
+      "birthSource": "https://www.astro.com/adbvip/adbvip_12_05.htm?lang=t&nho2=2",
+      "rating": "A",
+      "label": "Co-founded Disney Brothers Cartoon Studio"
+    },
+    {
+      "id": "hold-p109-p109-e5",
+      "name": "Martha Stewart",
+      "route": "income_contract",
+      "date": "2013-07-01",
+      "cluster": "Martha Stewart",
+      "source": "https://www.sec.gov/Archives/edgar/data/1091801/000119312513281671/d563891dex991.htm",
+      "birthSource": "https://www.astro.com/astro-databank/Stewart%2C_Martha?nho2=2&nhor=860909",
+      "rating": "AA",
+      "label": "Effective date of revised annual talent compensation; contract, not cash receipt"
+    },
+    {
+      "id": "hold-p114-p114-e10",
+      "name": "Denzel Washington",
+      "route": "marriage",
+      "date": "1983-06-25",
+      "cluster": "Denzel Washington",
+      "source": "https://people.com/see-denzel-washington-life-in-photos-11819790",
+      "birthSource": "https://www.astro.com/adbvip/adbvip_12_28.htm?lang=s&nho2=20",
+      "rating": "AA",
+      "label": "Married Pauletta"
+    },
+    {
+      "id": "hold-p116-p116-e6",
+      "name": "Nicole Kidman",
+      "route": "marriage",
+      "date": "2006-06-25",
+      "cluster": "Nicole Kidman",
+      "source": "https://www.cbsnews.com/news/nicole-kidman-and-keith-urban-marry/",
+      "birthSource": "https://www.astro.com/adbvip/adbvip_06_20.htm?nhor=1nho2%3D2zod2%3D9gnd2%3Dfbtyp%3Dsynzod1%3D1msyn%3Dsggnd1%3Dmlang%3Deact%3Dtext4",
+      "rating": "A",
+      "label": "Married Keith Urban in Sydney"
+    },
+    {
+      "id": "hold-p119-p119-e3",
+      "name": "Ted Turner",
+      "route": "business_launch",
+      "date": "1980-06-01",
+      "cluster": "Ted Turner",
+      "source": "https://guides.loc.gov/this-month-in-business-history/june/cnn-launched",
+      "birthSource": "https://www.astro.com/astro-databank/Turner%2C_Ted",
+      "rating": "AA",
+      "label": "Launched CNN"
+    },
+    {
+      "id": "hold-p120-p120-e5",
+      "name": "Rupert Murdoch",
+      "route": "appointment",
+      "date": "2015-07-01",
+      "cluster": "Rupert Murdoch",
+      "source": "https://www.sec.gov/Archives/edgar/data/1308161/000119312515332748/d899574ddef14a.htm",
+      "birthSource": "https://www.astro.com/astro-databank/Murdoch%2C_Rupert",
+      "rating": "A",
+      "label": "Effective executive chairman appointment"
+    }
+  ],
+  "policy": "All dates sampled 12:00 UTC (not claimed event time), ±3 calendar days; same 7 observations per case. Holdout from archived registry, not newly collected or prospectively unseen."
+}

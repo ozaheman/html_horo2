@@ -6,7 +6,7 @@ const SIGNS=Object.freeze(['Aries','Taurus','Gemini','Cancer','Leo','Virgo','Lib
 const G=Object.freeze(['Sun','Moon','Mars','Mercury','Jupiter','Venus','Saturn']),NODES=Object.freeze(['Rahu','Ketu']),ALL=Object.freeze([...G,...NODES]),CONTR=Object.freeze([...G,'Ascendant']);
 const TOTALS=Object.freeze({Sun:48,Moon:49,Mars:39,Mercury:54,Jupiter:56,Venus:52,Saturn:39}),KAKSHA=Object.freeze(['Saturn','Jupiter','Mars','Sun','Venus','Mercury','Moon','Ascendant']);
 const contexts=new WeakMap(),sum=a=>a.reduce((n,x)=>n+x,0),norm=n=>((n%360)+360)%360,sign=n=>Math.floor(norm(n)/30),house=(s,a)=>(s-a+12)%12+1;
-function compactPositions(raw){return Object.fromEntries(ALL.map(g=>{const p=raw?.[g];return [g,F(p?.sid)?{sid:norm(p.sid),retro:typeof p.retro==='boolean'?p.retro:null}:null];}));}
+function compactPositions(raw){return Object.fromEntries(ALL.map(g=>{const p=raw?.[g];return [g,F(p?.sid)?{sid:norm(p.sid),retro:typeof p.retro==='boolean'?p.retro:null,...(F(p.speed)?{speed:p.speed}:{})}:null];}));}
 function capture(natal,existing=null){
  const a=AV();if(!a||!F(natal?.asc?.sid)||!G.every(g=>F(natal?.planets?.[g]?.sid)))return {status:'unavailable',reason:'Complete sidereal natal chart required.'};
  const ns=compactPositions(natal.planets),asc=sign(natal.asc.sid),bav=a.computeAllBAV(natal.planets,asc,norm(natal.asc.sid)%30,false),sav=a.computeSAV(bav);

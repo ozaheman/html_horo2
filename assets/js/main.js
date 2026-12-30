@@ -1571,7 +1571,17 @@ function divLon(siderealLon, div) {
 const SWE_PDB = { Sun: 0, Moon: 1, Mercury: 2, Venus: 3, Mars: 4, Jupiter: 5, Saturn: 6, Uranus: 7, Neptune: 8, Pluto: 9, Rahu: 11, Ketu: 11 };
 
 function isRetrograde(planet, jday, ephem = BIRTH.ephem) {
-  if (planet === 'Sun' || planet === 'Moon' || planet === 'Rahu' || planet === 'Ketu') return false;
+  if (planet === 'Sun' || planet === 'Moon') return false;
+  // Mean lunar nodes regress; true-node speed can change sign. Ketu and Rahu share speed.
+  if (planet === 'Rahu' || planet === 'Ketu') {
+    if (window.NODE_MODE !== 'true') return true;
+    if (ephem === 'swiss' && window.sweLoaded) {
+      const pos = window.swe.calc_ut(jday, 11, window.swe.SEFLG_SWIEPH | 256);
+      return Number.isFinite(pos?.[3]) ? pos[3] < 0 : null;
+    }
+    const delta = ((rahuLon(jday + 0.125) - rahuLon(jday - 0.125) + 540) % 360) - 180;
+    return Number.isFinite(delta) ? delta < 0 : null;
+  }
   if (ephem === 'swiss' && window.sweLoaded && SWE_PDB[planet] !== undefined) {
     const pos = window.swe.calc_ut(jday, SWE_PDB[planet], window.swe.SEFLG_SWIEPH | 256); // SEFLG_SPEED
     return pos[3] < 0;

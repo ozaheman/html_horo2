@@ -1,0 +1,30 @@
+/* Agent120: predeclared retrospective discrimination. Never changes production geometry or weights. */
+(function(root){'use strict';
+const F=Number.isFinite, DAY=86400000, LEVELS=['MD','AD','PD','SD'], ROLES=['md','ad','pd','sd'], LAYERS=['NL','SL','SSL'];
+const ALT=Object.freeze({
+ marriage:{core:[3,7,11],label:'Transcript example H3/7/11 (Agent108; not universal)'},
+ appointment:{core:[2,6,10,11],label:'Employment/promotion grouping applied to appointment as research hypothesis'},
+ new_vehicle:{core:[4,9,10,11],label:'Agent103 user-source vehicle alternative'},
+ property_purchase:{core:[4,6,11,12],label:'Agent103 financed purchase geometry (not evidence of financing)'},
+ business_launch:{core:[7,10,11],label:'Remove H2 from standard/source business group (research ablation)'},
+ company_registration:{core:[7,10,11],label:'Remove H2 from registration group (research ablation)'},
+ job_resignation:{core:[5,9,12],label:'Remove H8 from service-break group (research ablation)'},
+ job_change:{core:[3,10,11],label:'Agent108 transfer/source group'},
+ trade_licence:{core:[3,6,9,11],label:'Contract/documentation group as exploratory comparison'},
+ product_launch:{core:[3,5,10],label:'Remove H7 from product launch group (research ablation)'}
+});
+const OFFSETS=[-15,-10,-5,-2,0,2,5,10,15], bool=v=>v===true?100:v===false?0:null, and=(a,b)=>a===false||b===false?false:a===true&&b===true?true:null;
+const metricKeys=Object.freeze([...LAYERS.flatMap(l=>LEVELS.flatMap(d=>[l+'_'+d,l+'_'+d+'_match'])), 'strictSD','anchorSD','anyNatalSD']);
+const labels=Object.fromEntries([...LAYERS.flatMap(l=>LEVELS.flatMap(d=>[[l+'_'+d,l+' · '+d+' coverage'],[l+'_'+d+'_match',l+' · '+d+(d==='MD'?' eligibility':' completion')]])),['strictSD','Full CSL + SL chain'],['anchorSD','Cusp anchor + SL chain'],['anyNatalSD','Any natal core + SL chain']]);
+function geometries(e,c){if(!c||c.recordOnly||!Array.isArray(c.route?.core)||!c.route.core.length)return [];const b=c.route,a=ALT[e.id],out=[{id:'base',label:'Agent119 baseline',route:b}];if(a&&a.core.join()!==b.core.join())out.push({id:'alternative',label:a.label,route:{...b,core:a.core,signature:b.signature.filter(h=>a.core.includes(h)).length?b.signature.filter(h=>a.core.includes(h)):[a.core[0]]}});const sig=b.signature??[];if(sig.length&&sig.join()!==b.core.join())out.push({id:'signature',label:'Signature only — restrict to prior anchor houses',route:{...b,core:sig,signature:sig}});return out;}
+function evaluate(c,w){if(!c||c.recordOnly||!w)return null;const A=root.AGENT111_CALIBRATION,S=root.AGENT110_SCORE;if(!A||!S)return null;const values={},detail={};for(const l of LAYERS){detail[l]={};for(const d of LEVELS){const z=A.chain(c,w,d,l);values[l+'_'+d]=z?.md===false?0:z?.md===true?z.activation:null;values[l+'_'+d+'_match']=bool(z?.match);detail[l][d]={md:z?.md??null,match:z?.match??null,covered:z?.covered??[],missing:z?.missing??[],lord: w[ROLES[LEVELS.indexOf(d)]],added:z?.rows?.at(-1)?.added??null};}}
+const kp=S.evaluate(c,w,'SD');values.strictSD=bool(kp?.production);values.anchorSD=bool(and(c.natal.anchor,detail.SL.SD.match));values.anyNatalSD=bool(and(kp?.natal?.anyCore,detail.SL.SD.match));return {values,detail,natal:{csl:c.natal.csl,full:c.natal.full,anchor:c.natal.anchor,anyCore:kp?.natal?.anyCore??null,matched:c.natal.matched,missing:c.natal.missing},lords:ROLES.map(k=>w[k])};}
+function score(rows,key,date,exact=true){const U=root.AGENT119_METHOD_AUDIT;const result=exact?U.rank(rows,key,date):U.interval(rows,key);const known=rows.filter(r=>F(r.values[key]));const md=known.filter(r=>r.values[key]===100).length;return {...result,fullCount:md,knownCount:known.length};}
+function summarize(cases,geometry='base',keys=metricKeys){let out={};for(const k of keys){const cs=cases.filter(c=>c.exact&&c.variants.some(v=>v.id===geometry)),m=cs.map(c=>c.variants.find(v=>v.id===geometry).metrics[k]),a=m.filter(x=>F(x?.percentile));out[k]={cases:cs.length,known:a.length,mean:a.length?a.reduce((s,x)=>s+x.percentile,0)/a.length:null,top10:a.filter(x=>x.topShare<=10).length,flat:a.filter(x=>!x.informative).length,meanFullExposure:a.length?a.reduce((s,x)=>s+x.fullCount/x.knownCount,0)*100/a.length:null};}return out;}
+function paired(cases,v,k='SL_SD'){const rows=cases.filter(c=>c.exact).map(c=>[c.variants.find(x=>x.id==='base')?.metrics[k],c.variants.find(x=>x.id===v)?.metrics[k]]).filter(([a,b])=>F(a?.percentile)&&F(b?.percentile));return {n:rows.length,base:rows.length?rows.reduce((s,[a])=>s+a.percentile,0)/rows.length:null,alternative:rows.length?rows.reduce((s,[,b])=>s+b.percentile,0)/rows.length:null,delta:rows.length?rows.reduce((s,[a,b])=>s+b.percentile-a.percentile,0)/rows.length:null,improve:rows.filter(([a,b])=>b.percentile>a.percentile+1e-8).length,worse:rows.filter(([a,b])=>b.percentile<a.percentile-1e-8).length};}
+function control(r,e,c,from,end,ref,note,confirmed){
+ if(!confirmed||!String(note??'').trim()||!r||!['timed','variant'].includes(e?.kind)||e.historicalOnly||c?.recordOnly||!ALT[e.id]||!F(from)||!F(end)||!F(ref)||end<=from||end>ref||end-from>366*DAY||from<r.a82.min||end>r.a82.max)throw Error('Choose a past period of up to 366 days for a supported activity, within the chart calendar, and confirm the documented event-free interval with a source note.');
+ const rows=[];for(let t=from+DAY/2;t<end;t+=DAY){const w=root.AGENT82_EVENT_CASCADE.active(r.a82.tree,t),z=evaluate(c,w);rows.push({date:new Date(t+14400000).toISOString().slice(0,10),values:z?.values??{}});}return {note:String(note).trim(),n:rows.length,metrics:Object.fromEntries(metricKeys.filter(k=>k.endsWith('_match')||k.endsWith('SD')&&['strictSD','anchorSD','anyNatalSD'].includes(k)).map(k=>[k,{known:rows.filter(x=>F(x.values[k])).length,matched:rows.filter(x=>x.values[k]===100).length}]))};
+}
+const api={ALT,OFFSETS,LEVELS,LAYERS,metricKeys,labels,geometries,evaluate,score,summarize,paired,control};root.AGENT120_DISCRIMINATION=Object.freeze(api);if(typeof module!=='undefined'&&module.exports)module.exports=api;
+})(typeof window!=='undefined'?window:globalThis);

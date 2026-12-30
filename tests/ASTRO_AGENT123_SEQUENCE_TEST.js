@@ -1,0 +1,34 @@
+'use strict';
+const assert=require('assert/strict'),J=require('../src/predictions/analysis/a122_simultaneous_calendar'),Q=require('../src/predictions/analysis/a123_event_sequence'),S=require('../src/predictions/analysis/a110_score'),A=require('../src/predictions/analysis/a111_calibration'),P=require('../src/predictions/analysis/a121_event_discrimination'),D=require('../docs/agent123/study.json');
+const DAY=J.DAY,range=(start,end)=>({start,end}),expand=ws=>ws.flatMap(w=>Array.from({length:w.end-w.start},(_,i)=>w.start+i)),asUnion=xs=>Q.union(xs.map(x=>range(x,x+1)));
+assert.equal(Q.FLOWS.length,6);assert.ok(Q.FLOWS.every(f=>f.stages.filter(s=>s.route).every(s=>J.allowed().includes(s.route))));
+assert.deepEqual(Q.union([range(0,2),range(2,6),range(3,4),range(10,12)]),[range(0,6),range(10,12)]);
+assert.deepEqual(Q.intersect([range(0,2),range(5,9)],[range(1,8)]),[range(1,2),range(5,8)]);
+// Exhaustively compare all compatible times against brute force for deterministic randomized small integer domains.
+let seed=123,checks=0;const rand=n=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed%n;};
+for(let trial=0;trial<1500;trial++){
+ const n=2+rand(4),ds=Array.from({length:n},()=>Array.from({length:9},(_,i)=>i).filter(()=>rand(7)<3)),min=rand(4),max=min+rand(4),possible=ds.map(()=>new Set()),paths=[];
+ function walk(path){if(path.length===ds.length){paths.push(path);path.forEach((x,i)=>possible[i].add(x));return;}for(const t of ds[path.length]){const delta=t-path.at(-1);if(!path.length||delta>=min&&delta<=max)walk([...path,t]);}}
+ walk([]);const got=Q.feasibility(ds.map(asUnion),min,max);
+ assert.equal(got.exists,paths.length>0);assert.deepEqual(got.domains,possible.map(s=>asUnion([...s])));if(got.exists){assert.ok(paths.some(p=>p.every((v,i)=>v===got.witness[i])));}checks++;
+}
+assert.throws(()=>Q.feasibility([[range(0,1)]],2,1));assert.deepEqual(Q.feasibility([[range(0,3)],[range(0,3)]],1,1).domains,[[range(0,2)],[range(1,3)]]);
+assert.deepEqual(Q.feasibility([[range(0,1)],[range(3,4)]],0,2).exists,false); // maximum matters
+assert.deepEqual(Q.feasibility([[range(0,1)],[range(0,1)]],0,0).exists,true); // coincident allowed only explicitly
+assert.equal(Q.documentedOrder([{id:'a',start:0,end:1},{id:'b',start:0,end:1}]).edges[0].state,'unresolved');
+assert.equal(Q.documentedOrder([{id:'a',start:2,end:3},{id:'b',start:0,end:1}]).edges[0].state,'reversed');
+const start=Date.parse('2030-01-01T00:00:00+04:00'),end=start+3*DAY;
+const w={md:'Jupiter',ad:'Venus',pd:'Mars',sd:'Saturn'},lords=Object.values(w),make=(id,core,sets)=>{const c={route:{id,core,cusp:core[0],signature:[core[0]]},natal:{csl:'Jupiter',base:core,cslLayers:{},full:true,anchor:true},planets:Object.fromEntries(lords.map((g,i)=>[g,{slHouses:sets[i],nlHouses:sets[i],sslHouses:sets[i]}]))};const p=S.policy(c);return {id,label:id,groups:['family'],e:{id,label:id,kind:'timed'},lane:{label:'Fixed',c},p,n:S.natal(c,p),key:p.core.join(',')};};
+const a=make('marriage',[2,7,11],[[2],[7],[11],[9]]),r={a82:{status:'calculated',tree:[],min:start},reference:start,name:'Synthetic Native'};
+global.AGENT82_EVENT_CASCADE={partitions:()=>[{...w,start,end:start+2*DAY}]};global.AGENT103_FINDER={intents:()=>[a.e],compileLanes:()=>[a.lane]};global.AGENT106_PROGRESSIVE={defaultLane:()=>0};
+const z=Q.scan(r,'marriage',start,end,{minDays:1,maxDays:2});assert.equal(z.state,'ordered-compatible');assert.equal(z.active,2);assert.equal(z.unmapped,2);assert.equal(z.shared,1);assert.equal(z.pairs[0].type,'equivalent');assert.deepEqual(z.stages[2].feasible,[range(start,start+DAY)]);assert.deepEqual(z.stages[3].feasible,[range(start+DAY,start+2*DAY)]);
+assert.equal(Q.compareObservation(z,'civil',start,start+DAY).matched,DAY);assert.equal(Q.compareObservation(z,'wedding',start+2*DAY,end).state,'unknown');assert.equal(Q.compareObservation(z,'introduction',start,start+DAY).state,'unassessed');assert.equal(Q.compareObservation(z,'civil',start-DAY,start).state,'unassessed');assert.ok(Q.csv(z).includes('Record only'));assert.ok(Q.csv(z).includes('Chronologically compatible match'));
+assert.equal(Q.scan(r,'marriage',start,end,{minDays:2,maxDays:2}).state,'unknown-compatible');assert.equal(Q.scan(r,'marriage',start,end,{level:'MD'}).state,'eligibility-only');assert.throws(()=>Q.scan(r,'jail',start,end));assert.throws(()=>Q.scan(r,'marriage',start,end,{minDays:3,maxDays:1}));
+assert.equal(D.marriage.length,6);assert.equal(D.profileChecks.length,36);assert.equal(D.newIndependentCases,0);assert.equal(D.marriage.filter(x=>x.constrained).length,2);assert.equal(D.marriage.find(x=>x.profile==='Native A'&&x.layer==='SSL').civil.matched,DAY);assert.equal(D.marriage.find(x=>x.profile==='Native B'&&x.layer==='SL').wedding.matched,DAY);
+for(const p of [...D.profileChecks,...D.marriage.map(x=>x.summary)]){for(const s of p.stages.filter(x=>x.available)){assert.equal(Q.dur(s.windows),s.matchedDuration);assert.equal(Q.dur(s.unknown),s.unknownDuration);assert.ok(Q.dur(s.feasible)<=s.matchedDuration);assert.ok(s.windows.every(w=>w.start>=p.start&&w.end<=p.end));}const act=p.stages.filter(x=>x.available),f=Q.feasibility(act.map(s=>s.windows),DAY,180*DAY);assert.equal(f.exists,p.knownExists);assert.deepEqual(f.domains,act.map(s=>s.feasible));}
+require('../src/predictions/analysis/a123_audit_data');require('../src/predictions/ui/a123_event_sequence_ui');const UI=global.AGENT123_UI;
+assert.match(UI.render(z),/Shared-rule time order only/);assert.match(UI.render(z),/CSL Jupiter/);assert.match(UI.context(r,z,2,false),/Active Dasha/);assert.match(UI.audit(),/Whole comparison span/);assert.match(UI.preview('property'),/Record only/);assert.match(UI.observations(z),/recorded date/);
+const els={},host={isConnected:true,querySelector(s){const k=/"(.*?)"/.exec(s)?.[1];return els[k]??(els[k]={innerHTML:'',textContent:'',value:k==='flow'?'marriage':'',listeners:{},addEventListener(n,f){this.listeners[n]=f;}});}};
+const ctl=UI.mount(host,r);assert.match(host.innerHTML,/Stage-by-stage/);for(const [k,v] of Object.entries({start:'2030-01-01',end:'2030-01-04',layer:'SL',level:'SD',gate:'progressive',min:'1',max:'2'}))els[k].value=v;
+const t=global.setTimeout;global.setTimeout=f=>f();els.run.listeners.click();global.setTimeout=t;assert.ok(ctl.result);assert.equal(els.csv.disabled,false);assert.match(els.result.innerHTML,/Shared-rule/);assert.match(ctl.print(),/Recorded historical|Whole comparison span/);assert.match(els.observations.innerHTML,/Recorded date/);els.audit.open=true;els.audit.listeners.toggle();assert.match(els.auditout.innerHTML,/Two user-reported/);els.layer.listeners.change();assert.equal(ctl.result,null);assert.equal(els.csv.disabled,true);
+console.log('PASS Agent123',checks,'brute-force interval feasibility cases, 42 real-profile scans, 6 workflow definitions, record-only/gap/shared rules, observation and interactive UI mock.');

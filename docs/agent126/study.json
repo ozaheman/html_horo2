@@ -1,0 +1,8459 @@
+{
+  "version": 126,
+  "historicalOnly": [
+    {
+      "name": "Native A",
+      "route": "Recorded childbirth / family expansion",
+      "date": "2015-07-13",
+      "h": 5,
+      "karaka": [
+        "Jupiter"
+      ],
+      "kp": null,
+      "flags": {
+        "composite": true,
+        "dashaBAV": true,
+        "adBAV": false,
+        "double": false,
+        "triple": false,
+        "jupiterDouble": false,
+        "adDouble": false,
+        "jupiterTie": false,
+        "adJupiterTie": false,
+        "pinda": false,
+        "vargaSAV": true
+      },
+      "composite": [
+        4,
+        31,
+        212
+      ]
+    },
+    {
+      "name": "Native B",
+      "route": "Recorded childbirth / family expansion",
+      "date": "2015-07-13",
+      "h": 5,
+      "karaka": [
+        "Jupiter"
+      ],
+      "kp": null,
+      "flags": {
+        "composite": false,
+        "dashaBAV": null,
+        "adBAV": null,
+        "double": false,
+        "triple": false,
+        "jupiterDouble": false,
+        "adDouble": false,
+        "jupiterTie": false,
+        "adJupiterTie": false,
+        "pinda": false,
+        "vargaSAV": true
+      },
+      "composite": [
+        1,
+        27,
+        224
+      ]
+    },
+    {
+      "name": "Native A",
+      "route": "First company registration",
+      "date": "2025-06-25",
+      "h": 7,
+      "karaka": [
+        "Mercury",
+        "Saturn"
+      ],
+      "kp": null,
+      "flags": {
+        "composite": false,
+        "dashaBAV": null,
+        "adBAV": null,
+        "double": true,
+        "triple": false,
+        "jupiterDouble": true,
+        "adDouble": false,
+        "jupiterTie": null,
+        "adJupiterTie": false,
+        "pinda": false,
+        "vargaSAV": false
+      },
+      "composite": [
+        3,
+        30,
+        222
+      ]
+    },
+    {
+      "name": "Native A",
+      "route": "Job resignation",
+      "date": "2025-07-05",
+      "h": 10,
+      "karaka": [
+        "Saturn"
+      ],
+      "kp": null,
+      "flags": {
+        "composite": false,
+        "dashaBAV": null,
+        "adBAV": null,
+        "double": false,
+        "triple": false,
+        "jupiterDouble": false,
+        "adDouble": false,
+        "jupiterTie": null,
+        "adJupiterTie": false,
+        "pinda": false,
+        "vargaSAV": false
+      },
+      "composite": [
+        4,
+        27,
+        199
+      ]
+    },
+    {
+      "name": "Native A",
+      "route": "Second company registration",
+      "date": "2026-01-26",
+      "h": 7,
+      "karaka": [
+        "Mercury",
+        "Saturn"
+      ],
+      "kp": null,
+      "flags": {
+        "composite": false,
+        "dashaBAV": false,
+        "adBAV": false,
+        "double": true,
+        "triple": false,
+        "jupiterDouble": true,
+        "adDouble": false,
+        "jupiterTie": null,
+        "adJupiterTie": false,
+        "pinda": false,
+        "vargaSAV": false
+      },
+      "composite": [
+        2,
+        31,
+        211
+      ]
+    }
+  ],
+  "policy": "Reused recorded dates, exact source-local noon ±3 days, same SL/SD progressive gate for all profiles. Adjacent dates are not verified controls; Native B observations are related, not independent. No calibrated probabilities or production weights.",
+  "results": [
+    {
+      "id": "ball",
+      "name": "Lucille Ball",
+      "route": "marriage",
+      "date": "1940-11-30",
+      "zone": "America/New_York",
+      "rows": [
+        {
+          "date": "1940-11-27",
+          "t": -918111600000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            3,
+            30,
+            206
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Saturn",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Jupiter",
+              "n": 6,
+              "t": 6
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 5,
+              "stars": [
+                5,
+                9,
+                13
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1940-11-28",
+          "t": -918025200000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            2,
+            28,
+            190
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 5,
+              "t": 2
+            },
+            {
+              "g": "Saturn",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Jupiter",
+              "n": 6,
+              "t": 6
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 5,
+              "stars": [
+                5,
+                9,
+                13
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1940-11-29",
+          "t": -917938800000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            3,
+            28,
+            190
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 5,
+              "t": 2
+            },
+            {
+              "g": "Saturn",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Jupiter",
+              "n": 6,
+              "t": 6
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 5,
+              "stars": [
+                5,
+                9,
+                13
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1940-11-30",
+          "t": -917852400000,
+          "inside": true,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            2,
+            31,
+            200
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Saturn",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Jupiter",
+              "n": 6,
+              "t": 6
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 5,
+              "stars": [
+                5,
+                9,
+                13
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1940-12-01",
+          "t": -917766000000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            3,
+            31,
+            200
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Saturn",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Jupiter",
+              "n": 6,
+              "t": 6
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 5,
+              "stars": [
+                5,
+                9,
+                13
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1940-12-02",
+          "t": -917679600000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            2,
+            30,
+            204
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Saturn",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Jupiter",
+              "n": 6,
+              "t": 6
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 5,
+              "stars": [
+                5,
+                9,
+                13
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1940-12-03",
+          "t": -917593200000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            4,
+            30,
+            204
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Saturn",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Jupiter",
+              "n": 6,
+              "t": 6
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 5,
+              "stars": [
+                5,
+                9,
+                13
+              ],
+              "met": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brown",
+      "name": "Gordon Brown",
+      "route": "appointment",
+      "date": "2007-06-27",
+      "zone": "Europe/London",
+      "rows": [
+        {
+          "date": "2007-06-24",
+          "t": 1182682800000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            31,
+            189
+          ],
+          "periods": [
+            {
+              "g": "Mars",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Mars",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 10,
+              "stars": [
+                10,
+                14,
+                18
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 20,
+              "stars": [
+                20,
+                24,
+                1
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2007-06-25",
+          "t": 1182769200000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            29,
+            183
+          ],
+          "periods": [
+            {
+              "g": "Mars",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Mars",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 10,
+              "stars": [
+                10,
+                14,
+                18
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 20,
+              "stars": [
+                20,
+                24,
+                1
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2007-06-26",
+          "t": 1182855600000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            29,
+            183
+          ],
+          "periods": [
+            {
+              "g": "Mars",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Mars",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Venus",
+              "n": 4,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 10,
+              "stars": [
+                10,
+                14,
+                18
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 20,
+              "stars": [
+                20,
+                24,
+                1
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2007-06-27",
+          "t": 1182942000000,
+          "inside": true,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            33,
+            194
+          ],
+          "periods": [
+            {
+              "g": "Mars",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Mars",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Venus",
+              "n": 4,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 10,
+              "stars": [
+                10,
+                14,
+                18
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 20,
+              "stars": [
+                20,
+                24,
+                1
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2007-06-28",
+          "t": 1183028400000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            33,
+            194
+          ],
+          "periods": [
+            {
+              "g": "Mars",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Mars",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Venus",
+              "n": 4,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 10,
+              "stars": [
+                10,
+                14,
+                18
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 20,
+              "stars": [
+                20,
+                24,
+                1
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2007-06-29",
+          "t": 1183114800000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            33,
+            202
+          ],
+          "periods": [
+            {
+              "g": "Mars",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Mars",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Venus",
+              "n": 4,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 10,
+              "stars": [
+                10,
+                14,
+                18
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 20,
+              "stars": [
+                20,
+                24,
+                1
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2007-06-30",
+          "t": 1183201200000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            33,
+            202
+          ],
+          "periods": [
+            {
+              "g": "Mars",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Mars",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Sun",
+              "n": 4,
+              "t": 4
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 10,
+              "stars": [
+                10,
+                14,
+                18
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 20,
+              "stars": [
+                20,
+                24,
+                1
+              ],
+              "met": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sturgeon",
+      "name": "Nicola Sturgeon",
+      "route": "appointment",
+      "date": "2014-11-20",
+      "zone": "Europe/London",
+      "rows": [
+        {
+          "date": "2014-11-17",
+          "t": 1416225600000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": false,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": true,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": true
+          },
+          "composite": [
+            4,
+            31,
+            192
+          ],
+          "periods": [
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 6
+            },
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 5
+            },
+            {
+              "g": "Mercury",
+              "n": 4,
+              "t": 5
+            },
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 6
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 2,
+              "stars": [
+                2,
+                6,
+                10
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 15,
+              "stars": [
+                15,
+                19,
+                23
+              ],
+              "met": true
+            }
+          ]
+        },
+        {
+          "date": "2014-11-18",
+          "t": 1416312000000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": false,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": true,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": true
+          },
+          "composite": [
+            4,
+            31,
+            192
+          ],
+          "periods": [
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 6
+            },
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 5
+            },
+            {
+              "g": "Mercury",
+              "n": 4,
+              "t": 5
+            },
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 6
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 2,
+              "stars": [
+                2,
+                6,
+                10
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 15,
+              "stars": [
+                15,
+                19,
+                23
+              ],
+              "met": true
+            }
+          ]
+        },
+        {
+          "date": "2014-11-19",
+          "t": 1416398400000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": false,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": true,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": true
+          },
+          "composite": [
+            3,
+            31,
+            192
+          ],
+          "periods": [
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 6
+            },
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 5
+            },
+            {
+              "g": "Mercury",
+              "n": 4,
+              "t": 5
+            },
+            {
+              "g": "Sun",
+              "n": 5,
+              "t": 3
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 2,
+              "stars": [
+                2,
+                6,
+                10
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 15,
+              "stars": [
+                15,
+                19,
+                23
+              ],
+              "met": true
+            }
+          ]
+        },
+        {
+          "date": "2014-11-20",
+          "t": 1416484800000,
+          "inside": true,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": false,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": true,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            3,
+            30,
+            193
+          ],
+          "periods": [
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 6
+            },
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 4
+            },
+            {
+              "g": "Mercury",
+              "n": 4,
+              "t": 5
+            },
+            {
+              "g": "Sun",
+              "n": 5,
+              "t": 3
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 2,
+              "stars": [
+                2,
+                6,
+                10
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 15,
+              "stars": [
+                15,
+                19,
+                23
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2014-11-21",
+          "t": 1416571200000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": false,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": true,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            3,
+            30,
+            193
+          ],
+          "periods": [
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 6
+            },
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 4
+            },
+            {
+              "g": "Mercury",
+              "n": 4,
+              "t": 5
+            },
+            {
+              "g": "Sun",
+              "n": 5,
+              "t": 3
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 2,
+              "stars": [
+                2,
+                6,
+                10
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 15,
+              "stars": [
+                15,
+                19,
+                23
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2014-11-22",
+          "t": 1416657600000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": false,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": true,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            3,
+            30,
+            197
+          ],
+          "periods": [
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 6
+            },
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 4
+            },
+            {
+              "g": "Mercury",
+              "n": 4,
+              "t": 5
+            },
+            {
+              "g": "Sun",
+              "n": 5,
+              "t": 3
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 2,
+              "stars": [
+                2,
+                6,
+                10
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 15,
+              "stars": [
+                15,
+                19,
+                23
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2014-11-23",
+          "t": 1416744000000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": true,
+            "dashaBAV": true,
+            "adBAV": false,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": true,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            4,
+            30,
+            197
+          ],
+          "periods": [
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 6
+            },
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 4
+            },
+            {
+              "g": "Mercury",
+              "n": 4,
+              "t": 5
+            },
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 4
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 2,
+              "stars": [
+                2,
+                6,
+                10
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 15,
+              "stars": [
+                15,
+                19,
+                23
+              ],
+              "met": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "child",
+      "name": "Julia Child",
+      "route": "product_launch",
+      "date": "1963-02-11",
+      "zone": "America/New_York",
+      "rows": [
+        {
+          "date": "1963-02-08",
+          "t": -217580400000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": null,
+            "adBAV": null,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            25,
+            183
+          ],
+          "periods": [
+            {
+              "g": "Saturn",
+              "n": 4,
+              "t": 3
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 6
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 26,
+              "stars": [
+                26,
+                3,
+                7
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 3,
+              "stars": [
+                3,
+                7,
+                11
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1963-02-09",
+          "t": -217494000000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": null,
+            "adBAV": null,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            24,
+            181
+          ],
+          "periods": [
+            {
+              "g": "Saturn",
+              "n": 4,
+              "t": 3
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 6
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 26,
+              "stars": [
+                26,
+                3,
+                7
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 3,
+              "stars": [
+                3,
+                7,
+                11
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1963-02-10",
+          "t": -217407600000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": null,
+            "adBAV": null,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            24,
+            181
+          ],
+          "periods": [
+            {
+              "g": "Saturn",
+              "n": 4,
+              "t": 3
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 6
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 26,
+              "stars": [
+                26,
+                3,
+                7
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 3,
+              "stars": [
+                3,
+                7,
+                11
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1963-02-11",
+          "t": -217321200000,
+          "inside": true,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": null,
+            "adBAV": null,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            26,
+            182
+          ],
+          "periods": [
+            {
+              "g": "Saturn",
+              "n": 4,
+              "t": 3
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 6
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 26,
+              "stars": [
+                26,
+                3,
+                7
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 3,
+              "stars": [
+                3,
+                7,
+                11
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1963-02-12",
+          "t": -217234800000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": null,
+            "adBAV": null,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            2,
+            26,
+            182
+          ],
+          "periods": [
+            {
+              "g": "Saturn",
+              "n": 4,
+              "t": 3
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 6
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 26,
+              "stars": [
+                26,
+                3,
+                7
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 3,
+              "stars": [
+                3,
+                7,
+                11
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1963-02-13",
+          "t": -217148400000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": null,
+            "adBAV": null,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            29,
+            185
+          ],
+          "periods": [
+            {
+              "g": "Saturn",
+              "n": 4,
+              "t": 3
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 6
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 26,
+              "stars": [
+                26,
+                3,
+                7
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 3,
+              "stars": [
+                3,
+                7,
+                11
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1963-02-14",
+          "t": -217062000000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": null,
+            "adBAV": null,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            5,
+            32,
+            188
+          ],
+          "periods": [
+            {
+              "g": "Saturn",
+              "n": 4,
+              "t": 3
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 6
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 26,
+              "stars": [
+                26,
+                3,
+                7
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 3,
+              "stars": [
+                3,
+                7,
+                11
+              ],
+              "met": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chirac",
+      "name": "Jacques Chirac",
+      "route": "appointment",
+      "date": "1995-05-17",
+      "zone": "Europe/Paris",
+      "rows": [
+        {
+          "date": "1995-05-14",
+          "t": 800445600000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": null,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            5,
+            30,
+            197
+          ],
+          "periods": [
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Sun",
+              "n": 4,
+              "t": 6
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 2
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 2,
+              "stars": [
+                2,
+                6,
+                10
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 22,
+              "stars": [
+                22,
+                26,
+                3
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1995-05-15",
+          "t": 800532000000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": null,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            3,
+            28,
+            199
+          ],
+          "periods": [
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Sun",
+              "n": 4,
+              "t": 3
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 2
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 2,
+              "stars": [
+                2,
+                6,
+                10
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 22,
+              "stars": [
+                22,
+                26,
+                3
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1995-05-16",
+          "t": 800618400000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": null,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            3,
+            28,
+            199
+          ],
+          "periods": [
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Sun",
+              "n": 4,
+              "t": 3
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 2
+            },
+            {
+              "g": "Jupiter",
+              "n": 6,
+              "t": 6
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 2,
+              "stars": [
+                2,
+                6,
+                10
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 22,
+              "stars": [
+                22,
+                26,
+                3
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1995-05-17",
+          "t": 800704800000,
+          "inside": true,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": null,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            5,
+            27,
+            187
+          ],
+          "periods": [
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Sun",
+              "n": 4,
+              "t": 3
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 2
+            },
+            {
+              "g": "Jupiter",
+              "n": 6,
+              "t": 6
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 2,
+              "stars": [
+                2,
+                6,
+                10
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 22,
+              "stars": [
+                22,
+                26,
+                3
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1995-05-18",
+          "t": 800791200000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": null,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            5,
+            27,
+            187
+          ],
+          "periods": [
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Sun",
+              "n": 4,
+              "t": 3
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 2
+            },
+            {
+              "g": "Jupiter",
+              "n": 6,
+              "t": 6
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 2,
+              "stars": [
+                2,
+                6,
+                10
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 22,
+              "stars": [
+                22,
+                26,
+                3
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1995-05-19",
+          "t": 800877600000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": null,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            5,
+            28,
+            199
+          ],
+          "periods": [
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Sun",
+              "n": 4,
+              "t": 3
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 2
+            },
+            {
+              "g": "Jupiter",
+              "n": 6,
+              "t": 6
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 2,
+              "stars": [
+                2,
+                6,
+                10
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 22,
+              "stars": [
+                22,
+                26,
+                3
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1995-05-20",
+          "t": 800964000000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": null,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            4,
+            28,
+            199
+          ],
+          "periods": [
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Sun",
+              "n": 4,
+              "t": 3
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 2
+            },
+            {
+              "g": "Jupiter",
+              "n": 6,
+              "t": 6
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 2,
+              "stars": [
+                2,
+                6,
+                10
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 22,
+              "stars": [
+                22,
+                26,
+                3
+              ],
+              "met": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bloomberg",
+      "name": "Michael Bloomberg",
+      "route": "appointment",
+      "date": "2002-01-01",
+      "zone": "America/New_York",
+      "rows": [
+        {
+          "date": "2001-12-29",
+          "t": 1009645200000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": true,
+            "adBAV": true,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            29,
+            208
+          ],
+          "periods": [
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 6
+            },
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 6
+            },
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 3
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 23,
+              "stars": [
+                23,
+                0,
+                4
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 7,
+              "stars": [
+                7,
+                11,
+                15
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2001-12-30",
+          "t": 1009731600000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": true,
+            "adBAV": true,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            29,
+            208
+          ],
+          "periods": [
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 6
+            },
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 6
+            },
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 3
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 23,
+              "stars": [
+                23,
+                0,
+                4
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 7,
+              "stars": [
+                7,
+                11,
+                15
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2001-12-31",
+          "t": 1009818000000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": true,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            29,
+            194
+          ],
+          "periods": [
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 3
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 23,
+              "stars": [
+                23,
+                0,
+                4
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 7,
+              "stars": [
+                7,
+                11,
+                15
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2002-01-01",
+          "t": 1009904400000,
+          "inside": true,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": true,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            5,
+            29,
+            194
+          ],
+          "periods": [
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 3
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 23,
+              "stars": [
+                23,
+                0,
+                4
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 7,
+              "stars": [
+                7,
+                11,
+                15
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2002-01-02",
+          "t": 1009990800000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": true,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            30,
+            195
+          ],
+          "periods": [
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 3
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 23,
+              "stars": [
+                23,
+                0,
+                4
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 7,
+              "stars": [
+                7,
+                11,
+                15
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2002-01-03",
+          "t": 1010077200000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": true,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            2,
+            30,
+            195
+          ],
+          "periods": [
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 3
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 23,
+              "stars": [
+                23,
+                0,
+                4
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 7,
+              "stars": [
+                7,
+                11,
+                15
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2002-01-04",
+          "t": 1010163600000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": true,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            30,
+            202
+          ],
+          "periods": [
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 3
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 23,
+              "stars": [
+                23,
+                0,
+                4
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 7,
+              "stars": [
+                7,
+                11,
+                15
+              ],
+              "met": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "armani",
+      "name": "Giorgio Armani",
+      "route": "business_launch",
+      "date": "1975-07-24",
+      "zone": "Europe/Rome",
+      "rows": [
+        {
+          "date": "1975-07-21",
+          "t": 175168800000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            5,
+            32,
+            225
+          ],
+          "periods": [
+            {
+              "g": "Mercury",
+              "n": 3,
+              "t": 3
+            },
+            {
+              "g": "Sun",
+              "n": 3,
+              "t": 3
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 7
+            },
+            {
+              "g": "Saturn",
+              "n": 2,
+              "t": 2
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Mercury",
+              "star": 7,
+              "stars": [
+                7,
+                11,
+                15
+              ],
+              "met": false
+            },
+            {
+              "g": "Saturn",
+              "star": 8,
+              "stars": [
+                8,
+                12,
+                16
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1975-07-22",
+          "t": 175255200000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            4,
+            32,
+            225
+          ],
+          "periods": [
+            {
+              "g": "Mercury",
+              "n": 3,
+              "t": 3
+            },
+            {
+              "g": "Sun",
+              "n": 3,
+              "t": 3
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 7
+            },
+            {
+              "g": "Saturn",
+              "n": 2,
+              "t": 2
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Mercury",
+              "star": 7,
+              "stars": [
+                7,
+                11,
+                15
+              ],
+              "met": false
+            },
+            {
+              "g": "Saturn",
+              "star": 8,
+              "stars": [
+                8,
+                12,
+                16
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1975-07-23",
+          "t": 175341600000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            3,
+            29,
+            219
+          ],
+          "periods": [
+            {
+              "g": "Mercury",
+              "n": 3,
+              "t": 3
+            },
+            {
+              "g": "Sun",
+              "n": 3,
+              "t": 3
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 7
+            },
+            {
+              "g": "Saturn",
+              "n": 2,
+              "t": 2
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Mercury",
+              "star": 7,
+              "stars": [
+                7,
+                11,
+                15
+              ],
+              "met": false
+            },
+            {
+              "g": "Saturn",
+              "star": 8,
+              "stars": [
+                8,
+                12,
+                16
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1975-07-24",
+          "t": 175428000000,
+          "inside": true,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            6,
+            31,
+            225
+          ],
+          "periods": [
+            {
+              "g": "Mercury",
+              "n": 3,
+              "t": 3
+            },
+            {
+              "g": "Sun",
+              "n": 3,
+              "t": 3
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 7
+            },
+            {
+              "g": "Mercury",
+              "n": 3,
+              "t": 3
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Mercury",
+              "star": 7,
+              "stars": [
+                7,
+                11,
+                15
+              ],
+              "met": false
+            },
+            {
+              "g": "Saturn",
+              "star": 8,
+              "stars": [
+                8,
+                12,
+                16
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1975-07-25",
+          "t": 175514400000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            5,
+            32,
+            235
+          ],
+          "periods": [
+            {
+              "g": "Mercury",
+              "n": 3,
+              "t": 5
+            },
+            {
+              "g": "Sun",
+              "n": 3,
+              "t": 3
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 7
+            },
+            {
+              "g": "Mercury",
+              "n": 3,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Mercury",
+              "star": 7,
+              "stars": [
+                7,
+                11,
+                15
+              ],
+              "met": false
+            },
+            {
+              "g": "Saturn",
+              "star": 8,
+              "stars": [
+                8,
+                12,
+                16
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1975-07-26",
+          "t": 175600800000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            5,
+            32,
+            235
+          ],
+          "periods": [
+            {
+              "g": "Mercury",
+              "n": 3,
+              "t": 5
+            },
+            {
+              "g": "Sun",
+              "n": 3,
+              "t": 3
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 7
+            },
+            {
+              "g": "Mercury",
+              "n": 3,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Mercury",
+              "star": 7,
+              "stars": [
+                7,
+                11,
+                15
+              ],
+              "met": false
+            },
+            {
+              "g": "Saturn",
+              "star": 8,
+              "stars": [
+                8,
+                12,
+                16
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1975-07-27",
+          "t": 175687200000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": true
+          },
+          "composite": [
+            6,
+            32,
+            235
+          ],
+          "periods": [
+            {
+              "g": "Mercury",
+              "n": 3,
+              "t": 5
+            },
+            {
+              "g": "Sun",
+              "n": 3,
+              "t": 3
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 7
+            },
+            {
+              "g": "Mercury",
+              "n": 3,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Mercury",
+              "star": 7,
+              "stars": [
+                7,
+                11,
+                15
+              ],
+              "met": true
+            },
+            {
+              "g": "Saturn",
+              "star": 8,
+              "stars": [
+                8,
+                12,
+                16
+              ],
+              "met": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blair",
+      "name": "Tony Blair",
+      "route": "marriage",
+      "date": "1980-03-29",
+      "zone": "Europe/London",
+      "rows": [
+        {
+          "date": "1980-03-26",
+          "t": 322916400000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": true,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            33,
+            201
+          ],
+          "periods": [
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Moon",
+              "n": 6,
+              "t": 6
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 2
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 2
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 14,
+              "stars": [
+                14,
+                18,
+                22
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1980-03-27",
+          "t": 323002800000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": true,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            33,
+            201
+          ],
+          "periods": [
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Moon",
+              "n": 6,
+              "t": 6
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 2
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 2
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 14,
+              "stars": [
+                14,
+                18,
+                22
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1980-03-28",
+          "t": 323089200000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": null,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            2,
+            29,
+            201
+          ],
+          "periods": [
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Moon",
+              "n": 6,
+              "t": 2
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 2
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 2
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 14,
+              "stars": [
+                14,
+                18,
+                22
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1980-03-29",
+          "t": 323175600000,
+          "inside": true,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": null,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            29,
+            203
+          ],
+          "periods": [
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Moon",
+              "n": 6,
+              "t": 2
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 2
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 2
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 14,
+              "stars": [
+                14,
+                18,
+                22
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1980-03-30",
+          "t": 323262000000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": null,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            30,
+            201
+          ],
+          "periods": [
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Moon",
+              "n": 6,
+              "t": 3
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 2
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 2
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 14,
+              "stars": [
+                14,
+                18,
+                22
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1980-03-31",
+          "t": 323348400000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": null,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            5,
+            30,
+            201
+          ],
+          "periods": [
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Moon",
+              "n": 6,
+              "t": 3
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 2
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 2
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 14,
+              "stars": [
+                14,
+                18,
+                22
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "1980-04-01",
+          "t": 323434800000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": null,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            30,
+            201
+          ],
+          "periods": [
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Moon",
+              "n": 6,
+              "t": 3
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 2
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 2
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 14,
+              "stars": [
+                14,
+                18,
+                22
+              ],
+              "met": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aniston",
+      "name": "Jennifer Aniston",
+      "route": "marriage",
+      "date": "2000-07-29",
+      "zone": "America/Los_Angeles",
+      "rows": [
+        {
+          "date": "2000-07-26",
+          "t": 964638000000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            26,
+            199
+          ],
+          "periods": [
+            {
+              "g": "Sun",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Mercury",
+              "n": 4,
+              "t": 6
+            },
+            {
+              "g": "Mars",
+              "n": 4,
+              "t": 2
+            },
+            {
+              "g": "Saturn",
+              "n": 2,
+              "t": 1
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 11,
+              "stars": [
+                11,
+                15,
+                19
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2000-07-27",
+          "t": 964724400000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            26,
+            199
+          ],
+          "periods": [
+            {
+              "g": "Sun",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Mercury",
+              "n": 4,
+              "t": 6
+            },
+            {
+              "g": "Mars",
+              "n": 4,
+              "t": 2
+            },
+            {
+              "g": "Mercury",
+              "n": 4,
+              "t": 6
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 11,
+              "stars": [
+                11,
+                15,
+                19
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2000-07-28",
+          "t": 964810800000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            25,
+            202
+          ],
+          "periods": [
+            {
+              "g": "Sun",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Mercury",
+              "n": 4,
+              "t": 6
+            },
+            {
+              "g": "Mars",
+              "n": 4,
+              "t": 2
+            },
+            {
+              "g": "Mercury",
+              "n": 4,
+              "t": 6
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 11,
+              "stars": [
+                11,
+                15,
+                19
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2000-07-29",
+          "t": 964897200000,
+          "inside": true,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            25,
+            202
+          ],
+          "periods": [
+            {
+              "g": "Sun",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Mercury",
+              "n": 4,
+              "t": 6
+            },
+            {
+              "g": "Mars",
+              "n": 4,
+              "t": 2
+            },
+            {
+              "g": "Mercury",
+              "n": 4,
+              "t": 6
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 11,
+              "stars": [
+                11,
+                15,
+                19
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2000-07-30",
+          "t": 964983600000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            29,
+            206
+          ],
+          "periods": [
+            {
+              "g": "Sun",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Mercury",
+              "n": 4,
+              "t": 6
+            },
+            {
+              "g": "Mars",
+              "n": 4,
+              "t": 2
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 11,
+              "stars": [
+                11,
+                15,
+                19
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2000-07-31",
+          "t": 965070000000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            29,
+            206
+          ],
+          "periods": [
+            {
+              "g": "Sun",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Mercury",
+              "n": 4,
+              "t": 6
+            },
+            {
+              "g": "Mars",
+              "n": 4,
+              "t": 2
+            },
+            {
+              "g": "Venus",
+              "n": 4,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 11,
+              "stars": [
+                11,
+                15,
+                19
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2000-08-01",
+          "t": 965156400000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            2,
+            26,
+            210
+          ],
+          "periods": [
+            {
+              "g": "Sun",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Mercury",
+              "n": 4,
+              "t": 6
+            },
+            {
+              "g": "Mars",
+              "n": 4,
+              "t": 2
+            },
+            {
+              "g": "Venus",
+              "n": 4,
+              "t": 2
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 11,
+              "stars": [
+                11,
+                15,
+                19
+              ],
+              "met": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "native-0",
+      "name": "Native A",
+      "route": "marriage",
+      "date": "2010-06-01",
+      "zone": "Asia/Kolkata",
+      "rows": [
+        {
+          "date": "2010-05-29",
+          "t": 1275114600000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": null,
+            "adBAV": null,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            5,
+            30,
+            211
+          ],
+          "periods": [
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Sun",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 0,
+              "stars": [
+                0,
+                4,
+                8
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2010-05-30",
+          "t": 1275201000000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": null,
+            "adBAV": null,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            30,
+            206
+          ],
+          "periods": [
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Sun",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 0,
+              "stars": [
+                0,
+                4,
+                8
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2010-05-31",
+          "t": 1275287400000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": null,
+            "adBAV": null,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            30,
+            206
+          ],
+          "periods": [
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Sun",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 0,
+              "stars": [
+                0,
+                4,
+                8
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2010-06-01",
+          "t": 1275373800000,
+          "inside": true,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": null,
+            "adBAV": null,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            29,
+            208
+          ],
+          "periods": [
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Sun",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 0,
+              "stars": [
+                0,
+                4,
+                8
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2010-06-02",
+          "t": 1275460200000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": null,
+            "adBAV": null,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            29,
+            208
+          ],
+          "periods": [
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Sun",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Jupiter",
+              "n": 6,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 0,
+              "stars": [
+                0,
+                4,
+                8
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2010-06-03",
+          "t": 1275546600000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": null,
+            "adBAV": null,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            28,
+            205
+          ],
+          "periods": [
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Sun",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Jupiter",
+              "n": 6,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 0,
+              "stars": [
+                0,
+                4,
+                8
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2010-06-04",
+          "t": 1275633000000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": null,
+            "adBAV": null,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            5,
+            28,
+            205
+          ],
+          "periods": [
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Sun",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Jupiter",
+              "n": 6,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 0,
+              "stars": [
+                0,
+                4,
+                8
+              ],
+              "met": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "native-1",
+      "name": "Native A",
+      "route": "marriage",
+      "date": "2010-11-18",
+      "zone": "Asia/Kolkata",
+      "rows": [
+        {
+          "date": "2010-11-15",
+          "t": 1289802600000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": null,
+            "double": true,
+            "triple": true,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            5,
+            26,
+            177
+          ],
+          "periods": [
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 6
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 0,
+              "stars": [
+                0,
+                4,
+                8
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2010-11-16",
+          "t": 1289889000000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": null,
+            "double": true,
+            "triple": true,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            26,
+            177
+          ],
+          "periods": [
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 6
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 0,
+              "stars": [
+                0,
+                4,
+                8
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2010-11-17",
+          "t": 1289975400000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": null,
+            "double": true,
+            "triple": true,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            6,
+            30,
+            192
+          ],
+          "periods": [
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 6
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 0,
+              "stars": [
+                0,
+                4,
+                8
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2010-11-18",
+          "t": 1290061800000,
+          "inside": true,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": null,
+            "double": true,
+            "triple": true,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            6,
+            30,
+            192
+          ],
+          "periods": [
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 6
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 0,
+              "stars": [
+                0,
+                4,
+                8
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2010-11-19",
+          "t": 1290148200000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": true,
+            "adBAV": null,
+            "double": true,
+            "triple": true,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            6,
+            32,
+            201
+          ],
+          "periods": [
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 6
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 0,
+              "stars": [
+                0,
+                4,
+                8
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2010-11-20",
+          "t": 1290234600000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": true,
+            "adBAV": null,
+            "double": true,
+            "triple": true,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            5,
+            32,
+            201
+          ],
+          "periods": [
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 6
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 0,
+              "stars": [
+                0,
+                4,
+                8
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2010-11-21",
+          "t": 1290321000000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": true,
+            "adBAV": null,
+            "double": true,
+            "triple": true,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            32,
+            201
+          ],
+          "periods": [
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 6
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 6
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 0,
+              "stars": [
+                0,
+                4,
+                8
+              ],
+              "met": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "native-2",
+      "name": "Native A",
+      "route": "new_vehicle",
+      "date": "2013-05-13",
+      "zone": "Asia/Dubai",
+      "rows": [
+        {
+          "date": "2013-05-10",
+          "t": 1368172800000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": true,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            5,
+            36,
+            235
+          ],
+          "periods": [
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Jupiter",
+              "n": 6,
+              "t": 4
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 4
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 0,
+              "stars": [
+                0,
+                4,
+                8
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2013-05-11",
+          "t": 1368259200000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": true,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            5,
+            32,
+            225
+          ],
+          "periods": [
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Jupiter",
+              "n": 6,
+              "t": 4
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 4
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 0,
+              "stars": [
+                0,
+                4,
+                8
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2013-05-12",
+          "t": 1368345600000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": true,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            6,
+            32,
+            225
+          ],
+          "periods": [
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Jupiter",
+              "n": 6,
+              "t": 4
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 4
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 0,
+              "stars": [
+                0,
+                4,
+                8
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2013-05-13",
+          "t": 1368432000000,
+          "inside": true,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": true,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            6,
+            33,
+            220
+          ],
+          "periods": [
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Jupiter",
+              "n": 6,
+              "t": 4
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 4
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 0,
+              "stars": [
+                0,
+                4,
+                8
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2013-05-14",
+          "t": 1368518400000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": true,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            4,
+            33,
+            220
+          ],
+          "periods": [
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Jupiter",
+              "n": 6,
+              "t": 4
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 4
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 0,
+              "stars": [
+                0,
+                4,
+                8
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2013-05-15",
+          "t": 1368604800000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            3,
+            32,
+            210
+          ],
+          "periods": [
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Jupiter",
+              "n": 6,
+              "t": 4
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 4
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 0,
+              "stars": [
+                0,
+                4,
+                8
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2013-05-16",
+          "t": 1368691200000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": true,
+            "dashaBAV": true,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": true
+          },
+          "composite": [
+            4,
+            31,
+            205
+          ],
+          "periods": [
+            {
+              "g": "Venus",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Jupiter",
+              "n": 6,
+              "t": 4
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 4
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 0,
+              "stars": [
+                0,
+                4,
+                8
+              ],
+              "met": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "streisand",
+      "name": "Barbra Streisand",
+      "route": "marriage",
+      "date": "1998-07-01",
+      "zone": "America/Los_Angeles",
+      "rows": [
+        {
+          "date": "1998-06-28",
+          "t": 899060400000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": null,
+            "adBAV": null,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            25,
+            188
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 5
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Venus",
+              "n": 7,
+              "t": 4
+            },
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 3,
+              "stars": [
+                3,
+                7,
+                11
+              ],
+              "met": true
+            }
+          ]
+        },
+        {
+          "date": "1998-06-29",
+          "t": 899146800000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": null,
+            "adBAV": null,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": false
+          },
+          "composite": [
+            2,
+            25,
+            188
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 5
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Venus",
+              "n": 7,
+              "t": 4
+            },
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 3,
+              "stars": [
+                3,
+                7,
+                11
+              ],
+              "met": true
+            }
+          ]
+        },
+        {
+          "date": "1998-06-30",
+          "t": 899233200000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": null,
+            "adBAV": null,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": false
+          },
+          "composite": [
+            1,
+            23,
+            189
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 3
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Venus",
+              "n": 7,
+              "t": 4
+            },
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 3
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 3,
+              "stars": [
+                3,
+                7,
+                11
+              ],
+              "met": true
+            }
+          ]
+        },
+        {
+          "date": "1998-07-01",
+          "t": 899319600000,
+          "inside": true,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": null,
+            "adBAV": null,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": false
+          },
+          "composite": [
+            2,
+            23,
+            189
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 3
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Venus",
+              "n": 7,
+              "t": 4
+            },
+            {
+              "g": "Mars",
+              "n": 3,
+              "t": 3
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 3,
+              "stars": [
+                3,
+                7,
+                11
+              ],
+              "met": true
+            }
+          ]
+        },
+        {
+          "date": "1998-07-02",
+          "t": 899406000000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": null,
+            "adBAV": null,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            23,
+            189
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 3
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Venus",
+              "n": 7,
+              "t": 4
+            },
+            {
+              "g": "Mars",
+              "n": 3,
+              "t": 3
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 3,
+              "stars": [
+                3,
+                7,
+                11
+              ],
+              "met": true
+            }
+          ]
+        },
+        {
+          "date": "1998-07-03",
+          "t": 899492400000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": null,
+            "adBAV": null,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": false
+          },
+          "composite": [
+            5,
+            25,
+            183
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 5
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Venus",
+              "n": 7,
+              "t": 4
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 3,
+              "stars": [
+                3,
+                7,
+                11
+              ],
+              "met": true
+            }
+          ]
+        },
+        {
+          "date": "1998-07-04",
+          "t": 899578800000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": null,
+            "adBAV": null,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": false
+          },
+          "composite": [
+            5,
+            25,
+            183
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 5
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Venus",
+              "n": 7,
+              "t": 4
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 3,
+              "stars": [
+                3,
+                7,
+                11
+              ],
+              "met": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harrison-ford",
+      "name": "Harrison Ford",
+      "route": "marriage",
+      "date": "2010-06-15",
+      "zone": "America/Denver",
+      "rows": [
+        {
+          "date": "2010-06-12",
+          "t": 1276365600000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            31,
+            183
+          ],
+          "periods": [
+            {
+              "g": "Sun",
+              "n": 3,
+              "t": 3
+            },
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 4
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 4
+            },
+            {
+              "g": "Mars",
+              "n": 2,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 26,
+              "stars": [
+                26,
+                3,
+                7
+              ],
+              "met": true
+            }
+          ]
+        },
+        {
+          "date": "2010-06-13",
+          "t": 1276452000000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            31,
+            183
+          ],
+          "periods": [
+            {
+              "g": "Sun",
+              "n": 3,
+              "t": 3
+            },
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 4
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 4
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 26,
+              "stars": [
+                26,
+                3,
+                7
+              ],
+              "met": true
+            }
+          ]
+        },
+        {
+          "date": "2010-06-14",
+          "t": 1276538400000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            30,
+            186
+          ],
+          "periods": [
+            {
+              "g": "Sun",
+              "n": 3,
+              "t": 3
+            },
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 3
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 4
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 26,
+              "stars": [
+                26,
+                3,
+                7
+              ],
+              "met": true
+            }
+          ]
+        },
+        {
+          "date": "2010-06-15",
+          "t": 1276624800000,
+          "inside": true,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            30,
+            185
+          ],
+          "periods": [
+            {
+              "g": "Sun",
+              "n": 3,
+              "t": 3
+            },
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 3
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 4
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 26,
+              "stars": [
+                26,
+                3,
+                7
+              ],
+              "met": true
+            }
+          ]
+        },
+        {
+          "date": "2010-06-16",
+          "t": 1276711200000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": false
+          },
+          "composite": [
+            5,
+            30,
+            185
+          ],
+          "periods": [
+            {
+              "g": "Sun",
+              "n": 3,
+              "t": 3
+            },
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 3
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 4
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 26,
+              "stars": [
+                26,
+                3,
+                7
+              ],
+              "met": true
+            }
+          ]
+        },
+        {
+          "date": "2010-06-17",
+          "t": 1276797600000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": false
+          },
+          "composite": [
+            5,
+            32,
+            186
+          ],
+          "periods": [
+            {
+              "g": "Sun",
+              "n": 3,
+              "t": 3
+            },
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 5
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 4
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 26,
+              "stars": [
+                26,
+                3,
+                7
+              ],
+              "met": true
+            }
+          ]
+        },
+        {
+          "date": "2010-06-18",
+          "t": 1276884000000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            32,
+            186
+          ],
+          "periods": [
+            {
+              "g": "Sun",
+              "n": 3,
+              "t": 3
+            },
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 5
+            },
+            {
+              "g": "Saturn",
+              "n": 3,
+              "t": 4
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 26,
+              "stars": [
+                26,
+                3,
+                7
+              ],
+              "met": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerald-ford",
+      "name": "Gerald Ford",
+      "route": "appointment",
+      "date": "1974-08-09",
+      "zone": "America/New_York",
+      "rows": [
+        {
+          "date": "1974-08-06",
+          "t": 145036800000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": true,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": true
+          },
+          "composite": [
+            5,
+            27,
+            181
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Moon",
+              "n": 5,
+              "t": 4
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 23,
+              "stars": [
+                23,
+                0,
+                4
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 8,
+              "stars": [
+                8,
+                12,
+                16
+              ],
+              "met": true
+            }
+          ]
+        },
+        {
+          "date": "1974-08-07",
+          "t": 145123200000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": true,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": true
+          },
+          "composite": [
+            4,
+            27,
+            181
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Moon",
+              "n": 5,
+              "t": 4
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 23,
+              "stars": [
+                23,
+                0,
+                4
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 8,
+              "stars": [
+                8,
+                12,
+                16
+              ],
+              "met": true
+            }
+          ]
+        },
+        {
+          "date": "1974-08-08",
+          "t": 145209600000,
+          "inside": false,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": true,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": true
+          },
+          "composite": [
+            3,
+            27,
+            181
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Moon",
+              "n": 5,
+              "t": 4
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 23,
+              "stars": [
+                23,
+                0,
+                4
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 8,
+              "stars": [
+                8,
+                12,
+                16
+              ],
+              "met": true
+            }
+          ]
+        },
+        {
+          "date": "1974-08-09",
+          "t": 145296000000,
+          "inside": true,
+          "kp": false,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": true,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": true
+          },
+          "composite": [
+            3,
+            27,
+            190
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 5,
+              "t": 3
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Moon",
+              "n": 5,
+              "t": 3
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 23,
+              "stars": [
+                23,
+                0,
+                4
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 8,
+              "stars": [
+                8,
+                12,
+                16
+              ],
+              "met": true
+            }
+          ]
+        },
+        {
+          "date": "1974-08-10",
+          "t": 145382400000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": true,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": true
+          },
+          "composite": [
+            3,
+            27,
+            190
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 5,
+              "t": 3
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 2
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 23,
+              "stars": [
+                23,
+                0,
+                4
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 8,
+              "stars": [
+                8,
+                12,
+                16
+              ],
+              "met": true
+            }
+          ]
+        },
+        {
+          "date": "1974-08-11",
+          "t": 145468800000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": true,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": true
+          },
+          "composite": [
+            3,
+            27,
+            185
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 5,
+              "t": 3
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 2
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 23,
+              "stars": [
+                23,
+                0,
+                4
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 8,
+              "stars": [
+                8,
+                12,
+                16
+              ],
+              "met": true
+            }
+          ]
+        },
+        {
+          "date": "1974-08-12",
+          "t": 145555200000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": true,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": true
+          },
+          "composite": [
+            3,
+            27,
+            185
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 5,
+              "t": 3
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Mercury",
+              "n": 5,
+              "t": 5
+            },
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 2
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 23,
+              "stars": [
+                23,
+                0,
+                4
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 8,
+              "stars": [
+                8,
+                12,
+                16
+              ],
+              "met": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trudeau",
+      "name": "Justin Trudeau",
+      "route": "appointment",
+      "date": "2015-11-04",
+      "zone": "America/Toronto",
+      "rows": [
+        {
+          "date": "2015-11-01",
+          "t": 1446397200000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": true,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            29,
+            214
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 4
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Mercury",
+              "n": 6,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 11,
+              "stars": [
+                11,
+                15,
+                19
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 15,
+              "stars": [
+                15,
+                19,
+                23
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2015-11-02",
+          "t": 1446483600000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            29,
+            209
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 4
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Mercury",
+              "n": 6,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 11,
+              "stars": [
+                11,
+                15,
+                19
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 15,
+              "stars": [
+                15,
+                19,
+                23
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2015-11-03",
+          "t": 1446570000000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            2,
+            28,
+            217
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 4
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Mercury",
+              "n": 6,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 11,
+              "stars": [
+                11,
+                15,
+                19
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 15,
+              "stars": [
+                15,
+                19,
+                23
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2015-11-04",
+          "t": 1446656400000,
+          "inside": true,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            2,
+            28,
+            225
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 4
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Mercury",
+              "n": 6,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 11,
+              "stars": [
+                11,
+                15,
+                19
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 15,
+              "stars": [
+                15,
+                19,
+                23
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2015-11-05",
+          "t": 1446742800000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            28,
+            225
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 4
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Mercury",
+              "n": 6,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 11,
+              "stars": [
+                11,
+                15,
+                19
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 15,
+              "stars": [
+                15,
+                19,
+                23
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2015-11-06",
+          "t": 1446829200000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": true,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            28,
+            225
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 4
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Mercury",
+              "n": 6,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 11,
+              "stars": [
+                11,
+                15,
+                19
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 15,
+              "stars": [
+                15,
+                19,
+                23
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2015-11-07",
+          "t": 1446915600000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": true,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": false,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            30,
+            229
+          ],
+          "periods": [
+            {
+              "g": "Moon",
+              "n": 4,
+              "t": 6
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Jupiter",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Mercury",
+              "n": 6,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Saturn",
+              "star": 11,
+              "stars": [
+                11,
+                15,
+                19
+              ],
+              "met": false
+            },
+            {
+              "g": "Sun",
+              "star": 15,
+              "stars": [
+                15,
+                19,
+                23
+              ],
+              "met": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "native-0-B",
+      "name": "Native B",
+      "route": "marriage",
+      "date": "2010-06-01",
+      "zone": "Asia/Kolkata",
+      "rows": [
+        {
+          "date": "2010-05-29",
+          "t": 1275114600000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": true,
+            "dashaBAV": true,
+            "adBAV": null,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            34,
+            201
+          ],
+          "periods": [
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Venus",
+              "n": 2,
+              "t": 6
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 1,
+              "stars": [
+                1,
+                5,
+                9
+              ],
+              "met": true
+            }
+          ]
+        },
+        {
+          "date": "2010-05-30",
+          "t": 1275201000000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": null,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            33,
+            194
+          ],
+          "periods": [
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Moon",
+              "n": 7,
+              "t": 4
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 1,
+              "stars": [
+                1,
+                5,
+                9
+              ],
+              "met": true
+            }
+          ]
+        },
+        {
+          "date": "2010-05-31",
+          "t": 1275287400000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": null,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": true,
+            "vargaSAV": false
+          },
+          "composite": [
+            1,
+            33,
+            194
+          ],
+          "periods": [
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 1,
+              "stars": [
+                1,
+                5,
+                9
+              ],
+              "met": true
+            }
+          ]
+        },
+        {
+          "date": "2010-06-01",
+          "t": 1275373800000,
+          "inside": true,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": null,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            1,
+            33,
+            201
+          ],
+          "periods": [
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 1,
+              "stars": [
+                1,
+                5,
+                9
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2010-06-02",
+          "t": 1275460200000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": true,
+            "adBAV": null,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            2,
+            33,
+            201
+          ],
+          "periods": [
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Jupiter",
+              "n": 4,
+              "t": 4
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 1,
+              "stars": [
+                1,
+                5,
+                9
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2010-06-03",
+          "t": 1275546600000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": true,
+            "dashaBAV": true,
+            "adBAV": null,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            33,
+            207
+          ],
+          "periods": [
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Saturn",
+              "n": 5,
+              "t": 5
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 1,
+              "stars": [
+                1,
+                5,
+                9
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2010-06-04",
+          "t": 1275633000000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": true,
+            "dashaBAV": true,
+            "adBAV": null,
+            "double": true,
+            "triple": false,
+            "jupiterDouble": true,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            6,
+            33,
+            207
+          ],
+          "periods": [
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 4
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Ketu",
+              "n": null,
+              "t": null
+            },
+            {
+              "g": "Mercury",
+              "n": 4,
+              "t": 4
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 1,
+              "stars": [
+                1,
+                5,
+                9
+              ],
+              "met": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "native-1-B",
+      "name": "Native B",
+      "route": "marriage",
+      "date": "2010-11-18",
+      "zone": "Asia/Kolkata",
+      "rows": [
+        {
+          "date": "2010-11-15",
+          "t": 1289802600000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            27,
+            181
+          ],
+          "periods": [
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 3
+            },
+            {
+              "g": "Venus",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Venus",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 3
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 1,
+              "stars": [
+                1,
+                5,
+                9
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2010-11-16",
+          "t": 1289889000000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            27,
+            181
+          ],
+          "periods": [
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 3
+            },
+            {
+              "g": "Venus",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Venus",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 3
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 1,
+              "stars": [
+                1,
+                5,
+                9
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2010-11-17",
+          "t": 1289975400000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            27,
+            183
+          ],
+          "periods": [
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 3
+            },
+            {
+              "g": "Venus",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Venus",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 3
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 1,
+              "stars": [
+                1,
+                5,
+                9
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2010-11-18",
+          "t": 1290061800000,
+          "inside": true,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            27,
+            183
+          ],
+          "periods": [
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 3
+            },
+            {
+              "g": "Venus",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Venus",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 1,
+              "stars": [
+                1,
+                5,
+                9
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2010-11-19",
+          "t": 1290148200000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            4,
+            29,
+            190
+          ],
+          "periods": [
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 3
+            },
+            {
+              "g": "Venus",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Venus",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 1,
+              "stars": [
+                1,
+                5,
+                9
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2010-11-20",
+          "t": 1290234600000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            29,
+            190
+          ],
+          "periods": [
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 3
+            },
+            {
+              "g": "Venus",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Venus",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 1,
+              "stars": [
+                1,
+                5,
+                9
+              ],
+              "met": false
+            }
+          ]
+        },
+        {
+          "date": "2010-11-21",
+          "t": 1290321000000,
+          "inside": false,
+          "kp": true,
+          "flags": {
+            "composite": false,
+            "dashaBAV": false,
+            "adBAV": false,
+            "double": false,
+            "triple": false,
+            "jupiterDouble": false,
+            "adDouble": false,
+            "jupiterTie": null,
+            "adJupiterTie": false,
+            "pinda": false,
+            "vargaSAV": false
+          },
+          "composite": [
+            3,
+            29,
+            190
+          ],
+          "periods": [
+            {
+              "g": "Mars",
+              "n": 5,
+              "t": 3
+            },
+            {
+              "g": "Venus",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Venus",
+              "n": 2,
+              "t": 2
+            },
+            {
+              "g": "Rahu",
+              "n": null,
+              "t": null
+            }
+          ],
+          "pinda": [
+            {
+              "g": "Venus",
+              "star": 1,
+              "stars": [
+                1,
+                5,
+                9
+              ],
+              "met": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "methods": {
+    "kp": {
+      "actual": {
+        "met": 5,
+        "known": 18,
+        "total": 18
+      },
+      "nearby": {
+        "met": 33,
+        "known": 108,
+        "total": 108
+      }
+    },
+    "composite": {
+      "actual": {
+        "met": 4,
+        "known": 18,
+        "total": 18
+      },
+      "nearby": {
+        "met": 33,
+        "known": 108,
+        "total": 108
+      }
+    },
+    "composite+kp": {
+      "actual": {
+        "met": 0,
+        "known": 18,
+        "total": 18
+      },
+      "nearby": {
+        "met": 7,
+        "known": 108,
+        "total": 108
+      }
+    },
+    "dashaBAV": {
+      "actual": {
+        "met": 7,
+        "known": 13,
+        "total": 18
+      },
+      "nearby": {
+        "met": 39,
+        "known": 80,
+        "total": 108
+      }
+    },
+    "dashaBAV+kp": {
+      "actual": {
+        "met": 2,
+        "known": 18,
+        "total": 18
+      },
+      "nearby": {
+        "met": 15,
+        "known": 108,
+        "total": 108
+      }
+    },
+    "adBAV": {
+      "actual": {
+        "met": 2,
+        "known": 13,
+        "total": 18
+      },
+      "nearby": {
+        "met": 14,
+        "known": 78,
+        "total": 108
+      }
+    },
+    "adBAV+kp": {
+      "actual": {
+        "met": 0,
+        "known": 17,
+        "total": 18
+      },
+      "nearby": {
+        "met": 3,
+        "known": 102,
+        "total": 108
+      }
+    },
+    "double": {
+      "actual": {
+        "met": 6,
+        "known": 18,
+        "total": 18
+      },
+      "nearby": {
+        "met": 36,
+        "known": 108,
+        "total": 108
+      }
+    },
+    "double+kp": {
+      "actual": {
+        "met": 3,
+        "known": 18,
+        "total": 18
+      },
+      "nearby": {
+        "met": 18,
+        "known": 108,
+        "total": 108
+      }
+    },
+    "triple": {
+      "actual": {
+        "met": 1,
+        "known": 18,
+        "total": 18
+      },
+      "nearby": {
+        "met": 6,
+        "known": 108,
+        "total": 108
+      }
+    },
+    "triple+kp": {
+      "actual": {
+        "met": 0,
+        "known": 18,
+        "total": 18
+      },
+      "nearby": {
+        "met": 0,
+        "known": 108,
+        "total": 108
+      }
+    },
+    "jupiterDouble": {
+      "actual": {
+        "met": 5,
+        "known": 18,
+        "total": 18
+      },
+      "nearby": {
+        "met": 30,
+        "known": 108,
+        "total": 108
+      }
+    },
+    "jupiterDouble+kp": {
+      "actual": {
+        "met": 3,
+        "known": 18,
+        "total": 18
+      },
+      "nearby": {
+        "met": 18,
+        "known": 108,
+        "total": 108
+      }
+    },
+    "adDouble": {
+      "actual": {
+        "met": 1,
+        "known": 18,
+        "total": 18
+      },
+      "nearby": {
+        "met": 6,
+        "known": 108,
+        "total": 108
+      }
+    },
+    "adDouble+kp": {
+      "actual": {
+        "met": 1,
+        "known": 18,
+        "total": 18
+      },
+      "nearby": {
+        "met": 6,
+        "known": 108,
+        "total": 108
+      }
+    },
+    "jupiterTie": {
+      "actual": {
+        "met": 0,
+        "known": 12,
+        "total": 18
+      },
+      "nearby": {
+        "met": 0,
+        "known": 72,
+        "total": 108
+      }
+    },
+    "jupiterTie+kp": {
+      "actual": {
+        "met": 0,
+        "known": 15,
+        "total": 18
+      },
+      "nearby": {
+        "met": 0,
+        "known": 90,
+        "total": 108
+      }
+    },
+    "adJupiterTie": {
+      "actual": {
+        "met": 0,
+        "known": 18,
+        "total": 18
+      },
+      "nearby": {
+        "met": 0,
+        "known": 108,
+        "total": 108
+      }
+    },
+    "adJupiterTie+kp": {
+      "actual": {
+        "met": 0,
+        "known": 18,
+        "total": 18
+      },
+      "nearby": {
+        "met": 0,
+        "known": 108,
+        "total": 108
+      }
+    },
+    "pinda": {
+      "actual": {
+        "met": 3,
+        "known": 18,
+        "total": 18
+      },
+      "nearby": {
+        "met": 26,
+        "known": 108,
+        "total": 108
+      }
+    },
+    "pinda+kp": {
+      "actual": {
+        "met": 1,
+        "known": 18,
+        "total": 18
+      },
+      "nearby": {
+        "met": 16,
+        "known": 108,
+        "total": 108
+      }
+    },
+    "vargaSAV": {
+      "actual": {
+        "met": 6,
+        "known": 18,
+        "total": 18
+      },
+      "nearby": {
+        "met": 36,
+        "known": 108,
+        "total": 108
+      }
+    },
+    "vargaSAV+kp": {
+      "actual": {
+        "met": 1,
+        "known": 18,
+        "total": 18
+      },
+      "nearby": {
+        "met": 9,
+        "known": 108,
+        "total": 108
+      }
+    }
+  }
+}

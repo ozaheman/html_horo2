@@ -1,0 +1,15 @@
+# Agent119 Historical method comparison
+Open **Predictions → Type an event · past & upcoming → select event → Agent119 · historical method comparison**.
+The stage selector covers admission, discharge, recovery, custody, bail application/decision/release/revocation, favorable/adverse/mixed court rulings and residence/overseas relocation. Health and legal outcomes are record-only. Enter an actual recorded date to display Dasha and its planetary house links, never an outcome or risk inference.
+
+## Protocol
+- Frozen prior event geometries and Agent117 fixed weights, 15 exact-date records (9 source-linked public and 6 self-reported personal), 3 imprecise intervals. No new independent subjects, no rectification, and no rule fit.
+- 61 days for exact records, 30 before and after the date; sample source-local noon with Swiss Lahiri and mean nodes. For private events outside known wedding city, source-local timezone is assumed (IST for 2010 marriage/job, GST for vehicle and later UAE business records). Date precision matters; time of vehicle etc. not independently verified.
+- 1,170 exact-noon samples, all component coverage complete. Actual date percentile = (lower days + half of other tied days) / 60 × 100. Tied top fraction includes all equal or higher scores divided by 61. Unchanged methods rank 50 with top fraction 100%; no timing discrimination. Nearby dates are unverified comparisons, NOT confirmed controls. 
+- Separate NL/SL/SSL progressive cumulative activations; independent natal, Dasha and resultant remain separate. Paired leave-one-group-out removes the group's existing weight and renormalizes only on fully observed samples. Positive full-minus-without is an in-sample association, not proof of improvement. No multi-test correction; comparison is exploratory.
+- For month/range cases compare mean inside interval to mean over 30 days before/after; exclude from exact-day percentile denominators.
+- Childbirth: pre-existing Agent113 record-only binary flags for two related parental charts (one actual birth); no prospective scan and not pooled with continuous scores. Not independent.
+- Fixed composite mean rank 48.5; 0/15 top-decile under conservative ties. The same framework can be used for a future preregistered independent cohort with confirmed dates and event-free intervals. No probability calibration or weight change. BNN/BAV/Kaksha were often constant, may be useful as symbolic background but no demonstrated date-ranking gain. The production gate matched none of the 15 dates and was flat throughout all windows.
+- Sources inherited from Agent110/111 registries and user's reports. No new verification of public links or event documentation. 
+- The stand-alone report can open offline. It does not contain an ephemeris calculator; app continues to use bundled Swiss WASM.
+- Reproduce: `TZ=UTC node tools/agent119_method_study.js`. Audit raw daily records in daily.json, summary in study.json. Data JS is generated from study.json (not a separate engine). Test with `node tests/ASTRO_AGENT119_METHOD_TEST.js`. No browser executable verified.
