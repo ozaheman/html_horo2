@@ -2,7 +2,7 @@
 const fs=require('fs'),assert=require('assert/strict'),path=require('path'),P=path.join(__dirname,'../src/predictions/analysis/');
 for(const f of ['a56_vargas','a65_varga_transits','a82_event_cascade','a83_synced_evidence','a89_significators','a92_kp_sbc','a99_ashtakavarga','a100_av_phaladesh','a102_event_rank','a95_audit_data','a95_refinement','a103_catalog','a106_progressive','a107_request','a103_event_finder','a104_noon_archive','a104_history','a105_reverse_trace'])require(P+f);
 require('../src/predictions/ui/a107_request_ui');require('../src/predictions/ui/a105_reverse_ui');require('../src/predictions/ui/a104_history_ui');
-const R=global.AGENT105_REVERSE,H=global.AGENT104_HISTORY,M=global.AGENT103_FINDER,C=global.AGENT82_EVENT_CASCADE,U=global.AGENT105_REVERSE_UI,rs=JSON.parse(fs.readFileSync(process.argv[2]));
+const R=global.AGENT105_REVERSE,H=global.AGENT104_HISTORY,M=global.AGENT103_FINDER,C=global.AGENT82_EVENT_CASCADE,U=global.AGENT105_REVERSE_UI,rs=JSON.parse(fs.readFileSync(process.argv[2]??require('path').join(__dirname,'fixtures','report.json')));
 const day=86400000;
 for(const r of rs){
  const annual=r.a105Annual.years;assert.equal(annual.length,r.name==='Native'?50:46);

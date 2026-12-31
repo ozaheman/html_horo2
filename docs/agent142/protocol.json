@@ -1,0 +1,13 @@
+{
+  "release":"Agent142",
+  "frozenBeforeCalculation":true,
+  "population":"All fourteen Agent140 milestones; Ted Turner earlier registry profile as replay; four additional public profiles not found in the scanned prior case registries (Costner, Douglas, Bush, Hefner). No fitting or rectification.",
+  "time":"Source-local noon on the recorded date and ±7 calendar days. Civil day exact Dasha exposure at all SD boundaries on recorded day. Nearby dates are not verified non-events.",
+  "layers":["NL","SL","SSL"],
+  "ruleModes":["full","oneMissing","focal2","focalOneMissing"],
+  "rules":"MD must signify ≥1 original core house; full requires all core houses; oneMissing requires at least max(2, core length minus one), capped at core length; focal2 requires existing Agent128 focal house in original core plus at least two, capped; focalOneMissing requires focal plus oneMissing. Missing focal mapping is unknown, not inferred. Each rule keeps the original MD condition and distinct core set, no added or revised production rules.",
+  "leaveOneOut":"At the inspected date show which single omission(s) would allow completion with original MD gate. Diagnostic only; do not choose a new default after observing outcomes.",
+  "transits":"Separate Jupiter, Saturn, Rahu, Ketu focal D1 contacts, same-anchor Jupiter/Saturn, individual natal-karaka degree contact (3°), focal Varga, BNN/BAV, own-karaka BAV/Kaksha, Mudda. Nodes use occupancy. Compare each screen with each rule, no voting or probability.",
+  "metrics":"Counts of records whose recorded noon passes and nearby noon exposures with known/unknown retained; paired known base vs filter. New profiles and replay (including proxies) separate. No verified negative controls, no accuracy or calibrated probability, no weights changed.",
+  "ranking":"Show exact eligible intervals ordered by full coverage before partial, then chronological. Screen samples are separate discrete observations, not continuously valid."
+}

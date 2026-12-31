@@ -15,7 +15,7 @@ assert.equal(D.point({},plan([c]),null,'SD','progressive',false).state,'unknown'
 assert.equal(D.gate(a,w,'MD','progressive'),true);assert.equal(D.gate(a,w,'AD','progressive'),false);
 assert.equal(D.historySummary([{outcome:'event'},{outcome:'event',differentiation:{version:'108.0',result:'overlap'}}]).event.unknown,1);
 console.log('Synthetic overlap, same geometry, distinct houses, unknown, no-rival and historical freeze PASS');
-for(const r of JSON.parse(fs.readFileSync(process.argv[2]))){
+for(const r of JSON.parse(fs.readFileSync(process.argv[2]??require('path').join(__dirname,'fixtures','report.json')))){
  let count=0,ids=['property_purchase','new_vehicle','office_buy','office_rent','employment','promotion','job_change','business_launch','business_enquiry','project_award','business_contract','payment_receipt','earned_income'];
  const t=M.parse('2022-06-01'),end=M.parse('2023-06-01'),inst=C.active(r.a82.tree,t),parts=C.partitions(r.a82.tree,t,end);
  for(const id of ids){const e=M.intents(r).find(x=>x.id===id),ls=M.compileLanes(r,e),l=ls[P106.defaultLane(e,ls)],p=D.config(r,e,l);assert.ok(p.rivals.length);assert.ok(p.rivals.every(x=>!x.c.recordOnly));

@@ -371,3 +371,37 @@ Native A career history, four Agent114 envelopes. Open Predictions → Event Tim
 
 ## Agent116 · v116.0.0 — BNN + Ashtakavarga historical verification
 Open Predictions → Event Timing Explorer → Job resignation / Company registration / Trade licence. Below Agent115 Varga Kundali, the Agent116 fixed Native A evidence panel shows independent natal BNN chains, exact sidereal positions, raw BAV/SAV, planet-specific Kaksha contributors, same-sign/trine, directional, opposition and node contacts, 16 reported noon samples and 240 adjacent comparison exposures. It preserves earlier rules and does not convert symbolic evidence to probability. See docs/agent116.
+
+## Agent136 — Prediction reliability and calibration (136.0.0)
+- Same-instant comparison of KP SL/NL/SSL, BNN, BNN+BAV, Gochar double, combinations, Vargas and annual Mudda. 17 previous exact-date records × 61 source-local noon samples; 187 clock-perturbation scenarios.
+- Event timing explorer includes a same-noon method comparison panel with sampled date runs, historical category outcomes and clock stability. Production rules, high-stakes guards and score weights remain unchanged.
+- Portable real-chart test fixture restores 12 formerly blocked regression scripts. Use bash tools/run_regressions.sh; see docs/agent136/README.md and study.json for methods, exclusions and limits.
+
+## Agent137 — Event-specific missed-date refinement (137.0.0)
+
+Under **Type an event · past & upcoming**, use **Event evidence and missed-date refinement**. Three new source-backed retrospective dates are separated from 17 replayed dates; 1,220 local-noon samples and 9,333 unchanged legacy flag checks. Compare partial KP SL and full NL/SL/SSL, event focal D1/varga contacts, and own-karaka BAV 4/5/6. Inspect date samples and historical exact Dasha-only exposure. No production rule change or probability calibration. See `docs/agent137/README.md`.
+
+## Agent138 — Event timing precision (138.0.0)
+
+New default-expanded timing refinement within **Type an event · past & upcoming**: exact first full-core completion by independent NL/SL/SSL, separate MD eligibility, noon or three-hour observations, fixed faster-planet/Moon/BAV/Kaksha screens, related activity comparison, and precise Gochar/SBC handoff. Replayed 20 dates (1,220 noon and 2,400 intraday observations, 300 overlap); 7,320 unchanged prior flag checks. No production rule or probability change. See `docs/agent138/README.md`.
+
+## Agent139 — Consolidated event result and milestone differentiation (139.0.0)
+
+Open **Type an event · past & upcoming → Event result · promise, activation & traditional resultant**. Select an ordinary event and complete GST date range, choose an independent SL/NL/SSL layer, and run. Exact Dasha intervals are independent from local-noon transit screens. Inspect the natal CSL/NL/SL/SSL, MD one-core eligibility and cumulative MD/AD/PD/SD evidence, signed existing Agent110 points, and related-stage core overlap. Project enquiry, award, contract, payment; property booking, ownership, registration, possession, rental, office tenure and vehicle acquisition have separate milestone definitions. Missing direction maps remain unassessed. No real outcomes or probabilities inferred; no production weights changed. Includes 22 retrospective records (2 newly sourced), 1,342 source-local noon observations, and 9,760 parity checks. All 41 regression suites passed in Node; graphical-browser test not performed. See docs/agent139/README.md.
+
+## Agent140 — Paired milestone calibration (140.0.0)
+
+In **Type an event · past & upcoming → Event result → Compare similar milestones**, select the competing activity, Dasha layer and the same date range. Inspect exclusive/shared/unknown exact Dasha exposures, separate noon method states and the two recorded-date contrast. Historical differentiation audit separates documented pairs, proxy pairs, and same-day collisions. No score weights or production gates changed. The paired study has 14 records (11 newly introduced; some are proxies), 9 pairs (1 same-day collision), 210 record-day observations and 120 prior-signal parity checks. No method strictly separated an eligible pair. Details: docs/agent140/README.md.
+
+All 42 bundled regression suites passed. Graphical Chromium executable unavailable.
+
+## Agent141 — Multi-rival event shortlist (141.0.0)
+
+Open **Predictions → Event timing explorer (Type an event) → Event result → Find event windows**. Select up to four related activities, NL/SL/SSL and one optional independent same-time screen. Compare exact target-only, shared, unknown rival, inactive and not-compared duration. Candidate windows are display-prioritized, not probabilities. Inspect original SD boundaries, natal-layer house coverage, earliest MD/AD/PD/SD completion, competing links, discrete transit samples, and optional precise Gochar/SBC handoff. Exact-only mode avoids ephemeris sampling; optional confirmation samples only target-active GST noons. Historical retention audit replays all 14 Agent140 records across 15 dates and three layers without adjusting rules. Exclusive filters lose historical matches; do not use them as mandatory production gates. See docs/agent141/README.md.
+
+All 43 bundled Node regression suites passed. Graphical browser test remains pending.
+
+## Agent142 — Partial activation and independent transit evidence (142.0.0)
+
+Open **Predictions → Event timing explorer → Event result → Research · partial KP activation & individual transit evidence**. Compare four fixed research rules, independently for NL/SL/SSL, including exact SD-boundary durations and missing-house examination. Individual sign and degree transit contacts, BNN/BAV, Kaksha, focal varga and Mudda are sampled at noon GST, never interpolated or applied as mandatory production gates. Retention audit separates four newly added public profiles from 15 replay records, including proxy observations. No verified non-event controls; never interpret matches as probabilities. See docs/agent142/README.md.
+All 44 bundled Node regression suites passed. Graphical browser test remains pending.

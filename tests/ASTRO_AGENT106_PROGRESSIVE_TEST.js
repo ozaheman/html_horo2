@@ -24,7 +24,7 @@ assert.equal(A.evaluate({...make([[4],[11],[],[12]]),recordOnly:true},w),null);
 assert.equal(A.contrasting(make([[4,3],[11,5],[],[12,10]]),w).complete,true);
 assert.equal(x([[4,3],[11,5],[],[12,10]]).complete,true);
 console.log('Synthetic regression: MD H4, H6+H11, H12, full MD, financing H6, absent MD, missing SL, CSL, contrast, no forced SSL/contact PASS');
-const rs=JSON.parse(fs.readFileSync(process.argv[2]));
+const rs=JSON.parse(fs.readFileSync(process.argv[2]??require('path').join(__dirname,'fixtures','report.json')));
 for(const r of rs){
  const property=M.resolve(r,'buying a new house')[0],ls=M.compileLanes(r,property),std=ls[A.defaultLane(property,ls)];
  assert.deepEqual(std.c.route.core,[4,11,12]);assert.ok(ls.some(l=>JSON.stringify(l.c.route.core)==='[4,6,11,12]'));assert.ok(ls.some(l=>JSON.stringify(l.c.route.core)==='[1,4,6,9,12]'));

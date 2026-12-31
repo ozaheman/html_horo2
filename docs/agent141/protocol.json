@@ -1,0 +1,13 @@
+{
+  "release": "Agent141",
+  "frozenBeforeRun": true,
+  "cohort": "All 14 labelled records in Agent140, unchanged date/route/quality. Previously used, not independent validation.",
+  "comparisonDays": "Recorded source-local noon plus seven dates on either side; nearby dates unverified.",
+  "layers": ["NL", "SL", "SSL"],
+  "rivalSelection": "Fixed ordered route-specific lists in a141_event_shortlist.js; only supported catalog routes, at most four, no selection from results. No-rival cases explicitly not compared.",
+  "primary": "One MD core link then cumulative core via AD/PD/SD; no change to existing production or natal gates. Compare full activation against all selected rivals.",
+  "screen": "Gochar double, BNN contact, BNN/BAV, focal Varga, own-karaka BAV, Kaksha and Mudda, separately at identical source-local instants. Conjunctions are diagnostics, not independent votes.",
+  "metrics": "Count recorded and nearby target-active, target-only, target-only + selected screen target-only. Keep unknown separate. Also exact source-day seconds by target/rival state. Compare retention and nearby exposure reduction on paired known observations; no accuracy, specificity, or probability claims.",
+  "ranking": "Exact target-active windows grouped by identical target/rival state, earliest completion, resultant direction and production gate; priority exclusive before overlap before unresolved before no comparison. Optional one selected screen: prioritize at least one target-only noon, then shared target support, then unresolved target support, then unknown/no sample or no support. Chronological ties. Rank is a display priority, not likelihood.",
+  "noChanges": "No new claimed house combinations, no new production weights, no changed event definitions; no verified controls or independent new cases."
+}

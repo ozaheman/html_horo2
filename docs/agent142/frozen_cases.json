@@ -1,0 +1,17 @@
+{
+  "profiles":[
+    {"name":"Kevin Costner","date":"1955-01-18","time":"21:40","utcOff":-8,"lat":33.9333333333,"lon":-118.2166666667,"city":"Lynwood, California","rating":"AA","birthSource":"https://www.astro.com/astro-databank/Costner%2C_Kevin"},
+    {"name":"Michael Douglas","date":"1944-09-25","time":"10:30","utcOff":-4,"lat":40.4833333333,"lon":-74.45,"city":"New Brunswick, New Jersey","rating":"AA","birthSource":"https://www.astro.com/astro-databank/Douglas%2C_Michael?lang=e"},
+    {"name":"George W. Bush","date":"1946-07-06","time":"07:26","utcOff":-4,"lat":41.3,"lon":-72.9333333333,"city":"New Haven, Connecticut","rating":"AA","birthSource":"https://www.astro.com/astro-databank/Bush%2C_George_W.?nho2=22"},
+    {"name":"Hugh Hefner","date":"1926-04-09","time":"16:20","utcOff":-6,"lat":41.85,"lon":-87.65,"city":"Chicago, Illinois","rating":"AA","birthSource":"https://www.astro.com/astro-databank/Hefner%2C_Hugh?nho2=427770&nhor=427770"},
+    {"name":"Ted Turner","date":"1938-11-19","time":"08:50","utcOff":-5,"lat":39.1666666667,"lon":-84.45,"city":"Cincinnati, Ohio","rating":"AA","birthSource":"https://www.astro.com/astro-databank/Turner%2C_Ted"}
+  ],
+  "events":[
+    {"id":"costner-wedding","name":"Kevin Costner","route":"marriage","date":"2004-09-25","zone":"America/Denver","label":"Wedding ceremony at Colorado ranch","source":"https://www.cbsnews.com/news/kevin-costner-weds-in-aspen/","quality":"reported","cohort":"New profile"},
+    {"id":"douglas-wedding","name":"Michael Douglas","route":"marriage","date":"2000-11-18","zone":"America/New_York","label":"Wedding ceremony in New York","source":"https://www.biography.com/actors/michael-douglas","quality":"reported","cohort":"New profile"},
+    {"id":"bush-inauguration","name":"George W. Bush","route":"appointment","date":"2001-01-20","zone":"America/New_York","label":"First presidential inauguration","source":"https://www.inaugural.senate.gov/54th-inaugural-ceremonies/","quality":"document","cohort":"New profile"},
+    {"id":"hefner-club-opening","name":"Hugh Hefner","route":"business_launch","date":"1960-02-29","zone":"America/Chicago","label":"First Playboy Club operational opening (new venture, not original company formation)","source":"https://www.wttw.com/chicago-stories/making-of-playboy/life-as-a-bunny","quality":"reported","cohort":"New profile"},
+    {"id":"turner-cnn-launch","name":"Ted Turner","route":"business_launch","date":"1980-06-01","zone":"America/New_York","label":"CNN operational launch","source":"https://guides.loc.gov/this-month-in-business-history/june/cnn-launched","quality":"reported","cohort":"Earlier profile replay"}
+  ],
+  "excluded":[{"name":"Stephen King","reason":"A rather than AA birth source; biography supplied month only."},{"name":"Ray Kroc","reason":"No birth time."},{"name":"Quentin Tarantino","reason":"Birth time unknown."},{"name":"Giorgio Armani","reason":"Already in earlier case registry; establishment date is not a verified operational launch."}]
+}

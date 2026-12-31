@@ -4,7 +4,7 @@ for(const f of ['a56_vargas','a65_varga_transits','a82_event_cascade','a83_synce
 require('../src/predictions/ui/a107_request_ui');require('../src/predictions/ui/a105_reverse_ui');require('../src/predictions/ui/a104_history_ui');
 require('../src/predictions/analysis/a108_differentiation');require('../src/predictions/analysis/a108_pilot');require('../src/predictions/ui/a108_differentiation_ui');
 require('../src/predictions/analysis/a109_diagnostics');require('../src/predictions/analysis/a109_pilot');require('../src/predictions/ui/a109_diagnostics_ui');
-const rs=JSON.parse(fs.readFileSync(process.argv[2]??'agent104_report_fixture.json')),M=global.AGENT103_FINDER,U=global.AGENT104_HISTORY_UI,storage=new Map();
+const rs=JSON.parse(fs.readFileSync(process.argv[2]??require('path').join(__dirname,'fixtures','report.json'))),M=global.AGENT103_FINDER,U=global.AGENT104_HISTORY_UI,storage=new Map();
 global.localStorage={getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)};
 (async()=>{for(const r of rs){
 const nodes=new Map(),events={};

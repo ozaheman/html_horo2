@@ -1,0 +1,21 @@
+'use strict';
+const A=require('node:assert/strict'),R=require('../src/predictions/analysis/a136_reliability'),data=require('../docs/agent136/study.json');
+A.equal(data.records.length,17);A.equal(new Set(data.records.map(x=>x.name)).size,12);
+A.equal(data.records.reduce((s,x)=>s+x.rows.length,0),1037);
+A.equal(data.records.reduce((s,x)=>s+x.clock.length,0),187);
+A.deepEqual(R.compare(data.records),data.summary);
+for(const [g,v] of Object.entries(data.byCategory))A.deepEqual(R.compare(data.records.filter(x=>x.category===g)),v);
+A.deepEqual(R.pairedNarrowing(data.records,'bnn','bav'),data.narrowing.bnnToBav);
+A.deepEqual(R.pairedNarrowing(data.records,'bav','bavGochar'),data.narrowing.bavToDouble);
+A.deepEqual(R.pairedNarrowing(data.records,'kpSL','slGochar'),data.narrowing.slToDouble);
+for(const x of data.records)for(const y of x.rows){const f=y.flags;for(const [k,base] of [['bavGochar','bav'],['slGochar','kpSL'],['nlGochar','kpNL'],['sslGochar','kpSSL']])if(f[k]===true){A.equal(f[base],true);A.equal(f.gochar,true);}A.ok(f.bav!==true||f.bnn===true);}
+A.equal(R.flags({flags:{bav:true,gochar:null}}).bavGochar,null);A.equal(R.flags({flags:{bav:false,gochar:null}}).bavGochar,false);A.equal(R.flags({flags:{bav:true,gochar:true}}).bavGochar,true);
+const d=86400000,t=Date.parse('2027-01-01T00:00:00+04:00'),item={id:'marriage',label:'Marriage'},r={};let i=0;
+global.AGENT127_OPTIMIZER={context:(_r,x)=>x?.id==='marriage',group:()=> 'marriage',observe:(_r,_i,at,pt)=>({production:false,flags:{bnn:true,bav:pt?.at===at?true:null,gochar:i++%3!==1},source:pt?.source})};
+global.AGENT136_AUDIT_DATA=data;require('../src/predictions/ui/a136_reliability_ui');const U=global.AGENT136_UI;
+A.match(U.audit(item),/Marriage category/);A.match(U.audit(item),/narrowing trade-off/);
+(async()=>{const z=await R.scan(r,item,t,t+4*d,{provider:at=>({at,source:'exact synthetic observation'})});A.equal(z.rows.length,4);A.equal(z.summary.bavGochar.met,3);A.equal(z.summary.bavGochar.runs.length,2);A.equal(z.summary.bavGochar.runs[0].days,1);A.equal(z.summary.bavGochar.runs[1].days,2);A.match(U.render(z),/Supporting/);A.match(U.renderRuns(z,'bavGochar'),/2027-01-03/);
+await A.rejects(R.scan(r,{id:'hospitalization'},t,t+d));await A.rejects(R.scan(r,item,t,t+367*d));await A.rejects(R.scan(r,item,t,t+d,{cancel:()=>true}));
+const nodes={};const q=k=>nodes[k]??={value:k==='method'?'bavGochar':'',innerHTML:'',textContent:'',listeners:{},addEventListener(k,f){this.listeners[k]=f;}};
+const host={querySelector:s=>q(s.match(/data-r136="(.*?)"/)[1])};const panel=U.mount(host,r,{item:()=>item,range:()=>[t,t+2*d],current:()=>true});global.AGENT111_CALIBRATION={pointAt:(_r,at)=>({at,source:'mock'})};await q('run').listeners.click();A.match(q('status').textContent,/complete/);A.match(q('results').innerHTML,/2 GST noon/);q('method').value='bnn';q('method').listeners.change();A.match(q('runs').innerHTML,/BNN/);panel.reset();A.equal(q('results').innerHTML,'');
+console.log('PASS 17 same-instant records, 187 birth-clock scenarios, paired narrowing, unknown handling, restricted route, scan, UI mock and cancellation');})().catch(e=>{console.error(e);process.exitCode=1;});

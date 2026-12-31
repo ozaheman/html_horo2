@@ -1,0 +1,15 @@
+{
+  "policy":"Freeze route, recorded date, source, and all comparison recipes before replay. Three newly sourced historical cases not found in prior timed registries; not prospectively held out. All source-local noon instants, 30 preceding and 30 following days, unverified comparison days. No rule fitting or change to production.",
+  "profiles":[
+    {"name":"Angelina Jolie","date":"1975-06-04","time":"09:09","utcOff":-7,"lat":34.096111,"lon":-118.294444,"city":"Los Angeles, California","rating":"AA","birthSource":"https://www.astro.com/adbvip/adbvip_06_04.htm?lang=f&nho2=24"},
+    {"name":"Kylie Jenner","date":"1997-08-10","time":"17:25","utcOff":-7,"lat":34.075278,"lon":-118.380833,"city":"Los Angeles, California","rating":"AA","birthSource":"https://www.astro.com/adbvip/adbvip_08_10.htm?lang=f&nho2=4"},
+    {"name":"Gavin Newsom","date":"1967-10-10","time":"05:13","utcOff":-7,"lat":37.783333,"lon":-122.416667,"city":"San Francisco, California","rating":"AA","birthSource":"https://www.astro.com/adbvip/adbvip_10_10.htm?pa=nmo"}
+  ],
+  "events":[
+    {"id":"jolie-ceremony","name":"Angelina Jolie","route":"marriage","group":"Marriage","date":"2014-08-23","zone":"Europe/Paris","label":"Wedding ceremony in France, not date of prior legal registration","source":"https://www.cbsnews.com/news/brad-pitt-and-angelina-jolie-are-married/"},
+    {"id":"jenner-lip-kit","name":"Kylie Jenner","route":"product_launch","group":"Business","date":"2015-11-30","zone":"America/Los_Angeles","zoneNote":"Pacific time reference; precise online launch clock not documented.","label":"Initial Kylie Lip Kits product launch, not legal incorporation","source":"https://www.wipo.int/amc/en/domains/decisions/pdf/2022/d2022-1962.pdf#page=2","additionalSource":"https://s23.q4cdn.com/980953510/files/doc_presentations/2021/12/4.-Coty-Investor-Day-Prestige_Kylie_FINAL.pdf#page=48"},
+    {"id":"newsom-inauguration","name":"Gavin Newsom","route":"appointment","group":"Career","date":"2019-01-07","zone":"America/Los_Angeles","label":"Gubernatorial inauguration","source":"https://governors.library.ca.gov/speech/newsom-inaugural-2019/"}
+  ],
+  "excluded":[{"name":"Paul McCartney","reason":"Conflicting reported birth times."},{"name":"Elton John","reason":"Conflicting birth data (DD)."},{"name":"Celine Dion","reason":"Birth-time alternatives differ by hours."},{"name":"Jodie Foster","reason":"Wedding date not precise enough in reviewed reports."}],
+  "fixedRecipes":{"partialSL":"One required SL house in MD, two distinct core houses including focal house by SD. Unknown if focal house not in route core.","natalAnySL":"Any required house in natal CSL and complete cumulative SL.","av":"First registered event karaka's own BAV >=4, >=5, >=6; independent donating Kaksha filter.","focusVarga":"Jupiter/Saturn projected into registered focal varga house or its lord sign.","nodeContacts":"Rahu/Ketu occupancy only; same-anchor combinations use the pre-existing Agent128 geometry.","combinations":"SL+either slow planet, SL+same-anchor node/slow, SSL+same-anchor double, partialSL+focal varga, SL+focal varga, SL+BAV thresholds. No selection after outcomes."}
+}

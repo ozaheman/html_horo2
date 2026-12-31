@@ -9,7 +9,7 @@ require('../src/predictions/analysis/a112_marriage_pilot');require('../src/predi
 require('../src/predictions/analysis/a113_event_pilot');require('../src/predictions/ui/a113_event_pilot_ui');
 require('../src/predictions/analysis/a114_career_pilot');require('../src/predictions/ui/a114_career_pilot_ui');
 require('../src/predictions/analysis/a115_varga_pilot');require('../src/predictions/ui/a115_varga_pilot_ui');
-const rs=JSON.parse(fs.readFileSync(process.argv[2]??'agent103_report_fixture.json'));
+const rs=JSON.parse(fs.readFileSync(process.argv[2]??require('path').join(__dirname,'fixtures','report.json')));
 for(const r of rs){
 const vals=new Map(),elements=new Map(),events={};
 class Node {constructor(){this.value='';this.innerHTML='';this.textContent='';this.events={};}addEventListener(k,fn){this.events[k]=fn;}}

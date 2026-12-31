@@ -15,7 +15,7 @@ c=fixture('home_buy_source',[4,11,12],[[4,11,12],[],[],[]],[[4],[11],[],[12]],fa
 c=fixture('employment',[2,6,10],[[2],[6],[10],[]],[[2],[6],[10],[8]]);assert.equal(A.analyze(c,w).summary.status,'support-unqualified');assert.equal(A.policy(c).challenging,null);
 assert.equal(A.resultant([7,8],A.policy(fixture('marriage',[2,7,11],[],[]))).status,'mixed');assert.equal(A.resultant([12],A.policy(fixture('property_purchase',[2,4,11],[],[]))).status,'mixed');
 console.log('NL and SL independence, notes adverse context, H12 dual role, MD gate, missing data, CSL, restricted routes PASS');
-for(const r of JSON.parse(fs.readFileSync(process.argv[2]))){
+for(const r of JSON.parse(fs.readFileSync(process.argv[2]??require('path').join(__dirname,'fixtures','report.json')))){
  let e=M.resolve(r,'marriage')[0],ls=M.compileLanes(r,e);assert.deepEqual(ls[0].c.route.core,[2,7,11]);assert.deepEqual(ls.at(-1).c.route.core,[3,7,11]);assert.equal(ls.at(-1).c.route.id,'marriage_notes');
  let n=0,checked=0;
  for(const id of ['marriage','property_purchase','employment','office_buy','office_rent','staff_recruitment','new_vehicle','property_sale','college_admission','pilgrimage']){

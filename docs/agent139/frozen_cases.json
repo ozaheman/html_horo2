@@ -1,0 +1,14 @@
+{
+ "policy":"New records frozen before calculating their charts. Date only; source-local noon ±30 calendar days. No claims about favorable outcomes, no verified non-event controls, no new default weights.",
+ "profiles":[
+ {"name":"Katy Perry","date":"1984-10-25","time":"07:58","utcOff":-7,"lat":34.41666667,"lon":-119.7,"city":"Santa Barbara, California","rating":"AA","birthSource":"https://www.astro.com/adbvip/adbvip_10_25.htm?cid=0eysacLpl8JwK-u1716129738&nho2=2&nhor=8nho2%3D3btyp%3Dxtvt"},
+ {"name":"Kim Kardashian","date":"1980-10-21","time":"10:46","utcOff":-7,"lat":34.05,"lon":-118.25,"city":"Los Angeles, California","rating":"AA","birthSource":"https://www.astro.com/adbvip/adbvip_10_21.htm?lang=e&nho2=1sellog%3D1&nhor=1&pa=nmo"}
+ ],
+ "events":[
+ {"id":"perry-wedding","name":"Katy Perry","route":"marriage","group":"Marriage","date":"2010-10-23","zone":"Asia/Kolkata","label":"Wedding ceremony in Rajasthan","source":"https://tribune.com.pk/story/66515/tight-security-for-brand-and-perrys-indian-wedding?amp=1","additionalSource":"https://www.abc.net.au/news/2011-12-31/russell-brand-files-for-divorce-from-katy-perry/3753492"},
+ {"id":"kardashian-skims","name":"Kim Kardashian","route":"product_launch","group":"Business","date":"2019-09-10","zone":"America/Los_Angeles","zoneNote":"Pacific time reference for online launch; clock time not validated.","label":"First SKIMS collection went on sale; not company incorporation or receipt of funds","source":"https://www.teenvogue.com/story/kim-kardashian-announces-new-skims-collection","additionalSource":"https://www.vogue.com/article/kim-kardashian-west-kimono-shapewear-name"}
+ ],
+ "excluded":[{"name":"Julia Roberts","reason":"Prior Agent84/85/109 data noted in Agent120 registry"},{"name":"Pete Buttigieg","reason":"Birth time unknown"},{"name":"Meg Whitman","reason":"Birth time unknown"}],
+ "fixedMethods":["production","kpNL","kpSL","kpSSL","bnn","bav","gochar","varga","mudda"],
+ "directionPolicy":"Frozen Agent110 house groups only. Separate activation and direction. No mapping means unassessed. Support and competing links together = mixed regardless of net. No real outcome inferred. H12 outlay protected where specified."
+}
