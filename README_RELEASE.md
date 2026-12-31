@@ -1,3 +1,29 @@
+# Agent153 — Consolidated event timing and resultant Phaladesh (153.0.0)
+
+Open Predictions → Report centre → Annual resultant Phaladesh → Consolidated event Phaladesh. Select inclusive dates (max 366), all ordinary activities or a group, catalog preferred vs original compiled geometry, optional comparison profile, and context sample budget. Read direct activity shortlist and expandable natal CSL/NL/SL/SSL, MD–AD–PD–SD, supporting/competing points, weaker phase, annual/Mudda/monthly return, BNN/Gochar/Varga and BAV/Kaksha at the representative instant. Print the report / PDF. Separate booking, agreement, purchase, registration and possession; property payment is contextual, no invented rule. Partner exact overlap and independent same-instant evidence, no partner gate. Existing production rules preserved.
+
+Two native reports (50 ordinary activities each, 24 sampled context checks); one newly sourced public wedding retrospective (miss), one shared user wedding replay (A misses, B matches at recorded-day noon, no joint overlap). 55 Node regression scripts; no calibrated event probability or verified non-event control. Graphical browser unverified. See docs/agent153/README.md.
+
+---
+
+# Agent152 — Event-specific timing filter comparison (152.0.0)
+
+Open Predictions → Report centre → Print date range / Annual resultant Phaladesh → Compare event timing filters. Choose one of five activities and up to 366 inclusive calendar dates; select Compare dates, then change the filter without recalculation. Print comparison / PDF prints the selected report. Exact SD × Mudda × solar-month interval exposure is reported separately from noon observations of BNN, own BAV and Jupiter–Saturn D1 double transit. Candidate dates are grouped by adjacency, ranked by strict rule-state first and then existing evidence score; they are not guaranteed event windows. Green/matched, red/not matched, gray/unavailable; no new production weights. Vehicle remains a research route. SBC remains a separate Muhurta check.
+
+Validation: five public dates, including one new promotion announcement proxy, four user-reported replays, two future UI examples, six profiles, 2,250 sampled noons. The public double transit hits 3/5 dates but flags 581/1,826 noon samples. Strict KP hits 0/5 public dates. No verified event-free controls or independent calibrated probabilities. See docs/agent152/README.md. 
+
+---
+
+# Agent151 — Date-range printing and event-specific Varshaphala (151.0.0)
+
+**Open Predictions → Report centre → Print date range.** Select start/end dates, choose all 12 houses + five events or a particular event, choose Mudda convention, preview, then Print selected dates / PDF. Dates are inclusive in fixed profile-local offset; original solar/month-return chart timestamps are retained; interval ends are exclusive. Up to ten calendar years on demand. Ordinary Print this report / Print complete report remain unchanged.
+
+Five event analyses: marriage, property purchase, vehicle purchase (existing typed-event research variant), business launch, promotion. Actual signed ephemeris-derived speeds, applying/separating candidate aspects, Sahama lord natal SL, annual and monthly D4/D9/D10/D16 where relevant, exact MD/AD/PD/SD × annual period × solar month intersection, strict gates and separate research windows. No new calibrated probabilities or modifications to production weights.
+
+Validation: 12 range reports, five profiles (two user profiles, one new public historical profile, two earlier public profiles), 19 solar-year intersections, 84 monthly overlaps, 27 event-year assessments, 603 exact interval assessments. 53 regression scripts including new control-wiring mock. New documented marriage retrospective misses; three earlier cases replayed for property, vehicle and business; promotion remains unvalidated. No verified event-free controls. See docs/agent151/README.md. Full browser test could not launch because the Chromium binary is absent; sample PDF is generated from the actual report HTML with ReportLab and rendered for visual inspection.
+
+---
+
 # Agent135 — Event discrimination and timing precision
 Version 135.0.0 · 31 December 2026
 
@@ -430,3 +456,12 @@ Two new AA profiles (John Travolta and Matt Damon) have fixed first-marriage dat
 
 ## Agent147 — Annual resultant Phaladesh (147.0.0)
 Open **Predictions → Annual resultant Phaladesh · year-by-year**. Generate up to ten solar years on demand using completed-age Mudda or annual-Moon conventions. Separately ranked MD and AD life-area themes, matched/competing house links, relevant varga qualifications, representative KP gates, annual lagna, Muntha, slow-transit/BNN/BAV/SAV context. The supplied divisional v2 notes are checked by 10,260 arithmetic samples; read-only D60 alternatives and explicit method-coverage limits. 2018 reference categorically matches annual Lagna and Muntha but uses a different annual Dasha convention. New fixed retrospective marriage case, no calibration or production gate changes. See `docs/agent147/README.md` for full findings, limitations and reproduction. 49 regression scripts passed; graphical Chromium unavailable.
+
+## Agent148 — Consolidated lifetime Phaladesh and Shadbala (148.0.0)
+New **Predictions → Lifetime Phaladesh · Shadbala & 12 houses** and integrated strength audit in **Complete Phaladesh**. Actual partial Shadbala components, natal and selected-period 12-house overview, house-specific MD/AD link rankings, activity evidence, H3/H6/H8/H12 interpretation, and on-demand 0–119 solar age chapters with independent annual context. 240 solar years calculated across both profiles; 150-page example PDF. Existing gates unchanged, no event probabilities or lottery/theft forecasts. Fresh fixed retrospective case missed at strict production gate; see `docs/agent148/README.md` for complete methods and limitations. 57 report panels and 109 feature guide entries.
+
+## Agent149 — Age-aware Varshaphala and lifetime narrative (149.0.0)
+Ten solar-age bands through age 119 tailor all 12 annual Bhava topics and twenty-one conditional relationship frames; natal and annual H1 body symbolism; actual annual chart, Muntha, dignity, angular contacts and Mudda intervals intersecting natal MD/AD. Full prior cross-method context and timing gates retained; child reports omit adult-specific annual prose. Both profiles: 240 solar years, 2,880 house-years, 51 regression scripts passed; 271-page native A PDF. Annual year lord and contact rules are heuristic, not certified full Tajika. No new independent predictive validation. See docs/agent149/README.md.
+
+## Agent150 — Tajika comparative strength and exact monthly Phaladesh (150.0.0)
+Five-dignity Panchavargiya arithmetic, corrected five contender roles and independently displayed comparison Varshesh; 12 exact 30° monthly solar returns with monthly age-specific Bhava evidence and ranked intervals, Sahama topic points and D12 lineage context. Existing legacy year lord and production rules retained. Two profiles, 22 solar years/264 months/3,168 Bhava-months, 24 alternative convention months, 52 regression scripts passed. Reused reported dates: one of seven profile-date observations in a top-ranked month; not independent accuracy. 32-page current two-profile PDF. See docs/agent150/README.md.
