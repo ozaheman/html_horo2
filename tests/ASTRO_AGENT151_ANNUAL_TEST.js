@@ -1,0 +1,23 @@
+'use strict';
+const assert=require('node:assert/strict'),A=require('../src/predictions/analysis/a151_annual_events'),samples=require('../docs/agent151/range_samples.json'),D=86400000;
+assert.equal(A.aspect('Sun','Moon',{Sun:10,Moon:67},{Sun:1,Moon:13}).motion,'applying');
+assert.equal(A.aspect('Sun','Moon',{Sun:10,Moon:73},{Sun:1,Moon:13}).motion,'separating');
+assert.equal(A.aspect('Sun','Moon',{Sun:350,Moon:49},{Sun:1,Moon:13}).motion,'applying');
+assert.equal(A.aspect('Sun','Mercury',{Sun:10,Mercury:13},{Sun:1,Mercury:-1}).motion,'applying');
+assert.equal(A.aspect('Sun','Mercury',{Sun:10,Mercury:10},{Sun:1,Mercury:-1}).motion,'exact');
+assert.equal(A.aspect('Sun','Moon',{Sun:10,Moon:71},{Sun:1,Moon:1}).motion,'stationary / indeterminate');
+assert.equal(A.aspect('Sun','Moon',{Sun:10,Moon:71},{}).motion,'unknown');
+assert.equal(A.aspect('Sun','Moon',{Sun:29,Moon:31},{Sun:1,Moon:13}).motion,'outside');
+const ctx={birth:{date:new Date(1977,9,7),utcOff:5.5},at:Date.parse('1977-10-07T23:45:00+05:30')};
+let r=A.range('2027-01-01','2027-01-01',ctx);assert.equal(r.end-r.start,D);assert.equal(new Date(r.start).toISOString(),'2026-12-31T18:30:00.000Z');
+assert.throws(()=>A.range('2027-02-30','2027-03-01',ctx));assert.throws(()=>A.range('2027-02-01','2027-01-01',ctx));assert.throws(()=>A.range('2020-01-01','2040-01-01',ctx));assert.throws(()=>A.range('1900-01-01','1900-12-31',ctx));assert.equal(A.clip({start:0,end:10},10,20),null);
+let reports=0,years=0,months=0,events=0,exact=0;
+for(const p of samples)for(const out of p.outputs){reports++;const m=out.model;for(const y of m.years.filter(y=>y.status==='calculated')){years++;assert.ok(y.start>=m.start&&y.end<=m.end);assert.ok(y.solarStart<=y.start&&y.solarEnd>=y.end);assert.equal(Object.keys(y.annualRates).length,7);for(const x of y.months){months++;assert.ok(x.start>=m.start&&x.end<=m.end&&x.returnAt<=x.start);assert.equal(x.houses.length,12);}assert.ok(y.mudda.every(t=>t.start>=y.start&&t.end<=y.end));for(const e of y.events){events++;assert.equal(e.status,'calculated');assert.ok(e.uncovered<1e3);assert.ok(Math.abs(Object.values(e.duration).reduce((a,b)=>a+b,0)-(y.end-y.start))<1e3);exact+=Object.values(e.counts).reduce((a,b)=>a+b,0);for(const c of e.candidates){assert.ok(c.start>=y.start&&c.end<=y.end);assert.ok(c.md&&c.ad&&c.pd&&c.sd&&c.mudda);assert.equal(c.levels.length,4);}for(const a of e.annual.aspects){assert.ok(Number.isFinite(a.speedP)&&Number.isFinite(a.speedQ));}for(const k of ['strictKP','progressiveSL','muddaCore','strictPlusMudda'])assert.ok(e.audit[k].knownMs<=y.end-y.start+1);}}const html=A.render(m,p.name);assert.match(html,/selected-period Phaladesh/);assert.match(html,/not calibrated probabilities/);}
+assert.equal(reports,12);assert.equal(samples.length,5);const fresh=samples[2].outputs[0].model.years.flatMap(y=>y.events);assert.ok(fresh.some(e=>e.audit.strictKP.eventDayKnown));assert.ok(fresh.every(e=>!e.audit.strictKP.eventDayMatch));
+console.log('Agent151:',reports,'date-range reports,',years,'solar-year overlaps,',months,'monthly overlaps,',events,'event-years,',exact,'exact interval assessments; motion tests, date validation, coverage conservation and fresh wedding replay passed.');
+
+// Mock actual control wiring (no installed Chromium binary in this executor).
+(async()=>{const controls=Object.fromEntries(['from','to','event','method','run','print','status','preview'].map(k=>[k,{value:'',disabled:false,textContent:'',innerHTML:''}]));controls.from.value='2027-01-01';controls.to.value='2027-01-31';controls.event.value='marriage';controls.method.value='mudda';
+const host={isConnected:true,innerHTML:'',querySelector:q=>controls[q.match(/"([^"]+)"/)[1]]};let printed=null,attached=null;global.AGENT147_RESULTANT={annual:()=>({status:'unavailable',reason:'mock no solar return'})};global.document={createElement:()=>({innerHTML:'',className:'',remove(){}}),body:{appendChild(n){attached=n;},classList:{add(){},remove(){}}}};global.print=()=>{printed=attached.innerHTML;};
+A.mount(host,{reference:Date.UTC(2027,0,1),a147:{status:'calculated'},name:'Mock native'},ctx);assert.match(host.innerHTML,/Preview selected dates/);controls.run.onclick();await new Promise(r=>setTimeout(r,30));assert.equal(controls.print.disabled,false);assert.match(controls.preview.innerHTML,/2027-01-01 through 2027-01-31/);controls.print.onclick();assert.match(printed,/2027-01-01 through 2027-01-31/);
+controls.to.value='2027-02-01';controls.to.onchange();assert.equal(controls.print.disabled,true);assert.equal(controls.preview.innerHTML,'');console.log('Agent151: date-range control, preview, print content, stale-preview invalidation UI mock PASS');})().catch(e=>{console.error(e);process.exitCode=1;});

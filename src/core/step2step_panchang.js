@@ -2819,7 +2819,7 @@ window.renderVarshaphalaPrediction = function(targetYear) {
           const ylQ = vp.yearLordQuality || { label: 'Neutral', color: '#FFD700' };
           html += "<div style='margin-top: 15px; padding: 10px; background: rgba(200,168,75,0.06); border-left: 4px solid var(--gold);'>";
           html += "<h3 style='color:var(--gold);'>Varsheshvara (Year Lord)" + qualityBadge(ylQ.label, ylQ.color) + "</h3>";
-          html += "<p><strong>Year Lord:</strong> " + vp.yearLord + (vp.yearLordHouse ? " — placed in House " + vp.yearLordHouse : "") + "</p>";
+          html += "<p><strong>Legacy heuristic Year Lord:</strong> " + vp.yearLord + (vp.yearLordHouse ? " — placed in House " + vp.yearLordHouse : "") + "</p>";
           if (vp.panchadhikarisScores) {
               html += "<div style='display:grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap:8px; margin-top:8px;'>";
               Object.entries(vp.panchadhikarisScores).sort((a,b) => b[1]-a[1]).forEach(([pname, score]) => {
@@ -2833,6 +2833,20 @@ window.renderVarshaphalaPrediction = function(targetYear) {
           html += "</div>";
       }
 
+      // Agent150: independently calculated five-dignity comparison, not a timing override.
+      if (window.AGENT150_TAJIKA) {
+          const audit150 = window.AGENT150_TAJIKA.build(vp, null, null);
+          if (audit150.status === 'calculated') {
+              html += "<div style='margin-top:15px;padding:12px;border:1px solid var(--border);border-radius:8px;color:var(--text);'><h3 style='color:var(--gold);'>Tajika Panchavargiya Bala · comparison</h3>";
+              html += "<p><strong>Comparison year ruler: " + audit150.ruler + "</strong> · legacy " + audit150.legacy + " · " + (audit150.changed ? "different result" : "agreement") + ". Five-dignity strength is distinct from Shadbala. Existing event timing is unchanged.</p>";
+              html += "<div style='overflow:auto;'><table style='width:100%;border-collapse:collapse;text-align:center;'><thead><tr><th>Planet</th><th>Kshetra</th><th>Uchcha</th><th>Hadda</th><th>Drekkana</th><th>Navamsa</th><th>VB /20</th></tr></thead><tbody>";
+              audit150.rows.forEach(r => {
+                  html += "<tr><td>" + r.g + "</td>" + r.parts.map(x => "<td>" + x.points.toFixed(2) + "</td>").join("") + "<td><strong>" + r.vb.toFixed(2) + "</strong></td></tr>";
+              });
+              html += "</tbody></table></div><p style='color:var(--muted);'>Open Predictions → Annual resultant Phaladesh for the exact monthly solar-return date ranges, Sahama formulas, Mudda intersections and age-specific Bhava rankings.</p></div>";
+          }
+      }
+      
       // Sahams (Tajik)
       if (vp.sahams) {
           html += "<div style='margin-top: 15px;'>";

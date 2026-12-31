@@ -16,5 +16,5 @@ for(const r of reports){
  assert.equal(M.bnnScan(r,M.intents(r).find(x=>x.id==='lottery_win'),M.defaults(r)).count,0);
  assert.ok(global.AGENT103_PANEL.frame(r).includes('480 KP questions'));
 }
-assert.equal(global.AGENT68_REPORT.TOPICS.length,56);assert.equal(global.AGENT101_HELP.catalog.length,108);
+assert.equal(global.AGENT68_REPORT.TOPICS.length,57);assert.equal(global.AGENT101_HELP.catalog.length,109);
 console.log('PASS 33 typed event routes × 2 profiles, 1,002 reference rows; exact KP windows and UI frame.');

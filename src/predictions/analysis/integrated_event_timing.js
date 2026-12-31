@@ -63,7 +63,7 @@ function makeAnnualProvider(natal,b,{maxYears=10,profileScoped=false,birthJD=nul
      if(charts.size>=maxYears)return {error:'Annual calculation budget reached; narrow the date range.'};
      const v=profileScoped?V.castAnnualChart(year,{birth:b,natal,birthJD,summaryOnly:true}):V.castAnnualChart(year);info.yearCharts++;
      if(!v||!fin(v.varshapraveshJD)||Math.abs(ms(v.varshapraveshJD)-ms(start.jd))>2000){charts.set(year,null);}
-     else charts.set(year,{year,start:ms(start.jd),end:ms(end.jd),yearLord:v.yearLord,yearLordHouse:v.yearLordHouse,yearLordMethod:v.yearLordMethod,munthaHouse:v.muntha?.house,munthaLord:v.muntha?.lord,mudda:K().annualPeriods(v,end.jd,'mudda')});
+     else charts.set(year,{year,start:ms(start.jd),end:ms(end.jd),yearLord:v.yearLord,yearLordHouse:v.yearLordHouse,yearLordMethod:v.yearLordMethod,munthaHouse:v.muntha?.house,munthaLord:v.muntha?.lord,annualChart:v,mudda:K().annualPeriods(v,end.jd,'mudda')});
    }
    const q=charts.get(year);if(!q)return {error:'Annual chart calculation unavailable.'};
    const active=q.mudda.find(p=>t>=p.start&&t<p.end);

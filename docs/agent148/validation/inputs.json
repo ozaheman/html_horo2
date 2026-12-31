@@ -1,0 +1,33 @@
+{
+  "profiles": [
+    {
+      "name": "Jessica Biel",
+      "date": "1982-03-03",
+      "time": "00:56",
+      "utcOff": -6,
+      "lat": 47.9,
+      "lon": -91.8666667,
+      "city": "Ely, Minnesota",
+      "rating": "AA (Astro-Databank BC/BR in hand)",
+      "birthSource": "https://www.astro.com/astro-databank/Biel%2C_Jessica"
+    }
+  ],
+  "cases": [
+    {
+      "id": "biel-event",
+      "name": "Jessica Biel",
+      "route": "marriage",
+      "year": 2012,
+      "zone": "Europe/Rome",
+      "kind": "event"
+    },
+    {
+      "id": "biel-prior",
+      "name": "Jessica Biel",
+      "route": "marriage",
+      "year": 2011,
+      "zone": "Europe/Rome",
+      "kind": "comparison"
+    }
+  ]
+}

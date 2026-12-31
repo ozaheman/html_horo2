@@ -193,10 +193,10 @@ function evidence(g,records,as,pairs){
  const p=v.placement,ins=as.filter(x=>x.targets.includes(g)),ys=pairs.filter(q=>q.same&&(q.a===g||q.b===g)),active=grade([v.dignity.tone,...(v.combust.active?['challenging']:[]),...ins.map(x=>x.tone),...ys.map(x=>x.war?'mixed':x.tone)]);
  return {incoming:ins,outgoing:as.filter(x=>x.planet===g),unions:ys,tone:active};
 }
-function evaluate(natal,{birth=root.BIRTH,measured=null,dasha=[]}={}){
+function evaluate(natal,{birth=root.BIRTH,measured=null,dasha=[],birthJD=null}={}){
  if(!F(natal?.asc?.sid)||!natal?.planets)return {status:'unavailable',reason:'D1 ascendant and natal longitudes required.'};
  if(birth?.ayan==='tropical')return {status:'unavailable',reason:'Phaladesh requires sidereal D1. Select an ayanamsa.'};
- const p=natal.planets,a=sg(natal.asc.sid),m=measured||measurements(natal,birth),records={},pairs=conjunct(p),as=drishti(p,a),missing=G.filter(g=>!F(p[g]?.sid));
+ const p=natal.planets,a=sg(natal.asc.sid),m=measured||measurements(natal,birth,birthJD),records={},pairs=conjunct(p),as=drishti(p,a),missing=G.filter(g=>!F(p[g]?.sid));
  for(const g of G){
   if(missing.includes(g)){records[g]={planet:g,status:'unavailable',tone:'undetermined'};continue;}
   const q=placement(p[g].sid),n=nature(g,p),md=m.motion?.[g],speed=md?.speed??p[g].speed,mo=motion(g,speed,md?.source||(F(p[g].speed)?'Stored natal chart speed':null)),d=dignity(g,p),co=combust(g,p,mo),hs=house(q.sign,a),owned=own(g,a);

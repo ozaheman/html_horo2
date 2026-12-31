@@ -11,5 +11,5 @@ for(const [i,s] of samples.entries()){
  assert.ok(s.checks.transit&&s.checks.annual&&s.checks.sbc&&s.checks.yoga==='calculated'&&s.checks.bnn==='calculated');assert.ok(x.coverage.yogas>0);
  const html=N.render(x);assert.ok(html.includes('Complete natal and Mahadasha Phaladesh'));assert.ok(html.includes('Selected date · MD–AD–PD–SD'));assert.ok(!html.includes('undefined'));assert.ok(html.includes('a68-mixed'));assert.ok(html.includes('Antardasha'));assert.ok(html.includes('no independent outcome records'));
 }
-assert.equal(R.TOPICS.length,56);assert.equal(H.catalog.length,108);assert.ok(R.TOPICS.find(x=>x.id==='narrative_phaladesh'));assert.ok(H.catalog.find(x=>x.id==='narrative_phaladesh'));assert.ok(fs.readFileSync(path.join(__dirname,'../index.html'),'utf8').includes('a146_narrative.js'));
+assert.equal(R.TOPICS.length,57);assert.equal(H.catalog.length,109);assert.ok(R.TOPICS.find(x=>x.id==='narrative_phaladesh'));assert.ok(H.catalog.find(x=>x.id==='narrative_phaladesh'));assert.ok(fs.readFileSync(path.join(__dirname,'../index.html'),'utf8').includes('a146_narrative.js'));
 assert.ok(N.render({status:'unavailable',reason:'<bad>'}).includes('&lt;bad&gt;'));console.log('Agent146 narrative: 2 real profiles, 24 houses, 20 MDs, 164 ADs, preserved prior boundaries, selected route contexts, HTML escaping and navigation pass.');

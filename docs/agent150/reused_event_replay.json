@@ -1,0 +1,153 @@
+{
+  "protocol": "Date-only local noon. Fixed H7 marriage, H4 vehicle, H5 child, H10 company registration. Reused user dates, not an independent or prospective test. Same month evidence for all days; no event-free controls; top-month exposure denominator is solar-year duration. Reported birth city offsets used for chart, event location offset used for local noon. No production gates changed.",
+  "records": [
+    {
+      "name": "Native A",
+      "event": "Civil marriage",
+      "date": "2010-06-01",
+      "quality": "Reported",
+      "solarYear": 2009,
+      "house": 7,
+      "month": 8,
+      "score": 3,
+      "max": 3,
+      "min": 0,
+      "top": true,
+      "topMonths": [
+        8,
+        10,
+        12
+      ],
+      "topExposure": 0.25526655906846624,
+      "rank": 1,
+      "ties": 3,
+      "allTied": false
+    },
+    {
+      "name": "Native A",
+      "event": "Wedding",
+      "date": "2010-11-18",
+      "quality": "Reported",
+      "solarYear": 2010,
+      "house": 7,
+      "month": 2,
+      "score": 0,
+      "max": 3,
+      "min": 0,
+      "top": false,
+      "topMonths": [
+        4,
+        8
+      ],
+      "topExposure": 0.1660572056478071,
+      "rank": 8,
+      "ties": 5,
+      "allTied": false
+    },
+    {
+      "name": "Native B",
+      "event": "Wedding",
+      "date": "2010-11-18",
+      "quality": "Same shared event; comparison only",
+      "solarYear": 2010,
+      "house": 7,
+      "month": 3,
+      "score": 1,
+      "max": 3,
+      "min": -1,
+      "top": false,
+      "topMonths": [
+        2,
+        5,
+        6,
+        8
+      ],
+      "topExposure": 0.32934644895215953,
+      "rank": 6,
+      "ties": 3,
+      "allTied": false
+    },
+    {
+      "name": "Native A",
+      "event": "First vehicle purchase",
+      "date": "2013-05-13",
+      "quality": "Reported",
+      "solarYear": 2012,
+      "house": 4,
+      "month": 8,
+      "score": 0,
+      "max": 3,
+      "min": 0,
+      "top": false,
+      "topMonths": [
+        2,
+        10
+      ],
+      "topExposure": 0.16732148919306158,
+      "rank": 9,
+      "ties": 4,
+      "allTied": false
+    },
+    {
+      "name": "Native A",
+      "event": "Childbirth",
+      "date": "2015-07-13",
+      "quality": "Record only",
+      "solarYear": 2014,
+      "house": 5,
+      "month": 10,
+      "score": 1,
+      "max": 3,
+      "min": -1,
+      "top": false,
+      "topMonths": [
+        1,
+        6
+      ],
+      "topExposure": 0.16519023854169382,
+      "rank": 4,
+      "ties": 4,
+      "allTied": false
+    },
+    {
+      "name": "Native A",
+      "event": "Business registration",
+      "date": "2025-06-25",
+      "quality": "Proxy for enterprise launch",
+      "solarYear": 2024,
+      "house": 10,
+      "month": 9,
+      "score": 0,
+      "max": 2,
+      "min": -1,
+      "top": false,
+      "topMonths": [
+        12
+      ],
+      "topExposure": 0.08394179234897572,
+      "rank": 5,
+      "ties": 6,
+      "allTied": false
+    },
+    {
+      "name": "Native A",
+      "event": "Company registration",
+      "date": "2026-01-26",
+      "quality": "Proxy for enterprise launch",
+      "solarYear": 2025,
+      "house": 10,
+      "month": 4,
+      "score": 0,
+      "max": 2,
+      "min": -1,
+      "top": false,
+      "topMonths": [
+        3
+      ],
+      "topExposure": 0.08068920551566232,
+      "rank": 5,
+      "ties": 6,
+      "allTied": false
+    }
+  ]
+}

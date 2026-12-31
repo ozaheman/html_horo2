@@ -1,0 +1,19 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('fs'),A=require('../src/predictions/analysis/a149_age_phaladesh'),L=require('../src/predictions/analysis/a148_lifetime');
+const samples=require('../docs/agent149/lifetime_samples.json'),old=require('../docs/agent148/lifetime_samples.json');
+assert.equal(A.stages.length,10);assert.equal(A.family.length,21);assert.equal(A.rel(4,9),12);assert.equal(A.rel(9,9),5);assert.equal(A.rel(7,9),3);assert.equal(A.rel(7,4),10);assert.equal(A.rel(4,3),6);
+const bounds=[0,6,12,18,26,30,45,60,75,90,120];for(let i=0;i<bounds.length-1;i++){assert.equal(A.stage(bounds[i]),A.stages[i]);assert.equal(A.stage(bounds[i+1]-1),A.stages[i]);assert.equal(A.stages[i].houses.length,12);}
+assert.equal(A.stage(-1),null);assert.equal(A.stage(120),null);assert.equal(A.stage(2.5),null);assert.equal(A.build(null).status,'unavailable');
+const signs=['Aries','Taurus','Gemini','Cancer','Leo','Virgo','Libra','Scorpio','Sagittarius','Capricorn','Aquarius','Pisces'];
+for(let k=0;k<samples.length;k++){const r=samples[k],prev=old[k];assert.equal(r.years.length,120);assert.equal(r.base.bodyProfile.status,'calculated');assert.equal(r.base.bodyProfile.sign,prev.base.houses[0].sign);
+ assert.deepEqual(r.base.events,prev.base.events);assert.deepEqual(r.base.strength,prev.base.strength);assert.equal(r.annualChecks.length,5);
+ for(let i=0;i<120;i++){const y=r.years[i],z=prev.years[i],v=y.ageContext;assert.equal(v.age,i);assert.equal(y.status,'calculated');assert.equal(v.status,'calculated');assert.equal(v.stage,A.stage(i).label);assert.equal(v.houses.length,12);assert.equal(v.yearLord,y.yearLord);assert.equal(v.muntha.house,y.muntha.house);assert.deepEqual(y.segments,z.segments);assert.deepEqual(y.natal,z.natal);assert.deepEqual(y.gochar,z.gochar);
+  assert.equal(new Set(v.houses.flatMap(h=>h.occupants)).size,9);assert.ok(v.periods.length>=8&&v.periods.length<=9);assert.ok(v.relatives.every(q=>i>=q.min));if(i<18){assert.ok(!v.relatives.some(q=>q.min>=18));assert.ok(!/Marriage, spouse|business partnerships|wealth, income/i.test(v.houses.map(h=>h.topics).join(' ')));}
+  for(const h of v.houses){assert.equal(h.sign,signs[(signs.indexOf(v.asc)+h.house-1)%12]);assert.ok(['supportive','challenging','mixed','neutral','undetermined'].includes(h.tone));assert.equal(h.natalTone,r.base.houses[h.house-1].tone);assert.deepEqual(y.houses[h.house-1].days,z.houses[h.house-1].days);assert.ok(y.houses[h.house-1].summary.includes(h.topics));for(const p of h.periods){assert.ok(p.lord===h.lord||p.house===h.house);assert.ok(p.end>p.start);assert.ok(p.start>=y.start&&p.end<=y.end);assert.ok(p.overlaps.every(a=>a.start>=p.start&&a.end<=p.end&&a.start<a.end));}}
+ }
+ for(const a of r.annualChecks){const v=r.years[a.age].ageContext;assert.equal(v.asc,a.ageContext.asc);assert.equal(v.stage,a.ageContext.stage);assert.deepEqual(v.houses.map(h=>[h.sign,h.lord,h.tone]),a.ageContext.houses.map(h=>[h.sign,h.lord,h.tone]));}
+ const h=A.render(r.years[0].ageContext,r.base.offset);assert.match(h,/Infancy and early childhood/);assert.match(h,/Maternal grandfather/);assert.doesNotMatch(h,/Father-in-law/);assert.match(h,/natal MD\/AD/);assert.match(A.render(r.years[26].ageContext,r.base.offset),/Father-in-law/);
+ const html=L.render(r.base,[r.years[0],r.years[26]]);assert.match(html,/Body and appearance/);assert.match(html,/Infancy and early childhood/);assert.match(html,/Establishing work/);assert.match(html,/Family, relatives and relationship context/);
+}
+const index=fs.readFileSync(require('path').join(__dirname,'../index.html'),'utf8');assert.match(index,/a149_age_phaladesh.js/);assert.ok(index.includes('v'+JSON.parse(fs.readFileSync(require('path').join(__dirname,'../version.json'),'utf8')).version));
+console.log('Agent149: ten age stages, 21 relation anchors, two profiles, 240 years, 2,880 house-years, 10 annual-view parity checks, unchanged prior gates and boundaries PASS.');
