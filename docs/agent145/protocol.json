@@ -1,0 +1,8 @@
+{
+  "release": "Agent145",
+  "frozenBeforeCalculation": true,
+  "method": "Same 16 Agent144 fixed methods and separate natal CSL/NL/SL/SSL full and partial house coverage. Source-local noon; event and prior calendar year, date withheld. Prior year first-marriage control inferred from contemporary first-wedding reports. Birth times AA. No training or production changes.",
+  "eventScope": "Fresh independent profiles for marriage only; other event groups stratified from Agent144. Childbirth record-only. No claim of complete representative population.",
+  "baseline": "Conditional uniform-day exposure in event year; prior-year any-flag and daily exposure as first-marriage control. Also naive annual always-flag/never-flag benchmarks; no age/context model justified by two people.",
+  "dateAmbiguity": "Travolta Paris ceremony reported Thursday night around midnight; primary recorded day 5 September, adjacent 6 September sensitivity also reported without choosing better result."
+}

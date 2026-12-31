@@ -1,0 +1,389 @@
+{
+  "profiles": [
+    {
+      "name": "Elvis Presley",
+      "date": "1935-01-08",
+      "time": "04:35",
+      "utcOff": -6,
+      "lat": 34.25,
+      "lon": -88.7,
+      "city": "Tupelo, Mississippi",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Presley%2C_Elvis?lang=j&nho2=156",
+      "prior": "not found in prior timed case registry"
+    },
+    {
+      "name": "Marilyn Monroe",
+      "date": "1926-06-01",
+      "time": "09:30",
+      "utcOff": -8,
+      "lat": 34.05,
+      "lon": -118.25,
+      "city": "Los Angeles, California",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Monroe%2C_Marilyn?nhor=1pa%3Dnmobtyp%3Dxtjtnho2%3D126lang%3Dt"
+    },
+    {
+      "name": "Renzo Piano",
+      "date": "1937-09-14",
+      "time": "06:00",
+      "utcOff": 1,
+      "lat": 44.4333333333,
+      "lon": 8.8,
+      "city": "Pegli, Italy",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Piano%2C_Renzo"
+    },
+    {
+      "name": "Kevin Costner",
+      "date": "1955-01-18",
+      "time": "21:40",
+      "utcOff": -8,
+      "lat": 33.9333333333,
+      "lon": -118.2166666667,
+      "city": "Lynwood, California",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Costner%2C_Kevin"
+    },
+    {
+      "name": "Michael Douglas",
+      "date": "1944-09-25",
+      "time": "10:30",
+      "utcOff": -4,
+      "lat": 40.4833333333,
+      "lon": -74.45,
+      "city": "New Brunswick, New Jersey",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Douglas%2C_Michael?lang=e"
+    },
+    {
+      "name": "George W. Bush",
+      "date": "1946-07-06",
+      "time": "07:26",
+      "utcOff": -4,
+      "lat": 41.3,
+      "lon": -72.9333333333,
+      "city": "New Haven, Connecticut",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Bush%2C_George_W.?nho2=22"
+    },
+    {
+      "name": "Hugh Hefner",
+      "date": "1926-04-09",
+      "time": "16:20",
+      "utcOff": -6,
+      "lat": 41.85,
+      "lon": -87.65,
+      "city": "Chicago, Illinois",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Hefner%2C_Hugh?nho2=427770&nhor=427770"
+    },
+    {
+      "name": "Ted Turner",
+      "date": "1938-11-19",
+      "time": "08:50",
+      "utcOff": -5,
+      "lat": 39.1666666667,
+      "lon": -84.45,
+      "city": "Cincinnati, Ohio",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Turner%2C_Ted"
+    },
+    {
+      "name": "Christine Lagarde",
+      "date": "1956-01-01",
+      "time": "13:40",
+      "utcOff": 1,
+      "lat": 48.8666666667,
+      "lon": 2.3333333333,
+      "city": "Paris, France",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/LaGarde%2C_Christine"
+    },
+    {
+      "name": "Native A",
+      "date": "1977-10-07",
+      "time": "23:45",
+      "utcOff": 5.5,
+      "lat": 19.076,
+      "lon": 72.8777,
+      "city": "Mumbai, India",
+      "rating": "User reported"
+    },
+    {
+      "name": "Native B",
+      "date": "1981-09-18",
+      "time": "01:20",
+      "utcOff": 5.5,
+      "lat": 19.076,
+      "lon": 72.8777,
+      "city": "Mumbai, India",
+      "rating": "User reported"
+    },
+    {
+      "name": "Edward, Duke of Edinburgh",
+      "date": "1964-03-10",
+      "time": "20:20",
+      "utcOff": 0,
+      "lat": 51.5,
+      "lon": -0.16666666666666666,
+      "city": "London, England",
+      "rating": "A",
+      "birthSource": "https://www.astro.com/astro-databank/Edward%2C_Prince_%28Earl_of_Wessex%29"
+    }
+  ],
+  "cases": [
+    {
+      "id": "grace-deposit",
+      "name": "Elvis Presley",
+      "route": "property_booking",
+      "year": 1957,
+      "zone": "America/Chicago",
+      "quality": "proxy",
+      "cohort": "Public replay"
+    },
+    {
+      "id": "grace-purchase",
+      "name": "Elvis Presley",
+      "route": "property_purchase",
+      "year": 1957,
+      "zone": "America/Chicago",
+      "quality": "reported",
+      "cohort": "Public replay"
+    },
+    {
+      "id": "grace-agreement",
+      "name": "Elvis Presley",
+      "route": "purchase_agreement",
+      "year": 1957,
+      "zone": "America/Chicago",
+      "quality": "document",
+      "cohort": "Public replay"
+    },
+    {
+      "id": "grace-occupancy",
+      "name": "Elvis Presley",
+      "route": "property_possession",
+      "year": 1957,
+      "zone": "America/Chicago",
+      "quality": "proxy",
+      "cohort": "Public replay"
+    },
+    {
+      "id": "elvis-film-contract",
+      "name": "Elvis Presley",
+      "route": "business_contract",
+      "year": 1956,
+      "zone": "America/Los_Angeles",
+      "quality": "document",
+      "cohort": "Public replay"
+    },
+    {
+      "id": "elvis-film-release",
+      "name": "Elvis Presley",
+      "route": "product_launch",
+      "year": 1957,
+      "zone": "America/Chicago",
+      "quality": "proxy",
+      "cohort": "Public replay"
+    },
+    {
+      "id": "elvis-advance-check",
+      "name": "Elvis Presley",
+      "route": "payment_receipt",
+      "year": 1956,
+      "zone": "America/Chicago",
+      "quality": "proxy",
+      "cohort": "Public replay"
+    },
+    {
+      "id": "monroe-contract",
+      "name": "Marilyn Monroe",
+      "route": "business_contract",
+      "year": 1946,
+      "zone": "America/Los_Angeles",
+      "quality": "document",
+      "cohort": "Public replay"
+    },
+    {
+      "id": "monroe-start",
+      "name": "Marilyn Monroe",
+      "route": "employment",
+      "year": 1946,
+      "zone": "America/Los_Angeles",
+      "quality": "proxy",
+      "cohort": "Public replay"
+    },
+    {
+      "id": "monroe-deed-date",
+      "name": "Marilyn Monroe",
+      "route": "property_purchase",
+      "year": 1962,
+      "zone": "America/Los_Angeles",
+      "quality": "proxy",
+      "cohort": "Public replay"
+    },
+    {
+      "id": "monroe-purchase",
+      "name": "Marilyn Monroe",
+      "route": "property_purchase",
+      "year": 1962,
+      "zone": "America/Los_Angeles",
+      "quality": "reported",
+      "cohort": "Public replay"
+    },
+    {
+      "id": "monroe-recording",
+      "name": "Marilyn Monroe",
+      "route": "property_registration",
+      "year": 1962,
+      "zone": "America/Los_Angeles",
+      "quality": "reported",
+      "cohort": "Public replay"
+    },
+    {
+      "id": "piano-pompidou",
+      "name": "Renzo Piano",
+      "route": "design_win",
+      "year": 1971,
+      "zone": "Europe/Paris",
+      "quality": "document",
+      "cohort": "Public replay"
+    },
+    {
+      "id": "piano-boca",
+      "name": "Renzo Piano",
+      "route": "project_award",
+      "year": 2023,
+      "zone": "America/New_York",
+      "quality": "proxy",
+      "cohort": "Public replay"
+    },
+    {
+      "id": "costner-wedding",
+      "name": "Kevin Costner",
+      "route": "marriage",
+      "year": 2004,
+      "zone": "America/Denver",
+      "quality": "reported",
+      "cohort": "Public replay"
+    },
+    {
+      "id": "douglas-wedding",
+      "name": "Michael Douglas",
+      "route": "marriage",
+      "year": 2000,
+      "zone": "America/New_York",
+      "quality": "reported",
+      "cohort": "Public replay"
+    },
+    {
+      "id": "bush-inauguration",
+      "name": "George W. Bush",
+      "route": "appointment",
+      "year": 2001,
+      "zone": "America/New_York",
+      "quality": "document",
+      "cohort": "Public replay"
+    },
+    {
+      "id": "hefner-club-opening",
+      "name": "Hugh Hefner",
+      "route": "business_launch",
+      "year": 1960,
+      "zone": "America/Chicago",
+      "quality": "reported",
+      "cohort": "Public replay"
+    },
+    {
+      "id": "turner-cnn-launch",
+      "name": "Ted Turner",
+      "route": "business_launch",
+      "year": 1980,
+      "zone": "America/New_York",
+      "quality": "reported",
+      "cohort": "Public replay"
+    },
+    {
+      "id": "lagarde-imf-assumption",
+      "name": "Christine Lagarde",
+      "route": "appointment",
+      "year": 2011,
+      "zone": "America/New_York",
+      "quality": "document",
+      "cohort": "Public replay"
+    },
+    {
+      "id": "lagarde-ecb-assumption",
+      "name": "Christine Lagarde",
+      "route": "appointment",
+      "year": 2019,
+      "zone": "Europe/Berlin",
+      "quality": "document",
+      "cohort": "Public replay"
+    },
+    {
+      "id": "native-a-wedding",
+      "name": "Native A",
+      "route": "marriage",
+      "year": 2010,
+      "zone": "Asia/Kolkata",
+      "quality": "user reported",
+      "cohort": "User replay"
+    },
+    {
+      "id": "native-b-wedding",
+      "name": "Native B",
+      "route": "marriage",
+      "year": 2010,
+      "zone": "Asia/Kolkata",
+      "quality": "user reported",
+      "cohort": "User replay"
+    },
+    {
+      "id": "native-a-court-wedding",
+      "name": "Native A",
+      "route": "marriage",
+      "year": 2010,
+      "zone": "Asia/Kolkata",
+      "quality": "user reported",
+      "cohort": "User replay"
+    },
+    {
+      "id": "native-a-car",
+      "name": "Native A",
+      "route": "new_vehicle",
+      "year": 2013,
+      "zone": "Asia/Kolkata",
+      "quality": "user reported",
+      "cohort": "User replay"
+    },
+    {
+      "id": "native-a-business",
+      "name": "Native A",
+      "route": "business_launch",
+      "year": 2025,
+      "zone": "Asia/Dubai",
+      "quality": "proxy",
+      "cohort": "User replay"
+    },
+    {
+      "id": "native-a-second-business",
+      "name": "Native A",
+      "route": "business_launch",
+      "year": 2026,
+      "zone": "Asia/Dubai",
+      "quality": "proxy",
+      "cohort": "User replay"
+    },
+    {
+      "id": "edward-wedding",
+      "name": "Edward, Duke of Edinburgh",
+      "route": "marriage",
+      "year": 1999,
+      "zone": "Europe/London",
+      "quality": "document",
+      "cohort": "Fresh profile"
+    }
+  ]
+}

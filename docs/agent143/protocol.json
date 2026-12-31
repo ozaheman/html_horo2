@@ -1,0 +1,13 @@
+{
+  "release":"Agent143",
+  "frozenBeforeCalculation":true,
+  "population":"All 19 public Agent142 milestone records (replay), two newly sourced appointments from one new profile, and separate user-reported native/partner milestones as replay. No rectification.",
+  "offsets":[-15,-10,-5,-2,-1,0,1,2,5,10,15],
+  "radii":[1,2,5,10,15],
+  "timing":"Full core in separate NL, SL, SSL at SD depth, existing one-core MD; original lane frozen at nominal birth time. Recalculate natal cusps, planetary links, Vimshottari tree, D1/varga and BAV at each offset. Exact interval partition across all shifted trees; noon screens sampled independently, never assumed continuous.",
+  "comparisons":"Fixed comparison map; target and rival may both match, neither may match, or be unresolved. Do not choose a rival by results. Where no map exists, assess target alone. For childbirth, historical record only; not an ordinary timed forecast route.",
+  "screens":["full","karaka","varga","trigger","ownBAV","jupiter","saturn","rahu","ketu"],
+  "screenLogic":"Full KP AND one independently calculated event screen. Natal karaka degree contacts use existing 3° geometry with slow planets, node occupancy; varga uses existing primary projection; trigger uses existing event-specific fast graha secondary-house contacts; ownBAV is any mapped classical karaka's own transit sign BAV >=5. Unknown is retained. No voting, weights or score calibration.",
+  "sampling":"Recorded local noon and adjacent ±7 local dates. Exact stable exposure compared on recorded civil day for each layer. Nearby dates are unverified comparison observations, not negative controls.",
+  "decision":"Compare counts at nominal and all 11 offset scenarios. No new production gates, no event probabilities. All offsets equally displayed and none selected as corrected birth time. Event types with no fresh documented cases remain unvalidated."
+}

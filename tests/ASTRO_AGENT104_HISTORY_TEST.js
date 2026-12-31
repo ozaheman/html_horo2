@@ -3,7 +3,7 @@ const assert=require('assert/strict'),fs=require('fs'),path=require('path'),P=pa
 for(const f of ['a56_vargas','a65_varga_transits','a82_event_cascade','a83_synced_evidence','a89_significators','a92_kp_sbc','a99_ashtakavarga','a100_av_phaladesh','a102_event_rank','a95_audit_data','a95_refinement','a103_catalog','a106_progressive','a107_request','a103_event_finder','a104_noon_archive','a104_history','a101_feature_guide','a68_report'])require(P+f);
 const C=global.AGENT82_EVENT_CASCADE,H=global.AGENT104_HISTORY,M=global.AGENT103_FINDER,A=global.AGENT99_AV,rs=JSON.parse(fs.readFileSync(process.argv[2]??require('path').join(__dirname,'fixtures','report.json'),'utf8'));
 (async()=>{
- assert.equal(global.AGENT104_NOON_ARCHIVE.count,17979);assert.equal(global.AGENT68_REPORT.TOPICS.length,53);assert.equal(global.AGENT101_HELP.catalog.length,104);
+ assert.equal(global.AGENT104_NOON_ARCHIVE.count,17979);assert.equal(global.AGENT68_REPORT.TOPICS.length,56);assert.equal(global.AGENT101_HELP.catalog.length,108);
  for(const r of rs){
   const a=H.archive(r);assert.ok(a);assert.ok(!H.archive({...r,a99:{...r.a99,ayan:'raman'}}));assert.ok(!H.archive({...r,a99:{...r.a99,nodeMode:'true'}}));assert.equal(H.archivePoint(r,a.start-86400000),null);assert.equal(H.archivePoint(r,a.start+1),null);
   for(const day of ['1998-01-01','2005-06-15','2015-12-31','2025-09-10']){

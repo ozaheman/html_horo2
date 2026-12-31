@@ -1,0 +1,7676 @@
+{
+  "protocol": {
+    "release": "Agent144",
+    "frozenBeforeCalculation": true,
+    "population": "All 27 timed Agent143 records plus one newly sourced royal marriage (Rodden A birth report). One previous record-only childbirth excluded. Replays, proxies, fresh profile and user reports separated.",
+    "observation": "Full source-local calendar year, one noon per civil date. Known event class and calendar year are outcome-informed, not an unseen prospective forecast. Candidate generation receives no event day or month.",
+    "methods": [
+      "production",
+      "NL",
+      "SL",
+      "SSL",
+      "SLpartial",
+      "SLfocal",
+      "SLjupiter",
+      "SLsaturn",
+      "SLdouble",
+      "SLkaraka",
+      "SLvarga",
+      "SLbnn",
+      "SLbav",
+      "SLmudda",
+      "BNN",
+      "BNNbav"
+    ],
+    "rules": "Use existing fixed rule layers, one-core MD and SD accumulation. No fitting, rank by exposure and match only; no production weight change. BNN/BAV is existing contact screen, not an independent event probability. Complete calendar day sample windows are sampled-noon sequences, not continuous intervals.",
+    "baseline": "Uniform random date within each known event year; expected matches = sum of fraction of days flagged, with interval bounds for unknown samples. No verified negative controls; no false-positive or probability claims.",
+    "freeze": "Inputs, truth and protocol written before scan; generation process does not read truth. Freeze candidate digest before separate reveal process."
+  },
+  "digest": "f252a0e1404954f06decc1dd1634aed71de196da20b907731146dd0166ffeb27",
+  "records": [
+    {
+      "id": "grace-deposit",
+      "name": "Elvis Presley",
+      "route": "property_booking",
+      "year": 1957,
+      "zone": "America/Chicago",
+      "quality": "proxy",
+      "cohort": "Public replay",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Presley%2C_Elvis?lang=j&nho2=156",
+      "date": "1957-03-16",
+      "label": "Parents made down payment",
+      "source": "https://www.graceland.com/elvis-at-graceland",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": true,
+          "nearest": 0,
+          "met": 242,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.663013698630137,
+          "expectedUpper": 0.663013698630137
+        },
+        "SL": {
+          "hit": false,
+          "nearest": 42,
+          "met": 2,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.005479452054794521,
+          "expectedUpper": 0.005479452054794521
+        },
+        "SSL": {
+          "hit": true,
+          "nearest": 0,
+          "met": 13,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.03561643835616438,
+          "expectedUpper": 0.03561643835616438
+        },
+        "SLpartial": {
+          "hit": false,
+          "nearest": 3,
+          "met": 84,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.23013698630136986,
+          "expectedUpper": 0.23013698630136986
+        },
+        "SLfocal": {
+          "hit": false,
+          "nearest": 3,
+          "met": 45,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.1232876712328767,
+          "expectedUpper": 0.1232876712328767
+        },
+        "SLjupiter": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLsaturn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLkaraka": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLvarga": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": 42,
+          "met": 2,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.005479452054794521,
+          "expectedUpper": 0.005479452054794521
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": 42,
+          "met": 2,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.005479452054794521,
+          "expectedUpper": 0.005479452054794521
+        },
+        "SLmudda": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 2,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0.005479452054794521
+        },
+        "BNN": {
+          "hit": true,
+          "nearest": 0,
+          "met": 269,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.736986301369863,
+          "expectedUpper": 0.736986301369863
+        },
+        "BNNbav": {
+          "hit": true,
+          "nearest": 0,
+          "met": 269,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.736986301369863,
+          "expectedUpper": 0.736986301369863
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 2,
+        "SL": 1,
+        "SSL": 2,
+        "SLpartial": 6,
+        "SLfocal": 7,
+        "SLjupiter": 0,
+        "SLsaturn": 0,
+        "SLdouble": 0,
+        "SLkaraka": 0,
+        "SLvarga": 0,
+        "SLbnn": 1,
+        "SLbav": 1,
+        "SLmudda": 0,
+        "BNN": 2,
+        "BNNbav": 2
+      }
+    },
+    {
+      "id": "grace-purchase",
+      "name": "Elvis Presley",
+      "route": "property_purchase",
+      "year": 1957,
+      "zone": "America/Chicago",
+      "quality": "reported",
+      "cohort": "Public replay",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Presley%2C_Elvis?lang=j&nho2=156",
+      "date": "1957-03-25",
+      "label": "Official reported home purchase",
+      "source": "https://www.graceland.com/elvis-at-graceland",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": false,
+          "nearest": 7,
+          "met": 20,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.0547945205479452,
+          "expectedUpper": 0.0547945205479452
+        },
+        "SL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SSL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLpartial": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLfocal": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLjupiter": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLsaturn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLkaraka": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLvarga": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLmudda": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNN": {
+          "hit": true,
+          "nearest": 0,
+          "met": 269,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.736986301369863,
+          "expectedUpper": 0.736986301369863
+        },
+        "BNNbav": {
+          "hit": true,
+          "nearest": 0,
+          "met": 269,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.736986301369863,
+          "expectedUpper": 0.736986301369863
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 7,
+        "SL": 0,
+        "SSL": 0,
+        "SLpartial": 0,
+        "SLfocal": 0,
+        "SLjupiter": 0,
+        "SLsaturn": 0,
+        "SLdouble": 0,
+        "SLkaraka": 0,
+        "SLvarga": 0,
+        "SLbnn": 0,
+        "SLbav": 0,
+        "SLmudda": 0,
+        "BNN": 2,
+        "BNNbav": 2
+      }
+    },
+    {
+      "id": "grace-agreement",
+      "name": "Elvis Presley",
+      "route": "purchase_agreement",
+      "year": 1957,
+      "zone": "America/Chicago",
+      "quality": "document",
+      "cohort": "Public replay",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Presley%2C_Elvis?lang=j&nho2=156",
+      "date": "1957-03-26",
+      "label": "Dated signed Graceland sales contract",
+      "source": "https://entertainment.ha.com/itm/music-memorabilia/documents/elvis-presley-and-parents-signed-graceland-purchase-agreement/a/7026-46072.s",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": false,
+          "nearest": 62,
+          "met": 6,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.01643835616438356,
+          "expectedUpper": 0.01643835616438356
+        },
+        "SL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SSL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLpartial": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLfocal": {
+          "hit": null,
+          "nearest": null,
+          "met": 0,
+          "unknown": 365,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 1
+        },
+        "SLjupiter": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLsaturn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLkaraka": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLvarga": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLmudda": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNN": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNNbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 2,
+        "SL": 0,
+        "SSL": 0,
+        "SLpartial": 0,
+        "SLfocal": 0,
+        "SLjupiter": 0,
+        "SLsaturn": 0,
+        "SLdouble": 0,
+        "SLkaraka": 0,
+        "SLvarga": 0,
+        "SLbnn": 0,
+        "SLbav": 0,
+        "SLmudda": 0,
+        "BNN": 0,
+        "BNNbav": 0
+      }
+    },
+    {
+      "id": "grace-occupancy",
+      "name": "Elvis Presley",
+      "route": "property_possession",
+      "year": 1957,
+      "zone": "America/Chicago",
+      "quality": "proxy",
+      "cohort": "Public replay",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Presley%2C_Elvis?lang=j&nho2=156",
+      "date": "1957-06-26",
+      "label": "First personal overnight stay",
+      "source": "https://www.graceland.com/elvis-at-graceland",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": false,
+          "nearest": 9,
+          "met": 41,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.11232876712328767,
+          "expectedUpper": 0.11232876712328767
+        },
+        "SL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SSL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLpartial": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLfocal": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLjupiter": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLsaturn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLkaraka": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLvarga": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLmudda": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNN": {
+          "hit": true,
+          "nearest": 0,
+          "met": 269,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.736986301369863,
+          "expectedUpper": 0.736986301369863
+        },
+        "BNNbav": {
+          "hit": true,
+          "nearest": 0,
+          "met": 269,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.736986301369863,
+          "expectedUpper": 0.736986301369863
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 6,
+        "SL": 0,
+        "SSL": 0,
+        "SLpartial": 0,
+        "SLfocal": 0,
+        "SLjupiter": 0,
+        "SLsaturn": 0,
+        "SLdouble": 0,
+        "SLkaraka": 0,
+        "SLvarga": 0,
+        "SLbnn": 0,
+        "SLbav": 0,
+        "SLmudda": 0,
+        "BNN": 2,
+        "BNNbav": 2
+      }
+    },
+    {
+      "id": "elvis-film-contract",
+      "name": "Elvis Presley",
+      "route": "business_contract",
+      "year": 1956,
+      "zone": "America/Los_Angeles",
+      "quality": "document",
+      "cohort": "Public replay",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Presley%2C_Elvis?lang=j&nho2=156",
+      "date": "1956-04-02",
+      "label": "Dated signed Wallis/Hazen film contract",
+      "source": "https://entertainment.ha.com/itm/music-memorabilia/autographs-and-signed-items/elvis-presley-colonel-tom-parker-signed-movie-contract/a/7363-26110.s",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": false,
+          "nearest": 169,
+          "met": 21,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.05737704918032787,
+          "expectedUpper": 0.05737704918032787
+        },
+        "SL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SSL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLpartial": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLfocal": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLjupiter": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLsaturn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLkaraka": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLvarga": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLmudda": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNN": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNNbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 3,
+        "SL": 0,
+        "SSL": 0,
+        "SLpartial": 0,
+        "SLfocal": 0,
+        "SLjupiter": 0,
+        "SLsaturn": 0,
+        "SLdouble": 0,
+        "SLkaraka": 0,
+        "SLvarga": 0,
+        "SLbnn": 0,
+        "SLbav": 0,
+        "SLmudda": 0,
+        "BNN": 0,
+        "BNNbav": 0
+      }
+    },
+    {
+      "id": "elvis-film-release",
+      "name": "Elvis Presley",
+      "route": "product_launch",
+      "year": 1957,
+      "zone": "America/Chicago",
+      "quality": "proxy",
+      "cohort": "Public replay",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Presley%2C_Elvis?lang=j&nho2=156",
+      "date": "1957-07-30",
+      "label": "Loving You nationwide release",
+      "source": "https://www.graceland.com/1954-1957",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SSL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLpartial": {
+          "hit": false,
+          "nearest": 1,
+          "met": 31,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.08493150684931507,
+          "expectedUpper": 0.08493150684931507
+        },
+        "SLfocal": {
+          "hit": true,
+          "nearest": 0,
+          "met": 291,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.7972602739726027,
+          "expectedUpper": 0.7972602739726027
+        },
+        "SLjupiter": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLsaturn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLkaraka": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLvarga": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLmudda": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNN": {
+          "hit": false,
+          "nearest": 42,
+          "met": 62,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.16986301369863013,
+          "expectedUpper": 0.16986301369863013
+        },
+        "BNNbav": {
+          "hit": false,
+          "nearest": 42,
+          "met": 62,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.16986301369863013,
+          "expectedUpper": 0.16986301369863013
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 0,
+        "SL": 0,
+        "SSL": 0,
+        "SLpartial": 5,
+        "SLfocal": 3,
+        "SLjupiter": 0,
+        "SLsaturn": 0,
+        "SLdouble": 0,
+        "SLkaraka": 0,
+        "SLvarga": 0,
+        "SLbnn": 0,
+        "SLbav": 0,
+        "SLmudda": 0,
+        "BNN": 1,
+        "BNNbav": 1
+      }
+    },
+    {
+      "id": "elvis-advance-check",
+      "name": "Elvis Presley",
+      "route": "payment_receipt",
+      "year": 1956,
+      "zone": "America/Chicago",
+      "quality": "proxy",
+      "cohort": "Public replay",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Presley%2C_Elvis?lang=j&nho2=156",
+      "date": "1956-05-28",
+      "label": "Dated endorsed cash-advance cheque",
+      "source": "https://entertainment.ha.com/itm/music-memorabilia/autographs-and-signed-items/elvis-presley-signed-all-star-shows-check-1956-/a/7478-38811.s",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": true,
+          "nearest": 0,
+          "met": 167,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.4562841530054645,
+          "expectedUpper": 0.4562841530054645
+        },
+        "SL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SSL": {
+          "hit": false,
+          "nearest": 53,
+          "met": 28,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.07650273224043716,
+          "expectedUpper": 0.07650273224043716
+        },
+        "SLpartial": {
+          "hit": true,
+          "nearest": 0,
+          "met": 305,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.8333333333333334,
+          "expectedUpper": 0.8333333333333334
+        },
+        "SLfocal": {
+          "hit": null,
+          "nearest": null,
+          "met": 0,
+          "unknown": 366,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 1
+        },
+        "SLjupiter": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLsaturn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLkaraka": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLvarga": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLmudda": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNN": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNNbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 6,
+        "SL": 0,
+        "SSL": 4,
+        "SLpartial": 5,
+        "SLfocal": 0,
+        "SLjupiter": 0,
+        "SLsaturn": 0,
+        "SLdouble": 0,
+        "SLkaraka": 0,
+        "SLvarga": 0,
+        "SLbnn": 0,
+        "SLbav": 0,
+        "SLmudda": 0,
+        "BNN": 0,
+        "BNNbav": 0
+      }
+    },
+    {
+      "id": "monroe-contract",
+      "name": "Marilyn Monroe",
+      "route": "business_contract",
+      "year": 1946,
+      "zone": "America/Los_Angeles",
+      "quality": "document",
+      "cohort": "Public replay",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Monroe%2C_Marilyn?nhor=1pa%3Dnmobtyp%3Dxtjtnho2%3D126lang%3Dt",
+      "date": "1946-08-24",
+      "label": "Dated first Fox studio contract",
+      "source": "https://entertainment.ha.com/itm/movie-tv-memorabilia/marilyn-monroe-s-norma-jeane-dougherty-first-signed-studio-contract-with-twentieth-century-fox-with-original-screen-test-req/a/997042-1873.s",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SL": {
+          "hit": true,
+          "nearest": 0,
+          "met": 226,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.6191780821917808,
+          "expectedUpper": 0.6191780821917808
+        },
+        "SSL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLpartial": {
+          "hit": true,
+          "nearest": 0,
+          "met": 365,
+          "unknown": 0,
+          "total": 365,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLfocal": {
+          "hit": true,
+          "nearest": 0,
+          "met": 365,
+          "unknown": 0,
+          "total": 365,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLjupiter": {
+          "hit": true,
+          "nearest": 0,
+          "met": 226,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.6191780821917808,
+          "expectedUpper": 0.6191780821917808
+        },
+        "SLsaturn": {
+          "hit": true,
+          "nearest": 0,
+          "met": 148,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.4054794520547945,
+          "expectedUpper": 0.4054794520547945
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": 6,
+          "met": 40,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.1095890410958904,
+          "expectedUpper": 0.1095890410958904
+        },
+        "SLkaraka": {
+          "hit": false,
+          "nearest": 1,
+          "met": 60,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.1643835616438356,
+          "expectedUpper": 0.1643835616438356
+        },
+        "SLvarga": {
+          "hit": true,
+          "nearest": 0,
+          "met": 109,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.29863013698630136,
+          "expectedUpper": 0.29863013698630136
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLmudda": {
+          "hit": null,
+          "nearest": null,
+          "met": 0,
+          "unknown": 226,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0.6191780821917808
+        },
+        "BNN": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNNbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 0,
+        "SL": 11,
+        "SSL": 0,
+        "SLpartial": 1,
+        "SLfocal": 1,
+        "SLjupiter": 11,
+        "SLsaturn": 6,
+        "SLdouble": 5,
+        "SLkaraka": 4,
+        "SLvarga": 10,
+        "SLbnn": 0,
+        "SLbav": 0,
+        "SLmudda": 0,
+        "BNN": 0,
+        "BNNbav": 0
+      }
+    },
+    {
+      "id": "monroe-start",
+      "name": "Marilyn Monroe",
+      "route": "employment",
+      "year": 1946,
+      "zone": "America/Los_Angeles",
+      "quality": "proxy",
+      "cohort": "Public replay",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Monroe%2C_Marilyn?nhor=1pa%3Dnmobtyp%3Dxtjtnho2%3D126lang%3Dt",
+      "date": "1946-08-26",
+      "label": "Contract specifies commencement date",
+      "source": "https://entertainment.ha.com/itm/movie-tv-memorabilia/marilyn-monroe-s-norma-jeane-dougherty-first-signed-studio-contract-with-twentieth-century-fox-with-original-screen-test-req/a/997042-1873.s",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SSL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLpartial": {
+          "hit": true,
+          "nearest": 0,
+          "met": 365,
+          "unknown": 0,
+          "total": 365,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLfocal": {
+          "hit": true,
+          "nearest": 0,
+          "met": 365,
+          "unknown": 0,
+          "total": 365,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLjupiter": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLsaturn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLkaraka": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLvarga": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLmudda": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNN": {
+          "hit": true,
+          "nearest": 0,
+          "met": 293,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.8027397260273973,
+          "expectedUpper": 0.8027397260273973
+        },
+        "BNNbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 0,
+        "SL": 0,
+        "SSL": 0,
+        "SLpartial": 1,
+        "SLfocal": 1,
+        "SLjupiter": 0,
+        "SLsaturn": 0,
+        "SLdouble": 0,
+        "SLkaraka": 0,
+        "SLvarga": 0,
+        "SLbnn": 0,
+        "SLbav": 0,
+        "SLmudda": 0,
+        "BNN": 2,
+        "BNNbav": 0
+      }
+    },
+    {
+      "id": "monroe-deed-date",
+      "name": "Marilyn Monroe",
+      "route": "property_purchase",
+      "year": 1962,
+      "zone": "America/Los_Angeles",
+      "quality": "proxy",
+      "cohort": "Public replay",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Monroe%2C_Marilyn?nhor=1pa%3Dnmobtyp%3Dxtjtnho2%3D126lang%3Dt",
+      "date": "1962-01-30",
+      "label": "Grant deed document date",
+      "source": "https://docs.lms.lacity.gov/OnlineDocs/2023/23-0953_PC_PM_03-04-2024.pdf#page=199",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SL": {
+          "hit": false,
+          "nearest": 4,
+          "met": 239,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.6547945205479452,
+          "expectedUpper": 0.6547945205479452
+        },
+        "SSL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLpartial": {
+          "hit": true,
+          "nearest": 0,
+          "met": 365,
+          "unknown": 0,
+          "total": 365,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLfocal": {
+          "hit": true,
+          "nearest": 0,
+          "met": 365,
+          "unknown": 0,
+          "total": 365,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLjupiter": {
+          "hit": false,
+          "nearest": 34,
+          "met": 213,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.5835616438356165,
+          "expectedUpper": 0.5835616438356165
+        },
+        "SLsaturn": {
+          "hit": false,
+          "nearest": 4,
+          "met": 239,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.6547945205479452,
+          "expectedUpper": 0.6547945205479452
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": 34,
+          "met": 213,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.5835616438356165,
+          "expectedUpper": 0.5835616438356165
+        },
+        "SLkaraka": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLvarga": {
+          "hit": false,
+          "nearest": 4,
+          "met": 118,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.3232876712328767,
+          "expectedUpper": 0.3232876712328767
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": 34,
+          "met": 213,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.5835616438356165,
+          "expectedUpper": 0.5835616438356165
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": 34,
+          "met": 213,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.5835616438356165,
+          "expectedUpper": 0.5835616438356165
+        },
+        "SLmudda": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 239,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0.6547945205479452
+        },
+        "BNN": {
+          "hit": false,
+          "nearest": 25,
+          "met": 311,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.852054794520548,
+          "expectedUpper": 0.852054794520548
+        },
+        "BNNbav": {
+          "hit": false,
+          "nearest": 25,
+          "met": 311,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.852054794520548,
+          "expectedUpper": 0.852054794520548
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 0,
+        "SL": 12,
+        "SSL": 0,
+        "SLpartial": 1,
+        "SLfocal": 1,
+        "SLjupiter": 10,
+        "SLsaturn": 12,
+        "SLdouble": 10,
+        "SLkaraka": 0,
+        "SLvarga": 8,
+        "SLbnn": 10,
+        "SLbav": 10,
+        "SLmudda": 0,
+        "BNN": 1,
+        "BNNbav": 1
+      }
+    },
+    {
+      "id": "monroe-purchase",
+      "name": "Marilyn Monroe",
+      "route": "property_purchase",
+      "year": 1962,
+      "zone": "America/Los_Angeles",
+      "quality": "reported",
+      "cohort": "Public replay",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Monroe%2C_Marilyn?nhor=1pa%3Dnmobtyp%3Dxtjtnho2%3D126lang%3Dt",
+      "date": "1962-02-08",
+      "label": "Purchase date asserted in court filing",
+      "source": "https://cityclerk.lacity.org/onlinedocs/2025/25-1518_pc_03-03-2026.pdf#page=20",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SL": {
+          "hit": true,
+          "nearest": 0,
+          "met": 239,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.6547945205479452,
+          "expectedUpper": 0.6547945205479452
+        },
+        "SSL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLpartial": {
+          "hit": true,
+          "nearest": 0,
+          "met": 365,
+          "unknown": 0,
+          "total": 365,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLfocal": {
+          "hit": true,
+          "nearest": 0,
+          "met": 365,
+          "unknown": 0,
+          "total": 365,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLjupiter": {
+          "hit": false,
+          "nearest": 25,
+          "met": 213,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.5835616438356165,
+          "expectedUpper": 0.5835616438356165
+        },
+        "SLsaturn": {
+          "hit": true,
+          "nearest": 0,
+          "met": 239,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.6547945205479452,
+          "expectedUpper": 0.6547945205479452
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": 25,
+          "met": 213,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.5835616438356165,
+          "expectedUpper": 0.5835616438356165
+        },
+        "SLkaraka": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLvarga": {
+          "hit": true,
+          "nearest": 0,
+          "met": 118,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.3232876712328767,
+          "expectedUpper": 0.3232876712328767
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": 25,
+          "met": 213,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.5835616438356165,
+          "expectedUpper": 0.5835616438356165
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": 25,
+          "met": 213,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.5835616438356165,
+          "expectedUpper": 0.5835616438356165
+        },
+        "SLmudda": {
+          "hit": null,
+          "nearest": null,
+          "met": 0,
+          "unknown": 239,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0.6547945205479452
+        },
+        "BNN": {
+          "hit": false,
+          "nearest": 16,
+          "met": 311,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.852054794520548,
+          "expectedUpper": 0.852054794520548
+        },
+        "BNNbav": {
+          "hit": false,
+          "nearest": 16,
+          "met": 311,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.852054794520548,
+          "expectedUpper": 0.852054794520548
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 0,
+        "SL": 12,
+        "SSL": 0,
+        "SLpartial": 1,
+        "SLfocal": 1,
+        "SLjupiter": 10,
+        "SLsaturn": 12,
+        "SLdouble": 10,
+        "SLkaraka": 0,
+        "SLvarga": 8,
+        "SLbnn": 10,
+        "SLbav": 10,
+        "SLmudda": 0,
+        "BNN": 1,
+        "BNNbav": 1
+      }
+    },
+    {
+      "id": "monroe-recording",
+      "name": "Marilyn Monroe",
+      "route": "property_registration",
+      "year": 1962,
+      "zone": "America/Los_Angeles",
+      "quality": "reported",
+      "cohort": "Public replay",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Monroe%2C_Marilyn?nhor=1pa%3Dnmobtyp%3Dxtjtnho2%3D126lang%3Dt",
+      "date": "1962-02-08",
+      "label": "Grant deed recording stamp described in city filing",
+      "source": "https://docs.lms.lacity.gov/OnlineDocs/2023/23-0953_PC_PM_03-04-2024.pdf#page=199",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": false,
+          "nearest": 25,
+          "met": 49,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.13424657534246576,
+          "expectedUpper": 0.13424657534246576
+        },
+        "SL": {
+          "hit": true,
+          "nearest": 0,
+          "met": 245,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.6712328767123288,
+          "expectedUpper": 0.6712328767123288
+        },
+        "SSL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLpartial": {
+          "hit": true,
+          "nearest": 0,
+          "met": 365,
+          "unknown": 0,
+          "total": 365,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLfocal": {
+          "hit": true,
+          "nearest": 0,
+          "met": 365,
+          "unknown": 0,
+          "total": 365,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLjupiter": {
+          "hit": false,
+          "nearest": 16,
+          "met": 191,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.5232876712328767,
+          "expectedUpper": 0.5232876712328767
+        },
+        "SLsaturn": {
+          "hit": true,
+          "nearest": 0,
+          "met": 245,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.6712328767123288,
+          "expectedUpper": 0.6712328767123288
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": 16,
+          "met": 191,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.5232876712328767,
+          "expectedUpper": 0.5232876712328767
+        },
+        "SLkaraka": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLvarga": {
+          "hit": true,
+          "nearest": 0,
+          "met": 114,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.31232876712328766,
+          "expectedUpper": 0.31232876712328766
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLmudda": {
+          "hit": null,
+          "nearest": null,
+          "met": 0,
+          "unknown": 245,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0.6712328767123288
+        },
+        "BNN": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNNbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 8,
+        "SL": 9,
+        "SSL": 0,
+        "SLpartial": 1,
+        "SLfocal": 1,
+        "SLjupiter": 9,
+        "SLsaturn": 9,
+        "SLdouble": 9,
+        "SLkaraka": 0,
+        "SLvarga": 9,
+        "SLbnn": 0,
+        "SLbav": 0,
+        "SLmudda": 0,
+        "BNN": 0,
+        "BNNbav": 0
+      }
+    },
+    {
+      "id": "piano-pompidou",
+      "name": "Renzo Piano",
+      "route": "design_win",
+      "year": 1971,
+      "zone": "Europe/Paris",
+      "quality": "document",
+      "cohort": "Public replay",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Piano%2C_Renzo",
+      "date": "1971-07-15",
+      "label": "Competition jury selection, Centre Pompidou",
+      "source": "https://www.centrepompidou.fr/fileadmin/user_upload/English_Press_Kit_Centre_Pompidou_2030_1.pdf#page=23",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SL": {
+          "hit": false,
+          "nearest": 5,
+          "met": 25,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.0684931506849315,
+          "expectedUpper": 0.0684931506849315
+        },
+        "SSL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLpartial": {
+          "hit": false,
+          "nearest": 1,
+          "met": 94,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.25753424657534246,
+          "expectedUpper": 0.25753424657534246
+        },
+        "SLfocal": {
+          "hit": null,
+          "nearest": null,
+          "met": 0,
+          "unknown": 365,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 1
+        },
+        "SLjupiter": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 25,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0.0684931506849315
+        },
+        "SLsaturn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 25,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0.0684931506849315
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 25,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0.0684931506849315
+        },
+        "SLkaraka": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 25,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0.0684931506849315
+        },
+        "SLvarga": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 25,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0.0684931506849315
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLmudda": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 25,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0.0684931506849315
+        },
+        "BNN": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNNbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 0,
+        "SL": 8,
+        "SSL": 0,
+        "SLpartial": 18,
+        "SLfocal": 0,
+        "SLjupiter": 0,
+        "SLsaturn": 0,
+        "SLdouble": 0,
+        "SLkaraka": 0,
+        "SLvarga": 0,
+        "SLbnn": 0,
+        "SLbav": 0,
+        "SLmudda": 0,
+        "BNN": 0,
+        "BNNbav": 0
+      }
+    },
+    {
+      "id": "piano-boca",
+      "name": "Renzo Piano",
+      "route": "project_award",
+      "year": 2023,
+      "zone": "America/New_York",
+      "quality": "proxy",
+      "cohort": "Public replay",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Piano%2C_Renzo",
+      "date": "2023-09-06",
+      "label": "Client announces selection of Piano firm",
+      "source": "https://thecenterforartsandinnovation.org/news-article/the-center-for-arts-and-innovation-selects-internationally-acclaimed-architect-renzo-piano-to-design-transformational-new-south-florida-landmark/",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": true,
+          "nearest": 0,
+          "met": 177,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.4849315068493151,
+          "expectedUpper": 0.4849315068493151
+        },
+        "SL": {
+          "hit": false,
+          "nearest": 9,
+          "met": 19,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.052054794520547946,
+          "expectedUpper": 0.052054794520547946
+        },
+        "SSL": {
+          "hit": true,
+          "nearest": 0,
+          "met": 177,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.4849315068493151,
+          "expectedUpper": 0.4849315068493151
+        },
+        "SLpartial": {
+          "hit": false,
+          "nearest": 9,
+          "met": 19,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.052054794520547946,
+          "expectedUpper": 0.052054794520547946
+        },
+        "SLfocal": {
+          "hit": true,
+          "nearest": 0,
+          "met": 365,
+          "unknown": 0,
+          "total": 365,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLjupiter": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLsaturn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLkaraka": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLvarga": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLmudda": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 19,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0.052054794520547946
+        },
+        "BNN": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNNbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 2,
+        "SL": 2,
+        "SSL": 2,
+        "SLpartial": 2,
+        "SLfocal": 1,
+        "SLjupiter": 0,
+        "SLsaturn": 0,
+        "SLdouble": 0,
+        "SLkaraka": 0,
+        "SLvarga": 0,
+        "SLbnn": 0,
+        "SLbav": 0,
+        "SLmudda": 0,
+        "BNN": 0,
+        "BNNbav": 0
+      }
+    },
+    {
+      "id": "costner-wedding",
+      "name": "Kevin Costner",
+      "route": "marriage",
+      "year": 2004,
+      "zone": "America/Denver",
+      "quality": "reported",
+      "cohort": "Public replay",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Costner%2C_Kevin",
+      "date": "2004-09-25",
+      "label": "Wedding ceremony at Colorado ranch",
+      "source": "https://www.cbsnews.com/news/kevin-costner-weds-in-aspen/",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": true,
+          "nearest": 0,
+          "met": 108,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.29508196721311475,
+          "expectedUpper": 0.29508196721311475
+        },
+        "SL": {
+          "hit": true,
+          "nearest": 0,
+          "met": 206,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.5628415300546448,
+          "expectedUpper": 0.5628415300546448
+        },
+        "SSL": {
+          "hit": true,
+          "nearest": 0,
+          "met": 366,
+          "unknown": 0,
+          "total": 366,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLpartial": {
+          "hit": true,
+          "nearest": 0,
+          "met": 366,
+          "unknown": 0,
+          "total": 366,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLfocal": {
+          "hit": true,
+          "nearest": 0,
+          "met": 206,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.5628415300546448,
+          "expectedUpper": 0.5628415300546448
+        },
+        "SLjupiter": {
+          "hit": true,
+          "nearest": 0,
+          "met": 126,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.3442622950819672,
+          "expectedUpper": 0.3442622950819672
+        },
+        "SLsaturn": {
+          "hit": true,
+          "nearest": 0,
+          "met": 206,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.5628415300546448,
+          "expectedUpper": 0.5628415300546448
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": 20,
+          "met": 9,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.02459016393442623,
+          "expectedUpper": 0.02459016393442623
+        },
+        "SLkaraka": {
+          "hit": true,
+          "nearest": 0,
+          "met": 128,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.34972677595628415,
+          "expectedUpper": 0.34972677595628415
+        },
+        "SLvarga": {
+          "hit": true,
+          "nearest": 0,
+          "met": 129,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.3524590163934426,
+          "expectedUpper": 0.3524590163934426
+        },
+        "SLbnn": {
+          "hit": true,
+          "nearest": 0,
+          "met": 117,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.319672131147541,
+          "expectedUpper": 0.319672131147541
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLmudda": {
+          "hit": null,
+          "nearest": null,
+          "met": 0,
+          "unknown": 206,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0.5628415300546448
+        },
+        "BNN": {
+          "hit": true,
+          "nearest": 0,
+          "met": 117,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.319672131147541,
+          "expectedUpper": 0.319672131147541
+        },
+        "BNNbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 5,
+        "SL": 8,
+        "SSL": 1,
+        "SLpartial": 1,
+        "SLfocal": 8,
+        "SLjupiter": 1,
+        "SLsaturn": 8,
+        "SLdouble": 1,
+        "SLkaraka": 1,
+        "SLvarga": 5,
+        "SLbnn": 1,
+        "SLbav": 0,
+        "SLmudda": 0,
+        "BNN": 1,
+        "BNNbav": 0
+      }
+    },
+    {
+      "id": "douglas-wedding",
+      "name": "Michael Douglas",
+      "route": "marriage",
+      "year": 2000,
+      "zone": "America/New_York",
+      "quality": "reported",
+      "cohort": "Public replay",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Douglas%2C_Michael?lang=e",
+      "date": "2000-11-18",
+      "label": "Wedding ceremony in New York",
+      "source": "https://www.biography.com/actors/michael-douglas",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SL": {
+          "hit": true,
+          "nearest": 0,
+          "met": 366,
+          "unknown": 0,
+          "total": 366,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SSL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLpartial": {
+          "hit": true,
+          "nearest": 0,
+          "met": 366,
+          "unknown": 0,
+          "total": 366,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLfocal": {
+          "hit": true,
+          "nearest": 0,
+          "met": 366,
+          "unknown": 0,
+          "total": 366,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLjupiter": {
+          "hit": true,
+          "nearest": 0,
+          "met": 366,
+          "unknown": 0,
+          "total": 366,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLsaturn": {
+          "hit": false,
+          "nearest": 165,
+          "met": 158,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.43169398907103823,
+          "expectedUpper": 0.43169398907103823
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": 170,
+          "met": 153,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.4180327868852459,
+          "expectedUpper": 0.4180327868852459
+        },
+        "SLkaraka": {
+          "hit": false,
+          "nearest": 199,
+          "met": 73,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.1994535519125683,
+          "expectedUpper": 0.1994535519125683
+        },
+        "SLvarga": {
+          "hit": false,
+          "nearest": 184,
+          "met": 63,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.1721311475409836,
+          "expectedUpper": 0.1721311475409836
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLmudda": {
+          "hit": null,
+          "nearest": null,
+          "met": 0,
+          "unknown": 366,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 1
+        },
+        "BNN": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNNbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 0,
+        "SL": 1,
+        "SSL": 0,
+        "SLpartial": 1,
+        "SLfocal": 1,
+        "SLjupiter": 1,
+        "SLsaturn": 1,
+        "SLdouble": 1,
+        "SLkaraka": 2,
+        "SLvarga": 1,
+        "SLbnn": 0,
+        "SLbav": 0,
+        "SLmudda": 0,
+        "BNN": 0,
+        "BNNbav": 0
+      }
+    },
+    {
+      "id": "bush-inauguration",
+      "name": "George W. Bush",
+      "route": "appointment",
+      "year": 2001,
+      "zone": "America/New_York",
+      "quality": "document",
+      "cohort": "Public replay",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Bush%2C_George_W.?nho2=22",
+      "date": "2001-01-20",
+      "label": "First presidential inauguration",
+      "source": "https://www.inaugural.senate.gov/54th-inaugural-ceremonies/",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": false,
+          "nearest": 124,
+          "met": 17,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.04657534246575343,
+          "expectedUpper": 0.04657534246575343
+        },
+        "SL": {
+          "hit": true,
+          "nearest": 0,
+          "met": 173,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.473972602739726,
+          "expectedUpper": 0.473972602739726
+        },
+        "SSL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLpartial": {
+          "hit": true,
+          "nearest": 0,
+          "met": 365,
+          "unknown": 0,
+          "total": 365,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLfocal": {
+          "hit": true,
+          "nearest": 0,
+          "met": 365,
+          "unknown": 0,
+          "total": 365,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLjupiter": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLsaturn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLkaraka": {
+          "hit": true,
+          "nearest": 0,
+          "met": 59,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.16164383561643836,
+          "expectedUpper": 0.16164383561643836
+        },
+        "SLvarga": {
+          "hit": true,
+          "nearest": 0,
+          "met": 43,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.1178082191780822,
+          "expectedUpper": 0.1178082191780822
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLmudda": {
+          "hit": null,
+          "nearest": null,
+          "met": 0,
+          "unknown": 173,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0.473972602739726
+        },
+        "BNN": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNNbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 2,
+        "SL": 3,
+        "SSL": 0,
+        "SLpartial": 1,
+        "SLfocal": 1,
+        "SLjupiter": 0,
+        "SLsaturn": 0,
+        "SLdouble": 0,
+        "SLkaraka": 2,
+        "SLvarga": 4,
+        "SLbnn": 0,
+        "SLbav": 0,
+        "SLmudda": 0,
+        "BNN": 0,
+        "BNNbav": 0
+      }
+    },
+    {
+      "id": "hefner-club-opening",
+      "name": "Hugh Hefner",
+      "route": "business_launch",
+      "year": 1960,
+      "zone": "America/Chicago",
+      "quality": "reported",
+      "cohort": "Public replay",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Hefner%2C_Hugh?nho2=427770&nhor=427770",
+      "date": "1960-02-29",
+      "label": "First Playboy Club operational opening (new venture, not original company formation)",
+      "source": "https://www.wttw.com/chicago-stories/making-of-playboy/life-as-a-bunny",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": false,
+          "nearest": 35,
+          "met": 7,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.01912568306010929,
+          "expectedUpper": 0.01912568306010929
+        },
+        "SL": {
+          "hit": true,
+          "nearest": 0,
+          "met": 264,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.7213114754098361,
+          "expectedUpper": 0.7213114754098361
+        },
+        "SSL": {
+          "hit": true,
+          "nearest": 0,
+          "met": 121,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.33060109289617484,
+          "expectedUpper": 0.33060109289617484
+        },
+        "SLpartial": {
+          "hit": true,
+          "nearest": 0,
+          "met": 366,
+          "unknown": 0,
+          "total": 366,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLfocal": {
+          "hit": true,
+          "nearest": 0,
+          "met": 366,
+          "unknown": 0,
+          "total": 366,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLjupiter": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLsaturn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLkaraka": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLvarga": {
+          "hit": false,
+          "nearest": 62,
+          "met": 166,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.453551912568306,
+          "expectedUpper": 0.453551912568306
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLmudda": {
+          "hit": null,
+          "nearest": null,
+          "met": 0,
+          "unknown": 264,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0.7213114754098361
+        },
+        "BNN": {
+          "hit": false,
+          "nearest": 39,
+          "met": 21,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.05737704918032787,
+          "expectedUpper": 0.05737704918032787
+        },
+        "BNNbav": {
+          "hit": false,
+          "nearest": 39,
+          "met": 21,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.05737704918032787,
+          "expectedUpper": 0.05737704918032787
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 1,
+        "SL": 2,
+        "SSL": 1,
+        "SLpartial": 1,
+        "SLfocal": 1,
+        "SLjupiter": 0,
+        "SLsaturn": 0,
+        "SLdouble": 0,
+        "SLkaraka": 0,
+        "SLvarga": 3,
+        "SLbnn": 0,
+        "SLbav": 0,
+        "SLmudda": 0,
+        "BNN": 1,
+        "BNNbav": 1
+      }
+    },
+    {
+      "id": "turner-cnn-launch",
+      "name": "Ted Turner",
+      "route": "business_launch",
+      "year": 1980,
+      "zone": "America/New_York",
+      "quality": "reported",
+      "cohort": "Public replay",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Turner%2C_Ted",
+      "date": "1980-06-01",
+      "label": "CNN operational launch",
+      "source": "https://guides.loc.gov/this-month-in-business-history/june/cnn-launched",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": false,
+          "nearest": 20,
+          "met": 49,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.13387978142076504,
+          "expectedUpper": 0.13387978142076504
+        },
+        "SL": {
+          "hit": true,
+          "nearest": 0,
+          "met": 90,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.2459016393442623,
+          "expectedUpper": 0.2459016393442623
+        },
+        "SSL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLpartial": {
+          "hit": true,
+          "nearest": 0,
+          "met": 366,
+          "unknown": 0,
+          "total": 366,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLfocal": {
+          "hit": true,
+          "nearest": 0,
+          "met": 366,
+          "unknown": 0,
+          "total": 366,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLjupiter": {
+          "hit": false,
+          "nearest": 200,
+          "met": 14,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.03825136612021858,
+          "expectedUpper": 0.03825136612021858
+        },
+        "SLsaturn": {
+          "hit": true,
+          "nearest": 0,
+          "met": 90,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.2459016393442623,
+          "expectedUpper": 0.2459016393442623
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLkaraka": {
+          "hit": false,
+          "nearest": 210,
+          "met": 4,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.01092896174863388,
+          "expectedUpper": 0.01092896174863388
+        },
+        "SLvarga": {
+          "hit": true,
+          "nearest": 0,
+          "met": 63,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0.1721311475409836,
+          "expectedUpper": 0.1721311475409836
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLmudda": {
+          "hit": null,
+          "nearest": null,
+          "met": 0,
+          "unknown": 90,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0.2459016393442623
+        },
+        "BNN": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNNbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 366,
+          "expected": 0,
+          "expectedUpper": 0
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 4,
+        "SL": 4,
+        "SSL": 0,
+        "SLpartial": 1,
+        "SLfocal": 1,
+        "SLjupiter": 1,
+        "SLsaturn": 4,
+        "SLdouble": 0,
+        "SLkaraka": 1,
+        "SLvarga": 3,
+        "SLbnn": 0,
+        "SLbav": 0,
+        "SLmudda": 0,
+        "BNN": 0,
+        "BNNbav": 0
+      }
+    },
+    {
+      "id": "lagarde-imf-assumption",
+      "name": "Christine Lagarde",
+      "route": "appointment",
+      "year": 2011,
+      "zone": "America/New_York",
+      "quality": "document",
+      "cohort": "Public replay",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/LaGarde%2C_Christine",
+      "date": "2011-07-05",
+      "label": "IMF Managing Director term begins",
+      "source": "https://www.imf.org/en/news/articles/2015/09/14/01/49/pr11270",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": false,
+          "nearest": 4,
+          "met": 100,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.273972602739726,
+          "expectedUpper": 0.273972602739726
+        },
+        "SL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SSL": {
+          "hit": true,
+          "nearest": 0,
+          "met": 365,
+          "unknown": 0,
+          "total": 365,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLpartial": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLfocal": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLjupiter": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLsaturn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLkaraka": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLvarga": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLmudda": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNN": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNNbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 5,
+        "SL": 0,
+        "SSL": 1,
+        "SLpartial": 0,
+        "SLfocal": 0,
+        "SLjupiter": 0,
+        "SLsaturn": 0,
+        "SLdouble": 0,
+        "SLkaraka": 0,
+        "SLvarga": 0,
+        "SLbnn": 0,
+        "SLbav": 0,
+        "SLmudda": 0,
+        "BNN": 0,
+        "BNNbav": 0
+      }
+    },
+    {
+      "id": "lagarde-ecb-assumption",
+      "name": "Christine Lagarde",
+      "route": "appointment",
+      "year": 2019,
+      "zone": "Europe/Berlin",
+      "quality": "document",
+      "cohort": "Public replay",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/LaGarde%2C_Christine",
+      "date": "2019-11-01",
+      "label": "ECB President assumes duties",
+      "source": "https://www.ecb.europa.eu/press/pr/date/2019/html/ecb.pr191101~8f1889db97.en.html",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": false,
+          "nearest": 89,
+          "met": 16,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.043835616438356165,
+          "expectedUpper": 0.043835616438356165
+        },
+        "SL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SSL": {
+          "hit": false,
+          "nearest": 6,
+          "met": 207,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.5671232876712329,
+          "expectedUpper": 0.5671232876712329
+        },
+        "SLpartial": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLfocal": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLjupiter": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLsaturn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLkaraka": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLvarga": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLmudda": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNN": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNNbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 3,
+        "SL": 0,
+        "SSL": 11,
+        "SLpartial": 0,
+        "SLfocal": 0,
+        "SLjupiter": 0,
+        "SLsaturn": 0,
+        "SLdouble": 0,
+        "SLkaraka": 0,
+        "SLvarga": 0,
+        "SLbnn": 0,
+        "SLbav": 0,
+        "SLmudda": 0,
+        "BNN": 0,
+        "BNNbav": 0
+      }
+    },
+    {
+      "id": "native-a-wedding",
+      "name": "Native A",
+      "route": "marriage",
+      "year": 2010,
+      "zone": "Asia/Kolkata",
+      "quality": "user reported",
+      "cohort": "User replay",
+      "rating": "User reported",
+      "date": "2010-11-18",
+      "label": "Wedding ceremony",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SSL": {
+          "hit": true,
+          "nearest": 0,
+          "met": 365,
+          "unknown": 0,
+          "total": 365,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLpartial": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLfocal": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLjupiter": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLsaturn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLkaraka": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLvarga": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLmudda": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNN": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNNbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 0,
+        "SL": 0,
+        "SSL": 1,
+        "SLpartial": 0,
+        "SLfocal": 0,
+        "SLjupiter": 0,
+        "SLsaturn": 0,
+        "SLdouble": 0,
+        "SLkaraka": 0,
+        "SLvarga": 0,
+        "SLbnn": 0,
+        "SLbav": 0,
+        "SLmudda": 0,
+        "BNN": 0,
+        "BNNbav": 0
+      }
+    },
+    {
+      "id": "native-b-wedding",
+      "name": "Native B",
+      "route": "marriage",
+      "year": 2010,
+      "zone": "Asia/Kolkata",
+      "quality": "user reported",
+      "cohort": "User replay",
+      "rating": "User reported",
+      "date": "2010-11-18",
+      "label": "Wedding ceremony (same event, dependent)",
+      "results": {
+        "production": {
+          "hit": true,
+          "nearest": 0,
+          "met": 365,
+          "unknown": 0,
+          "total": 365,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "NL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SL": {
+          "hit": true,
+          "nearest": 0,
+          "met": 365,
+          "unknown": 0,
+          "total": 365,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SSL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLpartial": {
+          "hit": true,
+          "nearest": 0,
+          "met": 365,
+          "unknown": 0,
+          "total": 365,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLfocal": {
+          "hit": true,
+          "nearest": 0,
+          "met": 365,
+          "unknown": 0,
+          "total": 365,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLjupiter": {
+          "hit": false,
+          "nearest": 17,
+          "met": 210,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.5753424657534246,
+          "expectedUpper": 0.5753424657534246
+        },
+        "SLsaturn": {
+          "hit": true,
+          "nearest": 0,
+          "met": 365,
+          "unknown": 0,
+          "total": 365,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": 17,
+          "met": 210,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.5753424657534246,
+          "expectedUpper": 0.5753424657534246
+        },
+        "SLkaraka": {
+          "hit": true,
+          "nearest": 0,
+          "met": 77,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.21095890410958903,
+          "expectedUpper": 0.21095890410958903
+        },
+        "SLvarga": {
+          "hit": false,
+          "nearest": 273,
+          "met": 19,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.052054794520547946,
+          "expectedUpper": 0.052054794520547946
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLmudda": {
+          "hit": null,
+          "nearest": null,
+          "met": 0,
+          "unknown": 365,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 1
+        },
+        "BNN": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNNbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        }
+      },
+      "windows": {
+        "production": 1,
+        "NL": 0,
+        "SL": 1,
+        "SSL": 0,
+        "SLpartial": 1,
+        "SLfocal": 1,
+        "SLjupiter": 2,
+        "SLsaturn": 1,
+        "SLdouble": 2,
+        "SLkaraka": 2,
+        "SLvarga": 2,
+        "SLbnn": 0,
+        "SLbav": 0,
+        "SLmudda": 0,
+        "BNN": 0,
+        "BNNbav": 0
+      }
+    },
+    {
+      "id": "native-a-court-wedding",
+      "name": "Native A",
+      "route": "marriage",
+      "year": 2010,
+      "zone": "Asia/Kolkata",
+      "quality": "user reported",
+      "cohort": "User replay",
+      "rating": "User reported",
+      "date": "2010-06-01",
+      "label": "Civil marriage",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SSL": {
+          "hit": true,
+          "nearest": 0,
+          "met": 365,
+          "unknown": 0,
+          "total": 365,
+          "expected": 1,
+          "expectedUpper": 1
+        },
+        "SLpartial": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLfocal": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLjupiter": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLsaturn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLkaraka": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLvarga": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLmudda": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNN": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNNbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 0,
+        "SL": 0,
+        "SSL": 1,
+        "SLpartial": 0,
+        "SLfocal": 0,
+        "SLjupiter": 0,
+        "SLsaturn": 0,
+        "SLdouble": 0,
+        "SLkaraka": 0,
+        "SLvarga": 0,
+        "SLbnn": 0,
+        "SLbav": 0,
+        "SLmudda": 0,
+        "BNN": 0,
+        "BNNbav": 0
+      }
+    },
+    {
+      "id": "native-a-car",
+      "name": "Native A",
+      "route": "new_vehicle",
+      "year": 2013,
+      "zone": "Asia/Kolkata",
+      "quality": "user reported",
+      "cohort": "User replay",
+      "rating": "User reported",
+      "date": "2013-05-13",
+      "label": "First car purchase",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SSL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLpartial": {
+          "hit": true,
+          "nearest": 0,
+          "met": 207,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.5671232876712329,
+          "expectedUpper": 0.5671232876712329
+        },
+        "SLfocal": {
+          "hit": true,
+          "nearest": 0,
+          "met": 264,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.7232876712328767,
+          "expectedUpper": 0.7232876712328767
+        },
+        "SLjupiter": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLsaturn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLkaraka": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLvarga": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLmudda": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNN": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNNbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 0,
+        "SL": 0,
+        "SSL": 0,
+        "SLpartial": 1,
+        "SLfocal": 4,
+        "SLjupiter": 0,
+        "SLsaturn": 0,
+        "SLdouble": 0,
+        "SLkaraka": 0,
+        "SLvarga": 0,
+        "SLbnn": 0,
+        "SLbav": 0,
+        "SLmudda": 0,
+        "BNN": 0,
+        "BNNbav": 0
+      }
+    },
+    {
+      "id": "native-a-business",
+      "name": "Native A",
+      "route": "business_launch",
+      "year": 2025,
+      "zone": "Asia/Dubai",
+      "quality": "proxy",
+      "cohort": "User replay",
+      "rating": "User reported",
+      "date": "2025-06-25",
+      "label": "Business registration (proxy, not operational launch)",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": false,
+          "nearest": 7,
+          "met": 44,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.12054794520547946,
+          "expectedUpper": 0.12054794520547946
+        },
+        "SL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SSL": {
+          "hit": true,
+          "nearest": 0,
+          "met": 305,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.8356164383561644,
+          "expectedUpper": 0.8356164383561644
+        },
+        "SLpartial": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLfocal": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLjupiter": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLsaturn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLkaraka": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLvarga": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLmudda": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNN": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNNbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 15,
+        "SL": 0,
+        "SSL": 13,
+        "SLpartial": 0,
+        "SLfocal": 0,
+        "SLjupiter": 0,
+        "SLsaturn": 0,
+        "SLdouble": 0,
+        "SLkaraka": 0,
+        "SLvarga": 0,
+        "SLbnn": 0,
+        "SLbav": 0,
+        "SLmudda": 0,
+        "BNN": 0,
+        "BNNbav": 0
+      }
+    },
+    {
+      "id": "native-a-second-business",
+      "name": "Native A",
+      "route": "business_launch",
+      "year": 2026,
+      "zone": "Asia/Dubai",
+      "quality": "proxy",
+      "cohort": "User replay",
+      "rating": "User reported",
+      "date": "2026-01-26",
+      "label": "Second company registration (proxy)",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": false,
+          "nearest": 1,
+          "met": 36,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.09863013698630137,
+          "expectedUpper": 0.09863013698630137
+        },
+        "SL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SSL": {
+          "hit": true,
+          "nearest": 0,
+          "met": 310,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.8493150684931506,
+          "expectedUpper": 0.8493150684931506
+        },
+        "SLpartial": {
+          "hit": false,
+          "nearest": 264,
+          "met": 12,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.03287671232876712,
+          "expectedUpper": 0.03287671232876712
+        },
+        "SLfocal": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLjupiter": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLsaturn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLkaraka": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLvarga": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLmudda": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNN": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNNbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 6,
+        "SL": 0,
+        "SSL": 7,
+        "SLpartial": 3,
+        "SLfocal": 0,
+        "SLjupiter": 0,
+        "SLsaturn": 0,
+        "SLdouble": 0,
+        "SLkaraka": 0,
+        "SLvarga": 0,
+        "SLbnn": 0,
+        "SLbav": 0,
+        "SLmudda": 0,
+        "BNN": 0,
+        "BNNbav": 0
+      }
+    },
+    {
+      "id": "edward-wedding",
+      "name": "Edward, Duke of Edinburgh",
+      "route": "marriage",
+      "year": 1999,
+      "zone": "Europe/London",
+      "quality": "document",
+      "cohort": "Fresh profile",
+      "rating": "A",
+      "birthSource": "https://www.astro.com/astro-databank/Edward%2C_Prince_%28Earl_of_Wessex%29",
+      "date": "1999-06-19",
+      "label": "Wedding ceremony",
+      "source": "https://www.royal.uk/a-history-of-royal-weddings-at-windsor-castle?page=3",
+      "results": {
+        "production": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "NL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SL": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SSL": {
+          "hit": true,
+          "nearest": 0,
+          "met": 230,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0.6301369863013698,
+          "expectedUpper": 0.6301369863013698
+        },
+        "SLpartial": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLfocal": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLjupiter": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLsaturn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLdouble": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLkaraka": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLvarga": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbnn": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "SLmudda": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNN": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        },
+        "BNNbav": {
+          "hit": false,
+          "nearest": null,
+          "met": 0,
+          "unknown": 0,
+          "total": 365,
+          "expected": 0,
+          "expectedUpper": 0
+        }
+      },
+      "windows": {
+        "production": 0,
+        "NL": 0,
+        "SL": 0,
+        "SSL": 7,
+        "SLpartial": 0,
+        "SLfocal": 0,
+        "SLjupiter": 0,
+        "SLsaturn": 0,
+        "SLdouble": 0,
+        "SLkaraka": 0,
+        "SLvarga": 0,
+        "SLbnn": 0,
+        "SLbav": 0,
+        "SLmudda": 0,
+        "BNN": 0,
+        "BNNbav": 0
+      }
+    }
+  ],
+  "metrics": {
+    "All public (replay + fresh)": {
+      "production": {
+        "n": 22,
+        "hit": 0,
+        "miss": 22,
+        "unknown": 0,
+        "days": 8036,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "NL": {
+        "n": 22,
+        "hit": 4,
+        "miss": 18,
+        "unknown": 0,
+        "days": 8036,
+        "flagged": 1020,
+        "unknownDays": 0,
+        "expected": 2.7918856201811506,
+        "expectedUpper": 2.7918856201811506
+      },
+      "SL": {
+        "n": 22,
+        "hit": 8,
+        "miss": 14,
+        "unknown": 0,
+        "days": 8036,
+        "flagged": 2094,
+        "unknownDays": 0,
+        "expected": 5.730054644808743,
+        "expectedUpper": 5.730054644808743
+      },
+      "SSL": {
+        "n": 22,
+        "hit": 6,
+        "miss": 16,
+        "unknown": 0,
+        "days": 8036,
+        "flagged": 1507,
+        "unknownDays": 0,
+        "expected": 4.124912044314694,
+        "expectedUpper": 4.124912044314694
+      },
+      "SLpartial": {
+        "n": 22,
+        "hit": 11,
+        "miss": 11,
+        "unknown": 0,
+        "days": 8036,
+        "flagged": 4187,
+        "unknownDays": 0,
+        "expected": 11.457990867579909,
+        "expectedUpper": 11.457990867579909
+      },
+      "SLfocal": {
+        "n": 22,
+        "hit": 12,
+        "miss": 7,
+        "unknown": 3,
+        "days": 8036,
+        "flagged": 4195,
+        "unknownDays": 1096,
+        "expected": 11.483389475260124,
+        "expectedUpper": 14.483389475260124
+      },
+      "SLjupiter": {
+        "n": 22,
+        "hit": 3,
+        "miss": 19,
+        "unknown": 0,
+        "days": 8036,
+        "flagged": 1349,
+        "unknownDays": 25,
+        "expected": 3.6921027022980764,
+        "expectedUpper": 3.7605958529830077
+      },
+      "SLsaturn": {
+        "n": 22,
+        "hit": 5,
+        "miss": 17,
+        "unknown": 0,
+        "days": 8036,
+        "flagged": 1325,
+        "unknownDays": 25,
+        "expected": 3.6267385283329587,
+        "expectedUpper": 3.69523167901789
+      },
+      "SLdouble": {
+        "n": 22,
+        "hit": 0,
+        "miss": 22,
+        "unknown": 0,
+        "days": 8036,
+        "flagged": 819,
+        "unknownDays": 25,
+        "expected": 2.2426229508196722,
+        "expectedUpper": 2.3111161015046036
+      },
+      "SLkaraka": {
+        "n": 22,
+        "hit": 2,
+        "miss": 20,
+        "unknown": 0,
+        "days": 8036,
+        "flagged": 324,
+        "unknownDays": 25,
+        "expected": 0.8861366868777603,
+        "expectedUpper": 0.9546298375626918
+      },
+      "SLvarga": {
+        "n": 22,
+        "hit": 6,
+        "miss": 16,
+        "unknown": 0,
+        "days": 8036,
+        "flagged": 923,
+        "unknownDays": 25,
+        "expected": 2.525615689797141,
+        "expectedUpper": 2.5941088404820722
+      },
+      "SLbnn": {
+        "n": 22,
+        "hit": 1,
+        "miss": 21,
+        "unknown": 0,
+        "days": 8036,
+        "flagged": 545,
+        "unknownDays": 0,
+        "expected": 1.4922748708735685,
+        "expectedUpper": 1.4922748708735685
+      },
+      "SLbav": {
+        "n": 22,
+        "hit": 0,
+        "miss": 22,
+        "unknown": 0,
+        "days": 8036,
+        "flagged": 428,
+        "unknownDays": 0,
+        "expected": 1.1726027397260275,
+        "expectedUpper": 1.1726027397260275
+      },
+      "SLmudda": {
+        "n": 22,
+        "hit": 0,
+        "miss": 14,
+        "unknown": 8,
+        "days": 8036,
+        "flagged": 0,
+        "unknownDays": 2094,
+        "expected": 0,
+        "expectedUpper": 5.730054644808743
+      },
+      "BNN": {
+        "n": 22,
+        "hit": 5,
+        "miss": 17,
+        "unknown": 0,
+        "days": 8036,
+        "flagged": 1922,
+        "unknownDays": 0,
+        "expected": 5.26472041320458,
+        "expectedUpper": 5.26472041320458
+      },
+      "BNNbav": {
+        "n": 22,
+        "hit": 3,
+        "miss": 19,
+        "unknown": 0,
+        "days": 8036,
+        "flagged": 1512,
+        "unknownDays": 0,
+        "expected": 4.142308556029643,
+        "expectedUpper": 4.142308556029643
+      }
+    },
+    "Public non-proxy": {
+      "production": {
+        "n": 15,
+        "hit": 0,
+        "miss": 15,
+        "unknown": 0,
+        "days": 5480,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "NL": {
+        "n": 15,
+        "hit": 1,
+        "miss": 14,
+        "unknown": 0,
+        "days": 5480,
+        "flagged": 393,
+        "unknownDays": 0,
+        "expected": 1.0753274945729472,
+        "expectedUpper": 1.0753274945729472
+      },
+      "SL": {
+        "n": 15,
+        "hit": 8,
+        "miss": 7,
+        "unknown": 0,
+        "days": 5480,
+        "flagged": 1834,
+        "unknownDays": 0,
+        "expected": 5.017725877685455,
+        "expectedUpper": 5.017725877685455
+      },
+      "SSL": {
+        "n": 15,
+        "hit": 4,
+        "miss": 11,
+        "unknown": 0,
+        "days": 5480,
+        "flagged": 1289,
+        "unknownDays": 0,
+        "expected": 3.5278613668687777,
+        "expectedUpper": 3.5278613668687777
+      },
+      "SLpartial": {
+        "n": 15,
+        "hit": 8,
+        "miss": 7,
+        "unknown": 0,
+        "days": 5480,
+        "flagged": 3018,
+        "unknownDays": 0,
+        "expected": 8.257534246575343,
+        "expectedUpper": 8.257534246575343
+      },
+      "SLfocal": {
+        "n": 15,
+        "hit": 8,
+        "miss": 5,
+        "unknown": 2,
+        "days": 5480,
+        "flagged": 2764,
+        "unknownDays": 730,
+        "expected": 7.562841530054644,
+        "expectedUpper": 9.562841530054644
+      },
+      "SLjupiter": {
+        "n": 15,
+        "hit": 3,
+        "miss": 12,
+        "unknown": 0,
+        "days": 5480,
+        "flagged": 1136,
+        "unknownDays": 25,
+        "expected": 3.1085410584624595,
+        "expectedUpper": 3.1770342091473913
+      },
+      "SLsaturn": {
+        "n": 15,
+        "hit": 5,
+        "miss": 10,
+        "unknown": 0,
+        "days": 5480,
+        "flagged": 1086,
+        "unknownDays": 25,
+        "expected": 2.9719440077850137,
+        "expectedUpper": 3.0404371584699454
+      },
+      "SLdouble": {
+        "n": 15,
+        "hit": 0,
+        "miss": 15,
+        "unknown": 0,
+        "days": 5480,
+        "flagged": 606,
+        "unknownDays": 25,
+        "expected": 1.6590613069840554,
+        "expectedUpper": 1.7275544576689872
+      },
+      "SLkaraka": {
+        "n": 15,
+        "hit": 2,
+        "miss": 13,
+        "unknown": 0,
+        "days": 5480,
+        "flagged": 324,
+        "unknownDays": 25,
+        "expected": 0.8861366868777603,
+        "expectedUpper": 0.9546298375626918
+      },
+      "SLvarga": {
+        "n": 15,
+        "hit": 6,
+        "miss": 9,
+        "unknown": 0,
+        "days": 5480,
+        "flagged": 805,
+        "unknownDays": 25,
+        "expected": 2.202328018564264,
+        "expectedUpper": 2.2708211692491957
+      },
+      "SLbnn": {
+        "n": 15,
+        "hit": 1,
+        "miss": 14,
+        "unknown": 0,
+        "days": 5480,
+        "flagged": 330,
+        "unknownDays": 0,
+        "expected": 0.9032337749831575,
+        "expectedUpper": 0.9032337749831575
+      },
+      "SLbav": {
+        "n": 15,
+        "hit": 0,
+        "miss": 15,
+        "unknown": 0,
+        "days": 5480,
+        "flagged": 213,
+        "unknownDays": 0,
+        "expected": 0.5835616438356165,
+        "expectedUpper": 0.5835616438356165
+      },
+      "SLmudda": {
+        "n": 15,
+        "hit": 0,
+        "miss": 7,
+        "unknown": 8,
+        "days": 5480,
+        "flagged": 0,
+        "unknownDays": 1834,
+        "expected": 0,
+        "expectedUpper": 5.017725877685455
+      },
+      "BNN": {
+        "n": 15,
+        "hit": 2,
+        "miss": 13,
+        "unknown": 0,
+        "days": 5480,
+        "flagged": 718,
+        "unknownDays": 0,
+        "expected": 1.96609027621828,
+        "expectedUpper": 1.96609027621828
+      },
+      "BNNbav": {
+        "n": 15,
+        "hit": 1,
+        "miss": 14,
+        "unknown": 0,
+        "days": 5480,
+        "flagged": 601,
+        "unknownDays": 0,
+        "expected": 1.646418145070739,
+        "expectedUpper": 1.646418145070739
+      }
+    },
+    "Public replay non-proxy": {
+      "production": {
+        "n": 14,
+        "hit": 0,
+        "miss": 14,
+        "unknown": 0,
+        "days": 5115,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "NL": {
+        "n": 14,
+        "hit": 1,
+        "miss": 13,
+        "unknown": 0,
+        "days": 5115,
+        "flagged": 393,
+        "unknownDays": 0,
+        "expected": 1.0753274945729472,
+        "expectedUpper": 1.0753274945729472
+      },
+      "SL": {
+        "n": 14,
+        "hit": 8,
+        "miss": 6,
+        "unknown": 0,
+        "days": 5115,
+        "flagged": 1834,
+        "unknownDays": 0,
+        "expected": 5.017725877685455,
+        "expectedUpper": 5.017725877685455
+      },
+      "SSL": {
+        "n": 14,
+        "hit": 3,
+        "miss": 11,
+        "unknown": 0,
+        "days": 5115,
+        "flagged": 1059,
+        "unknownDays": 0,
+        "expected": 2.897724380567408,
+        "expectedUpper": 2.897724380567408
+      },
+      "SLpartial": {
+        "n": 14,
+        "hit": 8,
+        "miss": 6,
+        "unknown": 0,
+        "days": 5115,
+        "flagged": 3018,
+        "unknownDays": 0,
+        "expected": 8.257534246575343,
+        "expectedUpper": 8.257534246575343
+      },
+      "SLfocal": {
+        "n": 14,
+        "hit": 8,
+        "miss": 4,
+        "unknown": 2,
+        "days": 5115,
+        "flagged": 2764,
+        "unknownDays": 730,
+        "expected": 7.562841530054644,
+        "expectedUpper": 9.562841530054644
+      },
+      "SLjupiter": {
+        "n": 14,
+        "hit": 3,
+        "miss": 11,
+        "unknown": 0,
+        "days": 5115,
+        "flagged": 1136,
+        "unknownDays": 25,
+        "expected": 3.1085410584624595,
+        "expectedUpper": 3.1770342091473913
+      },
+      "SLsaturn": {
+        "n": 14,
+        "hit": 5,
+        "miss": 9,
+        "unknown": 0,
+        "days": 5115,
+        "flagged": 1086,
+        "unknownDays": 25,
+        "expected": 2.9719440077850137,
+        "expectedUpper": 3.0404371584699454
+      },
+      "SLdouble": {
+        "n": 14,
+        "hit": 0,
+        "miss": 14,
+        "unknown": 0,
+        "days": 5115,
+        "flagged": 606,
+        "unknownDays": 25,
+        "expected": 1.6590613069840554,
+        "expectedUpper": 1.7275544576689872
+      },
+      "SLkaraka": {
+        "n": 14,
+        "hit": 2,
+        "miss": 12,
+        "unknown": 0,
+        "days": 5115,
+        "flagged": 324,
+        "unknownDays": 25,
+        "expected": 0.8861366868777603,
+        "expectedUpper": 0.9546298375626918
+      },
+      "SLvarga": {
+        "n": 14,
+        "hit": 6,
+        "miss": 8,
+        "unknown": 0,
+        "days": 5115,
+        "flagged": 805,
+        "unknownDays": 25,
+        "expected": 2.202328018564264,
+        "expectedUpper": 2.2708211692491957
+      },
+      "SLbnn": {
+        "n": 14,
+        "hit": 1,
+        "miss": 13,
+        "unknown": 0,
+        "days": 5115,
+        "flagged": 330,
+        "unknownDays": 0,
+        "expected": 0.9032337749831575,
+        "expectedUpper": 0.9032337749831575
+      },
+      "SLbav": {
+        "n": 14,
+        "hit": 0,
+        "miss": 14,
+        "unknown": 0,
+        "days": 5115,
+        "flagged": 213,
+        "unknownDays": 0,
+        "expected": 0.5835616438356165,
+        "expectedUpper": 0.5835616438356165
+      },
+      "SLmudda": {
+        "n": 14,
+        "hit": 0,
+        "miss": 6,
+        "unknown": 8,
+        "days": 5115,
+        "flagged": 0,
+        "unknownDays": 1834,
+        "expected": 0,
+        "expectedUpper": 5.017725877685455
+      },
+      "BNN": {
+        "n": 14,
+        "hit": 2,
+        "miss": 12,
+        "unknown": 0,
+        "days": 5115,
+        "flagged": 718,
+        "unknownDays": 0,
+        "expected": 1.96609027621828,
+        "expectedUpper": 1.96609027621828
+      },
+      "BNNbav": {
+        "n": 14,
+        "hit": 1,
+        "miss": 13,
+        "unknown": 0,
+        "days": 5115,
+        "flagged": 601,
+        "unknownDays": 0,
+        "expected": 1.646418145070739,
+        "expectedUpper": 1.646418145070739
+      }
+    },
+    "Public replay proxies": {
+      "production": {
+        "n": 7,
+        "hit": 0,
+        "miss": 7,
+        "unknown": 0,
+        "days": 2556,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "NL": {
+        "n": 7,
+        "hit": 3,
+        "miss": 4,
+        "unknown": 0,
+        "days": 2556,
+        "flagged": 627,
+        "unknownDays": 0,
+        "expected": 1.7165581256082043,
+        "expectedUpper": 1.7165581256082043
+      },
+      "SL": {
+        "n": 7,
+        "hit": 0,
+        "miss": 7,
+        "unknown": 0,
+        "days": 2556,
+        "flagged": 260,
+        "unknownDays": 0,
+        "expected": 0.7123287671232876,
+        "expectedUpper": 0.7123287671232876
+      },
+      "SSL": {
+        "n": 7,
+        "hit": 2,
+        "miss": 5,
+        "unknown": 0,
+        "days": 2556,
+        "flagged": 218,
+        "unknownDays": 0,
+        "expected": 0.5970506774459166,
+        "expectedUpper": 0.5970506774459166
+      },
+      "SLpartial": {
+        "n": 7,
+        "hit": 3,
+        "miss": 4,
+        "unknown": 0,
+        "days": 2556,
+        "flagged": 1169,
+        "unknownDays": 0,
+        "expected": 3.2004566210045664,
+        "expectedUpper": 3.2004566210045664
+      },
+      "SLfocal": {
+        "n": 7,
+        "hit": 4,
+        "miss": 2,
+        "unknown": 1,
+        "days": 2556,
+        "flagged": 1431,
+        "unknownDays": 366,
+        "expected": 3.9205479452054792,
+        "expectedUpper": 4.920547945205479
+      },
+      "SLjupiter": {
+        "n": 7,
+        "hit": 0,
+        "miss": 7,
+        "unknown": 0,
+        "days": 2556,
+        "flagged": 213,
+        "unknownDays": 0,
+        "expected": 0.5835616438356165,
+        "expectedUpper": 0.5835616438356165
+      },
+      "SLsaturn": {
+        "n": 7,
+        "hit": 0,
+        "miss": 7,
+        "unknown": 0,
+        "days": 2556,
+        "flagged": 239,
+        "unknownDays": 0,
+        "expected": 0.6547945205479452,
+        "expectedUpper": 0.6547945205479452
+      },
+      "SLdouble": {
+        "n": 7,
+        "hit": 0,
+        "miss": 7,
+        "unknown": 0,
+        "days": 2556,
+        "flagged": 213,
+        "unknownDays": 0,
+        "expected": 0.5835616438356165,
+        "expectedUpper": 0.5835616438356165
+      },
+      "SLkaraka": {
+        "n": 7,
+        "hit": 0,
+        "miss": 7,
+        "unknown": 0,
+        "days": 2556,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLvarga": {
+        "n": 7,
+        "hit": 0,
+        "miss": 7,
+        "unknown": 0,
+        "days": 2556,
+        "flagged": 118,
+        "unknownDays": 0,
+        "expected": 0.3232876712328767,
+        "expectedUpper": 0.3232876712328767
+      },
+      "SLbnn": {
+        "n": 7,
+        "hit": 0,
+        "miss": 7,
+        "unknown": 0,
+        "days": 2556,
+        "flagged": 215,
+        "unknownDays": 0,
+        "expected": 0.589041095890411,
+        "expectedUpper": 0.589041095890411
+      },
+      "SLbav": {
+        "n": 7,
+        "hit": 0,
+        "miss": 7,
+        "unknown": 0,
+        "days": 2556,
+        "flagged": 215,
+        "unknownDays": 0,
+        "expected": 0.589041095890411,
+        "expectedUpper": 0.589041095890411
+      },
+      "SLmudda": {
+        "n": 7,
+        "hit": 0,
+        "miss": 7,
+        "unknown": 0,
+        "days": 2556,
+        "flagged": 0,
+        "unknownDays": 260,
+        "expected": 0,
+        "expectedUpper": 0.7123287671232876
+      },
+      "BNN": {
+        "n": 7,
+        "hit": 3,
+        "miss": 4,
+        "unknown": 0,
+        "days": 2556,
+        "flagged": 1204,
+        "unknownDays": 0,
+        "expected": 3.298630136986301,
+        "expectedUpper": 3.298630136986301
+      },
+      "BNNbav": {
+        "n": 7,
+        "hit": 2,
+        "miss": 5,
+        "unknown": 0,
+        "days": 2556,
+        "flagged": 911,
+        "unknownDays": 0,
+        "expected": 2.495890410958904,
+        "expectedUpper": 2.495890410958904
+      }
+    },
+    "Fresh profile": {
+      "production": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "NL": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SL": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SSL": {
+        "n": 1,
+        "hit": 1,
+        "miss": 0,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 230,
+        "unknownDays": 0,
+        "expected": 0.6301369863013698,
+        "expectedUpper": 0.6301369863013698
+      },
+      "SLpartial": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLfocal": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLjupiter": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLsaturn": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLdouble": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLkaraka": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLvarga": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLbnn": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLbav": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLmudda": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "BNN": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "BNNbav": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      }
+    },
+    "User non-proxy": {
+      "production": {
+        "n": 4,
+        "hit": 1,
+        "miss": 3,
+        "unknown": 0,
+        "days": 1460,
+        "flagged": 365,
+        "unknownDays": 0,
+        "expected": 1,
+        "expectedUpper": 1
+      },
+      "NL": {
+        "n": 4,
+        "hit": 0,
+        "miss": 4,
+        "unknown": 0,
+        "days": 1460,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SL": {
+        "n": 4,
+        "hit": 1,
+        "miss": 3,
+        "unknown": 0,
+        "days": 1460,
+        "flagged": 365,
+        "unknownDays": 0,
+        "expected": 1,
+        "expectedUpper": 1
+      },
+      "SSL": {
+        "n": 4,
+        "hit": 2,
+        "miss": 2,
+        "unknown": 0,
+        "days": 1460,
+        "flagged": 730,
+        "unknownDays": 0,
+        "expected": 2,
+        "expectedUpper": 2
+      },
+      "SLpartial": {
+        "n": 4,
+        "hit": 2,
+        "miss": 2,
+        "unknown": 0,
+        "days": 1460,
+        "flagged": 572,
+        "unknownDays": 0,
+        "expected": 1.5671232876712329,
+        "expectedUpper": 1.5671232876712329
+      },
+      "SLfocal": {
+        "n": 4,
+        "hit": 2,
+        "miss": 2,
+        "unknown": 0,
+        "days": 1460,
+        "flagged": 629,
+        "unknownDays": 0,
+        "expected": 1.7232876712328768,
+        "expectedUpper": 1.7232876712328768
+      },
+      "SLjupiter": {
+        "n": 4,
+        "hit": 0,
+        "miss": 4,
+        "unknown": 0,
+        "days": 1460,
+        "flagged": 210,
+        "unknownDays": 0,
+        "expected": 0.5753424657534246,
+        "expectedUpper": 0.5753424657534246
+      },
+      "SLsaturn": {
+        "n": 4,
+        "hit": 1,
+        "miss": 3,
+        "unknown": 0,
+        "days": 1460,
+        "flagged": 365,
+        "unknownDays": 0,
+        "expected": 1,
+        "expectedUpper": 1
+      },
+      "SLdouble": {
+        "n": 4,
+        "hit": 0,
+        "miss": 4,
+        "unknown": 0,
+        "days": 1460,
+        "flagged": 210,
+        "unknownDays": 0,
+        "expected": 0.5753424657534246,
+        "expectedUpper": 0.5753424657534246
+      },
+      "SLkaraka": {
+        "n": 4,
+        "hit": 1,
+        "miss": 3,
+        "unknown": 0,
+        "days": 1460,
+        "flagged": 77,
+        "unknownDays": 0,
+        "expected": 0.21095890410958903,
+        "expectedUpper": 0.21095890410958903
+      },
+      "SLvarga": {
+        "n": 4,
+        "hit": 0,
+        "miss": 4,
+        "unknown": 0,
+        "days": 1460,
+        "flagged": 19,
+        "unknownDays": 0,
+        "expected": 0.052054794520547946,
+        "expectedUpper": 0.052054794520547946
+      },
+      "SLbnn": {
+        "n": 4,
+        "hit": 0,
+        "miss": 4,
+        "unknown": 0,
+        "days": 1460,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLbav": {
+        "n": 4,
+        "hit": 0,
+        "miss": 4,
+        "unknown": 0,
+        "days": 1460,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLmudda": {
+        "n": 4,
+        "hit": 0,
+        "miss": 3,
+        "unknown": 1,
+        "days": 1460,
+        "flagged": 0,
+        "unknownDays": 365,
+        "expected": 0,
+        "expectedUpper": 1
+      },
+      "BNN": {
+        "n": 4,
+        "hit": 0,
+        "miss": 4,
+        "unknown": 0,
+        "days": 1460,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "BNNbav": {
+        "n": 4,
+        "hit": 0,
+        "miss": 4,
+        "unknown": 0,
+        "days": 1460,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      }
+    },
+    "User proxies": {
+      "production": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "NL": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 80,
+        "unknownDays": 0,
+        "expected": 0.2191780821917808,
+        "expectedUpper": 0.2191780821917808
+      },
+      "SL": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SSL": {
+        "n": 2,
+        "hit": 2,
+        "miss": 0,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 615,
+        "unknownDays": 0,
+        "expected": 1.6849315068493151,
+        "expectedUpper": 1.6849315068493151
+      },
+      "SLpartial": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 12,
+        "unknownDays": 0,
+        "expected": 0.03287671232876712,
+        "expectedUpper": 0.03287671232876712
+      },
+      "SLfocal": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLjupiter": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLsaturn": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLdouble": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLkaraka": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLvarga": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLbnn": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLbav": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLmudda": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "BNN": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "BNNbav": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      }
+    },
+    "Public non-proxy / property_purchase": {
+      "production": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "NL": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 20,
+        "unknownDays": 0,
+        "expected": 0.0547945205479452,
+        "expectedUpper": 0.0547945205479452
+      },
+      "SL": {
+        "n": 2,
+        "hit": 1,
+        "miss": 1,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 239,
+        "unknownDays": 0,
+        "expected": 0.6547945205479452,
+        "expectedUpper": 0.6547945205479452
+      },
+      "SSL": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLpartial": {
+        "n": 2,
+        "hit": 1,
+        "miss": 1,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 365,
+        "unknownDays": 0,
+        "expected": 1,
+        "expectedUpper": 1
+      },
+      "SLfocal": {
+        "n": 2,
+        "hit": 1,
+        "miss": 1,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 365,
+        "unknownDays": 0,
+        "expected": 1,
+        "expectedUpper": 1
+      },
+      "SLjupiter": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 213,
+        "unknownDays": 0,
+        "expected": 0.5835616438356165,
+        "expectedUpper": 0.5835616438356165
+      },
+      "SLsaturn": {
+        "n": 2,
+        "hit": 1,
+        "miss": 1,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 239,
+        "unknownDays": 0,
+        "expected": 0.6547945205479452,
+        "expectedUpper": 0.6547945205479452
+      },
+      "SLdouble": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 213,
+        "unknownDays": 0,
+        "expected": 0.5835616438356165,
+        "expectedUpper": 0.5835616438356165
+      },
+      "SLkaraka": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLvarga": {
+        "n": 2,
+        "hit": 1,
+        "miss": 1,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 118,
+        "unknownDays": 0,
+        "expected": 0.3232876712328767,
+        "expectedUpper": 0.3232876712328767
+      },
+      "SLbnn": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 213,
+        "unknownDays": 0,
+        "expected": 0.5835616438356165,
+        "expectedUpper": 0.5835616438356165
+      },
+      "SLbav": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 213,
+        "unknownDays": 0,
+        "expected": 0.5835616438356165,
+        "expectedUpper": 0.5835616438356165
+      },
+      "SLmudda": {
+        "n": 2,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 1,
+        "days": 730,
+        "flagged": 0,
+        "unknownDays": 239,
+        "expected": 0,
+        "expectedUpper": 0.6547945205479452
+      },
+      "BNN": {
+        "n": 2,
+        "hit": 1,
+        "miss": 1,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 580,
+        "unknownDays": 0,
+        "expected": 1.589041095890411,
+        "expectedUpper": 1.589041095890411
+      },
+      "BNNbav": {
+        "n": 2,
+        "hit": 1,
+        "miss": 1,
+        "unknown": 0,
+        "days": 730,
+        "flagged": 580,
+        "unknownDays": 0,
+        "expected": 1.589041095890411,
+        "expectedUpper": 1.589041095890411
+      }
+    },
+    "Public non-proxy / purchase_agreement": {
+      "production": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "NL": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 6,
+        "unknownDays": 0,
+        "expected": 0.01643835616438356,
+        "expectedUpper": 0.01643835616438356
+      },
+      "SL": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SSL": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLpartial": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLfocal": {
+        "n": 1,
+        "hit": 0,
+        "miss": 0,
+        "unknown": 1,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 365,
+        "expected": 0,
+        "expectedUpper": 1
+      },
+      "SLjupiter": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLsaturn": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLdouble": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLkaraka": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLvarga": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLbnn": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLbav": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLmudda": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "BNN": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "BNNbav": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      }
+    },
+    "Public non-proxy / business_contract": {
+      "production": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 731,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "NL": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 731,
+        "flagged": 21,
+        "unknownDays": 0,
+        "expected": 0.05737704918032787,
+        "expectedUpper": 0.05737704918032787
+      },
+      "SL": {
+        "n": 2,
+        "hit": 1,
+        "miss": 1,
+        "unknown": 0,
+        "days": 731,
+        "flagged": 226,
+        "unknownDays": 0,
+        "expected": 0.6191780821917808,
+        "expectedUpper": 0.6191780821917808
+      },
+      "SSL": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 731,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLpartial": {
+        "n": 2,
+        "hit": 1,
+        "miss": 1,
+        "unknown": 0,
+        "days": 731,
+        "flagged": 365,
+        "unknownDays": 0,
+        "expected": 1,
+        "expectedUpper": 1
+      },
+      "SLfocal": {
+        "n": 2,
+        "hit": 1,
+        "miss": 1,
+        "unknown": 0,
+        "days": 731,
+        "flagged": 365,
+        "unknownDays": 0,
+        "expected": 1,
+        "expectedUpper": 1
+      },
+      "SLjupiter": {
+        "n": 2,
+        "hit": 1,
+        "miss": 1,
+        "unknown": 0,
+        "days": 731,
+        "flagged": 226,
+        "unknownDays": 0,
+        "expected": 0.6191780821917808,
+        "expectedUpper": 0.6191780821917808
+      },
+      "SLsaturn": {
+        "n": 2,
+        "hit": 1,
+        "miss": 1,
+        "unknown": 0,
+        "days": 731,
+        "flagged": 148,
+        "unknownDays": 0,
+        "expected": 0.4054794520547945,
+        "expectedUpper": 0.4054794520547945
+      },
+      "SLdouble": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 731,
+        "flagged": 40,
+        "unknownDays": 0,
+        "expected": 0.1095890410958904,
+        "expectedUpper": 0.1095890410958904
+      },
+      "SLkaraka": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 731,
+        "flagged": 60,
+        "unknownDays": 0,
+        "expected": 0.1643835616438356,
+        "expectedUpper": 0.1643835616438356
+      },
+      "SLvarga": {
+        "n": 2,
+        "hit": 1,
+        "miss": 1,
+        "unknown": 0,
+        "days": 731,
+        "flagged": 109,
+        "unknownDays": 0,
+        "expected": 0.29863013698630136,
+        "expectedUpper": 0.29863013698630136
+      },
+      "SLbnn": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 731,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLbav": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 731,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLmudda": {
+        "n": 2,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 1,
+        "days": 731,
+        "flagged": 0,
+        "unknownDays": 226,
+        "expected": 0,
+        "expectedUpper": 0.6191780821917808
+      },
+      "BNN": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 731,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "BNNbav": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 731,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      }
+    },
+    "Public non-proxy / property_registration": {
+      "production": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "NL": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 49,
+        "unknownDays": 0,
+        "expected": 0.13424657534246576,
+        "expectedUpper": 0.13424657534246576
+      },
+      "SL": {
+        "n": 1,
+        "hit": 1,
+        "miss": 0,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 245,
+        "unknownDays": 0,
+        "expected": 0.6712328767123288,
+        "expectedUpper": 0.6712328767123288
+      },
+      "SSL": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLpartial": {
+        "n": 1,
+        "hit": 1,
+        "miss": 0,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 365,
+        "unknownDays": 0,
+        "expected": 1,
+        "expectedUpper": 1
+      },
+      "SLfocal": {
+        "n": 1,
+        "hit": 1,
+        "miss": 0,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 365,
+        "unknownDays": 0,
+        "expected": 1,
+        "expectedUpper": 1
+      },
+      "SLjupiter": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 191,
+        "unknownDays": 0,
+        "expected": 0.5232876712328767,
+        "expectedUpper": 0.5232876712328767
+      },
+      "SLsaturn": {
+        "n": 1,
+        "hit": 1,
+        "miss": 0,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 245,
+        "unknownDays": 0,
+        "expected": 0.6712328767123288,
+        "expectedUpper": 0.6712328767123288
+      },
+      "SLdouble": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 191,
+        "unknownDays": 0,
+        "expected": 0.5232876712328767,
+        "expectedUpper": 0.5232876712328767
+      },
+      "SLkaraka": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLvarga": {
+        "n": 1,
+        "hit": 1,
+        "miss": 0,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 114,
+        "unknownDays": 0,
+        "expected": 0.31232876712328766,
+        "expectedUpper": 0.31232876712328766
+      },
+      "SLbnn": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLbav": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLmudda": {
+        "n": 1,
+        "hit": 0,
+        "miss": 0,
+        "unknown": 1,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 245,
+        "expected": 0,
+        "expectedUpper": 0.6712328767123288
+      },
+      "BNN": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "BNNbav": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      }
+    },
+    "Public non-proxy / design_win": {
+      "production": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "NL": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SL": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 25,
+        "unknownDays": 0,
+        "expected": 0.0684931506849315,
+        "expectedUpper": 0.0684931506849315
+      },
+      "SSL": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLpartial": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 94,
+        "unknownDays": 0,
+        "expected": 0.25753424657534246,
+        "expectedUpper": 0.25753424657534246
+      },
+      "SLfocal": {
+        "n": 1,
+        "hit": 0,
+        "miss": 0,
+        "unknown": 1,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 365,
+        "expected": 0,
+        "expectedUpper": 1
+      },
+      "SLjupiter": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 25,
+        "expected": 0,
+        "expectedUpper": 0.0684931506849315
+      },
+      "SLsaturn": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 25,
+        "expected": 0,
+        "expectedUpper": 0.0684931506849315
+      },
+      "SLdouble": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 25,
+        "expected": 0,
+        "expectedUpper": 0.0684931506849315
+      },
+      "SLkaraka": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 25,
+        "expected": 0,
+        "expectedUpper": 0.0684931506849315
+      },
+      "SLvarga": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 25,
+        "expected": 0,
+        "expectedUpper": 0.0684931506849315
+      },
+      "SLbnn": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLbav": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLmudda": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 25,
+        "expected": 0,
+        "expectedUpper": 0.0684931506849315
+      },
+      "BNN": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "BNNbav": {
+        "n": 1,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 0,
+        "days": 365,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      }
+    },
+    "Public non-proxy / marriage": {
+      "production": {
+        "n": 3,
+        "hit": 0,
+        "miss": 3,
+        "unknown": 0,
+        "days": 1097,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "NL": {
+        "n": 3,
+        "hit": 1,
+        "miss": 2,
+        "unknown": 0,
+        "days": 1097,
+        "flagged": 108,
+        "unknownDays": 0,
+        "expected": 0.29508196721311475,
+        "expectedUpper": 0.29508196721311475
+      },
+      "SL": {
+        "n": 3,
+        "hit": 2,
+        "miss": 1,
+        "unknown": 0,
+        "days": 1097,
+        "flagged": 572,
+        "unknownDays": 0,
+        "expected": 1.5628415300546448,
+        "expectedUpper": 1.5628415300546448
+      },
+      "SSL": {
+        "n": 3,
+        "hit": 2,
+        "miss": 1,
+        "unknown": 0,
+        "days": 1097,
+        "flagged": 596,
+        "unknownDays": 0,
+        "expected": 1.6301369863013697,
+        "expectedUpper": 1.6301369863013697
+      },
+      "SLpartial": {
+        "n": 3,
+        "hit": 2,
+        "miss": 1,
+        "unknown": 0,
+        "days": 1097,
+        "flagged": 732,
+        "unknownDays": 0,
+        "expected": 2,
+        "expectedUpper": 2
+      },
+      "SLfocal": {
+        "n": 3,
+        "hit": 2,
+        "miss": 1,
+        "unknown": 0,
+        "days": 1097,
+        "flagged": 572,
+        "unknownDays": 0,
+        "expected": 1.5628415300546448,
+        "expectedUpper": 1.5628415300546448
+      },
+      "SLjupiter": {
+        "n": 3,
+        "hit": 2,
+        "miss": 1,
+        "unknown": 0,
+        "days": 1097,
+        "flagged": 492,
+        "unknownDays": 0,
+        "expected": 1.3442622950819672,
+        "expectedUpper": 1.3442622950819672
+      },
+      "SLsaturn": {
+        "n": 3,
+        "hit": 1,
+        "miss": 2,
+        "unknown": 0,
+        "days": 1097,
+        "flagged": 364,
+        "unknownDays": 0,
+        "expected": 0.994535519125683,
+        "expectedUpper": 0.994535519125683
+      },
+      "SLdouble": {
+        "n": 3,
+        "hit": 0,
+        "miss": 3,
+        "unknown": 0,
+        "days": 1097,
+        "flagged": 162,
+        "unknownDays": 0,
+        "expected": 0.4426229508196722,
+        "expectedUpper": 0.4426229508196722
+      },
+      "SLkaraka": {
+        "n": 3,
+        "hit": 1,
+        "miss": 2,
+        "unknown": 0,
+        "days": 1097,
+        "flagged": 201,
+        "unknownDays": 0,
+        "expected": 0.5491803278688525,
+        "expectedUpper": 0.5491803278688525
+      },
+      "SLvarga": {
+        "n": 3,
+        "hit": 1,
+        "miss": 2,
+        "unknown": 0,
+        "days": 1097,
+        "flagged": 192,
+        "unknownDays": 0,
+        "expected": 0.5245901639344263,
+        "expectedUpper": 0.5245901639344263
+      },
+      "SLbnn": {
+        "n": 3,
+        "hit": 1,
+        "miss": 2,
+        "unknown": 0,
+        "days": 1097,
+        "flagged": 117,
+        "unknownDays": 0,
+        "expected": 0.319672131147541,
+        "expectedUpper": 0.319672131147541
+      },
+      "SLbav": {
+        "n": 3,
+        "hit": 0,
+        "miss": 3,
+        "unknown": 0,
+        "days": 1097,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLmudda": {
+        "n": 3,
+        "hit": 0,
+        "miss": 1,
+        "unknown": 2,
+        "days": 1097,
+        "flagged": 0,
+        "unknownDays": 572,
+        "expected": 0,
+        "expectedUpper": 1.5628415300546448
+      },
+      "BNN": {
+        "n": 3,
+        "hit": 1,
+        "miss": 2,
+        "unknown": 0,
+        "days": 1097,
+        "flagged": 117,
+        "unknownDays": 0,
+        "expected": 0.319672131147541,
+        "expectedUpper": 0.319672131147541
+      },
+      "BNNbav": {
+        "n": 3,
+        "hit": 0,
+        "miss": 3,
+        "unknown": 0,
+        "days": 1097,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      }
+    },
+    "Public non-proxy / appointment": {
+      "production": {
+        "n": 3,
+        "hit": 0,
+        "miss": 3,
+        "unknown": 0,
+        "days": 1095,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "NL": {
+        "n": 3,
+        "hit": 0,
+        "miss": 3,
+        "unknown": 0,
+        "days": 1095,
+        "flagged": 133,
+        "unknownDays": 0,
+        "expected": 0.3643835616438356,
+        "expectedUpper": 0.3643835616438356
+      },
+      "SL": {
+        "n": 3,
+        "hit": 1,
+        "miss": 2,
+        "unknown": 0,
+        "days": 1095,
+        "flagged": 173,
+        "unknownDays": 0,
+        "expected": 0.473972602739726,
+        "expectedUpper": 0.473972602739726
+      },
+      "SSL": {
+        "n": 3,
+        "hit": 1,
+        "miss": 2,
+        "unknown": 0,
+        "days": 1095,
+        "flagged": 572,
+        "unknownDays": 0,
+        "expected": 1.5671232876712329,
+        "expectedUpper": 1.5671232876712329
+      },
+      "SLpartial": {
+        "n": 3,
+        "hit": 1,
+        "miss": 2,
+        "unknown": 0,
+        "days": 1095,
+        "flagged": 365,
+        "unknownDays": 0,
+        "expected": 1,
+        "expectedUpper": 1
+      },
+      "SLfocal": {
+        "n": 3,
+        "hit": 1,
+        "miss": 2,
+        "unknown": 0,
+        "days": 1095,
+        "flagged": 365,
+        "unknownDays": 0,
+        "expected": 1,
+        "expectedUpper": 1
+      },
+      "SLjupiter": {
+        "n": 3,
+        "hit": 0,
+        "miss": 3,
+        "unknown": 0,
+        "days": 1095,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLsaturn": {
+        "n": 3,
+        "hit": 0,
+        "miss": 3,
+        "unknown": 0,
+        "days": 1095,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLdouble": {
+        "n": 3,
+        "hit": 0,
+        "miss": 3,
+        "unknown": 0,
+        "days": 1095,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLkaraka": {
+        "n": 3,
+        "hit": 1,
+        "miss": 2,
+        "unknown": 0,
+        "days": 1095,
+        "flagged": 59,
+        "unknownDays": 0,
+        "expected": 0.16164383561643836,
+        "expectedUpper": 0.16164383561643836
+      },
+      "SLvarga": {
+        "n": 3,
+        "hit": 1,
+        "miss": 2,
+        "unknown": 0,
+        "days": 1095,
+        "flagged": 43,
+        "unknownDays": 0,
+        "expected": 0.1178082191780822,
+        "expectedUpper": 0.1178082191780822
+      },
+      "SLbnn": {
+        "n": 3,
+        "hit": 0,
+        "miss": 3,
+        "unknown": 0,
+        "days": 1095,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLbav": {
+        "n": 3,
+        "hit": 0,
+        "miss": 3,
+        "unknown": 0,
+        "days": 1095,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLmudda": {
+        "n": 3,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 1,
+        "days": 1095,
+        "flagged": 0,
+        "unknownDays": 173,
+        "expected": 0,
+        "expectedUpper": 0.473972602739726
+      },
+      "BNN": {
+        "n": 3,
+        "hit": 0,
+        "miss": 3,
+        "unknown": 0,
+        "days": 1095,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "BNNbav": {
+        "n": 3,
+        "hit": 0,
+        "miss": 3,
+        "unknown": 0,
+        "days": 1095,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      }
+    },
+    "Public non-proxy / business_launch": {
+      "production": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 732,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "NL": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 732,
+        "flagged": 56,
+        "unknownDays": 0,
+        "expected": 0.15300546448087432,
+        "expectedUpper": 0.15300546448087432
+      },
+      "SL": {
+        "n": 2,
+        "hit": 2,
+        "miss": 0,
+        "unknown": 0,
+        "days": 732,
+        "flagged": 354,
+        "unknownDays": 0,
+        "expected": 0.9672131147540983,
+        "expectedUpper": 0.9672131147540983
+      },
+      "SSL": {
+        "n": 2,
+        "hit": 1,
+        "miss": 1,
+        "unknown": 0,
+        "days": 732,
+        "flagged": 121,
+        "unknownDays": 0,
+        "expected": 0.33060109289617484,
+        "expectedUpper": 0.33060109289617484
+      },
+      "SLpartial": {
+        "n": 2,
+        "hit": 2,
+        "miss": 0,
+        "unknown": 0,
+        "days": 732,
+        "flagged": 732,
+        "unknownDays": 0,
+        "expected": 2,
+        "expectedUpper": 2
+      },
+      "SLfocal": {
+        "n": 2,
+        "hit": 2,
+        "miss": 0,
+        "unknown": 0,
+        "days": 732,
+        "flagged": 732,
+        "unknownDays": 0,
+        "expected": 2,
+        "expectedUpper": 2
+      },
+      "SLjupiter": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 732,
+        "flagged": 14,
+        "unknownDays": 0,
+        "expected": 0.03825136612021858,
+        "expectedUpper": 0.03825136612021858
+      },
+      "SLsaturn": {
+        "n": 2,
+        "hit": 1,
+        "miss": 1,
+        "unknown": 0,
+        "days": 732,
+        "flagged": 90,
+        "unknownDays": 0,
+        "expected": 0.2459016393442623,
+        "expectedUpper": 0.2459016393442623
+      },
+      "SLdouble": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 732,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLkaraka": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 732,
+        "flagged": 4,
+        "unknownDays": 0,
+        "expected": 0.01092896174863388,
+        "expectedUpper": 0.01092896174863388
+      },
+      "SLvarga": {
+        "n": 2,
+        "hit": 1,
+        "miss": 1,
+        "unknown": 0,
+        "days": 732,
+        "flagged": 229,
+        "unknownDays": 0,
+        "expected": 0.6256830601092896,
+        "expectedUpper": 0.6256830601092896
+      },
+      "SLbnn": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 732,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLbav": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 732,
+        "flagged": 0,
+        "unknownDays": 0,
+        "expected": 0,
+        "expectedUpper": 0
+      },
+      "SLmudda": {
+        "n": 2,
+        "hit": 0,
+        "miss": 0,
+        "unknown": 2,
+        "days": 732,
+        "flagged": 0,
+        "unknownDays": 354,
+        "expected": 0,
+        "expectedUpper": 0.9672131147540983
+      },
+      "BNN": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 732,
+        "flagged": 21,
+        "unknownDays": 0,
+        "expected": 0.05737704918032787,
+        "expectedUpper": 0.05737704918032787
+      },
+      "BNNbav": {
+        "n": 2,
+        "hit": 0,
+        "miss": 2,
+        "unknown": 0,
+        "days": 732,
+        "flagged": 21,
+        "unknownDays": 0,
+        "expected": 0.05737704918032787,
+        "expectedUpper": 0.05737704918032787
+      }
+    }
+  }
+}

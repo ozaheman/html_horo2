@@ -1,0 +1,4047 @@
+[
+  {
+    "name": "Native A",
+    "coverage": {
+      "houses": 12,
+      "vargas": 23,
+      "routes": 48,
+      "recordOnly": 24,
+      "kp": true,
+      "phases": 10
+    },
+    "typeSummary": {
+      "profession": [
+        "Administration, public leadership & policy",
+        "Arts, design, entertainment & music",
+        "Trade, logistics, transport & international work",
+        "Writing, media & communication"
+      ],
+      "business": [],
+      "spouseProfession": [
+        "Finance, accounting & resource administration"
+      ],
+      "employment": [
+        {
+          "label": "Service / employment",
+          "houses": [
+            2,
+            6,
+            10,
+            11
+          ],
+          "matched": [],
+          "missing": [
+            2,
+            6,
+            10,
+            11
+          ],
+          "h6": [
+            10
+          ],
+          "h7": [
+            2
+          ],
+          "d10": [
+            10
+          ],
+          "exact": false
+        },
+        {
+          "label": "Independent enterprise / clients",
+          "houses": [
+            2,
+            7,
+            10,
+            11
+          ],
+          "matched": [],
+          "missing": [
+            2,
+            7,
+            10,
+            11
+          ],
+          "h6": [
+            7,
+            10
+          ],
+          "h7": [
+            2
+          ],
+          "d10": [
+            10
+          ],
+          "exact": false
+        },
+        {
+          "label": "Consultancy / client-service hybrid",
+          "houses": [
+            3,
+            6,
+            7,
+            10,
+            11
+          ],
+          "matched": [
+            3
+          ],
+          "missing": [
+            6,
+            7,
+            10,
+            11
+          ],
+          "h6": [
+            7,
+            10
+          ],
+          "h7": [],
+          "d10": [
+            10
+          ],
+          "exact": false
+        }
+      ],
+      "spouseSign": "Sagittarius"
+    },
+    "summary": [
+      {
+        "name": "Personal life",
+        "houses": [
+          1,
+          3,
+          4,
+          5,
+          9,
+          12
+        ],
+        "natal": {
+          "support": 5,
+          "challenge": 6,
+          "unknown": 0
+        },
+        "rank": {
+          "supportive": [
+            4
+          ],
+          "challenging": [
+            3
+          ]
+        },
+        "periods": [
+          {
+            "index": 0,
+            "support": 5,
+            "challenge": 5,
+            "unknown": 0
+          },
+          {
+            "index": 1,
+            "support": 0,
+            "challenge": 1,
+            "unknown": 0
+          },
+          {
+            "index": 2,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 3,
+            "support": 0,
+            "challenge": 3,
+            "unknown": 0
+          },
+          {
+            "index": 4,
+            "support": 3,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 5,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 6,
+            "support": 0,
+            "challenge": 2,
+            "unknown": 0
+          },
+          {
+            "index": 7,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 8,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 9,
+            "support": 5,
+            "challenge": 5,
+            "unknown": 0
+          }
+        ]
+      },
+      {
+        "name": "Wealth & resources",
+        "houses": [
+          2,
+          4,
+          8,
+          11,
+          12
+        ],
+        "natal": {
+          "support": 2,
+          "challenge": 4,
+          "unknown": 0
+        },
+        "rank": {
+          "supportive": [
+            4
+          ],
+          "challenging": [
+            3
+          ]
+        },
+        "periods": [
+          {
+            "index": 0,
+            "support": 3,
+            "challenge": 3,
+            "unknown": 0
+          },
+          {
+            "index": 1,
+            "support": 0,
+            "challenge": 1,
+            "unknown": 0
+          },
+          {
+            "index": 2,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 3,
+            "support": 0,
+            "challenge": 4,
+            "unknown": 0
+          },
+          {
+            "index": 4,
+            "support": 3,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 5,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 6,
+            "support": 0,
+            "challenge": 1,
+            "unknown": 0
+          },
+          {
+            "index": 7,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 8,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 9,
+            "support": 3,
+            "challenge": 3,
+            "unknown": 0
+          }
+        ]
+      },
+      {
+        "name": "Happiness & home",
+        "houses": [
+          1,
+          4,
+          5,
+          7,
+          9
+        ],
+        "natal": {
+          "support": 5,
+          "challenge": 5,
+          "unknown": 0
+        },
+        "rank": {
+          "supportive": [
+            4
+          ],
+          "challenging": [
+            3,
+            6
+          ]
+        },
+        "periods": [
+          {
+            "index": 0,
+            "support": 5,
+            "challenge": 5,
+            "unknown": 0
+          },
+          {
+            "index": 1,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 2,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 3,
+            "support": 0,
+            "challenge": 2,
+            "unknown": 0
+          },
+          {
+            "index": 4,
+            "support": 3,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 5,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 6,
+            "support": 0,
+            "challenge": 2,
+            "unknown": 0
+          },
+          {
+            "index": 7,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 8,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 9,
+            "support": 5,
+            "challenge": 5,
+            "unknown": 0
+          }
+        ]
+      },
+      {
+        "name": "Profession & business",
+        "houses": [
+          2,
+          3,
+          6,
+          7,
+          10,
+          11
+        ],
+        "natal": {
+          "support": 3,
+          "challenge": 4,
+          "unknown": 0
+        },
+        "rank": {
+          "supportive": [
+            4
+          ],
+          "challenging": [
+            3
+          ]
+        },
+        "periods": [
+          {
+            "index": 0,
+            "support": 6,
+            "challenge": 6,
+            "unknown": 0
+          },
+          {
+            "index": 1,
+            "support": 0,
+            "challenge": 1,
+            "unknown": 0
+          },
+          {
+            "index": 2,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 3,
+            "support": 0,
+            "challenge": 5,
+            "unknown": 0
+          },
+          {
+            "index": 4,
+            "support": 3,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 5,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 6,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 7,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 8,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 9,
+            "support": 6,
+            "challenge": 6,
+            "unknown": 0
+          }
+        ]
+      },
+      {
+        "name": "Family & partnerships",
+        "houses": [
+          2,
+          4,
+          5,
+          7
+        ],
+        "natal": {
+          "support": 4,
+          "challenge": 4,
+          "unknown": 0
+        },
+        "rank": {
+          "supportive": [
+            4
+          ],
+          "challenging": [
+            3
+          ]
+        },
+        "periods": [
+          {
+            "index": 0,
+            "support": 4,
+            "challenge": 4,
+            "unknown": 0
+          },
+          {
+            "index": 1,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 2,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 3,
+            "support": 0,
+            "challenge": 2,
+            "unknown": 0
+          },
+          {
+            "index": 4,
+            "support": 3,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 5,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 6,
+            "support": 0,
+            "challenge": 1,
+            "unknown": 0
+          },
+          {
+            "index": 7,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 8,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 9,
+            "support": 4,
+            "challenge": 4,
+            "unknown": 0
+          }
+        ]
+      },
+      {
+        "name": "Education, travel & spirituality",
+        "houses": [
+          3,
+          5,
+          9,
+          12
+        ],
+        "natal": {
+          "support": 3,
+          "challenge": 4,
+          "unknown": 0
+        },
+        "rank": {
+          "supportive": [
+            4
+          ],
+          "challenging": [
+            1,
+            3,
+            6
+          ]
+        },
+        "periods": [
+          {
+            "index": 0,
+            "support": 3,
+            "challenge": 3,
+            "unknown": 0
+          },
+          {
+            "index": 1,
+            "support": 0,
+            "challenge": 1,
+            "unknown": 0
+          },
+          {
+            "index": 2,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 3,
+            "support": 0,
+            "challenge": 1,
+            "unknown": 0
+          },
+          {
+            "index": 4,
+            "support": 1,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 5,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 6,
+            "support": 0,
+            "challenge": 1,
+            "unknown": 0
+          },
+          {
+            "index": 7,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 8,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 9,
+            "support": 3,
+            "challenge": 3,
+            "unknown": 0
+          }
+        ]
+      }
+    ],
+    "rank": {
+      "supportive": [
+        4
+      ],
+      "challenging": [
+        3
+      ]
+    },
+    "phases": [
+      {
+        "index": 0,
+        "lord": "Mercury",
+        "start": 245096100000,
+        "end": 750169194597.816,
+        "active": false,
+        "support": 10,
+        "challenge": 10,
+        "unknown": 0,
+        "tone": "mixed",
+        "eventsMD": 24,
+        "ads": [
+          {
+            "lord": "Mercury",
+            "start": 245096100000,
+            "end": 289691214597.81604,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Ketu",
+            "start": 289691214597.81604,
+            "end": 320985834597.81604,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Venus",
+            "start": 320985834597.81604,
+            "end": 410399034597.81604,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Sun",
+            "start": 410399034597.81604,
+            "end": 437222994597.81604,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Moon",
+            "start": 437222994597.81604,
+            "end": 481929594597.81604,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Mars",
+            "start": 481929594597.81604,
+            "end": 513224214597.81604,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Rahu",
+            "start": 513224214597.81604,
+            "end": 593696094597.816,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Jupiter",
+            "start": 593696094597.816,
+            "end": 665226654597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Saturn",
+            "start": 665226654597.816,
+            "end": 750169194597.816,
+            "active": false,
+            "events": 1
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "lord": "Ketu",
+        "start": 750169194597.816,
+        "end": 971072394597.816,
+        "active": false,
+        "support": 0,
+        "challenge": 2,
+        "unknown": 0,
+        "tone": "challenging",
+        "eventsMD": 27,
+        "ads": [
+          {
+            "lord": "Ketu",
+            "start": 750169194597.816,
+            "end": 763055214597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Venus",
+            "start": 763055214597.816,
+            "end": 799872414597.816,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Sun",
+            "start": 799872414597.816,
+            "end": 810917574597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Moon",
+            "start": 810917574597.816,
+            "end": 829326174597.816,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Mars",
+            "start": 829326174597.816,
+            "end": 842212194597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Rahu",
+            "start": 842212194597.816,
+            "end": 875347674597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Jupiter",
+            "start": 875347674597.816,
+            "end": 904801434597.816,
+            "active": false,
+            "events": 7
+          },
+          {
+            "lord": "Saturn",
+            "start": 904801434597.816,
+            "end": 939777774597.816,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Mercury",
+            "start": 939777774597.816,
+            "end": 971072394597.816,
+            "active": false,
+            "events": 2
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "lord": "Venus",
+        "start": 971072394597.816,
+        "end": 1602224394597.816,
+        "active": false,
+        "support": 0,
+        "challenge": 0,
+        "unknown": 0,
+        "tone": "neutral",
+        "eventsMD": 25,
+        "ads": [
+          {
+            "lord": "Venus",
+            "start": 971072394597.816,
+            "end": 1076264394597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Sun",
+            "start": 1076264394597.816,
+            "end": 1107821994597.816,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Moon",
+            "start": 1107821994597.816,
+            "end": 1160417994597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Mars",
+            "start": 1160417994597.816,
+            "end": 1197235194597.816,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Rahu",
+            "start": 1197235194597.816,
+            "end": 1291907994597.816,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Jupiter",
+            "start": 1291907994597.816,
+            "end": 1376061594597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Saturn",
+            "start": 1376061594597.816,
+            "end": 1475993994597.816,
+            "active": false,
+            "events": 1
+          },
+          {
+            "lord": "Mercury",
+            "start": 1475993994597.816,
+            "end": 1565407194597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Ketu",
+            "start": 1565407194597.816,
+            "end": 1602224394597.816,
+            "active": false,
+            "events": 2
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "lord": "Sun",
+        "start": 1602224394597.816,
+        "end": 1791569994597.816,
+        "active": false,
+        "support": 0,
+        "challenge": 8,
+        "unknown": 0,
+        "tone": "challenging",
+        "eventsMD": 27,
+        "ads": [
+          {
+            "lord": "Sun",
+            "start": 1602224394597.816,
+            "end": 1611691674597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Moon",
+            "start": 1611691674597.816,
+            "end": 1627470474597.816,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Mars",
+            "start": 1627470474597.816,
+            "end": 1638515634597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Rahu",
+            "start": 1638515634597.816,
+            "end": 1666917474597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Jupiter",
+            "start": 1666917474597.816,
+            "end": 1692163554597.816,
+            "active": false,
+            "events": 7
+          },
+          {
+            "lord": "Saturn",
+            "start": 1692163554597.816,
+            "end": 1722143274597.816,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Mercury",
+            "start": 1722143274597.816,
+            "end": 1748967234597.816,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Ketu",
+            "start": 1748967234597.816,
+            "end": 1760012394597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Venus",
+            "start": 1760012394597.816,
+            "end": 1791569994597.816,
+            "active": false,
+            "events": 2
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "lord": "Moon",
+        "start": 1791569994597.816,
+        "end": 2107145994597.816,
+        "active": true,
+        "support": 6,
+        "challenge": 0,
+        "unknown": 0,
+        "tone": "supportive",
+        "eventsMD": 25,
+        "ads": [
+          {
+            "lord": "Moon",
+            "start": 1791569994597.816,
+            "end": 1817867994597.816,
+            "active": true,
+            "events": 0
+          },
+          {
+            "lord": "Mars",
+            "start": 1817867994597.816,
+            "end": 1836276594597.816,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Rahu",
+            "start": 1836276594597.816,
+            "end": 1883612994597.816,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Jupiter",
+            "start": 1883612994597.816,
+            "end": 1925689794597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Saturn",
+            "start": 1925689794597.816,
+            "end": 1975655994597.816,
+            "active": false,
+            "events": 1
+          },
+          {
+            "lord": "Mercury",
+            "start": 1975655994597.816,
+            "end": 2020362594597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Ketu",
+            "start": 2020362594597.816,
+            "end": 2038771194597.816,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Venus",
+            "start": 2038771194597.816,
+            "end": 2091367194597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Sun",
+            "start": 2091367194597.816,
+            "end": 2107145994597.816,
+            "active": false,
+            "events": 2
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "lord": "Mars",
+        "start": 2107145994597.816,
+        "end": 2328049194597.816,
+        "active": false,
+        "support": 0,
+        "challenge": 0,
+        "unknown": 0,
+        "tone": "neutral",
+        "eventsMD": 27,
+        "ads": [
+          {
+            "lord": "Mars",
+            "start": 2107145994597.816,
+            "end": 2120032014597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Rahu",
+            "start": 2120032014597.816,
+            "end": 2153167494597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Jupiter",
+            "start": 2153167494597.816,
+            "end": 2182621254597.816,
+            "active": false,
+            "events": 7
+          },
+          {
+            "lord": "Saturn",
+            "start": 2182621254597.816,
+            "end": 2217597594597.816,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Mercury",
+            "start": 2217597594597.816,
+            "end": 2248892214597.816,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Ketu",
+            "start": 2248892214597.816,
+            "end": 2261778234597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Venus",
+            "start": 2261778234597.816,
+            "end": 2298595434597.816,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Sun",
+            "start": 2298595434597.816,
+            "end": 2309640594597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Moon",
+            "start": 2309640594597.816,
+            "end": 2328049194597.816,
+            "active": false,
+            "events": 2
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "lord": "Rahu",
+        "start": 2328049194597.816,
+        "end": 2896085994597.816,
+        "active": false,
+        "support": 0,
+        "challenge": 2,
+        "unknown": 0,
+        "tone": "challenging",
+        "eventsMD": 27,
+        "ads": [
+          {
+            "lord": "Rahu",
+            "start": 2328049194597.816,
+            "end": 2413254714597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Jupiter",
+            "start": 2413254714597.816,
+            "end": 2488992954597.816,
+            "active": false,
+            "events": 7
+          },
+          {
+            "lord": "Saturn",
+            "start": 2488992954597.816,
+            "end": 2578932114597.816,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Mercury",
+            "start": 2578932114597.816,
+            "end": 2659403994597.816,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Ketu",
+            "start": 2659403994597.816,
+            "end": 2692539474597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Venus",
+            "start": 2692539474597.816,
+            "end": 2787212274597.816,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Sun",
+            "start": 2787212274597.816,
+            "end": 2815614114597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Moon",
+            "start": 2815614114597.816,
+            "end": 2862950514597.816,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Mars",
+            "start": 2862950514597.816,
+            "end": 2896085994597.816,
+            "active": false,
+            "events": 0
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "lord": "Jupiter",
+        "start": 2896085994597.816,
+        "end": 3401007594597.816,
+        "active": false,
+        "support": 0,
+        "challenge": 0,
+        "unknown": 0,
+        "tone": "neutral",
+        "eventsMD": 42,
+        "ads": [
+          {
+            "lord": "Jupiter",
+            "start": 2896085994597.816,
+            "end": 2963408874597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Saturn",
+            "start": 2963408874597.816,
+            "end": 3043354794597.816,
+            "active": false,
+            "events": 3
+          },
+          {
+            "lord": "Mercury",
+            "start": 3043354794597.816,
+            "end": 3114885354597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Ketu",
+            "start": 3114885354597.816,
+            "end": 3144339114597.816,
+            "active": false,
+            "events": 7
+          },
+          {
+            "lord": "Venus",
+            "start": 3144339114597.816,
+            "end": 3228492714597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Sun",
+            "start": 3228492714597.816,
+            "end": 3253738794597.816,
+            "active": false,
+            "events": 7
+          },
+          {
+            "lord": "Moon",
+            "start": 3253738794597.816,
+            "end": 3295815594597.816,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Mars",
+            "start": 3295815594597.816,
+            "end": 3325269354597.816,
+            "active": false,
+            "events": 7
+          },
+          {
+            "lord": "Rahu",
+            "start": 3325269354597.816,
+            "end": 3401007594597.816,
+            "active": false,
+            "events": 7
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "lord": "Saturn",
+        "start": 3401007594597.816,
+        "end": 4000601994597.816,
+        "active": false,
+        "support": 0,
+        "challenge": 0,
+        "unknown": 0,
+        "tone": "neutral",
+        "eventsMD": 34,
+        "ads": [
+          {
+            "lord": "Saturn",
+            "start": 3401007594597.816,
+            "end": 3495943374597.816,
+            "active": false,
+            "events": 1
+          },
+          {
+            "lord": "Mercury",
+            "start": 3495943374597.816,
+            "end": 3580885914597.816,
+            "active": false,
+            "events": 1
+          },
+          {
+            "lord": "Ketu",
+            "start": 3580885914597.816,
+            "end": 3615862254597.816,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Venus",
+            "start": 3615862254597.816,
+            "end": 3715794654597.816,
+            "active": false,
+            "events": 1
+          },
+          {
+            "lord": "Sun",
+            "start": 3715794654597.816,
+            "end": 3745774374597.816,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Moon",
+            "start": 3745774374597.816,
+            "end": 3795740574597.816,
+            "active": false,
+            "events": 1
+          },
+          {
+            "lord": "Mars",
+            "start": 3795740574597.816,
+            "end": 3830716914597.816,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Rahu",
+            "start": 3830716914597.816,
+            "end": 3920656074597.816,
+            "active": false,
+            "events": 2
+          },
+          {
+            "lord": "Jupiter",
+            "start": 3920656074597.816,
+            "end": 4000601994597.816,
+            "active": false,
+            "events": 3
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "lord": "Mercury",
+        "start": 4000601994597.816,
+        "end": 4032008100000,
+        "active": false,
+        "support": 10,
+        "challenge": 10,
+        "unknown": 0,
+        "tone": "mixed",
+        "eventsMD": 24,
+        "ads": [
+          {
+            "lord": "Mercury",
+            "start": 4000601994597.816,
+            "end": 4032008100000,
+            "active": false,
+            "events": 0
+          }
+        ]
+      }
+    ],
+    "houses": [
+      {
+        "house": 1,
+        "sign": "Gemini",
+        "lord": "Mercury",
+        "lordHouse": 4,
+        "tone": "mixed",
+        "support": 2,
+        "challenge": 2,
+        "unknown": 0,
+        "karakas": [
+          "Sun",
+          "Moon",
+          "Mercury",
+          "Saturn"
+        ],
+        "vargas": [
+          1,
+          9,
+          10,
+          10,
+          27,
+          40,
+          45,
+          60
+        ],
+        "routes": 0,
+        "kp": {
+          "cusp": 1,
+          "csl": "Venus",
+          "cuspStar": "Rahu",
+          "cuspSSL": "Saturn",
+          "CSL": [
+            3,
+            5,
+            12
+          ],
+          "NL": [
+            3,
+            5,
+            12
+          ],
+          "SL": [
+            1,
+            2,
+            4
+          ],
+          "SSL": [
+            1,
+            6,
+            7,
+            10,
+            11,
+            12
+          ]
+        },
+        "sav": 34
+      },
+      {
+        "house": 2,
+        "sign": "Cancer",
+        "lord": "Moon",
+        "lordHouse": 2,
+        "tone": "mixed",
+        "support": 1,
+        "challenge": 1,
+        "unknown": 0,
+        "karakas": [
+          "Jupiter",
+          "Mercury",
+          "Moon",
+          "Sun"
+        ],
+        "vargas": [
+          1,
+          2,
+          9,
+          10,
+          12,
+          60,
+          144
+        ],
+        "routes": 4,
+        "kp": {
+          "cusp": 2,
+          "csl": "Moon",
+          "cuspStar": "Saturn",
+          "cuspSSL": "Saturn",
+          "CSL": [
+            1,
+            2,
+            4
+          ],
+          "NL": [
+            1,
+            4
+          ],
+          "SL": [
+            1,
+            2,
+            4
+          ],
+          "SSL": [
+            2,
+            3,
+            4
+          ]
+        },
+        "sav": 29
+      },
+      {
+        "house": 3,
+        "sign": "Leo",
+        "lord": "Sun",
+        "lordHouse": 4,
+        "tone": "mixed",
+        "support": 1,
+        "challenge": 2,
+        "unknown": 0,
+        "karakas": [
+          "Mars",
+          "Moon",
+          "Mercury"
+        ],
+        "vargas": [
+          1,
+          3,
+          9,
+          10,
+          24,
+          27,
+          27,
+          60
+        ],
+        "routes": 2,
+        "kp": {
+          "cusp": 3,
+          "csl": "Jupiter",
+          "cuspStar": "Ketu",
+          "cuspSSL": "Venus",
+          "CSL": [
+            4,
+            7,
+            10,
+            12
+          ],
+          "NL": [
+            4
+          ],
+          "SL": [
+            2,
+            8,
+            9,
+            10
+          ],
+          "SSL": [
+            2,
+            4
+          ]
+        },
+        "sav": 22
+      },
+      {
+        "house": 4,
+        "sign": "Virgo",
+        "lord": "Mercury",
+        "lordHouse": 4,
+        "tone": "mixed",
+        "support": 1,
+        "challenge": 5,
+        "unknown": 0,
+        "karakas": [
+          "Moon",
+          "Venus",
+          "Mars"
+        ],
+        "vargas": [
+          1,
+          4,
+          9,
+          10,
+          12,
+          16,
+          40,
+          60,
+          144
+        ],
+        "routes": 10,
+        "kp": {
+          "cusp": 4,
+          "csl": "Venus",
+          "cuspStar": "Sun",
+          "cuspSSL": "Mercury",
+          "CSL": [
+            3,
+            5,
+            12
+          ],
+          "NL": [
+            3,
+            5,
+            12
+          ],
+          "SL": [
+            1,
+            2,
+            4
+          ],
+          "SSL": [
+            1,
+            6,
+            7,
+            10,
+            11,
+            12
+          ]
+        },
+        "sav": 27
+      },
+      {
+        "house": 5,
+        "sign": "Libra",
+        "lord": "Venus",
+        "lordHouse": 3,
+        "tone": "mixed",
+        "support": 1,
+        "challenge": 1,
+        "unknown": 0,
+        "karakas": [
+          "Jupiter",
+          "Mercury",
+          "Venus"
+        ],
+        "vargas": [
+          1,
+          3,
+          5,
+          7,
+          9,
+          10,
+          24,
+          60
+        ],
+        "routes": 2,
+        "kp": {
+          "cusp": 5,
+          "csl": "Mercury",
+          "cuspStar": "Rahu",
+          "cuspSSL": "Sun",
+          "CSL": [
+            1,
+            2,
+            4
+          ],
+          "NL": [
+            2
+          ],
+          "SL": [
+            2,
+            4
+          ],
+          "SSL": [
+            4,
+            7,
+            10,
+            12
+          ]
+        },
+        "sav": 21
+      },
+      {
+        "house": 6,
+        "sign": "Scorpio",
+        "lord": "Mars",
+        "lordHouse": 1,
+        "tone": "neutral",
+        "support": 0,
+        "challenge": 0,
+        "unknown": 0,
+        "karakas": [
+          "Mars",
+          "Saturn",
+          "Sun",
+          "Mercury"
+        ],
+        "vargas": [
+          1,
+          3,
+          6,
+          9,
+          10,
+          12,
+          27,
+          30,
+          60
+        ],
+        "routes": 2,
+        "kp": {
+          "cusp": 6,
+          "csl": "Jupiter",
+          "cuspStar": "Saturn",
+          "cuspSSL": "Mars",
+          "CSL": [
+            4,
+            7,
+            10,
+            12
+          ],
+          "NL": [
+            4
+          ],
+          "SL": [
+            2,
+            8,
+            9,
+            10
+          ],
+          "SSL": [
+            2,
+            4
+          ]
+        },
+        "sav": 30
+      },
+      {
+        "house": 7,
+        "sign": "Sagittarius",
+        "lord": "Jupiter",
+        "lordHouse": 1,
+        "tone": "mixed",
+        "support": 1,
+        "challenge": 1,
+        "unknown": 0,
+        "karakas": [
+          "Venus",
+          "Jupiter",
+          "Moon",
+          "Mercury"
+        ],
+        "vargas": [
+          1,
+          2,
+          3,
+          4,
+          9,
+          9,
+          10,
+          10,
+          60,
+          81
+        ],
+        "routes": 5,
+        "kp": {
+          "cusp": 7,
+          "csl": "Moon",
+          "cuspStar": "Venus",
+          "cuspSSL": "Mercury",
+          "CSL": [
+            1,
+            2,
+            4
+          ],
+          "NL": [
+            1,
+            4
+          ],
+          "SL": [
+            1,
+            2,
+            4
+          ],
+          "SSL": [
+            2,
+            3,
+            4
+          ]
+        },
+        "sav": 25
+      },
+      {
+        "house": 8,
+        "sign": "Capricorn",
+        "lord": "Saturn",
+        "lordHouse": 3,
+        "tone": "challenging",
+        "support": 0,
+        "challenge": 2,
+        "unknown": 0,
+        "karakas": [
+          "Venus",
+          "Saturn",
+          "Jupiter",
+          "Mars"
+        ],
+        "vargas": [
+          1,
+          2,
+          8,
+          9,
+          10,
+          11,
+          30,
+          60
+        ],
+        "routes": 1,
+        "kp": {
+          "cusp": 8,
+          "csl": "Mars",
+          "cuspStar": "Moon",
+          "cuspSSL": "Mercury",
+          "CSL": [
+            1,
+            6,
+            7,
+            10,
+            11,
+            12
+          ],
+          "NL": [
+            7,
+            10,
+            12
+          ],
+          "SL": [
+            3,
+            5,
+            12
+          ],
+          "SSL": [
+            2,
+            4
+          ]
+        },
+        "sav": 27
+      },
+      {
+        "house": 9,
+        "sign": "Aquarius",
+        "lord": "Saturn",
+        "lordHouse": 3,
+        "tone": "mixed",
+        "support": 2,
+        "challenge": 1,
+        "unknown": 0,
+        "karakas": [
+          "Jupiter",
+          "Mercury",
+          "Rahu"
+        ],
+        "vargas": [
+          1,
+          9,
+          10,
+          12,
+          20,
+          24,
+          40,
+          45,
+          60,
+          81,
+          108,
+          144
+        ],
+        "routes": 10,
+        "kp": {
+          "cusp": 9,
+          "csl": "Rahu",
+          "cuspStar": "Rahu",
+          "cuspSSL": "Mars",
+          "CSL": [
+            2,
+            4
+          ],
+          "NL": [
+            2
+          ],
+          "SL": [
+            3,
+            5,
+            12
+          ],
+          "SSL": [
+            2,
+            4
+          ]
+        },
+        "sav": 24
+      },
+      {
+        "house": 10,
+        "sign": "Pisces",
+        "lord": "Jupiter",
+        "lordHouse": 1,
+        "tone": "challenging",
+        "support": 0,
+        "challenge": 3,
+        "unknown": 0,
+        "karakas": [
+          "Sun",
+          "Jupiter",
+          "Mercury",
+          "Venus",
+          "Saturn"
+        ],
+        "vargas": [
+          1,
+          2,
+          3,
+          5,
+          9,
+          10,
+          10,
+          12,
+          12,
+          45,
+          60
+        ],
+        "routes": 7,
+        "kp": {
+          "cusp": 10,
+          "csl": "Venus",
+          "cuspStar": "Saturn",
+          "cuspSSL": "Saturn",
+          "CSL": [
+            3,
+            5,
+            12
+          ],
+          "NL": [
+            3,
+            5,
+            12
+          ],
+          "SL": [
+            1,
+            2,
+            4
+          ],
+          "SSL": [
+            1,
+            6,
+            7,
+            10,
+            11,
+            12
+          ]
+        },
+        "sav": 30
+      },
+      {
+        "house": 11,
+        "sign": "Aries",
+        "lord": "Mars",
+        "lordHouse": 1,
+        "tone": "neutral",
+        "support": 0,
+        "challenge": 0,
+        "unknown": 0,
+        "karakas": [
+          "Saturn",
+          "Sun",
+          "Jupiter",
+          "Mercury"
+        ],
+        "vargas": [
+          1,
+          2,
+          5,
+          9,
+          10,
+          60
+        ],
+        "routes": 4,
+        "kp": {
+          "cusp": 11,
+          "csl": "Mercury",
+          "cuspStar": "Ketu",
+          "cuspSSL": "Saturn",
+          "CSL": [
+            1,
+            2,
+            4
+          ],
+          "NL": [
+            2
+          ],
+          "SL": [
+            2,
+            4
+          ],
+          "SSL": [
+            4,
+            7,
+            10,
+            12
+          ]
+        },
+        "sav": 39
+      },
+      {
+        "house": 12,
+        "sign": "Taurus",
+        "lord": "Venus",
+        "lordHouse": 3,
+        "tone": "challenging",
+        "support": 0,
+        "challenge": 1,
+        "unknown": 0,
+        "karakas": [
+          "Saturn",
+          "Ketu"
+        ],
+        "vargas": [
+          1,
+          2,
+          4,
+          9,
+          10,
+          11,
+          20,
+          30,
+          40,
+          60,
+          108,
+          144
+        ],
+        "routes": 1,
+        "kp": {
+          "cusp": 12,
+          "csl": "Saturn",
+          "cuspStar": "Moon",
+          "cuspSSL": "Ketu",
+          "CSL": [
+            2,
+            8,
+            9,
+            10
+          ],
+          "NL": [
+            10
+          ],
+          "SL": [
+            2,
+            3,
+            4
+          ],
+          "SSL": [
+            1,
+            2,
+            4
+          ]
+        },
+        "sav": 29
+      }
+    ]
+  },
+  {
+    "name": "Native B",
+    "coverage": {
+      "houses": 12,
+      "vargas": 23,
+      "routes": 48,
+      "recordOnly": 24,
+      "kp": true,
+      "phases": 10
+    },
+    "typeSummary": {
+      "profession": [
+        "Engineering, science & technical research"
+      ],
+      "business": [],
+      "spouseProfession": [
+        "Administration, public leadership & policy",
+        "Engineering, science & technical research",
+        "Teaching, training & scholarship"
+      ],
+      "employment": [
+        {
+          "label": "Service / employment",
+          "houses": [
+            2,
+            6,
+            10,
+            11
+          ],
+          "matched": [],
+          "missing": [
+            2,
+            6,
+            10,
+            11
+          ],
+          "h6": [],
+          "h7": [
+            2,
+            10,
+            11
+          ],
+          "d10": [
+            2
+          ],
+          "exact": false
+        },
+        {
+          "label": "Independent enterprise / clients",
+          "houses": [
+            2,
+            7,
+            10,
+            11
+          ],
+          "matched": [],
+          "missing": [
+            2,
+            7,
+            10,
+            11
+          ],
+          "h6": [],
+          "h7": [
+            2,
+            7,
+            10,
+            11
+          ],
+          "d10": [
+            2
+          ],
+          "exact": false
+        },
+        {
+          "label": "Consultancy / client-service hybrid",
+          "houses": [
+            3,
+            6,
+            7,
+            10,
+            11
+          ],
+          "matched": [],
+          "missing": [
+            3,
+            6,
+            7,
+            10,
+            11
+          ],
+          "h6": [],
+          "h7": [
+            7,
+            10,
+            11
+          ],
+          "d10": [],
+          "exact": false
+        }
+      ],
+      "spouseSign": "Sagittarius"
+    },
+    "summary": [
+      {
+        "name": "Personal life",
+        "houses": [
+          1,
+          3,
+          4,
+          5,
+          9,
+          12
+        ],
+        "natal": {
+          "support": 4,
+          "challenge": 5,
+          "unknown": 0
+        },
+        "rank": {
+          "supportive": [
+            2
+          ],
+          "challenging": [
+            3,
+            6
+          ]
+        },
+        "periods": [
+          {
+            "index": 0,
+            "support": 5,
+            "challenge": 5,
+            "unknown": 0
+          },
+          {
+            "index": 1,
+            "support": 0,
+            "challenge": 3,
+            "unknown": 0
+          },
+          {
+            "index": 2,
+            "support": 4,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 3,
+            "support": 0,
+            "challenge": 5,
+            "unknown": 0
+          },
+          {
+            "index": 4,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 5,
+            "support": 0,
+            "challenge": 4,
+            "unknown": 0
+          },
+          {
+            "index": 6,
+            "support": 0,
+            "challenge": 5,
+            "unknown": 0
+          },
+          {
+            "index": 7,
+            "support": 5,
+            "challenge": 5,
+            "unknown": 0
+          },
+          {
+            "index": 8,
+            "support": 1,
+            "challenge": 1,
+            "unknown": 0
+          },
+          {
+            "index": 9,
+            "support": 5,
+            "challenge": 5,
+            "unknown": 0
+          }
+        ]
+      },
+      {
+        "name": "Wealth & resources",
+        "houses": [
+          2,
+          4,
+          8,
+          11,
+          12
+        ],
+        "natal": {
+          "support": 5,
+          "challenge": 4,
+          "unknown": 0
+        },
+        "rank": {
+          "supportive": [
+            2
+          ],
+          "challenging": [
+            3,
+            5
+          ]
+        },
+        "periods": [
+          {
+            "index": 0,
+            "support": 4,
+            "challenge": 4,
+            "unknown": 0
+          },
+          {
+            "index": 1,
+            "support": 0,
+            "challenge": 4,
+            "unknown": 0
+          },
+          {
+            "index": 2,
+            "support": 3,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 3,
+            "support": 0,
+            "challenge": 5,
+            "unknown": 0
+          },
+          {
+            "index": 4,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 5,
+            "support": 0,
+            "challenge": 5,
+            "unknown": 0
+          },
+          {
+            "index": 6,
+            "support": 0,
+            "challenge": 4,
+            "unknown": 0
+          },
+          {
+            "index": 7,
+            "support": 3,
+            "challenge": 3,
+            "unknown": 0
+          },
+          {
+            "index": 8,
+            "support": 2,
+            "challenge": 2,
+            "unknown": 0
+          },
+          {
+            "index": 9,
+            "support": 4,
+            "challenge": 4,
+            "unknown": 0
+          }
+        ]
+      },
+      {
+        "name": "Happiness & home",
+        "houses": [
+          1,
+          4,
+          5,
+          7,
+          9
+        ],
+        "natal": {
+          "support": 3,
+          "challenge": 5,
+          "unknown": 0
+        },
+        "rank": {
+          "supportive": [
+            2
+          ],
+          "challenging": [
+            5,
+            6
+          ]
+        },
+        "periods": [
+          {
+            "index": 0,
+            "support": 4,
+            "challenge": 4,
+            "unknown": 0
+          },
+          {
+            "index": 1,
+            "support": 0,
+            "challenge": 2,
+            "unknown": 0
+          },
+          {
+            "index": 2,
+            "support": 4,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 3,
+            "support": 0,
+            "challenge": 3,
+            "unknown": 0
+          },
+          {
+            "index": 4,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 5,
+            "support": 0,
+            "challenge": 4,
+            "unknown": 0
+          },
+          {
+            "index": 6,
+            "support": 0,
+            "challenge": 4,
+            "unknown": 0
+          },
+          {
+            "index": 7,
+            "support": 5,
+            "challenge": 5,
+            "unknown": 0
+          },
+          {
+            "index": 8,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 9,
+            "support": 4,
+            "challenge": 4,
+            "unknown": 0
+          }
+        ]
+      },
+      {
+        "name": "Profession & business",
+        "houses": [
+          2,
+          3,
+          6,
+          7,
+          10,
+          11
+        ],
+        "natal": {
+          "support": 3,
+          "challenge": 6,
+          "unknown": 0
+        },
+        "rank": {
+          "supportive": [
+            2
+          ],
+          "challenging": [
+            1
+          ]
+        },
+        "periods": [
+          {
+            "index": 0,
+            "support": 4,
+            "challenge": 4,
+            "unknown": 0
+          },
+          {
+            "index": 1,
+            "support": 0,
+            "challenge": 5,
+            "unknown": 0
+          },
+          {
+            "index": 2,
+            "support": 4,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 3,
+            "support": 0,
+            "challenge": 4,
+            "unknown": 0
+          },
+          {
+            "index": 4,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 5,
+            "support": 0,
+            "challenge": 4,
+            "unknown": 0
+          },
+          {
+            "index": 6,
+            "support": 0,
+            "challenge": 3,
+            "unknown": 0
+          },
+          {
+            "index": 7,
+            "support": 6,
+            "challenge": 6,
+            "unknown": 0
+          },
+          {
+            "index": 8,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 9,
+            "support": 4,
+            "challenge": 4,
+            "unknown": 0
+          }
+        ]
+      },
+      {
+        "name": "Family & partnerships",
+        "houses": [
+          2,
+          4,
+          5,
+          7
+        ],
+        "natal": {
+          "support": 3,
+          "challenge": 4,
+          "unknown": 0
+        },
+        "rank": {
+          "supportive": [
+            2
+          ],
+          "challenging": [
+            5
+          ]
+        },
+        "periods": [
+          {
+            "index": 0,
+            "support": 3,
+            "challenge": 3,
+            "unknown": 0
+          },
+          {
+            "index": 1,
+            "support": 0,
+            "challenge": 2,
+            "unknown": 0
+          },
+          {
+            "index": 2,
+            "support": 4,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 3,
+            "support": 0,
+            "challenge": 3,
+            "unknown": 0
+          },
+          {
+            "index": 4,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 5,
+            "support": 0,
+            "challenge": 4,
+            "unknown": 0
+          },
+          {
+            "index": 6,
+            "support": 0,
+            "challenge": 2,
+            "unknown": 0
+          },
+          {
+            "index": 7,
+            "support": 4,
+            "challenge": 4,
+            "unknown": 0
+          },
+          {
+            "index": 8,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 9,
+            "support": 3,
+            "challenge": 3,
+            "unknown": 0
+          }
+        ]
+      },
+      {
+        "name": "Education, travel & spirituality",
+        "houses": [
+          3,
+          5,
+          9,
+          12
+        ],
+        "natal": {
+          "support": 2,
+          "challenge": 3,
+          "unknown": 0
+        },
+        "rank": {
+          "supportive": [
+            2
+          ],
+          "challenging": [
+            3
+          ]
+        },
+        "periods": [
+          {
+            "index": 0,
+            "support": 4,
+            "challenge": 4,
+            "unknown": 0
+          },
+          {
+            "index": 1,
+            "support": 0,
+            "challenge": 1,
+            "unknown": 0
+          },
+          {
+            "index": 2,
+            "support": 2,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 3,
+            "support": 0,
+            "challenge": 4,
+            "unknown": 0
+          },
+          {
+            "index": 4,
+            "support": 0,
+            "challenge": 0,
+            "unknown": 0
+          },
+          {
+            "index": 5,
+            "support": 0,
+            "challenge": 3,
+            "unknown": 0
+          },
+          {
+            "index": 6,
+            "support": 0,
+            "challenge": 3,
+            "unknown": 0
+          },
+          {
+            "index": 7,
+            "support": 3,
+            "challenge": 3,
+            "unknown": 0
+          },
+          {
+            "index": 8,
+            "support": 1,
+            "challenge": 1,
+            "unknown": 0
+          },
+          {
+            "index": 9,
+            "support": 4,
+            "challenge": 4,
+            "unknown": 0
+          }
+        ]
+      }
+    ],
+    "rank": {
+      "supportive": [
+        2
+      ],
+      "challenging": [
+        3,
+        5,
+        6
+      ]
+    },
+    "phases": [
+      {
+        "index": 0,
+        "lord": "Venus",
+        "start": 369604200000,
+        "end": 628288932991.5632,
+        "active": false,
+        "support": 9,
+        "challenge": 9,
+        "unknown": 0,
+        "tone": "mixed",
+        "eventsMD": 45,
+        "ads": [
+          {
+            "lord": "Jupiter",
+            "start": 369604200000,
+            "end": 402126132991.5632,
+            "active": false,
+            "events": 14
+          },
+          {
+            "lord": "Saturn",
+            "start": 402126132991.5632,
+            "end": 502058532991.5632,
+            "active": false,
+            "events": 5
+          },
+          {
+            "lord": "Mercury",
+            "start": 502058532991.5632,
+            "end": 591471732991.5632,
+            "active": false,
+            "events": 13
+          },
+          {
+            "lord": "Ketu",
+            "start": 591471732991.5632,
+            "end": 628288932991.5632,
+            "active": false,
+            "events": 7
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "lord": "Sun",
+        "start": 628288932991.5632,
+        "end": 817634532991.5632,
+        "active": false,
+        "support": 0,
+        "challenge": 8,
+        "unknown": 0,
+        "tone": "challenging",
+        "eventsMD": 29,
+        "ads": [
+          {
+            "lord": "Sun",
+            "start": 628288932991.5632,
+            "end": 637756212991.5632,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Moon",
+            "start": 637756212991.5632,
+            "end": 653535012991.5632,
+            "active": false,
+            "events": 10
+          },
+          {
+            "lord": "Mars",
+            "start": 653535012991.5632,
+            "end": 664580172991.5632,
+            "active": false,
+            "events": 10
+          },
+          {
+            "lord": "Rahu",
+            "start": 664580172991.5632,
+            "end": 692982012991.5632,
+            "active": false,
+            "events": 5
+          },
+          {
+            "lord": "Jupiter",
+            "start": 692982012991.5632,
+            "end": 718228092991.5632,
+            "active": false,
+            "events": 7
+          },
+          {
+            "lord": "Saturn",
+            "start": 718228092991.5632,
+            "end": 748207812991.5632,
+            "active": false,
+            "events": 5
+          },
+          {
+            "lord": "Mercury",
+            "start": 748207812991.5632,
+            "end": 775031772991.5632,
+            "active": false,
+            "events": 10
+          },
+          {
+            "lord": "Ketu",
+            "start": 775031772991.5632,
+            "end": 786076932991.5632,
+            "active": false,
+            "events": 5
+          },
+          {
+            "lord": "Venus",
+            "start": 786076932991.5632,
+            "end": 817634532991.5632,
+            "active": false,
+            "events": 5
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "lord": "Moon",
+        "start": 817634532991.5632,
+        "end": 1133210532991.5632,
+        "active": false,
+        "support": 7,
+        "challenge": 0,
+        "unknown": 0,
+        "tone": "supportive",
+        "eventsMD": 40,
+        "ads": [
+          {
+            "lord": "Moon",
+            "start": 817634532991.5632,
+            "end": 843932532991.5632,
+            "active": false,
+            "events": 6
+          },
+          {
+            "lord": "Mars",
+            "start": 843932532991.5632,
+            "end": 862341132991.5632,
+            "active": false,
+            "events": 6
+          },
+          {
+            "lord": "Rahu",
+            "start": 862341132991.5632,
+            "end": 909677532991.5632,
+            "active": false,
+            "events": 13
+          },
+          {
+            "lord": "Jupiter",
+            "start": 909677532991.5632,
+            "end": 951754332991.5632,
+            "active": false,
+            "events": 8
+          },
+          {
+            "lord": "Saturn",
+            "start": 951754332991.5632,
+            "end": 1001720532991.5632,
+            "active": false,
+            "events": 13
+          },
+          {
+            "lord": "Mercury",
+            "start": 1001720532991.5632,
+            "end": 1046427132991.5632,
+            "active": false,
+            "events": 6
+          },
+          {
+            "lord": "Ketu",
+            "start": 1046427132991.5632,
+            "end": 1064835732991.5632,
+            "active": false,
+            "events": 14
+          },
+          {
+            "lord": "Venus",
+            "start": 1064835732991.5632,
+            "end": 1117431732991.5632,
+            "active": false,
+            "events": 13
+          },
+          {
+            "lord": "Sun",
+            "start": 1117431732991.5632,
+            "end": 1133210532991.5632,
+            "active": false,
+            "events": 14
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "lord": "Mars",
+        "start": 1133210532991.5632,
+        "end": 1354113732991.5632,
+        "active": false,
+        "support": 0,
+        "challenge": 9,
+        "unknown": 0,
+        "tone": "challenging",
+        "eventsMD": 40,
+        "ads": [
+          {
+            "lord": "Mars",
+            "start": 1133210532991.5632,
+            "end": 1146096552991.5632,
+            "active": false,
+            "events": 6
+          },
+          {
+            "lord": "Rahu",
+            "start": 1146096552991.5632,
+            "end": 1179232032991.5632,
+            "active": false,
+            "events": 13
+          },
+          {
+            "lord": "Jupiter",
+            "start": 1179232032991.5632,
+            "end": 1208685792991.5632,
+            "active": false,
+            "events": 8
+          },
+          {
+            "lord": "Saturn",
+            "start": 1208685792991.5632,
+            "end": 1243662132991.5632,
+            "active": false,
+            "events": 13
+          },
+          {
+            "lord": "Mercury",
+            "start": 1243662132991.5632,
+            "end": 1274956752991.5632,
+            "active": false,
+            "events": 6
+          },
+          {
+            "lord": "Ketu",
+            "start": 1274956752991.5632,
+            "end": 1287842772991.5632,
+            "active": false,
+            "events": 14
+          },
+          {
+            "lord": "Venus",
+            "start": 1287842772991.5632,
+            "end": 1324659972991.5632,
+            "active": false,
+            "events": 13
+          },
+          {
+            "lord": "Sun",
+            "start": 1324659972991.5632,
+            "end": 1335705132991.5632,
+            "active": false,
+            "events": 14
+          },
+          {
+            "lord": "Moon",
+            "start": 1335705132991.5632,
+            "end": 1354113732991.5632,
+            "active": false,
+            "events": 6
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "lord": "Rahu",
+        "start": 1354113732991.5632,
+        "end": 1922150532991.5632,
+        "active": true,
+        "support": 0,
+        "challenge": 0,
+        "unknown": 0,
+        "tone": "neutral",
+        "eventsMD": 45,
+        "ads": [
+          {
+            "lord": "Rahu",
+            "start": 1354113732991.5632,
+            "end": 1439319252991.5632,
+            "active": false,
+            "events": 5
+          },
+          {
+            "lord": "Jupiter",
+            "start": 1439319252991.5632,
+            "end": 1515057492991.5632,
+            "active": false,
+            "events": 14
+          },
+          {
+            "lord": "Saturn",
+            "start": 1515057492991.5632,
+            "end": 1604996652991.5632,
+            "active": false,
+            "events": 5
+          },
+          {
+            "lord": "Mercury",
+            "start": 1604996652991.5632,
+            "end": 1685468532991.5632,
+            "active": false,
+            "events": 13
+          },
+          {
+            "lord": "Ketu",
+            "start": 1685468532991.5632,
+            "end": 1718604012991.5632,
+            "active": false,
+            "events": 7
+          },
+          {
+            "lord": "Venus",
+            "start": 1718604012991.5632,
+            "end": 1813276812991.5632,
+            "active": true,
+            "events": 5
+          },
+          {
+            "lord": "Sun",
+            "start": 1813276812991.5632,
+            "end": 1841678652991.5632,
+            "active": false,
+            "events": 5
+          },
+          {
+            "lord": "Moon",
+            "start": 1841678652991.5632,
+            "end": 1889015052991.5632,
+            "active": false,
+            "events": 13
+          },
+          {
+            "lord": "Mars",
+            "start": 1889015052991.5632,
+            "end": 1922150532991.5632,
+            "active": false,
+            "events": 13
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "lord": "Jupiter",
+        "start": 1922150532991.5632,
+        "end": 2427072132991.5635,
+        "active": false,
+        "support": 0,
+        "challenge": 9,
+        "unknown": 0,
+        "tone": "challenging",
+        "eventsMD": 31,
+        "ads": [
+          {
+            "lord": "Jupiter",
+            "start": 1922150532991.5632,
+            "end": 1989473412991.5632,
+            "active": false,
+            "events": 0
+          },
+          {
+            "lord": "Saturn",
+            "start": 1989473412991.5632,
+            "end": 2069419332991.5632,
+            "active": false,
+            "events": 14
+          },
+          {
+            "lord": "Mercury",
+            "start": 2069419332991.5632,
+            "end": 2140949892991.5632,
+            "active": false,
+            "events": 4
+          },
+          {
+            "lord": "Ketu",
+            "start": 2140949892991.5632,
+            "end": 2170403652991.5635,
+            "active": false,
+            "events": 1
+          },
+          {
+            "lord": "Venus",
+            "start": 2170403652991.5635,
+            "end": 2254557252991.5635,
+            "active": false,
+            "events": 14
+          },
+          {
+            "lord": "Sun",
+            "start": 2254557252991.5635,
+            "end": 2279803332991.5635,
+            "active": false,
+            "events": 7
+          },
+          {
+            "lord": "Moon",
+            "start": 2279803332991.5635,
+            "end": 2321880132991.5635,
+            "active": false,
+            "events": 4
+          },
+          {
+            "lord": "Mars",
+            "start": 2321880132991.5635,
+            "end": 2351333892991.5635,
+            "active": false,
+            "events": 4
+          },
+          {
+            "lord": "Rahu",
+            "start": 2351333892991.5635,
+            "end": 2427072132991.5635,
+            "active": false,
+            "events": 14
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "lord": "Saturn",
+        "start": 2427072132991.5635,
+        "end": 3026666532991.5635,
+        "active": false,
+        "support": 0,
+        "challenge": 9,
+        "unknown": 0,
+        "tone": "challenging",
+        "eventsMD": 45,
+        "ads": [
+          {
+            "lord": "Saturn",
+            "start": 2427072132991.5635,
+            "end": 2522007912991.5635,
+            "active": false,
+            "events": 5
+          },
+          {
+            "lord": "Mercury",
+            "start": 2522007912991.5635,
+            "end": 2606950452991.5635,
+            "active": false,
+            "events": 13
+          },
+          {
+            "lord": "Ketu",
+            "start": 2606950452991.5635,
+            "end": 2641926792991.5635,
+            "active": false,
+            "events": 7
+          },
+          {
+            "lord": "Venus",
+            "start": 2641926792991.5635,
+            "end": 2741859192991.5635,
+            "active": false,
+            "events": 5
+          },
+          {
+            "lord": "Sun",
+            "start": 2741859192991.5635,
+            "end": 2771838912991.5635,
+            "active": false,
+            "events": 5
+          },
+          {
+            "lord": "Moon",
+            "start": 2771838912991.5635,
+            "end": 2821805112991.5635,
+            "active": false,
+            "events": 13
+          },
+          {
+            "lord": "Mars",
+            "start": 2821805112991.5635,
+            "end": 2856781452991.5635,
+            "active": false,
+            "events": 13
+          },
+          {
+            "lord": "Rahu",
+            "start": 2856781452991.5635,
+            "end": 2946720612991.5635,
+            "active": false,
+            "events": 5
+          },
+          {
+            "lord": "Jupiter",
+            "start": 2946720612991.5635,
+            "end": 3026666532991.5635,
+            "active": false,
+            "events": 14
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "lord": "Mercury",
+        "start": 3026666532991.5635,
+        "end": 3563145732991.5635,
+        "active": false,
+        "support": 10,
+        "challenge": 10,
+        "unknown": 0,
+        "tone": "mixed",
+        "eventsMD": 40,
+        "ads": [
+          {
+            "lord": "Mercury",
+            "start": 3026666532991.5635,
+            "end": 3102667752991.5635,
+            "active": false,
+            "events": 6
+          },
+          {
+            "lord": "Ketu",
+            "start": 3102667752991.5635,
+            "end": 3133962372991.5635,
+            "active": false,
+            "events": 14
+          },
+          {
+            "lord": "Venus",
+            "start": 3133962372991.5635,
+            "end": 3223375572991.5635,
+            "active": false,
+            "events": 13
+          },
+          {
+            "lord": "Sun",
+            "start": 3223375572991.5635,
+            "end": 3250199532991.5635,
+            "active": false,
+            "events": 14
+          },
+          {
+            "lord": "Moon",
+            "start": 3250199532991.5635,
+            "end": 3294906132991.5635,
+            "active": false,
+            "events": 6
+          },
+          {
+            "lord": "Mars",
+            "start": 3294906132991.5635,
+            "end": 3326200752991.5635,
+            "active": false,
+            "events": 6
+          },
+          {
+            "lord": "Rahu",
+            "start": 3326200752991.5635,
+            "end": 3406672632991.5635,
+            "active": false,
+            "events": 13
+          },
+          {
+            "lord": "Jupiter",
+            "start": 3406672632991.5635,
+            "end": 3478203192991.5635,
+            "active": false,
+            "events": 8
+          },
+          {
+            "lord": "Saturn",
+            "start": 3478203192991.5635,
+            "end": 3563145732991.5635,
+            "active": false,
+            "events": 13
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "lord": "Ketu",
+        "start": 3563145732991.5635,
+        "end": 3784048932991.5635,
+        "active": false,
+        "support": 2,
+        "challenge": 2,
+        "unknown": 0,
+        "tone": "mixed",
+        "eventsMD": 40,
+        "ads": [
+          {
+            "lord": "Ketu",
+            "start": 3563145732991.5635,
+            "end": 3576031752991.5635,
+            "active": false,
+            "events": 3
+          },
+          {
+            "lord": "Venus",
+            "start": 3576031752991.5635,
+            "end": 3612848952991.5635,
+            "active": false,
+            "events": 7
+          },
+          {
+            "lord": "Sun",
+            "start": 3612848952991.5635,
+            "end": 3623894112991.5635,
+            "active": false,
+            "events": 7
+          },
+          {
+            "lord": "Moon",
+            "start": 3623894112991.5635,
+            "end": 3642302712991.5635,
+            "active": false,
+            "events": 14
+          },
+          {
+            "lord": "Mars",
+            "start": 3642302712991.5635,
+            "end": 3655188732991.5635,
+            "active": false,
+            "events": 14
+          },
+          {
+            "lord": "Rahu",
+            "start": 3655188732991.5635,
+            "end": 3688324212991.5635,
+            "active": false,
+            "events": 7
+          },
+          {
+            "lord": "Jupiter",
+            "start": 3688324212991.5635,
+            "end": 3717777972991.5635,
+            "active": false,
+            "events": 3
+          },
+          {
+            "lord": "Saturn",
+            "start": 3717777972991.5635,
+            "end": 3752754312991.5635,
+            "active": false,
+            "events": 7
+          },
+          {
+            "lord": "Mercury",
+            "start": 3752754312991.5635,
+            "end": 3784048932991.5635,
+            "active": false,
+            "events": 14
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "lord": "Venus",
+        "start": 3784048932991.5635,
+        "end": 4156516200000,
+        "active": false,
+        "support": 9,
+        "challenge": 9,
+        "unknown": 0,
+        "tone": "mixed",
+        "eventsMD": 45,
+        "ads": [
+          {
+            "lord": "Venus",
+            "start": 3784048932991.5635,
+            "end": 3889240932991.5635,
+            "active": false,
+            "events": 5
+          },
+          {
+            "lord": "Sun",
+            "start": 3889240932991.5635,
+            "end": 3920798532991.5635,
+            "active": false,
+            "events": 5
+          },
+          {
+            "lord": "Moon",
+            "start": 3920798532991.5635,
+            "end": 3973394532991.5635,
+            "active": false,
+            "events": 13
+          },
+          {
+            "lord": "Mars",
+            "start": 3973394532991.5635,
+            "end": 4010211732991.5635,
+            "active": false,
+            "events": 13
+          },
+          {
+            "lord": "Rahu",
+            "start": 4010211732991.5635,
+            "end": 4104884532991.5635,
+            "active": false,
+            "events": 5
+          },
+          {
+            "lord": "Jupiter",
+            "start": 4104884532991.5635,
+            "end": 4156516200000,
+            "active": false,
+            "events": 14
+          }
+        ]
+      }
+    ],
+    "houses": [
+      {
+        "house": 1,
+        "sign": "Gemini",
+        "lord": "Mercury",
+        "lordHouse": 4,
+        "tone": "mixed",
+        "support": 1,
+        "challenge": 1,
+        "unknown": 0,
+        "karakas": [
+          "Sun",
+          "Moon",
+          "Mercury",
+          "Saturn"
+        ],
+        "vargas": [
+          1,
+          9,
+          10,
+          10,
+          27,
+          40,
+          45,
+          60
+        ],
+        "routes": 0,
+        "kp": {
+          "cusp": 1,
+          "csl": "Jupiter",
+          "cuspStar": "Jupiter",
+          "cuspSSL": "Mercury",
+          "CSL": [
+            2,
+            4,
+            7,
+            10,
+            11
+          ],
+          "NL": [
+            2,
+            11
+          ],
+          "SL": [
+            1,
+            4,
+            5,
+            12
+          ],
+          "SSL": [
+            1,
+            4,
+            8,
+            9
+          ]
+        },
+        "sav": 34
+      },
+      {
+        "house": 2,
+        "sign": "Cancer",
+        "lord": "Moon",
+        "lordHouse": 11,
+        "tone": "mixed",
+        "support": 1,
+        "challenge": 2,
+        "unknown": 0,
+        "karakas": [
+          "Jupiter",
+          "Mercury",
+          "Moon",
+          "Sun"
+        ],
+        "vargas": [
+          1,
+          2,
+          9,
+          10,
+          12,
+          60,
+          144
+        ],
+        "routes": 4,
+        "kp": {
+          "cusp": 2,
+          "csl": "Jupiter",
+          "cuspStar": "Saturn",
+          "cuspSSL": "Saturn",
+          "CSL": [
+            2,
+            4,
+            7,
+            10,
+            11
+          ],
+          "NL": [
+            2,
+            11
+          ],
+          "SL": [
+            1,
+            4,
+            5,
+            12
+          ],
+          "SSL": [
+            1,
+            4,
+            8,
+            9
+          ]
+        },
+        "sav": 39
+      },
+      {
+        "house": 3,
+        "sign": "Leo",
+        "lord": "Sun",
+        "lordHouse": 4,
+        "tone": "challenging",
+        "support": 0,
+        "challenge": 1,
+        "unknown": 0,
+        "karakas": [
+          "Mars",
+          "Moon",
+          "Mercury"
+        ],
+        "vargas": [
+          1,
+          3,
+          9,
+          10,
+          24,
+          27,
+          27,
+          60
+        ],
+        "routes": 2,
+        "kp": {
+          "cusp": 3,
+          "csl": "Mercury",
+          "cuspStar": "Ketu",
+          "cuspSSL": "Rahu",
+          "CSL": [
+            1,
+            2,
+            4,
+            6,
+            11
+          ],
+          "NL": [
+            2,
+            6,
+            11
+          ],
+          "SL": [
+            2,
+            4,
+            7,
+            10,
+            11
+          ],
+          "SSL": [
+            1,
+            2,
+            4,
+            6,
+            11
+          ]
+        },
+        "sav": 28
+      },
+      {
+        "house": 4,
+        "sign": "Virgo",
+        "lord": "Mercury",
+        "lordHouse": 4,
+        "tone": "mixed",
+        "support": 3,
+        "challenge": 3,
+        "unknown": 0,
+        "karakas": [
+          "Moon",
+          "Venus",
+          "Mars"
+        ],
+        "vargas": [
+          1,
+          4,
+          9,
+          10,
+          12,
+          16,
+          40,
+          60,
+          144
+        ],
+        "routes": 10,
+        "kp": {
+          "cusp": 4,
+          "csl": "Jupiter",
+          "cuspStar": "Moon",
+          "cuspSSL": "Jupiter",
+          "CSL": [
+            2,
+            4,
+            7,
+            10,
+            11
+          ],
+          "NL": [
+            2,
+            11
+          ],
+          "SL": [
+            1,
+            4,
+            5,
+            12
+          ],
+          "SSL": [
+            1,
+            4,
+            8,
+            9
+          ]
+        },
+        "sav": 27
+      },
+      {
+        "house": 5,
+        "sign": "Libra",
+        "lord": "Venus",
+        "lordHouse": 5,
+        "tone": "mixed",
+        "support": 2,
+        "challenge": 2,
+        "unknown": 0,
+        "karakas": [
+          "Jupiter",
+          "Mercury",
+          "Venus"
+        ],
+        "vargas": [
+          1,
+          3,
+          5,
+          7,
+          9,
+          10,
+          24,
+          60
+        ],
+        "routes": 2,
+        "kp": {
+          "cusp": 5,
+          "csl": "Sun",
+          "cuspStar": "Rahu",
+          "cuspSSL": "Rahu",
+          "CSL": [
+            3
+          ],
+          "NL": [
+            3
+          ],
+          "SL": [
+            1,
+            4,
+            8,
+            9
+          ],
+          "SSL": [
+            2,
+            4,
+            6,
+            8,
+            9,
+            11
+          ]
+        },
+        "sav": 17
+      },
+      {
+        "house": 6,
+        "sign": "Scorpio",
+        "lord": "Mars",
+        "lordHouse": 2,
+        "tone": "challenging",
+        "support": 0,
+        "challenge": 2,
+        "unknown": 0,
+        "karakas": [
+          "Mars",
+          "Saturn",
+          "Sun",
+          "Mercury"
+        ],
+        "vargas": [
+          1,
+          3,
+          6,
+          9,
+          10,
+          12,
+          27,
+          30,
+          60
+        ],
+        "routes": 2,
+        "kp": {
+          "cusp": 6,
+          "csl": "Venus",
+          "cuspStar": "Mercury",
+          "cuspSSL": "Rahu",
+          "CSL": [
+            1,
+            4,
+            5,
+            12
+          ],
+          "NL": [
+            1
+          ],
+          "SL": [
+            2,
+            4,
+            8,
+            9,
+            11
+          ],
+          "SSL": [
+            1,
+            4,
+            8,
+            9
+          ]
+        },
+        "sav": 27
+      },
+      {
+        "house": 7,
+        "sign": "Sagittarius",
+        "lord": "Jupiter",
+        "lordHouse": 4,
+        "tone": "challenging",
+        "support": 0,
+        "challenge": 1,
+        "unknown": 0,
+        "karakas": [
+          "Venus",
+          "Jupiter",
+          "Moon",
+          "Mercury"
+        ],
+        "vargas": [
+          1,
+          2,
+          3,
+          4,
+          9,
+          9,
+          10,
+          10,
+          60,
+          81
+        ],
+        "routes": 5,
+        "kp": {
+          "cusp": 7,
+          "csl": "Jupiter",
+          "cuspStar": "Venus",
+          "cuspSSL": "Saturn",
+          "CSL": [
+            2,
+            4,
+            7,
+            10,
+            11
+          ],
+          "NL": [
+            2,
+            11
+          ],
+          "SL": [
+            1,
+            4,
+            5,
+            12
+          ],
+          "SSL": [
+            1,
+            4,
+            8,
+            9
+          ]
+        },
+        "sav": 20
+      },
+      {
+        "house": 8,
+        "sign": "Capricorn",
+        "lord": "Saturn",
+        "lordHouse": 4,
+        "tone": "mixed",
+        "support": 1,
+        "challenge": 2,
+        "unknown": 0,
+        "karakas": [
+          "Venus",
+          "Saturn",
+          "Jupiter",
+          "Mars"
+        ],
+        "vargas": [
+          1,
+          2,
+          8,
+          9,
+          10,
+          11,
+          30,
+          60
+        ],
+        "routes": 1,
+        "kp": {
+          "cusp": 8,
+          "csl": "Jupiter",
+          "cuspStar": "Moon",
+          "cuspSSL": "Mars",
+          "CSL": [
+            2,
+            4,
+            7,
+            10,
+            11
+          ],
+          "NL": [
+            2,
+            11
+          ],
+          "SL": [
+            1,
+            4,
+            5,
+            12
+          ],
+          "SSL": [
+            1,
+            4,
+            8,
+            9
+          ]
+        },
+        "sav": 27
+      },
+      {
+        "house": 9,
+        "sign": "Aquarius",
+        "lord": "Saturn",
+        "lordHouse": 4,
+        "tone": "challenging",
+        "support": 0,
+        "challenge": 1,
+        "unknown": 0,
+        "karakas": [
+          "Jupiter",
+          "Mercury",
+          "Rahu"
+        ],
+        "vargas": [
+          1,
+          9,
+          10,
+          12,
+          20,
+          24,
+          40,
+          45,
+          60,
+          81,
+          108,
+          144
+        ],
+        "routes": 10,
+        "kp": {
+          "cusp": 9,
+          "csl": "Mercury",
+          "cuspStar": "Rahu",
+          "cuspSSL": "Mercury",
+          "CSL": [
+            1,
+            2,
+            4,
+            6,
+            11
+          ],
+          "NL": [
+            2,
+            6,
+            11
+          ],
+          "SL": [
+            2,
+            4,
+            7,
+            10,
+            11
+          ],
+          "SSL": [
+            1,
+            2,
+            4,
+            6,
+            11
+          ]
+        },
+        "sav": 33
+      },
+      {
+        "house": 10,
+        "sign": "Pisces",
+        "lord": "Jupiter",
+        "lordHouse": 4,
+        "tone": "mixed",
+        "support": 2,
+        "challenge": 4,
+        "unknown": 0,
+        "karakas": [
+          "Sun",
+          "Jupiter",
+          "Mercury",
+          "Venus",
+          "Saturn"
+        ],
+        "vargas": [
+          1,
+          2,
+          3,
+          5,
+          9,
+          10,
+          10,
+          12,
+          12,
+          45,
+          60
+        ],
+        "routes": 7,
+        "kp": {
+          "cusp": 10,
+          "csl": "Rahu",
+          "cuspStar": "Saturn",
+          "cuspSSL": "Ketu",
+          "CSL": [
+            1,
+            4,
+            8,
+            9
+          ],
+          "NL": [
+            4,
+            8,
+            9
+          ],
+          "SL": [
+            2,
+            4,
+            8,
+            9,
+            11
+          ],
+          "SSL": [
+            1,
+            4,
+            8,
+            9
+          ]
+        },
+        "sav": 25
+      },
+      {
+        "house": 11,
+        "sign": "Aries",
+        "lord": "Mars",
+        "lordHouse": 2,
+        "tone": "mixed",
+        "support": 1,
+        "challenge": 2,
+        "unknown": 0,
+        "karakas": [
+          "Saturn",
+          "Sun",
+          "Jupiter",
+          "Mercury"
+        ],
+        "vargas": [
+          1,
+          2,
+          5,
+          9,
+          10,
+          60
+        ],
+        "routes": 4,
+        "kp": {
+          "cusp": 11,
+          "csl": "Mars",
+          "cuspStar": "Venus",
+          "cuspSSL": "Saturn",
+          "CSL": [
+            2,
+            4,
+            6,
+            8,
+            9,
+            11
+          ],
+          "NL": [
+            4,
+            8,
+            9
+          ],
+          "SL": [
+            2,
+            4,
+            7,
+            10,
+            11
+          ],
+          "SSL": [
+            2,
+            4,
+            6,
+            8,
+            9,
+            11
+          ]
+        },
+        "sav": 32
+      },
+      {
+        "house": 12,
+        "sign": "Taurus",
+        "lord": "Venus",
+        "lordHouse": 5,
+        "tone": "supportive",
+        "support": 2,
+        "challenge": 0,
+        "unknown": 0,
+        "karakas": [
+          "Saturn",
+          "Ketu"
+        ],
+        "vargas": [
+          1,
+          2,
+          4,
+          9,
+          10,
+          11,
+          20,
+          30,
+          40,
+          60,
+          108,
+          144
+        ],
+        "routes": 1,
+        "kp": {
+          "cusp": 12,
+          "csl": "Ketu",
+          "cuspStar": "Moon",
+          "cuspSSL": "Saturn",
+          "CSL": [
+            3,
+            7
+          ],
+          "NL": [
+            3
+          ],
+          "SL": [
+            1,
+            2,
+            4,
+            6,
+            11
+          ],
+          "SSL": [
+            1,
+            2,
+            4,
+            6,
+            11
+          ]
+        },
+        "sav": 28
+      }
+    ]
+  }
+]

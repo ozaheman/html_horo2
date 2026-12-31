@@ -1,0 +1,27 @@
+{
+  "release": "Agent144",
+  "frozenBeforeCalculation": true,
+  "population": "All 27 timed Agent143 records plus one newly sourced royal marriage (Rodden A birth report). One previous record-only childbirth excluded. Replays, proxies, fresh profile and user reports separated.",
+  "observation": "Full source-local calendar year, one noon per civil date. Known event class and calendar year are outcome-informed, not an unseen prospective forecast. Candidate generation receives no event day or month.",
+  "methods": [
+    "production",
+    "NL",
+    "SL",
+    "SSL",
+    "SLpartial",
+    "SLfocal",
+    "SLjupiter",
+    "SLsaturn",
+    "SLdouble",
+    "SLkaraka",
+    "SLvarga",
+    "SLbnn",
+    "SLbav",
+    "SLmudda",
+    "BNN",
+    "BNNbav"
+  ],
+  "rules": "Use existing fixed rule layers, one-core MD and SD accumulation. No fitting, rank by exposure and match only; no production weight change. BNN/BAV is existing contact screen, not an independent event probability. Complete calendar day sample windows are sampled-noon sequences, not continuous intervals.",
+  "baseline": "Uniform random date within each known event year; expected matches = sum of fraction of days flagged, with interval bounds for unknown samples. No verified negative controls; no false-positive or probability claims.",
+  "freeze": "Inputs, truth and protocol written before scan; generation process does not read truth. Freeze candidate digest before separate reveal process."
+}

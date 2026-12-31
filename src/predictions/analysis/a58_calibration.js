@@ -20,14 +20,14 @@ function wallShift(b,minutes){
  return {...b,date};
 }
 function flatten(tree){return tree.flatMap(m=>m.ads.flatMap(a=>a.pds.map(p=>({start:p.start,end:p.end,md:m.lord,ad:a.lord,pd:p.lord}))));}
-function sample(ctx,minutes){
+function sample(ctx,minutes,{extended=false}={}){
  try{
  if(!ctx?.birth||!F(ctx.at)||ctx.birth.ephem!=='swiss'||!root.sweLoaded||!root.swe)throw Error('Swiss ephemeris required');
  const at=ctx.at+minutes*60000,b=wallShift(ctx.birth,minutes),jd=at/DAY+JD,d=minutes===0?ctx.natal:{asc:root.computeAsc(jd,b.lat,b.lon,b.utcOff,b.ayan,1),planets:root.computeAll(jd,b.ayan,1,'swiss')};
  const cusps=root.KP_PREDICTION_12.getCusps(b);if(!F(cusps?.jd)||Math.abs(cusps.jd-jd)*DAY>2)throw Error('Cusp wall clock JD mismatch');
  const kpData=minutes===0?ctx.kpData:K().kpData(d,b),prof=minutes===0?ctx.profiles:Object.fromEntries(G.map(g=>[g,K().planetKpProfile(g,kpData)])),chart=compact(kpData,prof,d.asc.sid);
  if(!chart)throw Error(kpData?.warning??kpData?.error??'Incomplete KP house links');
- return {minutes,at,chart,intervals:flatten(K().dateTree(at,d.planets.Moon.sid))};
+ const tree=K().dateTree(at,d.planets.Moon.sid);return {minutes,at,chart,intervals:flatten(tree),...(extended?{tree,natal:d,birth:b}:{})};
  }catch(e){return {minutes,error:e.message,chart:null,intervals:[]};}
 }
 const samples=ctx=>OFFSETS.map(m=>sample(ctx,m));

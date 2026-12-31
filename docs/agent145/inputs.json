@@ -1,0 +1,60 @@
+{
+  "profiles": [
+    {
+      "name": "John Travolta",
+      "date": "1954-02-18",
+      "time": "14:53",
+      "utcOff": -5,
+      "lat": 40.9,
+      "lon": -73.9666667,
+      "city": "Englewood, New Jersey",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Travolta%2C_John?nho2=7&pa=nmo"
+    },
+    {
+      "name": "Matt Damon",
+      "date": "1970-10-08",
+      "time": "15:22",
+      "utcOff": -4,
+      "lat": 42.3666667,
+      "lon": -71.0666667,
+      "city": "Boston, Massachusetts",
+      "rating": "AA",
+      "birthSource": "https://www.astro.com/astro-databank/Damon%2C_Matt"
+    }
+  ],
+  "cases": [
+    {
+      "id": "travolta-event",
+      "name": "John Travolta",
+      "route": "marriage",
+      "year": 1991,
+      "zone": "Europe/Paris",
+      "kind": "event"
+    },
+    {
+      "id": "travolta-control",
+      "name": "John Travolta",
+      "route": "marriage",
+      "year": 1990,
+      "zone": "Europe/Paris",
+      "kind": "control"
+    },
+    {
+      "id": "damon-event",
+      "name": "Matt Damon",
+      "route": "marriage",
+      "year": 2005,
+      "zone": "America/New_York",
+      "kind": "event"
+    },
+    {
+      "id": "damon-control",
+      "name": "Matt Damon",
+      "route": "marriage",
+      "year": 2004,
+      "zone": "America/New_York",
+      "kind": "control"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "travolta-event",
+    "date": "1991-09-05",
+    "source": "https://www.latimes.com/archives/la-xpm-1991-09-06-mn-1883-story.html",
+    "quality": "contemporary first wedding report",
+    "note": "Paris wedding ceremony reported Thursday night; midnight boundary uncertain; not legal registration"
+  },
+  {
+    "id": "travolta-control",
+    "date": null,
+    "source": "https://www.latimes.com/archives/la-xpm-1991-09-06-mn-1883-story.html",
+    "quality": "reported first wedding implies no earlier first wedding",
+    "note": "Previous year; first-wedding absence inferred from the contemporary report, not a civil registry search. Not a control for other relationships."
+  },
+  {
+    "id": "damon-event",
+    "date": "2005-12-09",
+    "source": "https://www.cbsnews.com/news/matt-damon-marries-girlfriend/",
+    "quality": "contemporary first wedding report",
+    "note": "New York first wedding"
+  },
+  {
+    "id": "damon-control",
+    "date": null,
+    "source": "https://www.cbsnews.com/news/matt-damon-marries-girlfriend/",
+    "quality": "reported first wedding implies no earlier first wedding",
+    "note": "Previous year; first-wedding absence inferred from the contemporary report, not a civil registry search. Not a control for other relationships."
+  }
+]

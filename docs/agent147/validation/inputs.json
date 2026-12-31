@@ -1,0 +1,33 @@
+{
+  "profiles": [
+    {
+      "name": "Michael J. Fox",
+      "date": "1961-06-09",
+      "time": "00:15",
+      "utcOff": -7,
+      "lat": 53.55,
+      "lon": -113.4666667,
+      "city": "Edmonton, Alberta",
+      "rating": "A (reported, not AA)",
+      "birthSource": "https://www.astro.com/astro-databank/Fox,_Michael_J."
+    }
+  ],
+  "cases": [
+    {
+      "id": "fox-event",
+      "name": "Michael J. Fox",
+      "route": "marriage",
+      "year": 1988,
+      "zone": "America/New_York",
+      "kind": "event"
+    },
+    {
+      "id": "fox-prior",
+      "name": "Michael J. Fox",
+      "route": "marriage",
+      "year": 1987,
+      "zone": "America/New_York",
+      "kind": "comparison"
+    }
+  ]
+}
