@@ -9,7 +9,7 @@ const G=['Sun','Moon','Mars','Mercury','Jupiter','Venus','Saturn','Rahu','Ketu']
 const ABB={Sun:'Su',Moon:'Mo',Mars:'Ma',Mercury:'Me',Jupiter:'Ju',Venus:'Ve',Saturn:'Sa',Rahu:'Ra',Ketu:'Ke'};
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=d=>new Date(d).toLocaleString(undefined,{year:'numeric',month:'short',day:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit',timeZoneName:'short'});
-const localInput=d=>{const x=new Date(d);return new Date(x.getTime()-x.getTimezoneOffset()*60000).toISOString().slice(0,16);};
+const localInput=d=>{const x=new Date(d);return new Date(x.getTime()-x.getTimezoneOffset()*60000).toISOString().slice(0,19);};
 const dateJD=d=>d.getTime()/86400000+2440587.5;
 const keyFor=b=>[b.name,b.date?.getTime(),b.lat,b.lon,b.utcOff,b.ayan,b.ephem,root.NODE_MODE,!!root.sweLoaded].join('|');
 function getDasha(date,birth,tree=root.VIMSH,basis='birthWall'){
@@ -32,7 +32,8 @@ function natalContext(){
  if(typeof root.computeAll!=='function'||typeof root.computeAsc!=='function'||typeof root.birthJD!=='function')throw Error('Shared chart provider not loaded.');
  // Never use BIRTH_PLANETS display chart: it may currently be D9, D10 or Arudha.
  const j=root.birthJD(), natal=root.computeAll(j,b.ayan,1,b.ephem), asc=root.computeAsc(j,b.lat,b.lon,b.utcOff,b.ayan,1);
- return {birth:{...b},natal,asc,key:keyFor(b),tree:root.VIMSH,ephemeris:b.ephem==='swiss'?(root.sweLoaded?'Swiss Ephemeris (shared provider)':'Approximate fallback: Swiss not loaded'):'Approximate ephemeris (shared provider)',nodeMode:root.NODE_MODE==='true'?'True':'Mean',birthJD:j};
+ const moon=root.getMoonNakLord?.(natal.Moon.sid),years=root.VYRS?.[moon?.lord];const utcTree=typeof root.buildVimsh==='function'&&Number.isFinite(moon?.elapsed)&&Number.isFinite(years)?root.buildVimsh(new Date(Math.round((j-2440587.5)*86400000)),moon.lord,moon.elapsed,years):null;
+ return {birth:{...b},natal,asc,key:keyFor(b),tree:utcTree||root.VIMSH,treeBasis:utcTree?'utc':'birthWall',ephemeris:b.ephem==='swiss'?(root.sweLoaded?'Swiss Ephemeris (shared provider)':'Approximate fallback: Swiss not loaded'):'Approximate ephemeris (shared provider)',nodeMode:root.NODE_MODE==='true'?'True':'Mean',birthJD:j};
 }
 function partnerContext(profile){
  if(!profile||typeof profile.date!=='string'||typeof profile.time!=='string')throw Error('Partner birth date and time are required.');
@@ -87,7 +88,7 @@ function transitAt(date,ctx){
 }
 function evaluateAt(date,ctx,options){
  if(keyFor(root.BIRTH)!==ctx.key)throw Error('Birth profile or ephemeris settings changed. Reopen SBC to recalculate.');
- return E.evaluate({natal:ctx.natal,asc:ctx.asc,transits:transitAt(date,ctx),dasha:getDasha(date,ctx.birth,ctx.tree),options});
+ return E.evaluate({natal:ctx.natal,asc:ctx.asc,transits:transitAt(date,ctx),dasha:getDasha(date,ctx.birth,ctx.tree,ctx.treeBasis||'birthWall'),options});
 }
 const timelineNature=w=>M?.tone(w.nature)||'undetermined';
 function timelineSelection(wins,filter='all',limit=250){
@@ -102,8 +103,9 @@ function nameOptions(name,id){return '<label>Spoken name (Devanagari or IAST)<in
 function shell(targetDate,profiles){
  return `<section class="sbc-panel" id="sbcPanel">
  <header class="sbc-heading"><h3>Sarvatobhadra Chakra</h3><p>Current transit contacts with natal D1, Panchka and Vimshottari Dasha.</p></header>
+ <details class="sbc-details" id="sbcIndexDetails"><summary>Global market indices · Nifty / Sensex / Dow / S&amp;P 500 / Nasdaq</summary><div id="sbcIndexHost"></div></details>
  <div class="sbc-controls">
- <label>Transit date & time (browser local)<input id="sbcDateTime" type="datetime-local" value="${localInput(targetDate)}"></label>
+ <label>Transit date & time (browser local)<input id="sbcDateTime" step="1" type="datetime-local" value="${localInput(targetDate)}"></label>
  <label>Vedha speed convention<select id="sbcMotion"><option value="rau">Rau &amp; Choudhary reference (pp. 7–11)</option><option value="measured">Previous guide · mean-speed convention</option><option value="lecture">Guide ±60° direct-motion variant</option><option value="front">Direct front only (conservative)</option></select></label>
  ${nameOptions(root.BIRTH?.name,'sbc')}
  <label>Panchka name basis<select id="sbcAnchorBasis"><option value="birth">Birth nakshatra pada (Appendix A/B)</option><option value="manual">Verified spoken name / manual</option></select></label><label>Swara — verified name vowel<select id="sbcSwara">${selectOptions('swara')}</select></label>
@@ -117,7 +119,7 @@ function shell(targetDate,profiles){
  <p class="sbc-muted">Both charts use the same UTC transit instant, but each profile retains its own D1, ayanamsa, ephemeris, house links and Dasha. Select a partner and analyze.</p></details>
  <div class="sbc-actions"><button class="btn primary" id="sbcRecalculate" type="button">Analyze transit</button><button class="btn" id="sbcNow" type="button">Now</button></div>
  <div id="sbcStatus" class="sbc-muted" role="status"></div>
- <div id="sbcResult"></div>
+ <div id="sbcResult"><div id="sbcChartTop"></div><div id="sbcDashaScrubber" hidden></div><div id="sbcChartBottom"></div></div>
  </section>`;
 }
 function scopedIds(html,scope=''){
@@ -138,14 +140,17 @@ function mount(container,{targetDate=new Date(),endDate=null,scope='',mode='pred
  const profiles=savedProfiles();
  container.innerHTML=scopeMarkup(shell(initial,profiles));
  const $=id=>container.querySelector('#'+scope+id), status=$('sbcStatus'), result=$('sbcResult');
- let ctx=null,data=null,partnerCtx=null,partnerData=null,seq=0;
+ let ctx=null,data=null,partnerCtx=null,partnerData=null,seq=0,scrubTimer=null,renderedAt=null,selectedInstant=null;
+ if(root.AGENT163_INDEX_UI){const indexDetails=$('sbcIndexDetails'),indexHost=$('sbcIndexHost');indexDetails?.addEventListener?.('toggle',()=>{if(indexDetails.open&&!indexHost.dataset.indexMounted){root.AGENT163_INDEX_UI.mount(indexHost);indexHost.dataset.indexMounted='1';}});}
+ function syncScrubber(){const nav=$('sbcDashaScrubber');if(nav)nav.hidden=!ctx?.tree?.length;root.AGENT154_SCRUBBER?.mount($('sbcDashaScrubber'),{ctx,at:date(),onSelect:(t,preview)=>{clearTimeout(scrubTimer);selectedInstant=+t;$('sbcDateTime').value=localInput(t);seq++;status.textContent='Updating SBC for selected Dasha time…';$('sbcChartTop').style.opacity='.45';if(preview){scrubTimer=setTimeout(()=>{if(container.isConnected)render();},300);}else if(renderedAt!==+date())render();else{$('sbcChartTop').style.opacity='';status.textContent='Chart contacts calculated under the selected convention.';}},onRange:(b,level)=>{clearTimeout(scrubTimer);if(renderedAt!==+date())render();if(!result.querySelector('[data-finder="from"]'))result.querySelector('[data-ext="quickFinder"]')?.click();const requested=+date();setTimeout(()=>{if(!container.isConnected||+date()!==requested)return;const from=result.querySelector('[data-finder="from"]'),to=result.querySelector('[data-finder="to"]'),offset=result.querySelector('[data-finder="offset"]'),mode=result.querySelector('[data-finder="mode"]');const note=$('sbcDashaScrubber')?.querySelector('[data-a154-note]');if(!from||!to||!offset||!mode){if(note)note.textContent='Open Muhurta finder first.';return;}const o=Number(offset.value),f=root.AGENT154_SCRUBBER.localDate(b.first,o),t=root.AGENT154_SCRUBBER.localDate(b.last,o);if((Date.parse(t)-Date.parse(f))/86400000>=(mode.value==='houses'?366:31)){if(note)note.textContent=level+' exceeds the current search mode limit (366 dates for house activities, 31 for single event). Choose a shorter sub-period or range.';return;}if(mode.value==='date'){mode.value='event';mode.dispatchEvent(new Event('change',{bubbles:true}));}from.value=f;to.value=t;from.dispatchEvent(new Event('change',{bubbles:true}));to.dispatchEvent(new Event('change',{bubbles:true}));const finder=from.closest('[data-a154-finder]');finder?.dispatchEvent(new CustomEvent('a154-range',{detail:{start:b.start,end:b.end,level}}));from.scrollIntoView?.({block:'center',behavior:'smooth'});if(note)note.textContent=level+' exact UTC period sent to finder. Choose activities and run the search.';},80);return 'Opening Muhurta finder…';}});}
  const panel=container.closest('#predictionsPanel');
  panel?.classList.add('sbc-expanded');
  const options=()=>({motion:$('sbcMotion').value,nature:$('sbcNature').value,anchorBasis:$('sbcAnchorBasis').value,swara:$('sbcSwara').value,akshara:$('sbcAkshara').value,abhijit:$('sbcAbhijit').value==='yes'});
- const date=()=>new Date($('sbcDateTime').value);
+ const date=()=>selectedInstant===null?new Date($('sbcDateTime').value):new Date(selectedInstant);
  const partnerOptions=()=>({...options(),anchorBasis:$('sbcPartnerAnchorBasis').value,swara:$('sbcPartnerSwara').value,akshara:$('sbcPartnerAkshara').value});
  const selectedProfile=()=> $('sbcPartner').value===''?null:profiles[Number($('sbcPartner').value)];
- function stale(){seq++;result.replaceChildren();status.textContent='Settings changed. Select Analyze transit to update.';}
+ function clearResult(){ $('sbcChartTop').replaceChildren();$('sbcChartBottom').replaceChildren();$('sbcDashaScrubber').hidden=true;}
+ function stale(){clearTimeout(scrubTimer);renderedAt=null;seq++;clearResult();status.textContent='Settings changed. Select Analyze transit to update.';}
  function suggest(prefix){
   if(!R)return;
   $(prefix+'AnchorBasis').value='manual';
@@ -171,22 +176,23 @@ function mount(container,{targetDate=new Date(),endDate=null,scope='',mode='pred
  });
 
  function render(){
-  seq++;
+  clearTimeout(scrubTimer);seq++;$('sbcChartTop').style.opacity='';
   try{
    if(!Number.isFinite(date().getTime()))throw Error('Select a valid transit date and time.');
-   ctx=natalContext();data=evaluateAt(date(),ctx,options());partnerCtx=null;partnerData=null;
+   if(!ctx||ctx.key!==keyFor(root.BIRTH))ctx=natalContext();data=evaluateAt(date(),ctx,options());partnerCtx=null;partnerData=null;
    const p=selectedProfile();
    if(p){if(!savedProfiles().some(x=>JSON.stringify(x)===JSON.stringify(p)))throw Error('Saved partner profile changed; reopen SBC.');partnerCtx=partnerContext(p);partnerData=evaluatePartnerAt(date(),partnerCtx,partnerOptions());if(partnerData.status==='unavailable')throw Error('Partner SBC unavailable: '+partnerData.reason);}
    status.textContent='';
-   if(data.status==='unavailable'){result.textContent=data.reason;return;}
+   if(data.status==='unavailable'){clearResult();$('sbcChartTop').textContent=data.reason;return;}
    status.textContent=data.status==='partial'?'Partial coverage — review the notes below.':'Chart contacts calculated under the selected convention.';
-   buildResult();
-  }catch(e){status.textContent='SBC unavailable: '+e.message;result.replaceChildren();}
+   buildResult();renderedAt=+date();syncScrubber();
+  }catch(e){status.textContent='SBC unavailable: '+e.message;clearResult();}
  }
  function buildResult(){
   const d=data, b=ctx.birth;
+  const savedControls=new Map(['sbcPlanet','sbcShowRays','sbcShowNature','sbcShowSensitive','sbcShowNatal','sbcShowTransit','sbcShowPada','sbcShowNumbers','sbcShowTara','sbcChartTheme','sbcTaraPolicy','sbcShowPartner','sbcActiveOnly','sbcMechanism','sbcNatureFilter','sbcKPEvent'].flatMap(id=>{const el=$(id);return el?[[id,el.type==='checkbox'?el.checked:el.value]]:[];}));const kpWasOpen=!!$('sbcKPSection')?.open;
   const active=d.evidence.filter(e=>e.dasha==='active').length, pd=partnerData, areaTones=M?.dailyAreas(d).areas||[];
-  result.innerHTML=scopeMarkup(`
+  $('sbcChartTop').innerHTML=scopeMarkup(`
   <div class="sbc-meta"><strong>${esc(b.name||'Selected native')}</strong> · ${esc(b.city||'birth location')} · ${esc(b.date.toLocaleString())} (UTC offset ${esc(b.utcOff)})<br>Birth coordinates ${esc(b.lat)}, ${esc(b.lon)} · ${esc(b.ayan)} · ${esc(ctx.ephemeris)} · ${esc(ctx.nodeMode)} node · whole-sign D1 houses<br>Transit UTC: ${esc(date().toISOString())}<br>Vimshottari: ${esc(d.dasha.map(x=>x.level+' '+x.lord).join(' / ')||'Unavailable')}</div>
   <div class="sbc-stats"><div><span>Mapped anchors</span><strong>${d.anchors.filter(a=>a.cell).length}/5</strong></div><div><span>Transit contacts</span><strong>${d.evidence.length}</strong></div><div><span>Dasha active</span><strong>${active}</strong></div></div>
   ${mode==='business'?'<div id="sbcDailyMarketHost"></div>':''}
@@ -196,6 +202,8 @@ function mount(container,{targetDate=new Date(),endDate=null,scope='',mode='pred
   <div class="sbc-controls">${V.controls()}</div>${V.legend()}
   <div class="sbc-grid-scroll"><div class="sbc-grid-caption">EAST · NE upper left / SE upper right · clockwise nakshatra sequence</div><div id="sbcFrame"></div><div class="sbc-grid-caption">WEST · NW lower left / SW lower right · North left / South right</div></div>
   <p class="sbc-muted">Outer bands: D1 Rashi number, D9 Navamsa sign number, Pada (1–4), name syllable; tags N/T/PN/PT show occupied quarters. Lord colours are independent of benefic/malefic Tara and current contact badges. Yellow inset = birth Panchka.</p>
+  `);
+  $('sbcChartBottom').innerHTML=scopeMarkup(`
   <div id="sbcTaraMatrix"></div>
   <div id="sbcVideoCheck">${V.transcript(d)}</div>
   <div id="sbcCellDetail" class="sbc-cell-detail" role="status">Select a cell to inspect its contacts and planetary placements.</div>
@@ -217,6 +225,9 @@ function mount(container,{targetDate=new Date(),endDate=null,scope='',mode='pred
   <label class="sbc-filter-label">Mechanism <select id="sbcMechanism"><option value="">All mechanisms</option>${[...new Set(d.evidence.map(e=>e.mechanism))].map(m=>`<option>${esc(m)}</option>`).join('')}</select></label>
   <div id="sbcEvidence"></div>
   <details class="sbc-details"><summary>Planetary positions, motion and dignity</summary>${table(['Planet','Sidereal °','Star / pada','Navamsa (D9)','Grid star','Speed °/day','Vedha motion','Nature','Dignity','Sign relation / Bala','Traditional effect units'],d.points.map(p=>[p.planet,p.sid.toFixed(4),p.name+' P'+p.pada,E.padaNavamsas(p.name)[p.pada-1]?.navamsa||'—',p.gridStar,p.speed===null?'Unavailable':p.speed.toFixed(4),p.motion,p.nature,p.dignity+' ×'+p.multiplier,p.strength?p.strength.relation+' / '+p.strength.base+'%':'—',p.strength?.weighted??'—']))}</details>
+  <h4>Exact Pada Vedha · target audit</h4>
+  <p class="sbc-muted">Front-only mirrored quarters (P1↔P4, P2↔P3). Star-level diagonal contacts and occupancy are separate. Unresolved does not mean safe.</p>
+  ${table(['Target','Quarter','D9 sign no.','Nature','Exact front ray','Different quarter','Unresolved star-only','Same-quarter occupancy','Coverage'],[{role:'Birth Janma',target:d.moon},{role:'88th birth quarter',target:d.p88},{role:'Transit Moon',target:d.points.find(x=>x.planet==='Moon')},...d.natalPoints.map(p=>({role:'Natal '+p.planet,target:p}))].map(({role,target})=>{const q=E.padaAudit(d,target);return [role,(q.targetStar||'—')+' P'+(q.targetPada??'—'),q.navamsa??'—',q.grade,q.exact.map(r=>r.planet+' '+r.nature).join(', ')||'—',q.otherQuarter.map(r=>r.planet+' P'+r.targetPada).join(', ')||'—',q.starOnly.map(r=>r.planet+' '+r.direction).join(', ')||'—',q.occupancy.map(r=>r.planet).join(', ')||'—',q.coverage];}))}
   <details class="sbc-details"><summary>Exact front-quarter paths</summary>${table(['Planet','Target star','Target Pada','Navamsa sign no.','Status'],d.allRays.filter(x=>x.direction==='Front').map(x=>[x.planet,x.frontPada?.targetStar||'—',x.frontPada?.targetPada||'—',x.frontPada?.navamsa||'—',x.frontPada?.status==='calculated'?'Mirrored ordinary quarter':x.frontPada?.reason||'Not evaluated']))}<p>Front-quarter contacts refine star-level contacts, rather than independent confirmations. The cited Navamsa rule is front-only; diagonal contacts are star-level. The overlapping Abhijit span has no verified four-quarter degree mapping.</p></details>
   <details class="sbc-details"><summary>Latta, 88th Pada, sensitive stars and Sun Upagrahas</summary><p>Latta target is counted from each transit graha in the reference convention; earlier guide uses the equivalent Janma-based transit trigger. Reference Upagrahas use 28 stars per printed p.18 worked example. 88th pada: <strong>${esc(d.p88.name)} · P${d.p88.pada}</strong> (27-star inclusive count)</p>${table(['Latta planet','From star','Count / direction','Target star'],d.latta.map(x=>[x.planet,x.from||'Janma',x.offset+' '+(x.direction||'forward'),x.name]))}${table(['Sensitive point','Offset','Star'],d.sensitive.map(x=>[x.label,x.offset,x.name]))}${table(['Upagraha','Sun offset','Star'],d.upagrahas.map(x=>[x.name,x.offset,x.star]))}</details>
   <details class="sbc-details" id="sbcSymbolicSection"><summary>Reference Paksha / daily / moment symbolic chakra (Chapter 5)</summary><p class="sbc-muted">Separate traditional offset method: positions other than the selected Sun or Moon are symbolic, not Swiss Ephemeris transits. For fortnight mode select the first instant of the intended fortnight manually. This chart never contributes to actual transit, KP, daily or commodity calculations.</p><label>Symbolic chart <select id="sbcSymbolicKind"><option value="day">Daily · Moon seed (Table IX)</option><option value="fortnight">Fortnight · Sun seed (Table VIII)</option><option value="moment">Moment · Sun seed (Table X)</option></select></label><div id="sbcSymbolicResult"></div></details>
@@ -229,6 +240,7 @@ function mount(container,{targetDate=new Date(),endDate=null,scope='',mode='pred
   <div class="sbc-actions"><label>Until <input id="sbcTimelineEnd" type="date" value="${localInput(Math.min((endDate&&Number.isFinite(new Date(endDate).getTime()))?new Date(endDate).getTime():date().getTime()+7*86400000,date().getTime()+30*86400000)).slice(0,10)}"></label><label>Timing method <select id="sbcTimelineMode"><option value="boundaries">Boundary-assisted (1 sec brackets)</option><option value="sampled">Sampled (1 min brackets)</option></select></label><label>KP longitude boundaries <select id="sbcKPDepth"><option value="0">Off · SBC only</option><option value="2">KP sub-lord</option><option value="3">KP sub-sub-lord</option></select></label><label>Coarse step <select id="sbcTimelineStep"><option value="3600000">1 hour</option><option value="900000">15 minutes</option><option value="21600000">6 hours</option></select></label><button id="sbcTimelineRun" class="btn" type="button">Refine timeline</button><button id="sbcTimelineCancel" class="btn" type="button" disabled>Cancel</button></div><div id="sbcTimeline" aria-live="polite"></div>
   <details class="sbc-details"><summary>Source conventions and coverage (Rau & Choudhary / previous guide)</summary><ul>${[...d.gaps,...d.limits,'Abhijit grid span 276°40′ to 280°53′20″; offsets and padas use ordinary 27-star zodiac.','Name suggestions use explicit Devanagari/IAST and candidate Latin transliteration. Confirm the suggested grid cells; ambiguous name sounds are not assigned automatically.','Rau mode: Mars 46′11″, Mercury 113′32″, Jupiter 14′04″, Venus 75′42″, Saturn 7′45″ per day, strict greater-than. Moon is benefic on tithi 5–25 inclusive; Mercury is malefic with a malefic in the same ordinary pada.','Printed chart I weekday placement is used; printed prose table is inconsistent. No weekday is counted as Panchka.','Special corner and linked-letter Vedha are listed as separate contacts; strength units are not percentages of likelihood.','Measured convention uses direct speed above nominal mean (Mars 0.524, Mercury/Venus 0.986, Jupiter 0.0831, Saturn 0.0335 °/day). This threshold is an explicit working assumption, not a universally verified SBC rule.','Front ray hits opposite star only; fast/retro rays traverse diagonal cells. Luminaries/nodes cast all three.','Dignity uses sign-level exaltation/debilitation and retrograde multipliers descriptively.'].map(x=>'<li>'+esc(x)+'</li>').join('')}</ul><p>Sources: N.N. Krishna Rau &amp; V.B. Choudhary, <em>Sarvatobhadra Chakra</em>, 1962; 2013 edited version supplied by user (printed pp. 5–11, 18–20, 25, 31–32); supplied guide §§2–5 and screenshot; <a href="https://ayurastro.com/assets/sarvatobhadra-chakra-guide.pdf" target="_blank" rel="noopener">Abhijit placement convention</a>; <a href="https://www.panchang.now/guides/sarvatobhadra-chakra" target="_blank" rel="noopener">tithi/weekday mapping</a>; <a href="https://www.scribd.com/document/651620255/Mystics-of-Sarvatobhadra-Chakra-and-Astrological-Predictions-MK-Agarwal-Chi" target="_blank" rel="noopener">Agarwal p.35 front-quarter convention</a>.</p></details>`);
   const controls=['sbcPlanet','sbcShowRays','sbcShowNature','sbcShowSensitive','sbcShowNatal','sbcShowTransit','sbcShowPada','sbcShowNumbers','sbcShowTara','sbcChartTheme','sbcTaraPolicy'];
+  for(const [id,value] of savedControls){const el=$(id);if(!el)continue;if(el.type==='checkbox')el.checked=value;else if(Array.from(el.options||[]).some(o=>o.value===value))el.value=value;}if(kpWasOpen)$('sbcKPSection').open=true;
   controls.forEach(id=>$(id).addEventListener('change',drawGrid));$('sbcShowPartner')?.addEventListener('change',drawGrid);
   $('sbcActiveOnly').addEventListener('change',drawEvidence);$('sbcMechanism').addEventListener('change',drawEvidence);$('sbcNatureFilter').addEventListener('change',drawEvidence);
   $('sbcTimelineRun').addEventListener('click',scan);$('sbcTimelineCancel').addEventListener('click',()=>{seq++;$('sbcTimeline').textContent='Scan cancelled.';$('sbcTimelineRun').disabled=false;$('sbcTimelineCancel').disabled=true;});
@@ -366,7 +378,8 @@ function mount(container,{targetDate=new Date(),endDate=null,scope='',mode='pred
    });
   }catch(e){if(current())target.textContent='Timeline unavailable: '+e.message;}finally{if(current()){button.disabled=false;cancelButton.disabled=true;}}
  }
- $('sbcRecalculate').addEventListener('click',render);$('sbcNow').addEventListener('click',()=>{$('sbcDateTime').value=localInput(new Date());render();});
+ $('sbcRecalculate').addEventListener('click',render);$('sbcNow').addEventListener('click',()=>{selectedInstant=null;$('sbcDateTime').value=localInput(new Date());render();});
+ $('sbcDateTime').addEventListener('change',()=>{selectedInstant=null;ctx&&syncScrubber();});
  // Changes require analysis; mark existing results stale and hide them rather than silently displaying outdated data.
  ['sbcDateTime','sbcMotion','sbcAnchorBasis','sbcPartnerAnchorBasis','sbcSwara','sbcAkshara','sbcNature','sbcAbhijit','sbcPartnerSwara','sbcPartnerAkshara'].forEach(id=>$(id).addEventListener('change',stale));
  render();

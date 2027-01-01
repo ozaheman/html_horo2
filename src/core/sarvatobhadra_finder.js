@@ -14,14 +14,14 @@ const LORDS=['Mars','Venus','Mercury','Moon','Sun','Mercury','Venus','Mars','Jup
 const HOUSE_GROUPS=[
  {house:1,title:'Self / personal initiatives',activities:[['h1_start','Personal initiative','general']]},
  {house:2,title:'Family / resources',activities:[['h2_family','Family event','general'],['h2_accounts','Household accounts / records','general']]},
- {house:3,title:'Communication / short journeys',activities:[['h3_communication','Communication / document signing','general'],['h3_travel','Short journey','travel']]},
+ {house:3,title:'Communication / short journeys',activities:[['h3_communication','Communication / document signing','general'],['h3_business_meeting','Business meeting / client briefing','general'],['h3_tender','Tender / fee proposal submission','general'],['h3_travel','Short journey','travel']]},
  {house:4,title:'Property / home / vehicle',activities:[['h4_property','Property / home entry','house'],['h4_vehicle','Vehicle-related activity','general']]},
  {house:5,title:'Learning / creativity',activities:[['h5_education','Education / creative project','general']]},
  {house:6,title:'Service / routine work',activities:[['h6_service','Service / routine employment','job'],['h6_medical','Medical procedure · observation only','medical']]},
- {house:7,title:'Business / marriage / partnership',activities:[['h7_business','Business launch','business'],['h7_marriage','Marriage / wedding','marriage'],['h7_partnership','Partnership formation','business']]},
+ {house:7,title:'Business / marriage / partnership',activities:[['h7_business','Business launch','business'],['h7_marriage','Marriage / wedding','marriage'],['h7_partnership','Partnership formation','business'],['h7_contract_sign','Business contract signing','business']]},
  {house:8,title:'Research / documents',activities:[['h8_research','Research / investigation','general'],['h8_documents','Legacy documentation','general']]},
  {house:9,title:'Higher education / long journeys',activities:[['h9_study','Higher education','general'],['h9_travel','Long journey','travel']]},
- {house:10,title:'Career / profession',activities:[['h10_career','Career / joining a job','job'],['h10_work','Professional project launch','general']]},
+ {house:10,title:'Career / profession',activities:[['h10_career','Career / joining a job','job'],['h10_work','Professional project launch','general'],['h10_commence','Commercial commencement / mobilisation','business']]},
  {house:11,title:'Associations / networks',activities:[['h11_network','Networking / association','general']]},
  {house:12,title:'Retreat / foreign travel',activities:[['h12_retreat','Retreat / contemplation','general'],['h12_travel','Foreign journey','travel']]}
 ];
@@ -62,7 +62,7 @@ function motionReport(report,mode='requested'){
   return {...p,motion,dirs};
  });
  const allRays=points.flatMap(p=>p.dirs.flatMap(direction=>{
-  const path=E.rays(p.gridCell,direction);return path.length?[{planet:p.planet,direction,from:p.gridCell,path:path.map(c=>c.id),nature:p.nature,frontPada:direction==='Front'?E.frontPada(p,true):null}]:[];
+  const path=E.rays(p.gridCell,direction);return path.length?[{planet:p.planet,direction,from:p.gridCell,path:path.map(c=>c.id),nature:p.nature,frontPada:direction==='Front'?E.frontPada(p,report.convention?.abhijit!==false):null}]:[];
  }));
  return {...report,points,allRays,specialContacts:[]};
 }
@@ -117,7 +117,7 @@ function assess({report,at,place,asc,ascAt,event='business',motion='requested',n
  const varaGroup=vara?['Nanda','Bhadra','Nanda','Bhadra','Jaya','Rikta','Purna'][vara.index]:null;
  const pillars=[target('Event Nakshatra',base.moon.name,cell(moon.gridStar,'nakshatra')),target('Event Tithi',tithi.paksha+' '+tithi.withinPaksha+' · '+tithi.group,tithi.cell),target('Event Vara',vara?vara.name+' · '+varaGroup:'Unavailable',cell(varaGroup,'tithi')),target('Event Rashi',base.moon.rashi,cell(base.moon.rashi,'rashi')),target('Event Navamsa',base.moon.navamsa,cell(base.moon.navamsa,'rashi'),base.exact),target('Birth Janma Nakshatra',janmaGrid||'Not specified',cell(janmaGrid,'nakshatra')),target('Name Nakshatra',name?name.star+' P'+name.pada:'Not confirmed',name?.cell),target('Name Rashi (mapped)',name?.rashi||'Unmapped',cell(name?.rashi,'rashi')),target('Name consonant',name?.akshara?E.cells.find(c=>c.id===name.akshara)?.referenceLabel:'Unmapped',name?.akshara),target('Name vowel',name?.swara?E.cells.find(c=>c.id===name.swara)?.referenceLabel:'Unmapped',name?.swara)];
  const sensitive=Object.entries(SENSITIVE).map(([n,label])=>{const star=janma===null?null:E.nakshatras27[mod(janma+Number(n)-1,27)];return {...target(label+' ('+n+')',star||'Janma unknown',cell(star,'nakshatra')),offset:Number(n)};});
- const ordinary=E.nak(moon.sid,false),tara=janma===null?null:X.tara(janma,ordinary.index),nameTara=name?X.tara(name.index,ordinary.index):null;
+ const ordinary=E.nak(moon.sid,false),quarterTargets=[{role:'Event Moon pada',target:{...ordinary,gridStar:moon.gridStar}},{role:'Birth Janma pada',target:janmaBasis==='profile'?report.moon:null},{role:'Verified name pada',target:name?{index:name.index,name:name.star,pada:name.pada,gridStar:name.star}:null},{role:'88th birth pada',target:janmaBasis==='profile'?E.pada88(report.moon):null}].map(x=>({role:x.role,...E.padaAudit(working,x.target,nature.by)})),tara=janma===null?null:X.tara(janma,ordinary.index),nameTara=name?X.tara(name.index,ordinary.index):null;
  const excludedTara=t=>t&&[0,2,4,6].includes((t.count-1)%9);
  const watched=[{role:'Event Moon',star:base.moon.name,ordinary:ordinary.name},...(janmaStar?[{role:'Janma',star:janmaGrid,ordinary:janmaStar}]:[]),...(name?[{role:'Name',star:name.star,ordinary:name.star}]:[])];
  const hitRoles=(star,ordinaryStar=star)=>watched.filter(w=>w.star===star||w.ordinary===ordinaryStar).map(w=>w.role);
@@ -127,6 +127,9 @@ function assess({report,at,place,asc,ascAt,event='business',motion='requested',n
  const timedBase=timePoints(at,place,ascAt,{cache,sunriseProvider,mandi});const timed={...timedBase,points:timedBase.points.map(x=>({...x,targets:x.star?hitRoles(x.star,x.ordinary):[]}))};
  const checks=[];const add=(group,label,status,evidence)=>checks.push({group,label,status,evidence});
  for(const c of pillars)add('Protected pillars',c.role,c.status,c.value+' · adverse: '+short(c.malefics)+' · supportive: '+short(c.benefics));
+ for(const q of quarterTargets){const status=q.role==='88th birth pada'?q.status==='blocked'?'conditional':q.status==='unknown'?'note':'clear':q.status==='unknown'?'conditional':q.status;
+  add('Pada Vedha',q.role,status,(q.targetStar||'Unspecified')+' P'+(q.targetPada??'—')+' · exact: '+short(q.exact.map(x=>x.planet+' '+x.nature))+' · other quarters: '+short(q.otherQuarter.map(x=>x.planet+' P'+x.targetPada))+' · unresolved star-only: '+short(q.starOnly.map(x=>x.planet+' '+x.direction))+' · '+q.coverage);}
+
  // Use six specified offsets (27 ordinary count from Janma), not a reversed count or 28-star variant.
  for(const c of sensitive)add('Sensitive stars',c.role,c.status,c.value+' · adverse: '+short(c.malefics)+' · supportive: '+short(c.benefics));
  add('Tara','Birth → event Moon',!tara?'unknown':excludedTara(tara)?'blocked':'clear',tara?tara.name+' · count '+tara.count:'Confirmed birth Nakshatra required');
@@ -135,7 +138,7 @@ function assess({report,at,place,asc,ascAt,event='business',motion='requested',n
  add('Latta','Directional graha Latta (27 stars)',lhit.length?'blocked':latta.length===9?'clear':'unknown',short(lhit.map(x=>x.planet+' → '+x.name+' ('+x.targets.join('/')+')')));
  add('Upagraha','Solar sensitive offsets ('+solarCycle+' stars)',shit.length?'blocked':solar.length===8?'clear':'unknown',short(shit.map(x=>x.name+' → '+x.star+' ('+x.targets.join('/')+')')));
  add('Upagraha','Event Gulika and selected Mandi star occupancy',thit.length?'blocked':timed.status==='calculated'?'clear':'unknown',thit.length?short(thit.map(x=>x.name+' → '+x.star+' ('+x.targets.join('/')+')')):timed.reason);
- for(const r of base.rules)if(r.group!=='SBC'&&r.label!=='Birth-relative Navatara exclusion')add(r.group,r.label,r.status,r.evidence);
+ for(const r of base.rules)if(r.group!=='SBC'&&r.group!=='Pada Vedha'&&r.label!=='Birth-relative Navatara exclusion')add(r.group,r.label,r.status,r.evidence);
  const exclusion=base.rules.find(r=>r.label==='Current Moon star excluded');if(exclusion)add('SBC','Akrant / Bhukta / Bhogya & adverse star Vedha',exclusion.status,exclusion.evidence);
  if(event==='marriage'){
   add('Marriage','Bharani exclusion (supplied example)',base.moon.name==='Bharani'?'blocked':'clear',base.moon.name);
@@ -158,7 +161,7 @@ function assess({report,at,place,asc,ascAt,event='business',motion='requested',n
  const adverse=intensity.filter(h=>h.nature==='challenging').reduce((s,h)=>s+h.weight,0),support=intensity.filter(h=>h.nature==='supportive').length;
  const blocked=checks.filter(x=>x.status==='blocked'),unknown=checks.filter(x=>x.status==='unknown'),conditional=checks.filter(x=>x.status==='conditional');
  const status=blocked.length?'blocked':unknown.length||!base.ready?'unknown':conditional.length?'conditional':'clear';
- return {status,event,at,place,base,panchanga:base.panchanga,moon:base.moon,ascSign:base.ascSign,janmaStar,janmaGrid,name,tara,nameTara,pillars,sensitive,latta,solar,timed,checks,blocked,unknown,conditional,intensity:{adverse,support,unique:intensity.length},motion,solarCycle,points:working.points,protectedCells:[...protectedCells],reason:'Traditional rule screen only; no listed veto means no implemented veto was detected, not guaranteed outcome.'};
+ return {status,event,at,place,base,panchanga:base.panchanga,moon:base.moon,ascSign:base.ascSign,janmaStar,janmaGrid,name,tara,nameTara,pillars,quarterTargets,sensitive,latta,solar,timed,checks,blocked,unknown,conditional,intensity:{adverse,support,unique:intensity.length},motion,solarCycle,points:working.points,protectedCells:[...protectedCells],reason:'Traditional rule screen only; no listed veto means no implemented veto was detected, not guaranteed outcome.'};
 }
 
 // Calculate house-specific contacts from already computed SBC rows. Birth and event

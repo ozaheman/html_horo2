@@ -1,0 +1,3158 @@
+[
+  {
+    "profile": "Native A",
+    "date": "2010-06-01",
+    "id": "life:marriage",
+    "label": "Marriage ceremony / relationship commitments",
+    "lords": [
+      "Venus",
+      "Rahu",
+      "Sun",
+      "Rahu"
+    ],
+    "status": "user-reported, not externally verified",
+    "rules": {
+      "anchor": {
+        "state": "natal-not-matched",
+        "natal": {
+          "csl": "Moon",
+          "nl": "Mercury",
+          "sl": "Mercury",
+          "ssl": "Sun",
+          "sets": {
+            "combined": [
+              1,
+              2,
+              4
+            ],
+            "starHouses": [
+              1,
+              4
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              2,
+              3,
+              4
+            ]
+          },
+          "core": [
+            2,
+            7,
+            11
+          ]
+        },
+        "promise": false,
+        "nh": [
+          2
+        ],
+        "eligible": true,
+        "md": [
+          2
+        ],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Venus",
+            "set": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Rahu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Sun",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Rahu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          }
+        ],
+        "core": [
+          2
+        ],
+        "op": [
+          1
+        ],
+        "missing": [
+          7,
+          11
+        ],
+        "complete": false,
+        "net": 0
+      },
+      "full": {
+        "state": "natal-not-matched",
+        "natal": {
+          "csl": "Moon",
+          "nl": "Mercury",
+          "sl": "Mercury",
+          "ssl": "Sun",
+          "sets": {
+            "combined": [
+              1,
+              2,
+              4
+            ],
+            "starHouses": [
+              1,
+              4
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              2,
+              3,
+              4
+            ]
+          },
+          "core": [
+            2,
+            7,
+            11
+          ]
+        },
+        "promise": false,
+        "nh": [
+          2
+        ],
+        "eligible": true,
+        "md": [
+          2
+        ],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Venus",
+            "set": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Rahu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Sun",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Rahu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          }
+        ],
+        "core": [
+          2
+        ],
+        "op": [
+          1
+        ],
+        "missing": [
+          7,
+          11
+        ],
+        "complete": false,
+        "net": 0
+      },
+      "any": {
+        "state": "partial",
+        "natal": {
+          "csl": "Moon",
+          "nl": "Mercury",
+          "sl": "Mercury",
+          "ssl": "Sun",
+          "sets": {
+            "combined": [
+              1,
+              2,
+              4
+            ],
+            "starHouses": [
+              1,
+              4
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              2,
+              3,
+              4
+            ]
+          },
+          "core": [
+            2,
+            7,
+            11
+          ]
+        },
+        "promise": true,
+        "nh": [
+          2
+        ],
+        "eligible": true,
+        "md": [
+          2
+        ],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Venus",
+            "set": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Rahu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Sun",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Rahu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          }
+        ],
+        "core": [
+          2
+        ],
+        "op": [
+          1
+        ],
+        "missing": [
+          7,
+          11
+        ],
+        "complete": false,
+        "net": 0
+      }
+    }
+  },
+  {
+    "profile": "Native A",
+    "date": "2010-11-18",
+    "id": "life:marriage",
+    "label": "Marriage ceremony / relationship commitments",
+    "lords": [
+      "Venus",
+      "Rahu",
+      "Mars",
+      "Ketu"
+    ],
+    "status": "user-reported, not externally verified",
+    "rules": {
+      "anchor": {
+        "state": "natal-not-matched",
+        "natal": {
+          "csl": "Moon",
+          "nl": "Mercury",
+          "sl": "Mercury",
+          "ssl": "Sun",
+          "sets": {
+            "combined": [
+              1,
+              2,
+              4
+            ],
+            "starHouses": [
+              1,
+              4
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              2,
+              3,
+              4
+            ]
+          },
+          "core": [
+            2,
+            7,
+            11
+          ]
+        },
+        "promise": false,
+        "nh": [
+          2
+        ],
+        "eligible": true,
+        "md": [
+          2
+        ],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Venus",
+            "set": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Rahu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Mars",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Ketu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          }
+        ],
+        "core": [
+          2
+        ],
+        "op": [
+          1
+        ],
+        "missing": [
+          7,
+          11
+        ],
+        "complete": false,
+        "net": 0
+      },
+      "full": {
+        "state": "natal-not-matched",
+        "natal": {
+          "csl": "Moon",
+          "nl": "Mercury",
+          "sl": "Mercury",
+          "ssl": "Sun",
+          "sets": {
+            "combined": [
+              1,
+              2,
+              4
+            ],
+            "starHouses": [
+              1,
+              4
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              2,
+              3,
+              4
+            ]
+          },
+          "core": [
+            2,
+            7,
+            11
+          ]
+        },
+        "promise": false,
+        "nh": [
+          2
+        ],
+        "eligible": true,
+        "md": [
+          2
+        ],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Venus",
+            "set": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Rahu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Mars",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Ketu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          }
+        ],
+        "core": [
+          2
+        ],
+        "op": [
+          1
+        ],
+        "missing": [
+          7,
+          11
+        ],
+        "complete": false,
+        "net": 0
+      },
+      "any": {
+        "state": "partial",
+        "natal": {
+          "csl": "Moon",
+          "nl": "Mercury",
+          "sl": "Mercury",
+          "ssl": "Sun",
+          "sets": {
+            "combined": [
+              1,
+              2,
+              4
+            ],
+            "starHouses": [
+              1,
+              4
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              2,
+              3,
+              4
+            ]
+          },
+          "core": [
+            2,
+            7,
+            11
+          ]
+        },
+        "promise": true,
+        "nh": [
+          2
+        ],
+        "eligible": true,
+        "md": [
+          2
+        ],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Venus",
+            "set": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Rahu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Mars",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Ketu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          }
+        ],
+        "core": [
+          2
+        ],
+        "op": [
+          1
+        ],
+        "missing": [
+          7,
+          11
+        ],
+        "complete": false,
+        "net": 0
+      }
+    }
+  },
+  {
+    "profile": "Native A",
+    "date": "2010-12-01",
+    "id": "life:job_change",
+    "label": "Professional role change",
+    "lords": [
+      "Venus",
+      "Rahu",
+      "Mars",
+      "Sun"
+    ],
+    "status": "month precision only — illustrative sample",
+    "rules": {
+      "anchor": {
+        "state": "natal-not-matched",
+        "natal": {
+          "csl": "Venus",
+          "nl": "Venus",
+          "sl": "Mercury",
+          "ssl": "Mars",
+          "sets": {
+            "combined": [
+              3,
+              5,
+              12
+            ],
+            "starHouses": [
+              3,
+              5,
+              12
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              1,
+              6,
+              7,
+              10,
+              11,
+              12
+            ]
+          },
+          "core": [
+            3,
+            6,
+            10,
+            12
+          ]
+        },
+        "promise": false,
+        "nh": [
+          3,
+          12
+        ],
+        "eligible": false,
+        "md": [],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Venus",
+            "set": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Rahu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Mars",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Sun",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          }
+        ],
+        "core": [
+          3,
+          12
+        ],
+        "op": [
+          5
+        ],
+        "missing": [
+          6,
+          10
+        ],
+        "complete": false,
+        "net": 1
+      },
+      "full": {
+        "state": "natal-not-matched",
+        "natal": {
+          "csl": "Venus",
+          "nl": "Venus",
+          "sl": "Mercury",
+          "ssl": "Mars",
+          "sets": {
+            "combined": [
+              3,
+              5,
+              12
+            ],
+            "starHouses": [
+              3,
+              5,
+              12
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              1,
+              6,
+              7,
+              10,
+              11,
+              12
+            ]
+          },
+          "core": [
+            3,
+            6,
+            10,
+            12
+          ]
+        },
+        "promise": false,
+        "nh": [
+          3,
+          12
+        ],
+        "eligible": false,
+        "md": [],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Venus",
+            "set": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Rahu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Mars",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Sun",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          }
+        ],
+        "core": [
+          3,
+          12
+        ],
+        "op": [
+          5
+        ],
+        "missing": [
+          6,
+          10
+        ],
+        "complete": false,
+        "net": 1
+      },
+      "any": {
+        "state": "md-no-match",
+        "natal": {
+          "csl": "Venus",
+          "nl": "Venus",
+          "sl": "Mercury",
+          "ssl": "Mars",
+          "sets": {
+            "combined": [
+              3,
+              5,
+              12
+            ],
+            "starHouses": [
+              3,
+              5,
+              12
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              1,
+              6,
+              7,
+              10,
+              11,
+              12
+            ]
+          },
+          "core": [
+            3,
+            6,
+            10,
+            12
+          ]
+        },
+        "promise": true,
+        "nh": [
+          3,
+          12
+        ],
+        "eligible": false,
+        "md": [],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Venus",
+            "set": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Rahu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Mars",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Sun",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          }
+        ],
+        "core": [
+          3,
+          12
+        ],
+        "op": [
+          5
+        ],
+        "missing": [
+          6,
+          10
+        ],
+        "complete": false,
+        "net": 1
+      }
+    }
+  },
+  {
+    "profile": "Native A",
+    "date": "2013-05-13",
+    "id": "income:vehicle_buy",
+    "label": "Vehicle purchase",
+    "lords": [
+      "Venus",
+      "Jupiter",
+      "Rahu",
+      "Saturn"
+    ],
+    "status": "user-reported, not externally verified",
+    "rules": {
+      "anchor": {
+        "state": "natal-not-matched",
+        "natal": {
+          "csl": "Venus",
+          "nl": "Venus",
+          "sl": "Mercury",
+          "ssl": "Mars",
+          "sets": {
+            "combined": [
+              3,
+              5,
+              12
+            ],
+            "starHouses": [
+              3,
+              5,
+              12
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              1,
+              6,
+              7,
+              10,
+              11,
+              12
+            ]
+          },
+          "core": [
+            4,
+            9,
+            11,
+            12
+          ]
+        },
+        "promise": false,
+        "nh": [
+          12
+        ],
+        "eligible": true,
+        "md": [
+          4
+        ],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Venus",
+            "set": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Jupiter",
+            "set": [
+              2,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Rahu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Saturn",
+            "set": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "core": [
+          4,
+          9,
+          12
+        ],
+        "op": [
+          3,
+          8
+        ],
+        "missing": [
+          11
+        ],
+        "complete": false,
+        "net": 1
+      },
+      "full": {
+        "state": "natal-not-matched",
+        "natal": {
+          "csl": "Venus",
+          "nl": "Venus",
+          "sl": "Mercury",
+          "ssl": "Mars",
+          "sets": {
+            "combined": [
+              3,
+              5,
+              12
+            ],
+            "starHouses": [
+              3,
+              5,
+              12
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              1,
+              6,
+              7,
+              10,
+              11,
+              12
+            ]
+          },
+          "core": [
+            4,
+            9,
+            11,
+            12
+          ]
+        },
+        "promise": false,
+        "nh": [
+          12
+        ],
+        "eligible": true,
+        "md": [
+          4
+        ],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Venus",
+            "set": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Jupiter",
+            "set": [
+              2,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Rahu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Saturn",
+            "set": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "core": [
+          4,
+          9,
+          12
+        ],
+        "op": [
+          3,
+          8
+        ],
+        "missing": [
+          11
+        ],
+        "complete": false,
+        "net": 1
+      },
+      "any": {
+        "state": "partial",
+        "natal": {
+          "csl": "Venus",
+          "nl": "Venus",
+          "sl": "Mercury",
+          "ssl": "Mars",
+          "sets": {
+            "combined": [
+              3,
+              5,
+              12
+            ],
+            "starHouses": [
+              3,
+              5,
+              12
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              1,
+              6,
+              7,
+              10,
+              11,
+              12
+            ]
+          },
+          "core": [
+            4,
+            9,
+            11,
+            12
+          ]
+        },
+        "promise": true,
+        "nh": [
+          12
+        ],
+        "eligible": true,
+        "md": [
+          4
+        ],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Venus",
+            "set": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Jupiter",
+            "set": [
+              2,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Rahu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Saturn",
+            "set": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "core": [
+          4,
+          9,
+          12
+        ],
+        "op": [
+          3,
+          8
+        ],
+        "missing": [
+          11
+        ],
+        "complete": false,
+        "net": 1
+      }
+    }
+  },
+  {
+    "profile": "Native A",
+    "date": "2015-07-13",
+    "id": "life:children",
+    "label": "Childbirth / family expansion — family theme only",
+    "lords": [
+      "Venus",
+      "Saturn",
+      "Moon",
+      "Jupiter"
+    ],
+    "status": "record only",
+    "rules": {
+      "anchor": {
+        "state": "record",
+        "natal": null,
+        "complete": null
+      },
+      "full": {
+        "state": "record",
+        "natal": null,
+        "complete": null
+      },
+      "any": {
+        "state": "record",
+        "natal": null,
+        "complete": null
+      }
+    }
+  },
+  {
+    "profile": "Native A",
+    "date": "2025-06-25",
+    "id": "life:business_launch",
+    "label": "Business development / new venture",
+    "lords": [
+      "Sun",
+      "Ketu",
+      "Venus",
+      "Saturn"
+    ],
+    "status": "user-reported, not externally verified",
+    "rules": {
+      "anchor": {
+        "state": "natal-not-matched",
+        "natal": {
+          "csl": "Moon",
+          "nl": "Mercury",
+          "sl": "Mercury",
+          "ssl": "Sun",
+          "sets": {
+            "combined": [
+              1,
+              2,
+              4
+            ],
+            "starHouses": [
+              1,
+              4
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              2,
+              3,
+              4
+            ]
+          },
+          "core": [
+            2,
+            7,
+            10
+          ]
+        },
+        "promise": false,
+        "nh": [
+          2
+        ],
+        "eligible": false,
+        "md": [],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Sun",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Ketu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Venus",
+            "set": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Saturn",
+            "set": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "core": [
+          2
+        ],
+        "op": [
+          5,
+          12
+        ],
+        "missing": [
+          7,
+          10
+        ],
+        "complete": false,
+        "net": -1
+      },
+      "full": {
+        "state": "natal-not-matched",
+        "natal": {
+          "csl": "Moon",
+          "nl": "Mercury",
+          "sl": "Mercury",
+          "ssl": "Sun",
+          "sets": {
+            "combined": [
+              1,
+              2,
+              4
+            ],
+            "starHouses": [
+              1,
+              4
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              2,
+              3,
+              4
+            ]
+          },
+          "core": [
+            2,
+            7,
+            10
+          ]
+        },
+        "promise": false,
+        "nh": [
+          2
+        ],
+        "eligible": false,
+        "md": [],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Sun",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Ketu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Venus",
+            "set": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Saturn",
+            "set": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "core": [
+          2
+        ],
+        "op": [
+          5,
+          12
+        ],
+        "missing": [
+          7,
+          10
+        ],
+        "complete": false,
+        "net": -1
+      },
+      "any": {
+        "state": "md-no-match",
+        "natal": {
+          "csl": "Moon",
+          "nl": "Mercury",
+          "sl": "Mercury",
+          "ssl": "Sun",
+          "sets": {
+            "combined": [
+              1,
+              2,
+              4
+            ],
+            "starHouses": [
+              1,
+              4
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              2,
+              3,
+              4
+            ]
+          },
+          "core": [
+            2,
+            7,
+            10
+          ]
+        },
+        "promise": true,
+        "nh": [
+          2
+        ],
+        "eligible": false,
+        "md": [],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Sun",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Ketu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Venus",
+            "set": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Saturn",
+            "set": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "core": [
+          2
+        ],
+        "op": [
+          5,
+          12
+        ],
+        "missing": [
+          7,
+          10
+        ],
+        "complete": false,
+        "net": -1
+      }
+    }
+  },
+  {
+    "profile": "Native A",
+    "date": "2025-07-05",
+    "id": "life:job_change",
+    "label": "Professional role change",
+    "lords": [
+      "Sun",
+      "Ketu",
+      "Sun",
+      "Jupiter"
+    ],
+    "status": "user-reported, not externally verified",
+    "rules": {
+      "anchor": {
+        "state": "natal-not-matched",
+        "natal": {
+          "csl": "Venus",
+          "nl": "Venus",
+          "sl": "Mercury",
+          "ssl": "Mars",
+          "sets": {
+            "combined": [
+              3,
+              5,
+              12
+            ],
+            "starHouses": [
+              3,
+              5,
+              12
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              1,
+              6,
+              7,
+              10,
+              11,
+              12
+            ]
+          },
+          "core": [
+            3,
+            6,
+            10,
+            12
+          ]
+        },
+        "promise": false,
+        "nh": [
+          3,
+          12
+        ],
+        "eligible": true,
+        "md": [
+          3,
+          12
+        ],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Sun",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Ketu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Sun",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Jupiter",
+            "set": [
+              2,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "core": [
+          3,
+          10,
+          12
+        ],
+        "op": [
+          5,
+          8,
+          9
+        ],
+        "missing": [
+          6
+        ],
+        "complete": false,
+        "net": 0
+      },
+      "full": {
+        "state": "natal-not-matched",
+        "natal": {
+          "csl": "Venus",
+          "nl": "Venus",
+          "sl": "Mercury",
+          "ssl": "Mars",
+          "sets": {
+            "combined": [
+              3,
+              5,
+              12
+            ],
+            "starHouses": [
+              3,
+              5,
+              12
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              1,
+              6,
+              7,
+              10,
+              11,
+              12
+            ]
+          },
+          "core": [
+            3,
+            6,
+            10,
+            12
+          ]
+        },
+        "promise": false,
+        "nh": [
+          3,
+          12
+        ],
+        "eligible": true,
+        "md": [
+          3,
+          12
+        ],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Sun",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Ketu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Sun",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Jupiter",
+            "set": [
+              2,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "core": [
+          3,
+          10,
+          12
+        ],
+        "op": [
+          5,
+          8,
+          9
+        ],
+        "missing": [
+          6
+        ],
+        "complete": false,
+        "net": 0
+      },
+      "any": {
+        "state": "partial",
+        "natal": {
+          "csl": "Venus",
+          "nl": "Venus",
+          "sl": "Mercury",
+          "ssl": "Mars",
+          "sets": {
+            "combined": [
+              3,
+              5,
+              12
+            ],
+            "starHouses": [
+              3,
+              5,
+              12
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              1,
+              6,
+              7,
+              10,
+              11,
+              12
+            ]
+          },
+          "core": [
+            3,
+            6,
+            10,
+            12
+          ]
+        },
+        "promise": true,
+        "nh": [
+          3,
+          12
+        ],
+        "eligible": true,
+        "md": [
+          3,
+          12
+        ],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Sun",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Ketu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Sun",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Jupiter",
+            "set": [
+              2,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "core": [
+          3,
+          10,
+          12
+        ],
+        "op": [
+          5,
+          8,
+          9
+        ],
+        "missing": [
+          6
+        ],
+        "complete": false,
+        "net": 0
+      }
+    }
+  },
+  {
+    "profile": "Native A",
+    "date": "2025-10-07",
+    "id": "life:business_launch",
+    "label": "Business development / new venture",
+    "lords": [
+      "Sun",
+      "Ketu",
+      "Mercury",
+      "Saturn"
+    ],
+    "status": "start of user-reported license range — illustrative sample",
+    "rules": {
+      "anchor": {
+        "state": "natal-not-matched",
+        "natal": {
+          "csl": "Moon",
+          "nl": "Mercury",
+          "sl": "Mercury",
+          "ssl": "Sun",
+          "sets": {
+            "combined": [
+              1,
+              2,
+              4
+            ],
+            "starHouses": [
+              1,
+              4
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              2,
+              3,
+              4
+            ]
+          },
+          "core": [
+            2,
+            7,
+            10
+          ]
+        },
+        "promise": false,
+        "nh": [
+          2
+        ],
+        "eligible": false,
+        "md": [],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Sun",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Ketu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Mercury",
+            "set": [
+              2,
+              4
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Saturn",
+            "set": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "core": [
+          2
+        ],
+        "op": [
+          5,
+          12
+        ],
+        "missing": [
+          7,
+          10
+        ],
+        "complete": false,
+        "net": -1
+      },
+      "full": {
+        "state": "natal-not-matched",
+        "natal": {
+          "csl": "Moon",
+          "nl": "Mercury",
+          "sl": "Mercury",
+          "ssl": "Sun",
+          "sets": {
+            "combined": [
+              1,
+              2,
+              4
+            ],
+            "starHouses": [
+              1,
+              4
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              2,
+              3,
+              4
+            ]
+          },
+          "core": [
+            2,
+            7,
+            10
+          ]
+        },
+        "promise": false,
+        "nh": [
+          2
+        ],
+        "eligible": false,
+        "md": [],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Sun",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Ketu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Mercury",
+            "set": [
+              2,
+              4
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Saturn",
+            "set": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "core": [
+          2
+        ],
+        "op": [
+          5,
+          12
+        ],
+        "missing": [
+          7,
+          10
+        ],
+        "complete": false,
+        "net": -1
+      },
+      "any": {
+        "state": "md-no-match",
+        "natal": {
+          "csl": "Moon",
+          "nl": "Mercury",
+          "sl": "Mercury",
+          "ssl": "Sun",
+          "sets": {
+            "combined": [
+              1,
+              2,
+              4
+            ],
+            "starHouses": [
+              1,
+              4
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              2,
+              3,
+              4
+            ]
+          },
+          "core": [
+            2,
+            7,
+            10
+          ]
+        },
+        "promise": true,
+        "nh": [
+          2
+        ],
+        "eligible": false,
+        "md": [],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Sun",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Ketu",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Mercury",
+            "set": [
+              2,
+              4
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Saturn",
+            "set": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "core": [
+          2
+        ],
+        "op": [
+          5,
+          12
+        ],
+        "missing": [
+          7,
+          10
+        ],
+        "complete": false,
+        "net": -1
+      }
+    }
+  },
+  {
+    "profile": "Native A",
+    "date": "2026-01-26",
+    "id": "life:business_launch",
+    "label": "Business development / new venture",
+    "lords": [
+      "Sun",
+      "Venus",
+      "Moon",
+      "Sun"
+    ],
+    "status": "user-reported, not externally verified",
+    "rules": {
+      "anchor": {
+        "state": "natal-not-matched",
+        "natal": {
+          "csl": "Moon",
+          "nl": "Mercury",
+          "sl": "Mercury",
+          "ssl": "Sun",
+          "sets": {
+            "combined": [
+              1,
+              2,
+              4
+            ],
+            "starHouses": [
+              1,
+              4
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              2,
+              3,
+              4
+            ]
+          },
+          "core": [
+            2,
+            7,
+            10
+          ]
+        },
+        "promise": false,
+        "nh": [
+          2
+        ],
+        "eligible": false,
+        "md": [],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Sun",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Venus",
+            "set": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Moon",
+            "set": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Sun",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          }
+        ],
+        "core": [
+          2
+        ],
+        "op": [
+          5,
+          12
+        ],
+        "missing": [
+          7,
+          10
+        ],
+        "complete": false,
+        "net": -1
+      },
+      "full": {
+        "state": "natal-not-matched",
+        "natal": {
+          "csl": "Moon",
+          "nl": "Mercury",
+          "sl": "Mercury",
+          "ssl": "Sun",
+          "sets": {
+            "combined": [
+              1,
+              2,
+              4
+            ],
+            "starHouses": [
+              1,
+              4
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              2,
+              3,
+              4
+            ]
+          },
+          "core": [
+            2,
+            7,
+            10
+          ]
+        },
+        "promise": false,
+        "nh": [
+          2
+        ],
+        "eligible": false,
+        "md": [],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Sun",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Venus",
+            "set": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Moon",
+            "set": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Sun",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          }
+        ],
+        "core": [
+          2
+        ],
+        "op": [
+          5,
+          12
+        ],
+        "missing": [
+          7,
+          10
+        ],
+        "complete": false,
+        "net": -1
+      },
+      "any": {
+        "state": "md-no-match",
+        "natal": {
+          "csl": "Moon",
+          "nl": "Mercury",
+          "sl": "Mercury",
+          "ssl": "Sun",
+          "sets": {
+            "combined": [
+              1,
+              2,
+              4
+            ],
+            "starHouses": [
+              1,
+              4
+            ],
+            "subHouses": [
+              1,
+              2,
+              4
+            ],
+            "sslHouses": [
+              2,
+              3,
+              4
+            ]
+          },
+          "core": [
+            2,
+            7,
+            10
+          ]
+        },
+        "promise": true,
+        "nh": [
+          2
+        ],
+        "eligible": false,
+        "md": [],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Sun",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Venus",
+            "set": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Moon",
+            "set": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Sun",
+            "set": [
+              3,
+              5,
+              12
+            ]
+          }
+        ],
+        "core": [
+          2
+        ],
+        "op": [
+          5,
+          12
+        ],
+        "missing": [
+          7,
+          10
+        ],
+        "complete": false,
+        "net": -1
+      }
+    }
+  },
+  {
+    "profile": "Native B",
+    "date": "2010-06-01",
+    "id": "life:marriage",
+    "label": "Marriage ceremony / relationship commitments",
+    "lords": [
+      "Mars",
+      "Ketu",
+      "Ketu",
+      "Rahu"
+    ],
+    "status": "user-reported, not externally verified",
+    "rules": {
+      "anchor": {
+        "state": "match",
+        "natal": {
+          "csl": "Jupiter",
+          "nl": "Moon",
+          "sl": "Venus",
+          "ssl": "Rahu",
+          "sets": {
+            "combined": [
+              2,
+              4,
+              7,
+              10,
+              11
+            ],
+            "starHouses": [
+              2,
+              11
+            ],
+            "subHouses": [
+              1,
+              4,
+              5,
+              12
+            ],
+            "sslHouses": [
+              1,
+              4,
+              8,
+              9
+            ]
+          },
+          "core": [
+            2,
+            7,
+            11
+          ]
+        },
+        "promise": true,
+        "nh": [
+          2,
+          7,
+          11
+        ],
+        "eligible": true,
+        "md": [
+          2,
+          7,
+          11
+        ],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Mars",
+            "set": [
+              2,
+              4,
+              7,
+              10,
+              11
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Ketu",
+            "set": [
+              1,
+              2,
+              4,
+              6,
+              11
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Ketu",
+            "set": [
+              1,
+              2,
+              4,
+              6,
+              11
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Rahu",
+            "set": [
+              2,
+              4,
+              8,
+              9,
+              11
+            ]
+          }
+        ],
+        "core": [
+          2,
+          7,
+          11
+        ],
+        "op": [
+          1,
+          6,
+          10
+        ],
+        "missing": [],
+        "complete": true,
+        "net": 0
+      },
+      "full": {
+        "state": "match",
+        "natal": {
+          "csl": "Jupiter",
+          "nl": "Moon",
+          "sl": "Venus",
+          "ssl": "Rahu",
+          "sets": {
+            "combined": [
+              2,
+              4,
+              7,
+              10,
+              11
+            ],
+            "starHouses": [
+              2,
+              11
+            ],
+            "subHouses": [
+              1,
+              4,
+              5,
+              12
+            ],
+            "sslHouses": [
+              1,
+              4,
+              8,
+              9
+            ]
+          },
+          "core": [
+            2,
+            7,
+            11
+          ]
+        },
+        "promise": true,
+        "nh": [
+          2,
+          7,
+          11
+        ],
+        "eligible": true,
+        "md": [
+          2,
+          7,
+          11
+        ],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Mars",
+            "set": [
+              2,
+              4,
+              7,
+              10,
+              11
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Ketu",
+            "set": [
+              1,
+              2,
+              4,
+              6,
+              11
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Ketu",
+            "set": [
+              1,
+              2,
+              4,
+              6,
+              11
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Rahu",
+            "set": [
+              2,
+              4,
+              8,
+              9,
+              11
+            ]
+          }
+        ],
+        "core": [
+          2,
+          7,
+          11
+        ],
+        "op": [
+          1,
+          6,
+          10
+        ],
+        "missing": [],
+        "complete": true,
+        "net": 0
+      },
+      "any": {
+        "state": "match",
+        "natal": {
+          "csl": "Jupiter",
+          "nl": "Moon",
+          "sl": "Venus",
+          "ssl": "Rahu",
+          "sets": {
+            "combined": [
+              2,
+              4,
+              7,
+              10,
+              11
+            ],
+            "starHouses": [
+              2,
+              11
+            ],
+            "subHouses": [
+              1,
+              4,
+              5,
+              12
+            ],
+            "sslHouses": [
+              1,
+              4,
+              8,
+              9
+            ]
+          },
+          "core": [
+            2,
+            7,
+            11
+          ]
+        },
+        "promise": true,
+        "nh": [
+          2,
+          7,
+          11
+        ],
+        "eligible": true,
+        "md": [
+          2,
+          7,
+          11
+        ],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Mars",
+            "set": [
+              2,
+              4,
+              7,
+              10,
+              11
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Ketu",
+            "set": [
+              1,
+              2,
+              4,
+              6,
+              11
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Ketu",
+            "set": [
+              1,
+              2,
+              4,
+              6,
+              11
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Rahu",
+            "set": [
+              2,
+              4,
+              8,
+              9,
+              11
+            ]
+          }
+        ],
+        "core": [
+          2,
+          7,
+          11
+        ],
+        "op": [
+          1,
+          6,
+          10
+        ],
+        "missing": [],
+        "complete": true,
+        "net": 0
+      }
+    }
+  },
+  {
+    "profile": "Native B",
+    "date": "2010-11-18",
+    "id": "life:marriage",
+    "label": "Marriage ceremony / relationship commitments",
+    "lords": [
+      "Mars",
+      "Venus",
+      "Venus",
+      "Rahu"
+    ],
+    "status": "user-reported, not externally verified",
+    "rules": {
+      "anchor": {
+        "state": "match",
+        "natal": {
+          "csl": "Jupiter",
+          "nl": "Moon",
+          "sl": "Venus",
+          "ssl": "Rahu",
+          "sets": {
+            "combined": [
+              2,
+              4,
+              7,
+              10,
+              11
+            ],
+            "starHouses": [
+              2,
+              11
+            ],
+            "subHouses": [
+              1,
+              4,
+              5,
+              12
+            ],
+            "sslHouses": [
+              1,
+              4,
+              8,
+              9
+            ]
+          },
+          "core": [
+            2,
+            7,
+            11
+          ]
+        },
+        "promise": true,
+        "nh": [
+          2,
+          7,
+          11
+        ],
+        "eligible": true,
+        "md": [
+          2,
+          7,
+          11
+        ],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Mars",
+            "set": [
+              2,
+              4,
+              7,
+              10,
+              11
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Venus",
+            "set": [
+              2,
+              4,
+              8,
+              9,
+              11
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Venus",
+            "set": [
+              2,
+              4,
+              8,
+              9,
+              11
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Rahu",
+            "set": [
+              2,
+              4,
+              8,
+              9,
+              11
+            ]
+          }
+        ],
+        "core": [
+          2,
+          7,
+          11
+        ],
+        "op": [
+          10
+        ],
+        "missing": [],
+        "complete": true,
+        "net": 2
+      },
+      "full": {
+        "state": "match",
+        "natal": {
+          "csl": "Jupiter",
+          "nl": "Moon",
+          "sl": "Venus",
+          "ssl": "Rahu",
+          "sets": {
+            "combined": [
+              2,
+              4,
+              7,
+              10,
+              11
+            ],
+            "starHouses": [
+              2,
+              11
+            ],
+            "subHouses": [
+              1,
+              4,
+              5,
+              12
+            ],
+            "sslHouses": [
+              1,
+              4,
+              8,
+              9
+            ]
+          },
+          "core": [
+            2,
+            7,
+            11
+          ]
+        },
+        "promise": true,
+        "nh": [
+          2,
+          7,
+          11
+        ],
+        "eligible": true,
+        "md": [
+          2,
+          7,
+          11
+        ],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Mars",
+            "set": [
+              2,
+              4,
+              7,
+              10,
+              11
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Venus",
+            "set": [
+              2,
+              4,
+              8,
+              9,
+              11
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Venus",
+            "set": [
+              2,
+              4,
+              8,
+              9,
+              11
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Rahu",
+            "set": [
+              2,
+              4,
+              8,
+              9,
+              11
+            ]
+          }
+        ],
+        "core": [
+          2,
+          7,
+          11
+        ],
+        "op": [
+          10
+        ],
+        "missing": [],
+        "complete": true,
+        "net": 2
+      },
+      "any": {
+        "state": "match",
+        "natal": {
+          "csl": "Jupiter",
+          "nl": "Moon",
+          "sl": "Venus",
+          "ssl": "Rahu",
+          "sets": {
+            "combined": [
+              2,
+              4,
+              7,
+              10,
+              11
+            ],
+            "starHouses": [
+              2,
+              11
+            ],
+            "subHouses": [
+              1,
+              4,
+              5,
+              12
+            ],
+            "sslHouses": [
+              1,
+              4,
+              8,
+              9
+            ]
+          },
+          "core": [
+            2,
+            7,
+            11
+          ]
+        },
+        "promise": true,
+        "nh": [
+          2,
+          7,
+          11
+        ],
+        "eligible": true,
+        "md": [
+          2,
+          7,
+          11
+        ],
+        "lp": [
+          {
+            "level": "MD",
+            "lord": "Mars",
+            "set": [
+              2,
+              4,
+              7,
+              10,
+              11
+            ]
+          },
+          {
+            "level": "AD",
+            "lord": "Venus",
+            "set": [
+              2,
+              4,
+              8,
+              9,
+              11
+            ]
+          },
+          {
+            "level": "PD",
+            "lord": "Venus",
+            "set": [
+              2,
+              4,
+              8,
+              9,
+              11
+            ]
+          },
+          {
+            "level": "SD",
+            "lord": "Rahu",
+            "set": [
+              2,
+              4,
+              8,
+              9,
+              11
+            ]
+          }
+        ],
+        "core": [
+          2,
+          7,
+          11
+        ],
+        "op": [
+          10
+        ],
+        "missing": [],
+        "complete": true,
+        "net": 2
+      }
+    }
+  },
+  {
+    "profile": "Native B",
+    "date": "2015-07-13",
+    "id": "life:children",
+    "label": "Childbirth / family expansion — family theme only",
+    "lords": [
+      "Rahu",
+      "Rahu",
+      "Mars",
+      "Saturn"
+    ],
+    "status": "record only",
+    "rules": {
+      "anchor": {
+        "state": "record",
+        "natal": null,
+        "complete": null
+      },
+      "full": {
+        "state": "record",
+        "natal": null,
+        "complete": null
+      },
+      "any": {
+        "state": "record",
+        "natal": null,
+        "complete": null
+      }
+    }
+  }
+]

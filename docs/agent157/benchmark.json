@@ -1,0 +1,6829 @@
+{
+  "summary": {
+    "people": 14,
+    "peopleWithEndpoints": 12,
+    "freshPeople": 8,
+    "positive": 21,
+    "negative": 3,
+    "freshPositive": 12,
+    "freshNegative": 2,
+    "calculated": 24,
+    "errors": []
+  },
+  "policy": "New person records separated from known-profile replays. Source-documented outcomes are not prospectively blinded. Corporate, ceremony, operational stage and opening proxies explicitly marked. No verified fee receipts, staff recruitment or office leases; no calibration or production changes. Exact SD duration in ±15.5-day reference exposure is a coverage diagnostic, not event-free evidence. The same transaction and same-person events may be correlated. Local civil noon used, not actual event clock.",
+  "rosterHash": "80be75cb71c94d010e78fdf7acd10185687ed362439a35d45535d263ddf46648",
+  "ruleHash": "ab1d63ebd63091fbfcc2facda66e2b1e14835641404e69c35bbf202e9a7c6f85",
+  "groups": [
+    {
+      "name": "All endpoints",
+      "methods": [
+        {
+          "method": "mdOne",
+          "tp": 16,
+          "fp": 2,
+          "pos": 21,
+          "neg": 3,
+          "unknown": 0,
+          "hitRate": 0.7619047619047619,
+          "falsePositiveRate": 0.6666666666666666,
+          "referenceExposure": 0.75
+        },
+        {
+          "method": "distributed",
+          "tp": 3,
+          "fp": 0,
+          "pos": 21,
+          "neg": 3,
+          "unknown": 0,
+          "hitRate": 0.14285714285714285,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0.16602984276993726
+        },
+        {
+          "method": "distinct",
+          "tp": 1,
+          "fp": 0,
+          "pos": 21,
+          "neg": 3,
+          "unknown": 0,
+          "hitRate": 0.047619047619047616,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0.08269650943660395
+        },
+        {
+          "method": "contextualVarga",
+          "tp": 1,
+          "fp": 0,
+          "pos": 21,
+          "neg": 3,
+          "unknown": 0,
+          "hitRate": 0.047619047619047616,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0.06211214912198825
+        },
+        {
+          "method": "sslUnion",
+          "tp": 8,
+          "fp": 0,
+          "pos": 21,
+          "neg": 3,
+          "unknown": 0,
+          "hitRate": 0.38095238095238093,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0.304708851070913
+        },
+        {
+          "method": "slUnion",
+          "tp": 6,
+          "fp": 2,
+          "pos": 21,
+          "neg": 3,
+          "unknown": 0,
+          "hitRate": 0.2857142857142857,
+          "falsePositiveRate": 0.6666666666666666,
+          "referenceExposure": 0.3165652492159498
+        },
+        {
+          "method": "nlUnion",
+          "tp": 1,
+          "fp": 0,
+          "pos": 21,
+          "neg": 3,
+          "unknown": 0,
+          "hitRate": 0.047619047619047616,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0.007099696880600358
+        },
+        {
+          "method": "natalAndDistributed",
+          "tp": 2,
+          "fp": 0,
+          "pos": 21,
+          "neg": 3,
+          "unknown": 0,
+          "hitRate": 0.09523809523809523,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0.10640186443710176
+        },
+        {
+          "method": "d10Two",
+          "tp": 17,
+          "fp": 3,
+          "pos": 21,
+          "neg": 3,
+          "unknown": 0,
+          "hitRate": 0.8095238095238095,
+          "falsePositiveRate": 1,
+          "referenceExposure": 0.7532282326357775
+        },
+        {
+          "method": "always",
+          "tp": 21,
+          "fp": 3,
+          "pos": 21,
+          "neg": 3,
+          "unknown": 0,
+          "hitRate": 1,
+          "falsePositiveRate": 1,
+          "referenceExposure": 1
+        },
+        {
+          "method": "never",
+          "tp": 0,
+          "fp": 0,
+          "pos": 21,
+          "neg": 3,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0
+        }
+      ]
+    },
+    {
+      "name": "fresh person",
+      "methods": [
+        {
+          "method": "mdOne",
+          "tp": 11,
+          "fp": 1,
+          "pos": 12,
+          "neg": 2,
+          "unknown": 0,
+          "hitRate": 0.9166666666666666,
+          "falsePositiveRate": 0.5,
+          "referenceExposure": 0.8571428571428571
+        },
+        {
+          "method": "distributed",
+          "tp": 2,
+          "fp": 0,
+          "pos": 12,
+          "neg": 2,
+          "unknown": 0,
+          "hitRate": 0.16666666666666666,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0.20623921106950846
+        },
+        {
+          "method": "distinct",
+          "tp": 1,
+          "fp": 0,
+          "pos": 12,
+          "neg": 2,
+          "unknown": 0,
+          "hitRate": 0.08333333333333333,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0.134810639640937
+        },
+        {
+          "method": "contextualVarga",
+          "tp": 1,
+          "fp": 0,
+          "pos": 12,
+          "neg": 2,
+          "unknown": 0,
+          "hitRate": 0.08333333333333333,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0.10647796992340842
+        },
+        {
+          "method": "sslUnion",
+          "tp": 6,
+          "fp": 0,
+          "pos": 12,
+          "neg": 2,
+          "unknown": 0,
+          "hitRate": 0.5,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0.34890306128925586
+        },
+        {
+          "method": "slUnion",
+          "tp": 3,
+          "fp": 1,
+          "pos": 12,
+          "neg": 2,
+          "unknown": 0,
+          "hitRate": 0.25,
+          "falsePositiveRate": 0.5,
+          "referenceExposure": 0.23362545336234852
+        },
+        {
+          "method": "nlUnion",
+          "tp": 1,
+          "fp": 0,
+          "pos": 12,
+          "neg": 2,
+          "unknown": 0,
+          "hitRate": 0.08333333333333333,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0.012170908938172043
+        },
+        {
+          "method": "natalAndDistributed",
+          "tp": 1,
+          "fp": 0,
+          "pos": 12,
+          "neg": 2,
+          "unknown": 0,
+          "hitRate": 0.08333333333333333,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0.11097462474931728
+        },
+        {
+          "method": "d10Two",
+          "tp": 9,
+          "fp": 2,
+          "pos": 12,
+          "neg": 2,
+          "unknown": 0,
+          "hitRate": 0.75,
+          "falsePositiveRate": 1,
+          "referenceExposure": 0.7600096268827872
+        },
+        {
+          "method": "always",
+          "tp": 12,
+          "fp": 2,
+          "pos": 12,
+          "neg": 2,
+          "unknown": 0,
+          "hitRate": 1,
+          "falsePositiveRate": 1,
+          "referenceExposure": 1
+        },
+        {
+          "method": "never",
+          "tp": 0,
+          "fp": 0,
+          "pos": 12,
+          "neg": 2,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0
+        }
+      ]
+    },
+    {
+      "name": "known-person replay",
+      "methods": [
+        {
+          "method": "mdOne",
+          "tp": 5,
+          "fp": 1,
+          "pos": 9,
+          "neg": 1,
+          "unknown": 0,
+          "hitRate": 0.5555555555555556,
+          "falsePositiveRate": 1,
+          "referenceExposure": 0.6
+        },
+        {
+          "method": "distributed",
+          "tp": 1,
+          "fp": 0,
+          "pos": 9,
+          "neg": 1,
+          "unknown": 0,
+          "hitRate": 0.1111111111111111,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0.10973672715053763
+        },
+        {
+          "method": "distinct",
+          "tp": 0,
+          "fp": 0,
+          "pos": 9,
+          "neg": 1,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0.009736727150537635
+        },
+        {
+          "method": "contextualVarga",
+          "tp": 0,
+          "fp": 0,
+          "pos": 9,
+          "neg": 1,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0
+        },
+        {
+          "method": "sslUnion",
+          "tp": 2,
+          "fp": 0,
+          "pos": 9,
+          "neg": 1,
+          "unknown": 0,
+          "hitRate": 0.2222222222222222,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0.24283695676523298
+        },
+        {
+          "method": "slUnion",
+          "tp": 3,
+          "fp": 1,
+          "pos": 9,
+          "neg": 1,
+          "unknown": 0,
+          "hitRate": 0.3333333333333333,
+          "falsePositiveRate": 1,
+          "referenceExposure": 0.43268096341099166
+        },
+        {
+          "method": "nlUnion",
+          "tp": 0,
+          "fp": 0,
+          "pos": 9,
+          "neg": 1,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0
+        },
+        {
+          "method": "natalAndDistributed",
+          "tp": 1,
+          "fp": 0,
+          "pos": 9,
+          "neg": 1,
+          "unknown": 0,
+          "hitRate": 0.1111111111111111,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0.1
+        },
+        {
+          "method": "d10Two",
+          "tp": 8,
+          "fp": 1,
+          "pos": 9,
+          "neg": 1,
+          "unknown": 0,
+          "hitRate": 0.8888888888888888,
+          "falsePositiveRate": 1,
+          "referenceExposure": 0.7437342806899642
+        },
+        {
+          "method": "always",
+          "tp": 9,
+          "fp": 1,
+          "pos": 9,
+          "neg": 1,
+          "unknown": 0,
+          "hitRate": 1,
+          "falsePositiveRate": 1,
+          "referenceExposure": 1
+        },
+        {
+          "method": "never",
+          "tp": 0,
+          "fp": 0,
+          "pos": 9,
+          "neg": 1,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0
+        }
+      ]
+    }
+  ],
+  "byEvent": [
+    {
+      "id": "award",
+      "methods": [
+        {
+          "method": "mdOne",
+          "tp": 2,
+          "fp": 1,
+          "pos": 2,
+          "neg": 2,
+          "unknown": 0,
+          "hitRate": 1,
+          "falsePositiveRate": 0.5,
+          "referenceExposure": 0.75
+        },
+        {
+          "method": "distributed",
+          "tp": 0,
+          "fp": 0,
+          "pos": 2,
+          "neg": 2,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0.1331132615554062
+        },
+        {
+          "method": "distinct",
+          "tp": 0,
+          "fp": 0,
+          "pos": 2,
+          "neg": 2,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0.1331132615554062
+        },
+        {
+          "method": "contextualVarga",
+          "tp": 0,
+          "fp": 0,
+          "pos": 2,
+          "neg": 2,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0.1331132615554062
+        },
+        {
+          "method": "sslUnion",
+          "tp": 1,
+          "fp": 0,
+          "pos": 2,
+          "neg": 2,
+          "unknown": 0,
+          "hitRate": 0.5,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0.10309475806451612
+        },
+        {
+          "method": "slUnion",
+          "tp": 0,
+          "fp": 1,
+          "pos": 2,
+          "neg": 2,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": 0.5,
+          "referenceExposure": 0.18510192064292114
+        },
+        {
+          "method": "nlUnion",
+          "tp": 0,
+          "fp": 0,
+          "pos": 2,
+          "neg": 2,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0
+        },
+        {
+          "method": "natalAndDistributed",
+          "tp": 0,
+          "fp": 0,
+          "pos": 2,
+          "neg": 2,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0.1331132615554062
+        },
+        {
+          "method": "d10Two",
+          "tp": 2,
+          "fp": 2,
+          "pos": 2,
+          "neg": 2,
+          "unknown": 0,
+          "hitRate": 1,
+          "falsePositiveRate": 1,
+          "referenceExposure": 1
+        },
+        {
+          "method": "always",
+          "tp": 2,
+          "fp": 2,
+          "pos": 2,
+          "neg": 2,
+          "unknown": 0,
+          "hitRate": 1,
+          "falsePositiveRate": 1,
+          "referenceExposure": 1
+        },
+        {
+          "method": "never",
+          "tp": 0,
+          "fp": 0,
+          "pos": 2,
+          "neg": 2,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0
+        }
+      ]
+    },
+    {
+      "id": "recognition",
+      "methods": [
+        {
+          "method": "mdOne",
+          "tp": 4,
+          "fp": 0,
+          "pos": 4,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 1,
+          "falsePositiveRate": null,
+          "referenceExposure": 1
+        },
+        {
+          "method": "distributed",
+          "tp": 1,
+          "fp": 0,
+          "pos": 4,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0.25,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.2552979250672043
+        },
+        {
+          "method": "distinct",
+          "tp": 1,
+          "fp": 0,
+          "pos": 4,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0.25,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.2552979250672043
+        },
+        {
+          "method": "contextualVarga",
+          "tp": 1,
+          "fp": 0,
+          "pos": 4,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0.25,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.186703114359319
+        },
+        {
+          "method": "sslUnion",
+          "tp": 2,
+          "fp": 0,
+          "pos": 4,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0.5,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.389105029495221
+        },
+        {
+          "method": "slUnion",
+          "tp": 2,
+          "fp": 0,
+          "pos": 4,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0.5,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.46024169746863797
+        },
+        {
+          "method": "nlUnion",
+          "tp": 1,
+          "fp": 0,
+          "pos": 4,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0.25,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.04259818128360215
+        },
+        {
+          "method": "natalAndDistributed",
+          "tp": 1,
+          "fp": 0,
+          "pos": 4,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0.25,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.2552979250672043
+        },
+        {
+          "method": "d10Two",
+          "tp": 3,
+          "fp": 0,
+          "pos": 4,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0.75,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.5947403473155616
+        },
+        {
+          "method": "always",
+          "tp": 4,
+          "fp": 0,
+          "pos": 4,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 1,
+          "falsePositiveRate": null,
+          "referenceExposure": 1
+        },
+        {
+          "method": "never",
+          "tp": 0,
+          "fp": 0,
+          "pos": 4,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        }
+      ]
+    },
+    {
+      "id": "contract",
+      "methods": [
+        {
+          "method": "mdOne",
+          "tp": 3,
+          "fp": 0,
+          "pos": 4,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0.75,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.75
+        },
+        {
+          "method": "distributed",
+          "tp": 1,
+          "fp": 0,
+          "pos": 4,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0.25,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.3028565188172043
+        },
+        {
+          "method": "distinct",
+          "tp": 0,
+          "fp": 0,
+          "pos": 4,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.0528565188172043
+        },
+        {
+          "method": "contextualVarga",
+          "tp": 0,
+          "fp": 0,
+          "pos": 4,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.0528565188172043
+        },
+        {
+          "method": "sslUnion",
+          "tp": 1,
+          "fp": 0,
+          "pos": 4,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0.25,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.25
+        },
+        {
+          "method": "slUnion",
+          "tp": 2,
+          "fp": 0,
+          "pos": 4,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0.5,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.4814613120706392
+        },
+        {
+          "method": "nlUnion",
+          "tp": 0,
+          "fp": 0,
+          "pos": 4,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "natalAndDistributed",
+          "tp": 1,
+          "fp": 0,
+          "pos": 4,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0.25,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.25
+        },
+        {
+          "method": "d10Two",
+          "tp": 4,
+          "fp": 0,
+          "pos": 4,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 1,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.7795579217069892
+        },
+        {
+          "method": "always",
+          "tp": 4,
+          "fp": 0,
+          "pos": 4,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 1,
+          "falsePositiveRate": null,
+          "referenceExposure": 1
+        },
+        {
+          "method": "never",
+          "tp": 0,
+          "fp": 0,
+          "pos": 4,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        }
+      ]
+    },
+    {
+      "id": "handover",
+      "methods": [
+        {
+          "method": "mdOne",
+          "tp": 3,
+          "fp": 0,
+          "pos": 5,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0.6,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.6
+        },
+        {
+          "method": "distributed",
+          "tp": 1,
+          "fp": 0,
+          "pos": 5,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0.2,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.2244556266427718
+        },
+        {
+          "method": "distinct",
+          "tp": 0,
+          "fp": 0,
+          "pos": 5,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.024455626642771806
+        },
+        {
+          "method": "contextualVarga",
+          "tp": 0,
+          "fp": 0,
+          "pos": 5,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "sslUnion",
+          "tp": 2,
+          "fp": 0,
+          "pos": 5,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0.4,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.38316874156212666
+        },
+        {
+          "method": "slUnion",
+          "tp": 2,
+          "fp": 0,
+          "pos": 5,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0.4,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.4
+        },
+        {
+          "method": "nlUnion",
+          "tp": 0,
+          "fp": 0,
+          "pos": 5,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "natalAndDistributed",
+          "tp": 0,
+          "fp": 0,
+          "pos": 5,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "d10Two",
+          "tp": 3,
+          "fp": 0,
+          "pos": 5,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0.6,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.6522346774193548
+        },
+        {
+          "method": "always",
+          "tp": 5,
+          "fp": 0,
+          "pos": 5,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 1,
+          "falsePositiveRate": null,
+          "referenceExposure": 1
+        },
+        {
+          "method": "never",
+          "tp": 0,
+          "fp": 0,
+          "pos": 5,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        }
+      ]
+    },
+    {
+      "id": "mobilisation",
+      "methods": [
+        {
+          "method": "mdOne",
+          "tp": 1,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 1,
+          "falsePositiveRate": null,
+          "referenceExposure": 1
+        },
+        {
+          "method": "distributed",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "distinct",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "contextualVarga",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "sslUnion",
+          "tp": 1,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 1,
+          "falsePositiveRate": null,
+          "referenceExposure": 1
+        },
+        {
+          "method": "slUnion",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "nlUnion",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "natalAndDistributed",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "d10Two",
+          "tp": 1,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 1,
+          "falsePositiveRate": null,
+          "referenceExposure": 1
+        },
+        {
+          "method": "always",
+          "tp": 1,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 1,
+          "falsePositiveRate": null,
+          "referenceExposure": 1
+        },
+        {
+          "method": "never",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        }
+      ]
+    },
+    {
+      "id": "acquisition",
+      "methods": [
+        {
+          "method": "mdOne",
+          "tp": 1,
+          "fp": 1,
+          "pos": 2,
+          "neg": 1,
+          "unknown": 0,
+          "hitRate": 0.5,
+          "falsePositiveRate": 1,
+          "referenceExposure": 0.6666666666666666
+        },
+        {
+          "method": "distributed",
+          "tp": 0,
+          "fp": 0,
+          "pos": 2,
+          "neg": 1,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0
+        },
+        {
+          "method": "distinct",
+          "tp": 0,
+          "fp": 0,
+          "pos": 2,
+          "neg": 1,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0
+        },
+        {
+          "method": "contextualVarga",
+          "tp": 0,
+          "fp": 0,
+          "pos": 2,
+          "neg": 1,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0
+        },
+        {
+          "method": "sslUnion",
+          "tp": 0,
+          "fp": 0,
+          "pos": 2,
+          "neg": 1,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0.14278985588410992
+        },
+        {
+          "method": "slUnion",
+          "tp": 0,
+          "fp": 1,
+          "pos": 2,
+          "neg": 1,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": 1,
+          "referenceExposure": 0.3634487534846675
+        },
+        {
+          "method": "nlUnion",
+          "tp": 0,
+          "fp": 0,
+          "pos": 2,
+          "neg": 1,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0
+        },
+        {
+          "method": "natalAndDistributed",
+          "tp": 0,
+          "fp": 0,
+          "pos": 2,
+          "neg": 1,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0
+        },
+        {
+          "method": "d10Two",
+          "tp": 1,
+          "fp": 1,
+          "pos": 2,
+          "neg": 1,
+          "unknown": 0,
+          "hitRate": 0.5,
+          "falsePositiveRate": 1,
+          "referenceExposure": 0.553644652528873
+        },
+        {
+          "method": "always",
+          "tp": 2,
+          "fp": 1,
+          "pos": 2,
+          "neg": 1,
+          "unknown": 0,
+          "hitRate": 1,
+          "falsePositiveRate": 1,
+          "referenceExposure": 1
+        },
+        {
+          "method": "never",
+          "tp": 0,
+          "fp": 0,
+          "pos": 2,
+          "neg": 1,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": 0,
+          "referenceExposure": 0
+        }
+      ]
+    },
+    {
+      "id": "contract_cancel",
+      "methods": [
+        {
+          "method": "mdOne",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "distributed",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "distinct",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "contextualVarga",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "sslUnion",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "slUnion",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "nlUnion",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "natalAndDistributed",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "d10Two",
+          "tp": 1,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 1,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.9101865710872162
+        },
+        {
+          "method": "always",
+          "tp": 1,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 1,
+          "falsePositiveRate": null,
+          "referenceExposure": 1
+        },
+        {
+          "method": "never",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        }
+      ]
+    },
+    {
+      "id": "closure",
+      "methods": [
+        {
+          "method": "mdOne",
+          "tp": 1,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 1,
+          "falsePositiveRate": null,
+          "referenceExposure": 1
+        },
+        {
+          "method": "distributed",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "distinct",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "contextualVarga",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "sslUnion",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "slUnion",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "nlUnion",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "natalAndDistributed",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "d10Two",
+          "tp": 1,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 1,
+          "falsePositiveRate": null,
+          "referenceExposure": 1
+        },
+        {
+          "method": "always",
+          "tp": 1,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 1,
+          "falsePositiveRate": null,
+          "referenceExposure": 1
+        },
+        {
+          "method": "never",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        }
+      ]
+    },
+    {
+      "id": "expansion",
+      "methods": [
+        {
+          "method": "mdOne",
+          "tp": 1,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 1,
+          "falsePositiveRate": null,
+          "referenceExposure": 1
+        },
+        {
+          "method": "distributed",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.09736727150537634
+        },
+        {
+          "method": "distinct",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.09736727150537634
+        },
+        {
+          "method": "contextualVarga",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "sslUnion",
+          "tp": 1,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 1,
+          "falsePositiveRate": null,
+          "referenceExposure": 1
+        },
+        {
+          "method": "slUnion",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "nlUnion",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "natalAndDistributed",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        },
+        {
+          "method": "d10Two",
+          "tp": 1,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 1,
+          "falsePositiveRate": null,
+          "referenceExposure": 0.7479905913978495
+        },
+        {
+          "method": "always",
+          "tp": 1,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 1,
+          "falsePositiveRate": null,
+          "referenceExposure": 1
+        },
+        {
+          "method": "never",
+          "tp": 0,
+          "fp": 0,
+          "pos": 1,
+          "neg": 0,
+          "unknown": 0,
+          "hitRate": 0,
+          "falsePositiveRate": null,
+          "referenceExposure": 0
+        }
+      ]
+    }
+  ],
+  "roles": {
+    "note": "Frozen six-label research comparator; actual labels editorial and broad. Majority baseline always labels architect, chosen because the benchmark is architecture-heavy; it is not a prospective prediction. No independent contractor or manager labels, and no fresh developer/other controls.",
+    "metrics": [
+      {
+        "cohort": "fresh person",
+        "n": 8,
+        "unique": 0,
+        "tied": 2,
+        "baseline": 6
+      },
+      {
+        "cohort": "known-person replay",
+        "n": 6,
+        "unique": 0,
+        "tied": 2,
+        "baseline": 2
+      },
+      {
+        "cohort": "all",
+        "n": 14,
+        "unique": 0,
+        "tied": 4,
+        "baseline": 8
+      }
+    ],
+    "rows": [
+      {
+        "name": "Richard Meier",
+        "actual": "architect",
+        "cohort": "fresh person",
+        "tops": [
+          "engineer"
+        ],
+        "cues": [
+          {
+            "id": "engineer",
+            "matched": 4,
+            "available": 6
+          },
+          {
+            "id": "developer",
+            "matched": 3,
+            "available": 6
+          },
+          {
+            "id": "other",
+            "matched": 3,
+            "available": 6
+          },
+          {
+            "id": "manager",
+            "matched": 2,
+            "available": 6
+          },
+          {
+            "id": "architect",
+            "matched": 1,
+            "available": 6
+          },
+          {
+            "id": "contractor",
+            "matched": 1,
+            "available": 6
+          }
+        ]
+      },
+      {
+        "name": "James Stirling",
+        "actual": "architect",
+        "cohort": "fresh person",
+        "tops": [
+          "other"
+        ],
+        "cues": [
+          {
+            "id": "other",
+            "matched": 4,
+            "available": 6
+          },
+          {
+            "id": "developer",
+            "matched": 2,
+            "available": 6
+          },
+          {
+            "id": "contractor",
+            "matched": 1,
+            "available": 6
+          },
+          {
+            "id": "engineer",
+            "matched": 1,
+            "available": 6
+          },
+          {
+            "id": "manager",
+            "matched": 1,
+            "available": 6
+          },
+          {
+            "id": "architect",
+            "matched": 0,
+            "available": 6
+          }
+        ]
+      },
+      {
+        "name": "Philip Johnson",
+        "actual": "architect",
+        "cohort": "fresh person",
+        "tops": [
+          "developer"
+        ],
+        "cues": [
+          {
+            "id": "developer",
+            "matched": 3,
+            "available": 6
+          },
+          {
+            "id": "contractor",
+            "matched": 2,
+            "available": 6
+          },
+          {
+            "id": "engineer",
+            "matched": 2,
+            "available": 6
+          },
+          {
+            "id": "manager",
+            "matched": 2,
+            "available": 6
+          },
+          {
+            "id": "other",
+            "matched": 1,
+            "available": 6
+          },
+          {
+            "id": "architect",
+            "matched": 0,
+            "available": 6
+          }
+        ]
+      },
+      {
+        "name": "Walter Gropius",
+        "actual": "architect",
+        "cohort": "fresh person",
+        "tops": [
+          "architect",
+          "engineer"
+        ],
+        "cues": [
+          {
+            "id": "architect",
+            "matched": 3,
+            "available": 6
+          },
+          {
+            "id": "engineer",
+            "matched": 3,
+            "available": 6
+          },
+          {
+            "id": "developer",
+            "matched": 2,
+            "available": 6
+          },
+          {
+            "id": "manager",
+            "matched": 2,
+            "available": 6
+          },
+          {
+            "id": "contractor",
+            "matched": 1,
+            "available": 6
+          },
+          {
+            "id": "other",
+            "matched": 0,
+            "available": 6
+          }
+        ]
+      },
+      {
+        "name": "Le Corbusier",
+        "actual": "architect",
+        "cohort": "fresh person",
+        "tops": [
+          "other"
+        ],
+        "cues": [
+          {
+            "id": "other",
+            "matched": 3,
+            "available": 6
+          },
+          {
+            "id": "engineer",
+            "matched": 2,
+            "available": 6
+          },
+          {
+            "id": "architect",
+            "matched": 1,
+            "available": 6
+          },
+          {
+            "id": "contractor",
+            "matched": 1,
+            "available": 6
+          },
+          {
+            "id": "developer",
+            "matched": 1,
+            "available": 6
+          },
+          {
+            "id": "manager",
+            "matched": 1,
+            "available": 6
+          }
+        ]
+      },
+      {
+        "name": "Gustave Eiffel",
+        "actual": "engineer",
+        "cohort": "fresh person",
+        "tops": [
+          "architect",
+          "developer",
+          "engineer",
+          "manager"
+        ],
+        "cues": [
+          {
+            "id": "architect",
+            "matched": 2,
+            "available": 6
+          },
+          {
+            "id": "developer",
+            "matched": 2,
+            "available": 6
+          },
+          {
+            "id": "engineer",
+            "matched": 2,
+            "available": 6
+          },
+          {
+            "id": "manager",
+            "matched": 2,
+            "available": 6
+          },
+          {
+            "id": "other",
+            "matched": 1,
+            "available": 6
+          },
+          {
+            "id": "contractor",
+            "matched": 0,
+            "available": 6
+          }
+        ]
+      },
+      {
+        "name": "Alvaro Siza",
+        "actual": "architect",
+        "cohort": "fresh person",
+        "tops": [
+          "contractor",
+          "developer",
+          "other"
+        ],
+        "cues": [
+          {
+            "id": "contractor",
+            "matched": 4,
+            "available": 6
+          },
+          {
+            "id": "developer",
+            "matched": 4,
+            "available": 6
+          },
+          {
+            "id": "other",
+            "matched": 4,
+            "available": 6
+          },
+          {
+            "id": "manager",
+            "matched": 3,
+            "available": 6
+          },
+          {
+            "id": "architect",
+            "matched": 1,
+            "available": 6
+          },
+          {
+            "id": "engineer",
+            "matched": 1,
+            "available": 6
+          }
+        ]
+      },
+      {
+        "name": "John Roebling",
+        "actual": "engineer",
+        "cohort": "fresh person",
+        "tops": [
+          "manager",
+          "other"
+        ],
+        "cues": [
+          {
+            "id": "manager",
+            "matched": 4,
+            "available": 6
+          },
+          {
+            "id": "other",
+            "matched": 4,
+            "available": 6
+          },
+          {
+            "id": "contractor",
+            "matched": 2,
+            "available": 6
+          },
+          {
+            "id": "engineer",
+            "matched": 1,
+            "available": 6
+          },
+          {
+            "id": "architect",
+            "matched": 0,
+            "available": 6
+          },
+          {
+            "id": "developer",
+            "matched": 0,
+            "available": 6
+          }
+        ]
+      },
+      {
+        "name": "Renzo Piano",
+        "actual": "architect",
+        "cohort": "known-person replay",
+        "tops": [
+          "manager",
+          "other"
+        ],
+        "cues": [
+          {
+            "id": "manager",
+            "matched": 3,
+            "available": 6
+          },
+          {
+            "id": "other",
+            "matched": 3,
+            "available": 6
+          },
+          {
+            "id": "contractor",
+            "matched": 2,
+            "available": 6
+          },
+          {
+            "id": "engineer",
+            "matched": 2,
+            "available": 6
+          },
+          {
+            "id": "architect",
+            "matched": 0,
+            "available": 6
+          },
+          {
+            "id": "developer",
+            "matched": 0,
+            "available": 6
+          }
+        ]
+      },
+      {
+        "name": "Steve Jobs",
+        "actual": "other",
+        "cohort": "known-person replay",
+        "tops": [
+          "manager"
+        ],
+        "cues": [
+          {
+            "id": "manager",
+            "matched": 4,
+            "available": 6
+          },
+          {
+            "id": "developer",
+            "matched": 3,
+            "available": 6
+          },
+          {
+            "id": "contractor",
+            "matched": 2,
+            "available": 6
+          },
+          {
+            "id": "engineer",
+            "matched": 2,
+            "available": 6
+          },
+          {
+            "id": "other",
+            "matched": 2,
+            "available": 6
+          },
+          {
+            "id": "architect",
+            "matched": 1,
+            "available": 6
+          }
+        ]
+      },
+      {
+        "name": "Warren Buffett",
+        "actual": "other",
+        "cohort": "known-person replay",
+        "tops": [
+          "manager",
+          "other"
+        ],
+        "cues": [
+          {
+            "id": "manager",
+            "matched": 2,
+            "available": 6
+          },
+          {
+            "id": "other",
+            "matched": 2,
+            "available": 6
+          },
+          {
+            "id": "contractor",
+            "matched": 1,
+            "available": 6
+          },
+          {
+            "id": "developer",
+            "matched": 1,
+            "available": 6
+          },
+          {
+            "id": "engineer",
+            "matched": 1,
+            "available": 6
+          },
+          {
+            "id": "architect",
+            "matched": 0,
+            "available": 6
+          }
+        ]
+      },
+      {
+        "name": "Richard Branson",
+        "actual": "other",
+        "cohort": "known-person replay",
+        "tops": [
+          "contractor",
+          "developer"
+        ],
+        "cues": [
+          {
+            "id": "contractor",
+            "matched": 2,
+            "available": 6
+          },
+          {
+            "id": "developer",
+            "matched": 2,
+            "available": 6
+          },
+          {
+            "id": "architect",
+            "matched": 1,
+            "available": 6
+          },
+          {
+            "id": "engineer",
+            "matched": 1,
+            "available": 6
+          },
+          {
+            "id": "manager",
+            "matched": 1,
+            "available": 6
+          },
+          {
+            "id": "other",
+            "matched": 1,
+            "available": 6
+          }
+        ]
+      },
+      {
+        "name": "Donald Trump",
+        "actual": "developer",
+        "cohort": "known-person replay",
+        "tops": [
+          "developer",
+          "other"
+        ],
+        "cues": [
+          {
+            "id": "developer",
+            "matched": 4,
+            "available": 6
+          },
+          {
+            "id": "other",
+            "matched": 4,
+            "available": 6
+          },
+          {
+            "id": "contractor",
+            "matched": 2,
+            "available": 6
+          },
+          {
+            "id": "manager",
+            "matched": 2,
+            "available": 6
+          },
+          {
+            "id": "architect",
+            "matched": 1,
+            "available": 6
+          },
+          {
+            "id": "engineer",
+            "matched": 0,
+            "available": 6
+          }
+        ]
+      },
+      {
+        "name": "Frank Lloyd Wright",
+        "actual": "architect",
+        "cohort": "known-person replay",
+        "tops": [
+          "other"
+        ],
+        "cues": [
+          {
+            "id": "other",
+            "matched": 5,
+            "available": 6
+          },
+          {
+            "id": "developer",
+            "matched": 3,
+            "available": 6
+          },
+          {
+            "id": "architect",
+            "matched": 1,
+            "available": 6
+          },
+          {
+            "id": "engineer",
+            "matched": 1,
+            "available": 6
+          },
+          {
+            "id": "contractor",
+            "matched": 0,
+            "available": 6
+          },
+          {
+            "id": "manager",
+            "matched": 0,
+            "available": 6
+          }
+        ]
+      }
+    ]
+  },
+  "results": [
+    {
+      "name": "Richard Meier",
+      "date": "1984-10-26",
+      "zone": "America/Los_Angeles",
+      "id": "award",
+      "outcome": true,
+      "label": "Getty Center architect named (selection, not signed contract)",
+      "source": "https://www.getty.edu/research/collections/static/pdf/IA10011.pdf#page=31",
+      "cohort": "fresh person",
+      "exposure": {
+        "mdOne": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "distributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 903993750,
+          "fraction": 0.3375126008064516,
+          "total": 2678400000
+        },
+        "distinct": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 903993750,
+          "fraction": 0.3375126008064516,
+          "total": 2678400000
+        },
+        "contextualVarga": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 903993750,
+          "fraction": 0.3375126008064516,
+          "total": 2678400000
+        },
+        "sslUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "slUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 130394250,
+          "fraction": 0.04868363575268817,
+          "total": 2678400000
+        },
+        "nlUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "natalAndDistributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 903993750,
+          "fraction": 0.3375126008064516,
+          "total": 2678400000
+        },
+        "d10Two": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "always": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "never": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        }
+      },
+      "support": "https://www.usmodernist.org/AIALAX/AIALAX-1984-06.pdf#page=3",
+      "opportunity": "Getty 1984",
+      "at": 467665200000,
+      "methods": {
+        "mdOne": true,
+        "distributed": false,
+        "distinct": false,
+        "contextualVarga": false,
+        "sslUnion": false,
+        "slUnion": false,
+        "nlUnion": false,
+        "natalAndDistributed": false,
+        "d10Two": true,
+        "always": true,
+        "never": false
+      },
+      "trace": {
+        "period": [
+          "Sun",
+          "Moon",
+          "Rahu",
+          "Rahu"
+        ],
+        "coverage": [
+          3,
+          10,
+          11
+        ],
+        "distinguishing": [],
+        "competing": [
+          5,
+          8,
+          12
+        ],
+        "vargas": {
+          "1": {
+            "houses": [
+              1,
+              3,
+              5,
+              11,
+              12
+            ],
+            "core": [
+              3,
+              11
+            ],
+            "competing": [
+              5,
+              12
+            ]
+          },
+          "9": {
+            "houses": [
+              2,
+              9,
+              11,
+              12
+            ],
+            "core": [
+              11
+            ],
+            "competing": [
+              12
+            ]
+          },
+          "10": {
+            "houses": [
+              6,
+              7,
+              10,
+              12
+            ],
+            "core": [
+              7,
+              10
+            ],
+            "competing": [
+              12
+            ]
+          }
+        },
+        "mdOne": true,
+        "adParticipation": true
+      },
+      "error": null
+    },
+    {
+      "name": "James Stirling",
+      "date": "1984-10-26",
+      "zone": "America/Los_Angeles",
+      "id": "award",
+      "outcome": false,
+      "label": "Getty shortlisted finalist, not selected",
+      "source": "https://www.getty.edu/research/collections/static/pdf/IA10011.pdf#page=31",
+      "cohort": "fresh person",
+      "exposure": {
+        "mdOne": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "distributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "distinct": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "contextualVarga": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "sslUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "slUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 53691750,
+          "fraction": 0.020046202956989247,
+          "total": 2678400000
+        },
+        "nlUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "natalAndDistributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "d10Two": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "always": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "never": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        }
+      },
+      "support": "https://www.usmodernist.org/AIALAX/AIALAX-1984-06.pdf#page=3",
+      "opportunity": "Getty 1984",
+      "at": 467665200000,
+      "methods": {
+        "mdOne": false,
+        "distributed": false,
+        "distinct": false,
+        "contextualVarga": false,
+        "sslUnion": false,
+        "slUnion": false,
+        "nlUnion": false,
+        "natalAndDistributed": false,
+        "d10Two": true,
+        "always": true,
+        "never": false
+      },
+      "trace": {
+        "period": [
+          "Mars",
+          "Moon",
+          "Rahu",
+          "Jupiter"
+        ],
+        "coverage": [
+          3,
+          11
+        ],
+        "distinguishing": [
+          6
+        ],
+        "competing": [
+          5,
+          8,
+          12
+        ],
+        "vargas": {
+          "1": {
+            "houses": [
+              1,
+              4,
+              5,
+              6,
+              8,
+              9,
+              12
+            ],
+            "core": [],
+            "competing": [
+              5,
+              8,
+              12
+            ]
+          },
+          "9": {
+            "houses": [
+              1,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "core": [
+              7,
+              10,
+              11
+            ],
+            "competing": [
+              5,
+              8
+            ]
+          },
+          "10": {
+            "houses": [
+              1,
+              3,
+              4,
+              5,
+              8,
+              11,
+              12
+            ],
+            "core": [
+              3,
+              11
+            ],
+            "competing": [
+              5,
+              8,
+              12
+            ]
+          }
+        },
+        "mdOne": false,
+        "adParticipation": true
+      },
+      "error": null
+    },
+    {
+      "name": "Richard Meier",
+      "date": "2003-02-27",
+      "zone": "America/New_York",
+      "id": "award",
+      "outcome": false,
+      "label": "Team not selected for WTC master plan; award announcement endpoint",
+      "source": "https://www.renewnyc.org/PlanDesDev/Wtcsite/Sept2003Overview.asp",
+      "cohort": "fresh person",
+      "exposure": {
+        "mdOne": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "distributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "distinct": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "contextualVarga": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "sslUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "slUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 1667696426,
+          "fraction": 0.622646515083632,
+          "total": 2678400000
+        },
+        "nlUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "natalAndDistributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "d10Two": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "always": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "never": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        }
+      },
+      "opportunity": "WTC 2003",
+      "at": 1046365200000,
+      "methods": {
+        "mdOne": true,
+        "distributed": false,
+        "distinct": false,
+        "contextualVarga": false,
+        "sslUnion": false,
+        "slUnion": true,
+        "nlUnion": false,
+        "natalAndDistributed": false,
+        "d10Two": true,
+        "always": true,
+        "never": false
+      },
+      "trace": {
+        "period": [
+          "Mars",
+          "Saturn",
+          "Mercury",
+          "Saturn"
+        ],
+        "coverage": [
+          3,
+          7,
+          10
+        ],
+        "distinguishing": [
+          6
+        ],
+        "competing": [
+          5,
+          8,
+          12
+        ],
+        "vargas": {
+          "1": {
+            "houses": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              8,
+              10,
+              12
+            ],
+            "core": [
+              3,
+              10
+            ],
+            "competing": [
+              5,
+              8,
+              12
+            ]
+          },
+          "9": {
+            "houses": [
+              1,
+              3,
+              5,
+              6,
+              8,
+              9,
+              10
+            ],
+            "core": [
+              3,
+              10
+            ],
+            "competing": [
+              5,
+              8
+            ]
+          },
+          "10": {
+            "houses": [
+              1,
+              3,
+              5,
+              8,
+              10,
+              12
+            ],
+            "core": [
+              3,
+              10
+            ],
+            "competing": [
+              5,
+              8,
+              12
+            ]
+          }
+        },
+        "mdOne": true,
+        "adParticipation": true
+      },
+      "error": null
+    },
+    {
+      "name": "Richard Meier",
+      "date": "1984-05-15",
+      "zone": "America/New_York",
+      "id": "recognition",
+      "outcome": true,
+      "label": "Pritzker formal ceremony (not first announcement)",
+      "source": "https://www.pritzkerprize.com/laureates/1984",
+      "cohort": "fresh person",
+      "proxy": "award ceremony",
+      "opportunity": null,
+      "at": 453484800000,
+      "methods": {
+        "mdOne": true,
+        "distributed": false,
+        "distinct": false,
+        "contextualVarga": false,
+        "sslUnion": false,
+        "slUnion": true,
+        "nlUnion": false,
+        "natalAndDistributed": false,
+        "d10Two": true,
+        "always": true,
+        "never": false
+      },
+      "exposure": {
+        "mdOne": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "distributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 260788500,
+          "fraction": 0.09736727150537634,
+          "total": 2678400000
+        },
+        "distinct": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 260788500,
+          "fraction": 0.09736727150537634,
+          "total": 2678400000
+        },
+        "contextualVarga": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "sslUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "slUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 304253250,
+          "fraction": 0.11359515008960573,
+          "total": 2678400000
+        },
+        "nlUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "natalAndDistributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 260788500,
+          "fraction": 0.09736727150537634,
+          "total": 2678400000
+        },
+        "d10Two": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 1280232574,
+          "fraction": 0.4779840852747909,
+          "total": 2678400000
+        },
+        "always": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "never": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        }
+      },
+      "trace": {
+        "period": [
+          "Venus",
+          "Ketu",
+          "Mercury",
+          "Mars"
+        ],
+        "coverage": [
+          1,
+          5,
+          10
+        ],
+        "distinguishing": [
+          9
+        ],
+        "competing": [
+          8,
+          12
+        ],
+        "vargas": {
+          "1": {
+            "houses": [
+              1,
+              2,
+              3,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "core": [
+              1,
+              10,
+              11
+            ],
+            "competing": [
+              8,
+              12
+            ]
+          },
+          "5": {
+            "houses": [
+              1,
+              5,
+              6,
+              7,
+              8,
+              11,
+              12
+            ],
+            "core": [
+              1,
+              5,
+              11
+            ],
+            "competing": [
+              8,
+              12
+            ]
+          },
+          "9": {
+            "houses": [
+              1,
+              2,
+              3,
+              8,
+              9,
+              10
+            ],
+            "core": [
+              1,
+              10
+            ],
+            "competing": [
+              8
+            ]
+          },
+          "10": {
+            "houses": [
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              10
+            ],
+            "core": [
+              5,
+              10
+            ],
+            "competing": [
+              8
+            ]
+          }
+        },
+        "mdOne": true,
+        "adParticipation": true
+      },
+      "error": null
+    },
+    {
+      "name": "Philip Johnson",
+      "date": "1979-05-21",
+      "zone": "America/New_York",
+      "id": "recognition",
+      "outcome": true,
+      "label": "First Pritzker prize announcement, May 21 (newspaper report Tuesday May 22)",
+      "source": "https://www.washingtonpost.com/archive/lifestyle/1979/05/23/eclectic-architect-wins-the-first-pritzker-prize/fe1b4bd5-08e2-4166-bf8a-d8ca1714c448/",
+      "cohort": "fresh person",
+      "opportunity": null,
+      "at": 296150400000,
+      "methods": {
+        "mdOne": true,
+        "distributed": false,
+        "distinct": false,
+        "contextualVarga": false,
+        "sslUnion": true,
+        "slUnion": false,
+        "nlUnion": false,
+        "natalAndDistributed": false,
+        "d10Two": false,
+        "always": true,
+        "never": false
+      },
+      "exposure": {
+        "mdOne": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "distributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "distinct": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "contextualVarga": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "sslUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 1881498394,
+          "fraction": 0.7024710252389487,
+          "total": 2678400000
+        },
+        "slUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "nlUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "natalAndDistributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "d10Two": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 412915125,
+          "fraction": 0.1541648465501792,
+          "total": 2678400000
+        },
+        "always": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "never": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        }
+      },
+      "trace": {
+        "period": [
+          "Mercury",
+          "Saturn",
+          "Sun",
+          "Venus"
+        ],
+        "coverage": [
+          5,
+          10,
+          11
+        ],
+        "distinguishing": [
+          9
+        ],
+        "competing": [
+          8,
+          12
+        ],
+        "vargas": {
+          "1": {
+            "houses": [
+              3,
+              4,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "core": [
+              10,
+              11
+            ],
+            "competing": [
+              8,
+              12
+            ]
+          },
+          "5": {
+            "houses": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              9,
+              10
+            ],
+            "core": [
+              1,
+              5,
+              10
+            ],
+            "competing": []
+          },
+          "9": {
+            "houses": [
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "core": [
+              10,
+              11
+            ],
+            "competing": [
+              8,
+              12
+            ]
+          },
+          "10": {
+            "houses": [
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              11,
+              12
+            ],
+            "core": [
+              11
+            ],
+            "competing": [
+              8,
+              12
+            ]
+          }
+        },
+        "mdOne": true,
+        "adParticipation": true
+      },
+      "error": null
+    },
+    {
+      "name": "Walter Gropius",
+      "date": "1919-04-12",
+      "zone": "Europe/Berlin",
+      "id": "contract",
+      "outcome": true,
+      "label": "Signed Bauhaus director employment contract",
+      "source": "https://www.bauhaus.de/en/discover/article/bauhaus-knowledge-in-a-nutshell/",
+      "cohort": "fresh person",
+      "proxy": "employment agreement, not independent design commission",
+      "opportunity": null,
+      "at": -1600693200000,
+      "methods": {
+        "mdOne": true,
+        "distributed": false,
+        "distinct": false,
+        "contextualVarga": false,
+        "sslUnion": false,
+        "slUnion": true,
+        "nlUnion": false,
+        "natalAndDistributed": false,
+        "d10Two": true,
+        "always": true,
+        "never": false
+      },
+      "exposure": {
+        "mdOne": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "distributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 566283600,
+          "fraction": 0.2114260752688172,
+          "total": 2678400000
+        },
+        "distinct": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 566283600,
+          "fraction": 0.2114260752688172,
+          "total": 2678400000
+        },
+        "contextualVarga": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 566283600,
+          "fraction": 0.2114260752688172,
+          "total": 2678400000
+        },
+        "sslUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "slUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 1846440413,
+          "fraction": 0.6893818746266428,
+          "total": 2678400000
+        },
+        "nlUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "natalAndDistributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "d10Two": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "always": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "never": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        }
+      },
+      "trace": {
+        "period": [
+          "Jupiter",
+          "Sun",
+          "Saturn",
+          "Jupiter"
+        ],
+        "coverage": [
+          7,
+          10,
+          11
+        ],
+        "distinguishing": [
+          9
+        ],
+        "competing": [
+          8
+        ],
+        "vargas": {
+          "1": {
+            "houses": [
+              2,
+              6,
+              7,
+              8,
+              9,
+              11,
+              12
+            ],
+            "core": [
+              7,
+              11
+            ],
+            "competing": [
+              8,
+              12
+            ]
+          },
+          "9": {
+            "houses": [
+              1,
+              2,
+              3,
+              8,
+              12
+            ],
+            "core": [
+              3
+            ],
+            "competing": [
+              8,
+              12
+            ]
+          },
+          "10": {
+            "houses": [
+              3,
+              4,
+              5,
+              6,
+              11,
+              12
+            ],
+            "core": [
+              3,
+              11
+            ],
+            "competing": [
+              5,
+              12
+            ]
+          }
+        },
+        "mdOne": true,
+        "adParticipation": true
+      },
+      "error": null
+    },
+    {
+      "name": "Walter Gropius",
+      "date": "1926-12-04",
+      "zone": "Europe/Berlin",
+      "id": "handover",
+      "outcome": true,
+      "label": "Dessau Bauhaus opening; private office design",
+      "source": "https://bauhaus-dessau.de/en/venues/bauhaus-building/",
+      "cohort": "fresh person",
+      "proxy": "opening, not legal handover",
+      "opportunity": null,
+      "at": -1359378000000,
+      "methods": {
+        "mdOne": true,
+        "distributed": true,
+        "distinct": false,
+        "contextualVarga": false,
+        "sslUnion": false,
+        "slUnion": true,
+        "nlUnion": false,
+        "natalAndDistributed": false,
+        "d10Two": false,
+        "always": true,
+        "never": false
+      },
+      "exposure": {
+        "mdOne": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "distributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "distinct": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "contextualVarga": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "sslUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "slUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "nlUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "natalAndDistributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "d10Two": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "always": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "never": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        }
+      },
+      "trace": {
+        "period": [
+          "Saturn",
+          "Saturn",
+          "Jupiter",
+          "Saturn"
+        ],
+        "coverage": [
+          4,
+          10,
+          11
+        ],
+        "distinguishing": [],
+        "competing": [
+          8
+        ],
+        "vargas": {
+          "1": {
+            "houses": [
+              6,
+              7,
+              8,
+              9,
+              11,
+              12
+            ],
+            "core": [
+              11
+            ],
+            "competing": [
+              8,
+              12
+            ]
+          },
+          "4": {
+            "houses": [
+              2,
+              6,
+              9,
+              10,
+              11,
+              12
+            ],
+            "core": [
+              10,
+              11
+            ],
+            "competing": [
+              12
+            ]
+          },
+          "9": {
+            "houses": [
+              1,
+              2,
+              3,
+              12
+            ],
+            "core": [],
+            "competing": [
+              12
+            ]
+          },
+          "10": {
+            "houses": [
+              3,
+              4,
+              5,
+              6,
+              12
+            ],
+            "core": [
+              4
+            ],
+            "competing": [
+              12
+            ]
+          }
+        },
+        "mdOne": true,
+        "adParticipation": true
+      },
+      "error": null
+    },
+    {
+      "name": "Le Corbusier",
+      "date": "1952-10-14",
+      "zone": "Europe/Paris",
+      "id": "handover",
+      "outcome": true,
+      "label": "Cité Radieuse inauguration Marseille",
+      "source": "https://www.fondationlecorbusier.fr/wp-content/uploads/2023/04/2022-10.pdf#page=1",
+      "cohort": "fresh person",
+      "proxy": "opening, not legal handover",
+      "opportunity": null,
+      "at": -543243600000,
+      "methods": {
+        "mdOne": true,
+        "distributed": false,
+        "distinct": false,
+        "contextualVarga": false,
+        "sslUnion": false,
+        "slUnion": false,
+        "nlUnion": false,
+        "natalAndDistributed": false,
+        "d10Two": true,
+        "always": true,
+        "never": false
+      },
+      "exposure": {
+        "mdOne": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "distributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "distinct": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "contextualVarga": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "sslUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "slUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "nlUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "natalAndDistributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "d10Two": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "always": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "never": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        }
+      },
+      "trace": {
+        "period": [
+          "Saturn",
+          "Rahu",
+          "Venus",
+          "Saturn"
+        ],
+        "coverage": [
+          4,
+          10
+        ],
+        "distinguishing": [
+          3
+        ],
+        "competing": [],
+        "vargas": {
+          "1": {
+            "houses": [
+              2,
+              3,
+              5,
+              8,
+              9,
+              12
+            ],
+            "core": [],
+            "competing": [
+              8,
+              12
+            ]
+          },
+          "4": {
+            "houses": [
+              5,
+              8,
+              9,
+              11,
+              12
+            ],
+            "core": [
+              11
+            ],
+            "competing": [
+              8,
+              12
+            ]
+          },
+          "9": {
+            "houses": [
+              2,
+              3,
+              4,
+              7,
+              12
+            ],
+            "core": [
+              4
+            ],
+            "competing": [
+              12
+            ]
+          },
+          "10": {
+            "houses": [
+              1,
+              4,
+              7,
+              8,
+              11
+            ],
+            "core": [
+              4,
+              11
+            ],
+            "competing": [
+              8
+            ]
+          }
+        },
+        "mdOne": true,
+        "adParticipation": false
+      },
+      "error": null
+    },
+    {
+      "name": "Le Corbusier",
+      "date": "1955-06-25",
+      "zone": "Europe/Paris",
+      "id": "handover",
+      "outcome": true,
+      "label": "Ronchamp chapel inauguration",
+      "source": "https://www.fondationlecorbusier.fr/actualite/la-chapelle-de-ronchamp-a-70-ans/",
+      "cohort": "fresh person",
+      "proxy": "opening, not legal handover",
+      "opportunity": null,
+      "at": -458226000000,
+      "methods": {
+        "mdOne": true,
+        "distributed": false,
+        "distinct": false,
+        "contextualVarga": false,
+        "sslUnion": false,
+        "slUnion": false,
+        "nlUnion": false,
+        "natalAndDistributed": false,
+        "d10Two": false,
+        "always": true,
+        "never": false
+      },
+      "exposure": {
+        "mdOne": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "distributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 327509752,
+          "fraction": 0.12227813321385902,
+          "total": 2678400000
+        },
+        "distinct": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 327509752,
+          "fraction": 0.12227813321385902,
+          "total": 2678400000
+        },
+        "contextualVarga": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "sslUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "slUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "nlUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "natalAndDistributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "d10Two": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 699526800,
+          "fraction": 0.2611733870967742,
+          "total": 2678400000
+        },
+        "always": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "never": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        }
+      },
+      "trace": {
+        "period": [
+          "Saturn",
+          "Jupiter",
+          "Mars",
+          "Jupiter"
+        ],
+        "coverage": [
+          10,
+          11
+        ],
+        "distinguishing": [
+          3
+        ],
+        "competing": [
+          8,
+          12
+        ],
+        "vargas": {
+          "1": {
+            "houses": [
+              2,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "core": [
+              10,
+              11
+            ],
+            "competing": [
+              8
+            ]
+          },
+          "4": {
+            "houses": [
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "core": [
+              10,
+              11
+            ],
+            "competing": [
+              8
+            ]
+          },
+          "9": {
+            "houses": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              12
+            ],
+            "core": [
+              4
+            ],
+            "competing": [
+              12
+            ]
+          },
+          "10": {
+            "houses": [
+              1,
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "core": [
+              10
+            ],
+            "competing": [
+              8
+            ]
+          }
+        },
+        "mdOne": true,
+        "adParticipation": true
+      },
+      "error": null
+    },
+    {
+      "name": "Gustave Eiffel",
+      "date": "1887-01-08",
+      "zone": "Europe/Paris",
+      "id": "contract",
+      "outcome": true,
+      "label": "Tower agreement signed",
+      "source": "https://www.toureiffel.paris/en/news/history-and-culture/who-owns-tower",
+      "cohort": "fresh person",
+      "manualOffset": 0.15555555555555556,
+      "opportunity": null,
+      "at": -2618568560000,
+      "methods": {
+        "mdOne": true,
+        "distributed": false,
+        "distinct": false,
+        "contextualVarga": false,
+        "sslUnion": true,
+        "slUnion": false,
+        "nlUnion": false,
+        "natalAndDistributed": false,
+        "d10Two": true,
+        "always": true,
+        "never": false
+      },
+      "exposure": {
+        "mdOne": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "distributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "distinct": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "contextualVarga": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "sslUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "slUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "nlUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "natalAndDistributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "d10Two": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "always": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "never": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        }
+      },
+      "trace": {
+        "period": [
+          "Saturn",
+          "Venus",
+          "Mercury",
+          "Rahu"
+        ],
+        "coverage": [
+          3,
+          7,
+          11
+        ],
+        "distinguishing": [],
+        "competing": [
+          5,
+          8,
+          12
+        ],
+        "vargas": {
+          "1": {
+            "houses": [
+              1,
+              3,
+              4,
+              6,
+              7,
+              8,
+              11,
+              12
+            ],
+            "core": [
+              3,
+              7,
+              11
+            ],
+            "competing": [
+              8,
+              12
+            ]
+          },
+          "9": {
+            "houses": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              8,
+              9,
+              10
+            ],
+            "core": [
+              3,
+              10
+            ],
+            "competing": [
+              5,
+              8
+            ]
+          },
+          "10": {
+            "houses": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              8,
+              9,
+              10,
+              11
+            ],
+            "core": [
+              3,
+              10,
+              11
+            ],
+            "competing": [
+              5,
+              8
+            ]
+          }
+        },
+        "mdOne": true,
+        "adParticipation": true
+      },
+      "error": null
+    },
+    {
+      "name": "Gustave Eiffel",
+      "date": "1887-01-26",
+      "zone": "Europe/Paris",
+      "id": "mobilisation",
+      "outcome": true,
+      "label": "Tower construction start",
+      "source": "https://www.toureiffel.paris/en/the-monument/history",
+      "cohort": "fresh person",
+      "manualOffset": 0.15555555555555556,
+      "proxy": "construction start",
+      "opportunity": null,
+      "at": -2617013360000,
+      "methods": {
+        "mdOne": true,
+        "distributed": false,
+        "distinct": false,
+        "contextualVarga": false,
+        "sslUnion": true,
+        "slUnion": false,
+        "nlUnion": false,
+        "natalAndDistributed": false,
+        "d10Two": true,
+        "always": true,
+        "never": false
+      },
+      "exposure": {
+        "mdOne": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "distributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "distinct": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "contextualVarga": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "sslUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "slUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "nlUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "natalAndDistributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "d10Two": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "always": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "never": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        }
+      },
+      "trace": {
+        "period": [
+          "Saturn",
+          "Venus",
+          "Mercury",
+          "Jupiter"
+        ],
+        "coverage": [
+          3,
+          4,
+          6
+        ],
+        "distinguishing": [
+          11
+        ],
+        "competing": [
+          8,
+          12
+        ],
+        "vargas": {
+          "1": {
+            "houses": [
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              11,
+              12
+            ],
+            "core": [
+              3,
+              4,
+              6
+            ],
+            "competing": [
+              8,
+              12
+            ]
+          },
+          "4": {
+            "houses": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              9,
+              10,
+              11,
+              12
+            ],
+            "core": [
+              3,
+              4,
+              6,
+              10
+            ],
+            "competing": [
+              12
+            ]
+          },
+          "9": {
+            "houses": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              9,
+              10,
+              12
+            ],
+            "core": [
+              3,
+              6,
+              10
+            ],
+            "competing": [
+              12
+            ]
+          },
+          "10": {
+            "houses": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              9,
+              10,
+              11
+            ],
+            "core": [
+              3,
+              4,
+              6,
+              10
+            ],
+            "competing": []
+          }
+        },
+        "mdOne": true,
+        "adParticipation": true
+      },
+      "error": null
+    },
+    {
+      "name": "Gustave Eiffel",
+      "date": "1889-03-31",
+      "zone": "Europe/Paris",
+      "id": "handover",
+      "outcome": true,
+      "label": "Tower completed and inaugurated",
+      "source": "https://www.toureiffel.paris/en/news/history-and-culture/133-years-and-1083-feet",
+      "cohort": "fresh person",
+      "manualOffset": 0.15555555555555556,
+      "proxy": "completion / opening",
+      "opportunity": null,
+      "at": -2548325360000,
+      "methods": {
+        "mdOne": false,
+        "distributed": false,
+        "distinct": false,
+        "contextualVarga": false,
+        "sslUnion": true,
+        "slUnion": false,
+        "nlUnion": false,
+        "natalAndDistributed": false,
+        "d10Two": true,
+        "always": true,
+        "never": false
+      },
+      "exposure": {
+        "mdOne": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "distributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "distinct": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "contextualVarga": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "sslUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2452995787,
+          "fraction": 0.9158437078106332,
+          "total": 2678400000
+        },
+        "slUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "nlUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "natalAndDistributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "d10Two": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "always": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "never": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        }
+      },
+      "trace": {
+        "period": [
+          "Saturn",
+          "Moon",
+          "Mercury",
+          "Ketu"
+        ],
+        "coverage": [
+          4,
+          11
+        ],
+        "distinguishing": [
+          3
+        ],
+        "competing": [
+          8,
+          12
+        ],
+        "vargas": {
+          "1": {
+            "houses": [
+              1,
+              3,
+              6,
+              7,
+              8,
+              12
+            ],
+            "core": [],
+            "competing": [
+              8,
+              12
+            ]
+          },
+          "4": {
+            "houses": [
+              1,
+              2,
+              3,
+              6,
+              7,
+              9
+            ],
+            "core": [],
+            "competing": []
+          },
+          "9": {
+            "houses": [
+              1,
+              2,
+              6,
+              7,
+              9
+            ],
+            "core": [],
+            "competing": []
+          },
+          "10": {
+            "houses": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              10,
+              11
+            ],
+            "core": [
+              10,
+              11
+            ],
+            "competing": []
+          }
+        },
+        "mdOne": false,
+        "adParticipation": false
+      },
+      "error": null
+    },
+    {
+      "name": "Alvaro Siza",
+      "date": "1992-05-14",
+      "zone": "America/Chicago",
+      "id": "recognition",
+      "outcome": true,
+      "label": "Pritzker ceremony",
+      "source": "https://www.si.edu/object/pritzker-architecture-prize-1992-presented-alvaro-siza-sponsored-hyatt-foundation%3Asiris_sil_440807",
+      "cohort": "fresh person",
+      "proxy": "award ceremony",
+      "support": "https://www.pritzkerprize.com/ceremony-alvaro-siza",
+      "opportunity": null,
+      "at": 705862800000,
+      "methods": {
+        "mdOne": true,
+        "distributed": true,
+        "distinct": true,
+        "contextualVarga": true,
+        "sslUnion": true,
+        "slUnion": false,
+        "nlUnion": true,
+        "natalAndDistributed": true,
+        "d10Two": true,
+        "always": true,
+        "never": false
+      },
+      "exposure": {
+        "mdOne": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "distributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2474371350,
+          "fraction": 0.9238244287634408,
+          "total": 2678400000
+        },
+        "distinct": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2474371350,
+          "fraction": 0.9238244287634408,
+          "total": 2678400000
+        },
+        "contextualVarga": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2000262486,
+          "fraction": 0.746812457437276,
+          "total": 2678400000
+        },
+        "sslUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2287217250,
+          "fraction": 0.8539490927419355,
+          "total": 2678400000
+        },
+        "slUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 1948192200,
+          "fraction": 0.7273716397849462,
+          "total": 2678400000
+        },
+        "nlUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 456379875,
+          "fraction": 0.1703927251344086,
+          "total": 2678400000
+        },
+        "natalAndDistributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2474371350,
+          "fraction": 0.9238244287634408,
+          "total": 2678400000
+        },
+        "d10Two": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2000262486,
+          "fraction": 0.746812457437276,
+          "total": 2678400000
+        },
+        "always": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "never": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        }
+      },
+      "trace": {
+        "period": [
+          "Sun",
+          "Mars",
+          "Mercury",
+          "Jupiter"
+        ],
+        "coverage": [
+          1,
+          5,
+          10,
+          11
+        ],
+        "distinguishing": [
+          9
+        ],
+        "competing": [
+          8
+        ],
+        "vargas": {
+          "1": {
+            "houses": [
+              1,
+              2,
+              4,
+              5,
+              8,
+              9,
+              11,
+              12
+            ],
+            "core": [
+              1,
+              5,
+              11
+            ],
+            "competing": [
+              8,
+              12
+            ]
+          },
+          "5": {
+            "houses": [
+              1,
+              3,
+              4,
+              6,
+              7,
+              9,
+              10,
+              11,
+              12
+            ],
+            "core": [
+              1,
+              10,
+              11
+            ],
+            "competing": [
+              12
+            ]
+          },
+          "9": {
+            "houses": [
+              2,
+              3,
+              4,
+              6,
+              7,
+              9,
+              11,
+              12
+            ],
+            "core": [
+              11
+            ],
+            "competing": [
+              12
+            ]
+          },
+          "10": {
+            "houses": [
+              2,
+              3,
+              4,
+              5,
+              7,
+              8,
+              10,
+              11
+            ],
+            "core": [
+              5,
+              10,
+              11
+            ],
+            "competing": [
+              8
+            ]
+          }
+        },
+        "mdOne": true,
+        "adParticipation": true
+      },
+      "error": null
+    },
+    {
+      "name": "John Roebling",
+      "date": "1867-05-23",
+      "zone": "America/New_York",
+      "id": "award",
+      "outcome": true,
+      "label": "New York Bridge Company appointed chief engineer",
+      "source": "https://cdn2.brooklynmuseum.org/features/docs/GERB_04_Chronology.pdf#page=2",
+      "cohort": "fresh person",
+      "manualOffset": -4.933333333333334,
+      "proxy": "appointment to project",
+      "opportunity": null,
+      "at": -3238038240000,
+      "methods": {
+        "mdOne": true,
+        "distributed": false,
+        "distinct": false,
+        "contextualVarga": false,
+        "sslUnion": true,
+        "slUnion": false,
+        "nlUnion": false,
+        "natalAndDistributed": false,
+        "d10Two": true,
+        "always": true,
+        "never": false
+      },
+      "exposure": {
+        "mdOne": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "distributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 522128489,
+          "fraction": 0.19494044541517325,
+          "total": 2678400000
+        },
+        "distinct": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 522128489,
+          "fraction": 0.19494044541517325,
+          "total": 2678400000
+        },
+        "contextualVarga": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 522128489,
+          "fraction": 0.19494044541517325,
+          "total": 2678400000
+        },
+        "sslUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 1104516000,
+          "fraction": 0.4123790322580645,
+          "total": 2678400000
+        },
+        "slUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 131325511,
+          "fraction": 0.04903132877837515,
+          "total": 2678400000
+        },
+        "nlUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "natalAndDistributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 522128489,
+          "fraction": 0.19494044541517325,
+          "total": 2678400000
+        },
+        "d10Two": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "always": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "never": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        }
+      },
+      "trace": {
+        "period": [
+          "Rahu",
+          "Venus",
+          "Mars",
+          "Ketu"
+        ],
+        "coverage": [
+          10,
+          11
+        ],
+        "distinguishing": [],
+        "competing": [
+          5
+        ],
+        "vargas": {
+          "1": {
+            "houses": [
+              3,
+              4,
+              5,
+              9,
+              10,
+              11
+            ],
+            "core": [
+              3,
+              10,
+              11
+            ],
+            "competing": [
+              5
+            ]
+          },
+          "9": {
+            "houses": [
+              1,
+              2,
+              3,
+              5,
+              7,
+              8,
+              9,
+              10
+            ],
+            "core": [
+              3,
+              7,
+              10
+            ],
+            "competing": [
+              5,
+              8
+            ]
+          },
+          "10": {
+            "houses": [
+              1,
+              3,
+              4,
+              6,
+              7,
+              9,
+              10
+            ],
+            "core": [
+              3,
+              7,
+              10
+            ],
+            "competing": []
+          }
+        },
+        "mdOne": true,
+        "adParticipation": true
+      },
+      "error": null
+    },
+    {
+      "name": "Renzo Piano",
+      "date": "1998-06-17",
+      "zone": "America/New_York",
+      "id": "recognition",
+      "outcome": true,
+      "label": "Pritzker ceremony at White House",
+      "source": "https://www.pritzkerprize.com/ceremony-renzo-piano",
+      "cohort": "known-person replay",
+      "proxy": "award ceremony",
+      "opportunity": null,
+      "at": 898099200000,
+      "methods": {
+        "mdOne": true,
+        "distributed": false,
+        "distinct": false,
+        "contextualVarga": false,
+        "sslUnion": false,
+        "slUnion": true,
+        "nlUnion": false,
+        "natalAndDistributed": false,
+        "d10Two": true,
+        "always": true,
+        "never": false
+      },
+      "exposure": {
+        "mdOne": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "distributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "distinct": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "contextualVarga": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "sslUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "slUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "nlUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "natalAndDistributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "d10Two": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "always": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "never": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        }
+      },
+      "trace": {
+        "period": [
+          "Rahu",
+          "Mars",
+          "Saturn",
+          "Mercury"
+        ],
+        "coverage": [
+          1,
+          11
+        ],
+        "distinguishing": [
+          9
+        ],
+        "competing": [
+          12
+        ],
+        "vargas": {
+          "1": {
+            "houses": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              8,
+              9,
+              11
+            ],
+            "core": [
+              1,
+              11
+            ],
+            "competing": [
+              8
+            ]
+          },
+          "5": {
+            "houses": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              9,
+              12
+            ],
+            "core": [
+              1,
+              5
+            ],
+            "competing": [
+              12
+            ]
+          },
+          "9": {
+            "houses": [
+              1,
+              2,
+              3,
+              5,
+              7,
+              10,
+              12
+            ],
+            "core": [
+              1,
+              5,
+              10
+            ],
+            "competing": [
+              12
+            ]
+          },
+          "10": {
+            "houses": [
+              1,
+              2,
+              3,
+              6,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "core": [
+              1,
+              10,
+              11
+            ],
+            "competing": [
+              8,
+              12
+            ]
+          }
+        },
+        "mdOne": true,
+        "adParticipation": true
+      },
+      "error": null
+    },
+    {
+      "name": "Warren Buffett",
+      "date": "2017-07-07",
+      "zone": "America/New_York",
+      "id": "contract",
+      "outcome": true,
+      "label": "Berkshire Hathaway Energy merger agreement signed",
+      "source": "https://www.sec.gov/Archives/edgar/data/1032208/000119312518000589/d494912dex993.htm",
+      "cohort": "known-person replay",
+      "proxy": "corporate, not personal agreement",
+      "exposure": {
+        "mdOne": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "distributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "distinct": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "contextualVarga": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "sslUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "slUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "nlUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "natalAndDistributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "d10Two": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "always": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "never": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        }
+      },
+      "opportunity": "Oncor transaction",
+      "at": 1499443200000,
+      "methods": {
+        "mdOne": true,
+        "distributed": true,
+        "distinct": false,
+        "contextualVarga": false,
+        "sslUnion": false,
+        "slUnion": true,
+        "nlUnion": false,
+        "natalAndDistributed": true,
+        "d10Two": true,
+        "always": true,
+        "never": false
+      },
+      "trace": {
+        "period": [
+          "Rahu",
+          "Venus",
+          "Saturn",
+          "Mars"
+        ],
+        "coverage": [
+          3,
+          7,
+          10,
+          11
+        ],
+        "distinguishing": [],
+        "competing": [
+          5,
+          12
+        ],
+        "vargas": {
+          "1": {
+            "houses": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              10,
+              11,
+              12
+            ],
+            "core": [
+              3,
+              7,
+              10,
+              11
+            ],
+            "competing": [
+              5,
+              12
+            ]
+          },
+          "9": {
+            "houses": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "core": [
+              7,
+              10,
+              11
+            ],
+            "competing": [
+              8
+            ]
+          },
+          "10": {
+            "houses": [
+              2,
+              3,
+              5,
+              6,
+              9,
+              11,
+              12
+            ],
+            "core": [
+              3,
+              11
+            ],
+            "competing": [
+              5,
+              12
+            ]
+          }
+        },
+        "mdOne": true,
+        "adParticipation": true
+      },
+      "error": null
+    },
+    {
+      "name": "Warren Buffett",
+      "date": "2017-08-21",
+      "zone": "America/New_York",
+      "id": "acquisition",
+      "outcome": false,
+      "label": "Berkshire Hathaway Energy merger terminated, acquisition did not complete",
+      "source": "https://www.sec.gov/Archives/edgar/data/1081316/000119312517263638/d436851d8k.htm",
+      "cohort": "known-person replay",
+      "proxy": "corporate, not personal",
+      "exposure": {
+        "mdOne": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "distributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "distinct": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "contextualVarga": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "sslUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "slUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2437843712,
+          "fraction": 0.9101865710872162,
+          "total": 2678400000
+        },
+        "nlUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "natalAndDistributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "d10Two": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "always": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "never": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        }
+      },
+      "opportunity": "Oncor transaction",
+      "at": 1503331200000,
+      "methods": {
+        "mdOne": true,
+        "distributed": false,
+        "distinct": false,
+        "contextualVarga": false,
+        "sslUnion": false,
+        "slUnion": true,
+        "nlUnion": false,
+        "natalAndDistributed": false,
+        "d10Two": true,
+        "always": true,
+        "never": false
+      },
+      "trace": {
+        "period": [
+          "Rahu",
+          "Venus",
+          "Saturn",
+          "Jupiter"
+        ],
+        "coverage": [
+          2,
+          7,
+          10,
+          11
+        ],
+        "distinguishing": [
+          12
+        ],
+        "competing": [
+          5,
+          6
+        ],
+        "vargas": {
+          "1": {
+            "houses": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              10,
+              11
+            ],
+            "core": [
+              2,
+              7,
+              10,
+              11
+            ],
+            "competing": [
+              5,
+              6
+            ]
+          },
+          "2": {
+            "houses": [
+              1,
+              3,
+              5,
+              6,
+              7,
+              8,
+              10,
+              12
+            ],
+            "core": [
+              7,
+              8,
+              10
+            ],
+            "competing": [
+              5,
+              6
+            ]
+          },
+          "9": {
+            "houses": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              9,
+              10,
+              11,
+              12
+            ],
+            "core": [
+              2,
+              7,
+              10,
+              11
+            ],
+            "competing": [
+              6
+            ]
+          },
+          "10": {
+            "houses": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              11
+            ],
+            "core": [
+              2,
+              11
+            ],
+            "competing": [
+              5,
+              6
+            ]
+          }
+        },
+        "mdOne": true,
+        "adParticipation": true
+      },
+      "error": null
+    },
+    {
+      "name": "Warren Buffett",
+      "date": "2017-08-21",
+      "zone": "America/New_York",
+      "id": "contract_cancel",
+      "outcome": true,
+      "label": "BHE merger agreement terminated",
+      "source": "https://www.sec.gov/Archives/edgar/data/1081316/000119312517263638/d436851d8k.htm",
+      "cohort": "known-person replay",
+      "proxy": "corporate, not personal",
+      "exposure": {
+        "mdOne": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "distributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "distinct": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "contextualVarga": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "sslUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "slUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "nlUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "natalAndDistributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "d10Two": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2437843712,
+          "fraction": 0.9101865710872162,
+          "total": 2678400000
+        },
+        "always": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "never": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        }
+      },
+      "opportunity": "Oncor transaction",
+      "at": 1503331200000,
+      "methods": {
+        "mdOne": false,
+        "distributed": false,
+        "distinct": false,
+        "contextualVarga": false,
+        "sslUnion": false,
+        "slUnion": false,
+        "nlUnion": false,
+        "natalAndDistributed": false,
+        "d10Two": true,
+        "always": true,
+        "never": false
+      },
+      "trace": {
+        "period": [
+          "Rahu",
+          "Venus",
+          "Saturn",
+          "Jupiter"
+        ],
+        "coverage": [
+          3,
+          5,
+          12
+        ],
+        "distinguishing": [],
+        "competing": [
+          2,
+          10,
+          11
+        ],
+        "vargas": {
+          "1": {
+            "houses": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              10,
+              11
+            ],
+            "core": [
+              3,
+              5
+            ],
+            "competing": [
+              2,
+              10,
+              11
+            ]
+          },
+          "9": {
+            "houses": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              9,
+              10,
+              11,
+              12
+            ],
+            "core": [
+              12
+            ],
+            "competing": [
+              2,
+              10,
+              11
+            ]
+          },
+          "10": {
+            "houses": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              11
+            ],
+            "core": [
+              3,
+              5
+            ],
+            "competing": [
+              2,
+              11
+            ]
+          }
+        },
+        "mdOne": false,
+        "adParticipation": true
+      },
+      "error": null
+    },
+    {
+      "name": "Warren Buffett",
+      "date": "2022-10-19",
+      "zone": "America/New_York",
+      "id": "acquisition",
+      "outcome": true,
+      "label": "Berkshire completed Alleghany acquisition",
+      "source": "https://www.berkshirehathaway.com/news/oct1922.pdf#page=1",
+      "cohort": "known-person replay",
+      "proxy": "corporate, not personal",
+      "opportunity": null,
+      "at": 1666195200000,
+      "methods": {
+        "mdOne": true,
+        "distributed": false,
+        "distinct": false,
+        "contextualVarga": false,
+        "sslUnion": false,
+        "slUnion": false,
+        "nlUnion": false,
+        "natalAndDistributed": false,
+        "d10Two": false,
+        "always": true,
+        "never": false
+      },
+      "exposure": {
+        "mdOne": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "distributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "distinct": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "contextualVarga": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "sslUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 808320000,
+          "fraction": 0.3017921146953405,
+          "total": 2678400000
+        },
+        "slUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 482539712,
+          "fraction": 0.18015968936678614,
+          "total": 2678400000
+        },
+        "nlUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "natalAndDistributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "d10Two": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 482539712,
+          "fraction": 0.18015968936678614,
+          "total": 2678400000
+        },
+        "always": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "never": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        }
+      },
+      "trace": {
+        "period": [
+          "Jupiter",
+          "Jupiter",
+          "Venus",
+          "Venus"
+        ],
+        "coverage": [
+          7,
+          10,
+          11
+        ],
+        "distinguishing": [
+          12
+        ],
+        "competing": [
+          5,
+          6
+        ],
+        "vargas": {
+          "1": {
+            "houses": [
+              1,
+              4,
+              6,
+              7,
+              10,
+              11
+            ],
+            "core": [
+              7,
+              10,
+              11
+            ],
+            "competing": [
+              6
+            ]
+          },
+          "2": {
+            "houses": [
+              1,
+              3,
+              5,
+              8,
+              10,
+              12
+            ],
+            "core": [
+              8,
+              10
+            ],
+            "competing": [
+              5
+            ]
+          },
+          "9": {
+            "houses": [
+              1,
+              2,
+              6,
+              7,
+              9,
+              12
+            ],
+            "core": [
+              2,
+              7
+            ],
+            "competing": [
+              6
+            ]
+          },
+          "10": {
+            "houses": [
+              1,
+              3,
+              4,
+              6,
+              11
+            ],
+            "core": [
+              11
+            ],
+            "competing": [
+              6
+            ]
+          }
+        },
+        "mdOne": true,
+        "adParticipation": true
+      },
+      "error": null
+    },
+    {
+      "name": "Richard Branson",
+      "date": "2021-07-11",
+      "zone": "America/Denver",
+      "id": "handover",
+      "outcome": true,
+      "label": "First fully crewed Virgin Galactic test flight, founder aboard",
+      "source": "https://investors.virgingalactic.com/news/news-details/2021/Virgin-Galactic-Successfully-Completes-First-Fully-Crewed-Spaceflight/default.aspx",
+      "cohort": "known-person replay",
+      "proxy": "operational milestone, not legal handover",
+      "opportunity": null,
+      "at": 1626026400000,
+      "methods": {
+        "mdOne": false,
+        "distributed": false,
+        "distinct": false,
+        "contextualVarga": false,
+        "sslUnion": true,
+        "slUnion": true,
+        "nlUnion": false,
+        "natalAndDistributed": false,
+        "d10Two": true,
+        "always": true,
+        "never": false
+      },
+      "exposure": {
+        "mdOne": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "distributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "distinct": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "contextualVarga": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "sslUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "slUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "nlUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "natalAndDistributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "d10Two": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "always": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "never": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        }
+      },
+      "trace": {
+        "period": [
+          "Jupiter",
+          "Ketu",
+          "Rahu",
+          "Venus"
+        ],
+        "coverage": [
+          4,
+          10,
+          11
+        ],
+        "distinguishing": [
+          3
+        ],
+        "competing": [
+          8,
+          12
+        ],
+        "vargas": {
+          "1": {
+            "houses": [
+              3,
+              4,
+              6,
+              8,
+              9,
+              11,
+              12
+            ],
+            "core": [
+              4,
+              11
+            ],
+            "competing": [
+              8,
+              12
+            ]
+          },
+          "4": {
+            "houses": [
+              3,
+              5,
+              6,
+              10,
+              12
+            ],
+            "core": [
+              10
+            ],
+            "competing": [
+              12
+            ]
+          },
+          "9": {
+            "houses": [
+              2,
+              3,
+              5,
+              9,
+              10,
+              12
+            ],
+            "core": [
+              10
+            ],
+            "competing": [
+              12
+            ]
+          },
+          "10": {
+            "houses": [
+              1,
+              3,
+              4,
+              6,
+              8,
+              9,
+              10
+            ],
+            "core": [
+              4,
+              10
+            ],
+            "competing": [
+              8
+            ]
+          }
+        },
+        "mdOne": false,
+        "adParticipation": false
+      },
+      "error": null
+    },
+    {
+      "name": "Richard Branson",
+      "date": "2023-05-23",
+      "zone": "America/Los_Angeles",
+      "id": "closure",
+      "outcome": true,
+      "label": "Virgin Orbit cessation announcement",
+      "source": "https://d1io3yog0oux5.cloudfront.net/_7d39fe0d9cdced634d2546da78c42449/virginorbit/news/2023-05-23_Statement_Regarding_Virgin_74.pdf#page=1",
+      "cohort": "known-person replay",
+      "proxy": "corporate announcement, not personal closure",
+      "opportunity": null,
+      "at": 1684868400000,
+      "methods": {
+        "mdOne": true,
+        "distributed": false,
+        "distinct": false,
+        "contextualVarga": false,
+        "sslUnion": false,
+        "slUnion": false,
+        "nlUnion": false,
+        "natalAndDistributed": false,
+        "d10Two": true,
+        "always": true,
+        "never": false
+      },
+      "exposure": {
+        "mdOne": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "distributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "distinct": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "contextualVarga": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "sslUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "slUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "nlUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "natalAndDistributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "d10Two": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "always": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "never": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        }
+      },
+      "trace": {
+        "period": [
+          "Jupiter",
+          "Venus",
+          "Jupiter",
+          "Saturn"
+        ],
+        "coverage": [
+          5,
+          8,
+          9
+        ],
+        "distinguishing": [
+          7
+        ],
+        "competing": [
+          2,
+          10,
+          11
+        ],
+        "vargas": {
+          "1": {
+            "houses": [
+              2,
+              4,
+              6,
+              7,
+              8,
+              9,
+              11,
+              12
+            ],
+            "core": [
+              8,
+              9,
+              12
+            ],
+            "competing": [
+              2,
+              11
+            ]
+          },
+          "9": {
+            "houses": [
+              1,
+              2,
+              3,
+              5,
+              10,
+              12
+            ],
+            "core": [
+              5,
+              12
+            ],
+            "competing": [
+              2,
+              10
+            ]
+          },
+          "10": {
+            "houses": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9
+            ],
+            "core": [
+              5,
+              8,
+              9
+            ],
+            "competing": []
+          }
+        },
+        "mdOne": true,
+        "adParticipation": true
+      },
+      "error": null
+    },
+    {
+      "name": "Steve Jobs",
+      "date": "2006-01-24",
+      "zone": "America/Los_Angeles",
+      "id": "contract",
+      "outcome": true,
+      "label": "Pixar merger agreement (existing replay)",
+      "source": "https://www.sec.gov/Archives/edgar/data/1001039/000119312506103659/d8k.htm",
+      "cohort": "known-person replay",
+      "proxy": "corporate",
+      "exposure": {
+        "mdOne": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "distributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "distinct": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "contextualVarga": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "sslUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "slUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 633343500,
+          "fraction": 0.23646337365591397,
+          "total": 2678400000
+        },
+        "nlUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "natalAndDistributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "d10Two": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 316671750,
+          "fraction": 0.11823168682795698,
+          "total": 2678400000
+        },
+        "always": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "never": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        }
+      },
+      "opportunity": "Pixar transaction",
+      "at": 1138132800000,
+      "methods": {
+        "mdOne": false,
+        "distributed": false,
+        "distinct": false,
+        "contextualVarga": false,
+        "sslUnion": false,
+        "slUnion": false,
+        "nlUnion": false,
+        "natalAndDistributed": false,
+        "d10Two": true,
+        "always": true,
+        "never": false
+      },
+      "trace": {
+        "period": [
+          "Sun",
+          "Mercury",
+          "Mercury",
+          "Moon"
+        ],
+        "coverage": [
+          3,
+          7,
+          11
+        ],
+        "distinguishing": [],
+        "competing": [
+          5,
+          12
+        ],
+        "vargas": {
+          "1": {
+            "houses": [
+              1,
+              2,
+              6,
+              7,
+              8,
+              11,
+              12
+            ],
+            "core": [
+              7,
+              11
+            ],
+            "competing": [
+              8,
+              12
+            ]
+          },
+          "9": {
+            "houses": [
+              2,
+              7,
+              8,
+              9,
+              10,
+              12
+            ],
+            "core": [
+              7,
+              10
+            ],
+            "competing": [
+              8,
+              12
+            ]
+          },
+          "10": {
+            "houses": [
+              2,
+              3,
+              4,
+              5,
+              11,
+              12
+            ],
+            "core": [
+              3,
+              11
+            ],
+            "competing": [
+              5,
+              12
+            ]
+          }
+        },
+        "mdOne": false,
+        "adParticipation": true
+      },
+      "error": null
+    },
+    {
+      "name": "Steve Jobs",
+      "date": "2006-05-05",
+      "zone": "America/Los_Angeles",
+      "id": "acquisition",
+      "outcome": true,
+      "label": "Pixar merger completed (existing replay)",
+      "source": "https://www.sec.gov/Archives/edgar/data/1001039/000119312506103659/d8k.htm",
+      "cohort": "known-person replay",
+      "proxy": "corporate",
+      "exposure": {
+        "mdOne": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "distributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "distinct": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "contextualVarga": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "sslUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 339025050,
+          "fraction": 0.12657745295698924,
+          "total": 2678400000
+        },
+        "slUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "nlUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "natalAndDistributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "d10Two": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 1287705800,
+          "fraction": 0.4807742682198327,
+          "total": 2678400000
+        },
+        "always": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "never": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        }
+      },
+      "opportunity": "Pixar transaction",
+      "at": 1146855600000,
+      "methods": {
+        "mdOne": false,
+        "distributed": false,
+        "distinct": false,
+        "contextualVarga": false,
+        "sslUnion": false,
+        "slUnion": false,
+        "nlUnion": false,
+        "natalAndDistributed": false,
+        "d10Two": true,
+        "always": true,
+        "never": false
+      },
+      "trace": {
+        "period": [
+          "Sun",
+          "Mercury",
+          "Sun",
+          "Jupiter"
+        ],
+        "coverage": [
+          2,
+          7,
+          8,
+          10,
+          11
+        ],
+        "distinguishing": [
+          12
+        ],
+        "competing": [
+          5,
+          6
+        ],
+        "vargas": {
+          "1": {
+            "houses": [
+              1,
+              2,
+              5,
+              6,
+              7,
+              8,
+              11
+            ],
+            "core": [
+              2,
+              7,
+              8,
+              11
+            ],
+            "competing": [
+              5,
+              6
+            ]
+          },
+          "2": {
+            "houses": [
+              1,
+              2,
+              3,
+              6,
+              9,
+              12
+            ],
+            "core": [
+              2
+            ],
+            "competing": [
+              6
+            ]
+          },
+          "9": {
+            "houses": [
+              1,
+              2,
+              4,
+              7,
+              8,
+              9,
+              10
+            ],
+            "core": [
+              2,
+              7,
+              8,
+              10
+            ],
+            "competing": []
+          },
+          "10": {
+            "houses": [
+              2,
+              4,
+              5,
+              8,
+              11,
+              12
+            ],
+            "core": [
+              2,
+              8,
+              11
+            ],
+            "competing": [
+              5
+            ]
+          }
+        },
+        "mdOne": false,
+        "adParticipation": true
+      },
+      "error": null
+    },
+    {
+      "name": "Steve Jobs",
+      "date": "2001-05-19",
+      "zone": "America/Los_Angeles",
+      "id": "expansion",
+      "outcome": true,
+      "label": "Apple first retail stores opened (existing replay)",
+      "source": "https://www.apple.com/newsroom/2001/05/21Apple-Retail-Stores-Welcome-Over-7700-People-in-First-Two-Days/",
+      "cohort": "known-person replay",
+      "proxy": "corporate",
+      "opportunity": null,
+      "at": 990298800000,
+      "methods": {
+        "mdOne": true,
+        "distributed": false,
+        "distinct": false,
+        "contextualVarga": false,
+        "sslUnion": true,
+        "slUnion": false,
+        "nlUnion": false,
+        "natalAndDistributed": false,
+        "d10Two": true,
+        "always": true,
+        "never": false
+      },
+      "exposure": {
+        "mdOne": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "distributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 260788500,
+          "fraction": 0.09736727150537634,
+          "total": 2678400000
+        },
+        "distinct": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 260788500,
+          "fraction": 0.09736727150537634,
+          "total": 2678400000
+        },
+        "contextualVarga": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "sslUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "slUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "nlUnion": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "natalAndDistributed": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        },
+        "d10Two": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2003418000,
+          "fraction": 0.7479905913978495,
+          "total": 2678400000
+        },
+        "always": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 2678400000,
+          "fraction": 1,
+          "total": 2678400000
+        },
+        "never": {
+          "covered": 2678400000,
+          "known": 2678400000,
+          "matched": 0,
+          "fraction": 0,
+          "total": 2678400000
+        }
+      },
+      "trace": {
+        "period": [
+          "Venus",
+          "Ketu",
+          "Moon",
+          "Mars"
+        ],
+        "coverage": [
+          3,
+          7,
+          10,
+          11
+        ],
+        "distinguishing": [
+          4
+        ],
+        "competing": [
+          8,
+          12
+        ],
+        "vargas": {
+          "1": {
+            "houses": [
+              3,
+              4,
+              5,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "core": [
+              3,
+              10,
+              11
+            ],
+            "competing": [
+              8,
+              12
+            ]
+          },
+          "4": {
+            "houses": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              12
+            ],
+            "core": [
+              2,
+              3,
+              7
+            ],
+            "competing": [
+              12
+            ]
+          },
+          "9": {
+            "houses": [
+              1,
+              5,
+              6,
+              8,
+              11,
+              12
+            ],
+            "core": [
+              11
+            ],
+            "competing": [
+              8,
+              12
+            ]
+          },
+          "10": {
+            "houses": [
+              1,
+              3,
+              5,
+              6,
+              7,
+              11,
+              12
+            ],
+            "core": [
+              3,
+              7,
+              11
+            ],
+            "competing": [
+              12
+            ]
+          }
+        },
+        "mdOne": true,
+        "adParticipation": true
+      },
+      "error": null
+    }
+  ]
+}

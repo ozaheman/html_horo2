@@ -1,0 +1,24 @@
+'use strict';
+const fs=require('fs'),path=require('path'),old=require('../docs/agent157/roster.json');
+const profiles=old.profiles.filter(x=>['Renzo Piano','Warren Buffett','Richard Meier'].includes(x.name));
+const records=[];
+function add(name,project,date,zone,id,outcome,label,source,support=null,proxy='corporate milestone, not personal cash flow',cohort='new endpoint, known person'){records.push({name,project,date,zone,id,outcome,label,source,support,proxy,cohort});}
+const piano='Renzo Piano',buffett='Warren Buffett';
+const shortlist='https://competitions.malcolmreading.com/artmillqatar/news/2016/shortlist-announced/',winner='https://competitions.malcolmreading.com/artmillqatar/news/2017/elemental-wins-qatars-art-mill-international-design-competition/';
+add(piano,'Art Mill Qatar','2016-04-21','Asia/Qatar','shortlist',true,'Practice named among eight finalists',shortlist,null,'practice shortlist announcement');
+add(piano,'Art Mill Qatar','2017-05-15','Asia/Qatar','award',false,'ELEMENTAL selected; finalist Piano practice not selected',winner,shortlist,'practice did not win specific competition');
+add(piano,'Whitney Museum','2011-05-24','America/New_York','mobilisation',true,'Groundbreaking ceremony','https://whitney.org/exhibitions/designing-the-whitney-of-the-future',null,'groundbreaking, not consultant mobilisation');
+add(piano,'Whitney Museum','2015-05-01','America/New_York','handover',true,'Public opening','https://whitney.org/about/our-building',null,'opening, not legal handover');
+const bnsf='https://www.sec.gov/Archives/edgar/data/1067983/000119312510032124/d8k.htm';
+add(buffett,'BNSF','2009-11-02','America/Chicago','contract',true,'Merger agreement dated November 2',bnsf);
+add(buffett,'BNSF','2010-02-12','America/Chicago','acquisition',true,'Merger closed',bnsf);
+const pcc='https://www.sec.gov/Archives/edgar/data/1067983/000119312516483023/R29.htm';
+add(buffett,'Precision Castparts','2015-08-08','America/Chicago','contract',true,'Definitive purchase agreement (not Aug 10 announcement)',pcc);
+add(buffett,'Precision Castparts','2016-01-29','America/Chicago','acquisition',true,'Transaction completed',pcc,'https://www.sec.gov/Archives/edgar/data/79958/000007995816000125/pcp12920168-kex991.htm');
+const qp='https://www.sec.gov/Archives/edgar/data/1081316/000108131621000026/bhe-20210709.htm',qps='https://www.sec.gov/Archives/edgar/data/715957/000119312520264322/d42235dex21.htm';
+add(buffett,'Questar Pipeline','2020-10-05','America/Chicago','contract',true,'Separate purchase agreement signed',qps);
+add(buffett,'Questar Pipeline','2021-07-09','America/Chicago','acquisition',false,'Agreement terminated; specific purchase did not complete',qp,qps);
+add(buffett,'Questar Pipeline','2021-07-09','America/Chicago','contract_cancel',true,'Written notice of termination',qp);
+add(buffett,'Dominion GT&S excluding Questar','2020-11-01','America/Chicago','acquisition',true,'Other assets acquisition completed','https://www.sec.gov/Archives/edgar/data/928576/000108131622000004/bhe-20211231.htm');
+add('Richard Meier','Getty Center','1997-12-16','America/Los_Angeles','handover',true,'Getty opening day (sources conflict Dec 16/17)', 'https://www.getty.edu/news/getty-center-opening-day-1997/','https://www.getty.edu/research/collections/static/pdf/IA40001.pdf#page=4','opening, not legal handover','date conflict — excluded from primary metrics');
+const out=path.join(__dirname,'../docs/agent158/roster.json');fs.writeFileSync(out,JSON.stringify({profiles,records,policy:'New endpoints on reused birth profiles; not prospective or independent-person holdout. Corporate events are person-chart proxies. Specific competition loss and failed acquisition are opportunity controls, not general event-free days. Getty date conflict is separate.'},null,2));console.log(records.length);

@@ -1,0 +1,7353 @@
+{
+  "cases": [
+    {
+      "event": {
+        "profile": {
+          "name": "Jack Welch",
+          "date": "1935-11-19",
+          "time": "10:30",
+          "utcOff": -5,
+          "lat": 42.53333333333333,
+          "lon": -70.93333333333334,
+          "rating": "AA (quoted birth record)",
+          "birthSource": "https://www.astro.com/astro-databank/Welch%2C_Jack"
+        },
+        "date": "1981-04-01",
+        "zone": "America/New_York",
+        "route": "promotion",
+        "label": "GE CEO effective appointment (promotion proxy)",
+        "cohort": "New retrospective profile",
+        "source": "https://store.hbr.org/product/general-electric-reg-jones-and-jack-welch/391144",
+        "controlSource": "https://www.sec.gov/enforcement-litigation/administrative-proceedings/34-50426"
+      },
+      "geometry": "promotion",
+      "actual": {
+        "date": "1981-04-01",
+        "at": 354992400000,
+        "methods": {
+          "production": false,
+          "kpSL": false,
+          "kpNL": false,
+          "kpSSL": false,
+          "bnn": false,
+          "bav": false,
+          "double": true,
+          "nodes": false,
+          "varga": true,
+          "mudda": false,
+          "kpBav": false,
+          "kpDouble": false,
+          "kpVarga": false,
+          "kpMudda": false,
+          "a155D10MDADFull": false
+        },
+        "weights": {
+          "baseline": 16,
+          "equal": 16.25,
+          "NLfirst": 16,
+          "SLfirst": 17.5,
+          "SSLfirst": 15.750000000000002,
+          "CSLonly": 15.000000000000002
+        },
+        "natal": {
+          "baseline": 2.857142857142857,
+          "equal": 3.5714285714285716,
+          "NLfirst": 2.857142857142857,
+          "SLfirst": 7.142857142857143,
+          "SSLfirst": 2.1428571428571432,
+          "CSLonly": 0
+        },
+        "layerScores": {
+          "SL": 16,
+          "NL": 16,
+          "SSL": 16
+        },
+        "cross": {
+          "known": 5,
+          "total": 5,
+          "support": 2,
+          "flags": [
+            "double",
+            "varga"
+          ]
+        },
+        "period": [
+          "Rahu",
+          "Venus",
+          "Saturn",
+          "Jupiter"
+        ],
+        "prodDay": false,
+        "researchDay": false,
+        "career": {
+          "md": "Rahu",
+          "ad": "Venus",
+          "union": [
+            10,
+            11
+          ],
+          "complete": false,
+          "sampleTransit": [
+            {
+              "g": "Jupiter",
+              "s": 4,
+              "house": 2,
+              "d1": 10,
+              "contact": [
+                "Sun"
+              ],
+              "focus": true,
+              "derived": false,
+              "retro": true
+            },
+            {
+              "g": "Saturn",
+              "s": 5,
+              "house": 3,
+              "d1": 10,
+              "contact": [],
+              "focus": false,
+              "derived": true,
+              "retro": true
+            },
+            {
+              "g": "Rahu",
+              "s": 3,
+              "house": 1,
+              "d1": 8,
+              "contact": [
+                "Mars",
+                "Rahu"
+              ],
+              "focus": false,
+              "derived": false,
+              "retro": true
+            },
+            {
+              "g": "Ketu",
+              "s": 9,
+              "house": 7,
+              "d1": 2,
+              "contact": [
+                "Ketu"
+              ],
+              "focus": false,
+              "derived": true,
+              "retro": true
+            }
+          ]
+        }
+      },
+      "control": [
+        {
+          "date": "1985-06-01",
+          "at": 486489600000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 18.857142857142858,
+            "SSL": 18.857142857142858
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Mercury"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": false
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-02",
+          "at": 486576000000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 18.857142857142858,
+            "SSL": 18.857142857142858
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Mercury"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": false
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-03",
+          "at": 486662400000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 18.857142857142858,
+            "SSL": 18.857142857142858
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Mercury"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": false
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-04",
+          "at": 486748800000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 18.857142857142858,
+            "SSL": 18.857142857142858
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Mercury"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": false
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-05",
+          "at": 486835200000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 18.857142857142858,
+            "SSL": 18.857142857142858
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Mercury"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-06",
+          "at": 486921600000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 18.857142857142858,
+            "SSL": 18.857142857142858
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Mercury"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-07",
+          "at": 487008000000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 18.857142857142858,
+            "SSL": 18.857142857142858
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Mercury"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-08",
+          "at": 487094400000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 18.857142857142858,
+            "SSL": 33.85714285714286
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Ketu"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-09",
+          "at": 487180800000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 18.857142857142858,
+            "SSL": 33.85714285714286
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Ketu"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-10",
+          "at": 487267200000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 18.857142857142858,
+            "SSL": 33.85714285714286
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Ketu"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-11",
+          "at": 487353600000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 18.857142857142858,
+            "SSL": 33.85714285714286
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Ketu"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-12",
+          "at": 487440000000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 18.857142857142858,
+            "SSL": 33.85714285714286
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Ketu"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-13",
+          "at": 487526400000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 18.857142857142858,
+            "SSL": 33.85714285714286
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Ketu"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-14",
+          "at": 487612800000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 1,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Venus"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-15",
+          "at": 487699200000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 1,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Venus"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-16",
+          "at": 487785600000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 1,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Venus"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-17",
+          "at": 487872000000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 1,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Venus"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-18",
+          "at": 487958400000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 1,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Venus"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-19",
+          "at": 488044800000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 1,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Venus"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-20",
+          "at": 488131200000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 1,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Venus"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-21",
+          "at": 488217600000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 1,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Venus"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-22",
+          "at": 488304000000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 1,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Venus"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-23",
+          "at": 488390400000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 1,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Venus"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-24",
+          "at": 488476800000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 1,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Venus"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-25",
+          "at": 488563200000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 1,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Venus"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-26",
+          "at": 488649600000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 1,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Venus"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-27",
+          "at": 488736000000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 1,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Venus"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-28",
+          "at": 488822400000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 1,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Venus"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-29",
+          "at": 488908800000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 1,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Venus"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-30",
+          "at": 488995200000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": true,
+            "varga": true,
+            "mudda": false,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 16,
+            "equal": 16.25,
+            "NLfirst": 16,
+            "SLfirst": 17.5,
+            "SSLfirst": 15.750000000000002,
+            "CSLonly": 15.000000000000002
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 16,
+            "NL": 1,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "nodes",
+              "varga"
+            ]
+          },
+          "period": [
+            "Jupiter",
+            "Jupiter",
+            "Jupiter",
+            "Venus"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Jupiter",
+            "ad": "Jupiter",
+            "union": [
+              6,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 10,
+                "d1": 2,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 1,
+                "d1": 11,
+                "contact": [
+                  "Mars",
+                  "Rahu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 5,
+                "d1": 5,
+                "contact": [],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mercury",
+                  "Saturn"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "event": {
+        "profile": {
+          "name": "Lee Iacocca",
+          "date": "1924-10-15",
+          "time": "17:00",
+          "utcOff": -5,
+          "lat": 40.61666666666667,
+          "lon": -75.48333333333333,
+          "rating": "AA (quoted birth record)",
+          "birthSource": "https://www.astro.com/astro-databank/Iacocca%2C_Lee"
+        },
+        "date": "1979-09-20",
+        "zone": "America/Detroit",
+        "route": "promotion",
+        "label": "Chrysler chairman/CEO appointment (promotion proxy)",
+        "cohort": "Previously studied profile; replay",
+        "source": "https://pages.stern.nyu.edu/~agavazza/Hammond.PDF#page=25",
+        "controlSource": "https://www.latimes.com/archives/la-xpm-1992-03-17-fi-4020-story.html"
+      },
+      "geometry": "promotion",
+      "actual": {
+        "date": "1979-09-20",
+        "at": 306691200000,
+        "methods": {
+          "production": false,
+          "kpSL": false,
+          "kpNL": false,
+          "kpSSL": false,
+          "bnn": false,
+          "bav": false,
+          "double": true,
+          "nodes": true,
+          "varga": true,
+          "mudda": true,
+          "kpBav": false,
+          "kpDouble": false,
+          "kpVarga": false,
+          "kpMudda": false,
+          "a155D10MDADFull": false
+        },
+        "weights": {
+          "baseline": 33.85714285714286,
+          "equal": 34.10714285714286,
+          "NLfirst": 33.85714285714286,
+          "SLfirst": 35.35714285714286,
+          "SSLfirst": 33.60714285714286,
+          "CSLonly": 32.85714285714286
+        },
+        "natal": {
+          "baseline": 2.857142857142857,
+          "equal": 3.5714285714285716,
+          "NLfirst": 2.857142857142857,
+          "SLfirst": 7.142857142857143,
+          "SSLfirst": 2.1428571428571432,
+          "CSLonly": 0
+        },
+        "layerScores": {
+          "SL": 33.85714285714286,
+          "NL": 16,
+          "SSL": 16
+        },
+        "cross": {
+          "known": 5,
+          "total": 5,
+          "support": 4,
+          "flags": [
+            "double",
+            "nodes",
+            "varga",
+            "mudda"
+          ]
+        },
+        "period": [
+          "Saturn",
+          "Saturn",
+          "Venus",
+          "Saturn"
+        ],
+        "prodDay": false,
+        "researchDay": false,
+        "career": {
+          "md": "Saturn",
+          "ad": "Saturn",
+          "union": [
+            2,
+            10
+          ],
+          "complete": false,
+          "sampleTransit": [
+            {
+              "g": "Jupiter",
+              "s": 5,
+              "house": 4,
+              "d1": 6,
+              "contact": [],
+              "focus": false,
+              "derived": false,
+              "retro": false
+            },
+            {
+              "g": "Saturn",
+              "s": 0,
+              "house": 11,
+              "d1": 6,
+              "contact": [
+                "Mars"
+              ],
+              "focus": true,
+              "derived": true,
+              "retro": false
+            },
+            {
+              "g": "Rahu",
+              "s": 8,
+              "house": 7,
+              "d1": 6,
+              "contact": [
+                "Mercury"
+              ],
+              "focus": false,
+              "derived": true,
+              "retro": true
+            },
+            {
+              "g": "Ketu",
+              "s": 2,
+              "house": 1,
+              "d1": 12,
+              "contact": [],
+              "focus": false,
+              "derived": false,
+              "retro": true
+            }
+          ]
+        }
+      },
+      "control": [
+        {
+          "date": "1985-06-01",
+          "at": 486489600000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 31.000000000000004,
+            "equal": 31.250000000000004,
+            "NLfirst": 31.000000000000004,
+            "SLfirst": 32.5,
+            "SSLfirst": 30.750000000000004,
+            "CSLonly": 30.000000000000004
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 31.000000000000004,
+            "NL": 16,
+            "SSL": 33.85714285714286
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Jupiter"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": false
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-02",
+          "at": 486576000000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 31.000000000000004,
+            "equal": 31.250000000000004,
+            "NLfirst": 31.000000000000004,
+            "SLfirst": 32.5,
+            "SSLfirst": 30.750000000000004,
+            "CSLonly": 30.000000000000004
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 31.000000000000004,
+            "NL": 16,
+            "SSL": 33.85714285714286
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Jupiter"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": false
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-03",
+          "at": 486662400000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": false
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-04",
+          "at": 486748800000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": false
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-05",
+          "at": 486835200000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-06",
+          "at": 486921600000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-07",
+          "at": 487008000000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-08",
+          "at": 487094400000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-09",
+          "at": 487180800000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-10",
+          "at": 487267200000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-11",
+          "at": 487353600000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-12",
+          "at": 487440000000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-13",
+          "at": 487526400000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-14",
+          "at": 487612800000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-15",
+          "at": 487699200000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-16",
+          "at": 487785600000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-17",
+          "at": 487872000000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-18",
+          "at": 487958400000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-19",
+          "at": 488044800000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-20",
+          "at": 488131200000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-21",
+          "at": 488217600000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-22",
+          "at": 488304000000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-23",
+          "at": 488390400000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-24",
+          "at": 488476800000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-25",
+          "at": 488563200000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-26",
+          "at": 488649600000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-27",
+          "at": 488736000000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-28",
+          "at": 488822400000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-29",
+          "at": 488908800000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        },
+        {
+          "date": "1985-06-30",
+          "at": 488995200000,
+          "methods": {
+            "production": false,
+            "kpSL": false,
+            "kpNL": false,
+            "kpSSL": false,
+            "bnn": false,
+            "bav": false,
+            "double": false,
+            "nodes": false,
+            "varga": true,
+            "mudda": true,
+            "kpBav": false,
+            "kpDouble": false,
+            "kpVarga": false,
+            "kpMudda": false,
+            "a155D10MDADFull": false
+          },
+          "weights": {
+            "baseline": 33.85714285714286,
+            "equal": 34.10714285714286,
+            "NLfirst": 33.85714285714286,
+            "SLfirst": 35.35714285714286,
+            "SSLfirst": 33.60714285714286,
+            "CSLonly": 32.85714285714286
+          },
+          "natal": {
+            "baseline": 2.857142857142857,
+            "equal": 3.5714285714285716,
+            "NLfirst": 2.857142857142857,
+            "SLfirst": 7.142857142857143,
+            "SSLfirst": 2.1428571428571432,
+            "CSLonly": 0
+          },
+          "layerScores": {
+            "SL": 33.85714285714286,
+            "NL": 16,
+            "SSL": 16
+          },
+          "cross": {
+            "known": 5,
+            "total": 5,
+            "support": 2,
+            "flags": [
+              "varga",
+              "mudda"
+            ]
+          },
+          "period": [
+            "Saturn",
+            "Venus",
+            "Venus",
+            "Saturn"
+          ],
+          "prodDay": false,
+          "researchDay": false,
+          "career": {
+            "md": "Saturn",
+            "ad": "Venus",
+            "union": [
+              2,
+              10
+            ],
+            "complete": false,
+            "sampleTransit": [
+              {
+                "g": "Jupiter",
+                "s": 0,
+                "house": 11,
+                "d1": 11,
+                "contact": [
+                  "Mars"
+                ],
+                "focus": true,
+                "derived": true,
+                "retro": true
+              },
+              {
+                "g": "Saturn",
+                "s": 3,
+                "house": 2,
+                "d1": 8,
+                "contact": [],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Rahu",
+                "s": 7,
+                "house": 6,
+                "d1": 2,
+                "contact": [
+                  "Rahu"
+                ],
+                "focus": true,
+                "derived": false,
+                "retro": true
+              },
+              {
+                "g": "Ketu",
+                "s": 1,
+                "house": 12,
+                "d1": 8,
+                "contact": [
+                  "Ketu"
+                ],
+                "focus": false,
+                "derived": false,
+                "retro": true
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "methods": [
+    {
+      "key": "double",
+      "eventHits": 2,
+      "eventTested": 2,
+      "controlHits": 0,
+      "controlTested": 60
+    },
+    {
+      "key": "varga",
+      "eventHits": 2,
+      "eventTested": 2,
+      "controlHits": 60,
+      "controlTested": 60
+    },
+    {
+      "key": "nodes",
+      "eventHits": 1,
+      "eventTested": 2,
+      "controlHits": 30,
+      "controlTested": 60
+    },
+    {
+      "key": "mudda",
+      "eventHits": 1,
+      "eventTested": 2,
+      "controlHits": 30,
+      "controlTested": 60
+    },
+    {
+      "key": "production",
+      "eventHits": 0,
+      "eventTested": 2,
+      "controlHits": 0,
+      "controlTested": 60
+    },
+    {
+      "key": "kpSL",
+      "eventHits": 0,
+      "eventTested": 2,
+      "controlHits": 0,
+      "controlTested": 60
+    },
+    {
+      "key": "kpNL",
+      "eventHits": 0,
+      "eventTested": 2,
+      "controlHits": 0,
+      "controlTested": 60
+    },
+    {
+      "key": "kpSSL",
+      "eventHits": 0,
+      "eventTested": 2,
+      "controlHits": 0,
+      "controlTested": 60
+    },
+    {
+      "key": "bnn",
+      "eventHits": 0,
+      "eventTested": 2,
+      "controlHits": 0,
+      "controlTested": 60
+    },
+    {
+      "key": "bav",
+      "eventHits": 0,
+      "eventTested": 2,
+      "controlHits": 0,
+      "controlTested": 60
+    },
+    {
+      "key": "kpBav",
+      "eventHits": 0,
+      "eventTested": 2,
+      "controlHits": 0,
+      "controlTested": 60
+    },
+    {
+      "key": "kpDouble",
+      "eventHits": 0,
+      "eventTested": 2,
+      "controlHits": 0,
+      "controlTested": 60
+    },
+    {
+      "key": "kpVarga",
+      "eventHits": 0,
+      "eventTested": 2,
+      "controlHits": 0,
+      "controlTested": 60
+    },
+    {
+      "key": "kpMudda",
+      "eventHits": 0,
+      "eventTested": 2,
+      "controlHits": 0,
+      "controlTested": 60
+    },
+    {
+      "key": "a155D10MDADFull",
+      "eventHits": 0,
+      "eventTested": 2,
+      "controlHits": 0,
+      "controlTested": 60
+    }
+  ],
+  "controls": "June 1985: 30 local noons each within documented continuing CEO tenure; first appointment to the same specific office cannot recur. Not verified no general promotion or career activity. Appointment is a proxy, not a generic promotion label. Two cases; no calibration or production weight changes."
+}

@@ -1,0 +1,4224 @@
+{
+  "policy": "Retrospective fixed hypotheses. Exact KP interval exposure separately from same-date noon flags. For recorded ranges, any covered local-noon match counts. Adjacent 30 before and 30 after noons are unlabelled exposure, not confirmed negatives. Corporate milestone proxies and known user records are kept separate from a newly introduced profile. One explicit failed delivery is a narrow negative opportunity, not general absence. No first-revenue evidence, no verified event-free intervals, no prospective accuracy or calibrated probabilities. BNN transit contact pairs same/trinal, own BAV >=5, common whole-sign Jupiter/Saturn aspect, D10 core-house transit all implemented independently.",
+  "results": [
+    {
+      "name": "Steve Wozniak",
+      "date": "1977-01-03",
+      "zone": "America/Los_Angeles",
+      "stage": "registration",
+      "label": "Apple Computer incorporation (founder/company proxy)",
+      "source": "https://computerhistory.org/apple-timeline/",
+      "outcome": true,
+      "proxy": true,
+      "cohort": "New corporate and transition endpoints",
+      "endExclusive": "1977-01-04",
+      "birthSource": "https://www.astro.com/astro-databank/Wozniak%2C_Steve?lang=z&nho2=2&nhor=1",
+      "birthRating": "AA",
+      "methods": {
+        "original": false,
+        "stage": false,
+        "relaxed": false,
+        "combined": false,
+        "bnn": true,
+        "bav": true,
+        "double": false,
+        "d10": false,
+        "relaxedBav": false,
+        "combinedDoubleD10": false
+      },
+      "observed": {
+        "original": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "stage": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "relaxed": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "combined": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "bnn": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "bav": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "double": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "d10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "relaxedBav": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "combinedDoubleD10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        }
+      },
+      "near": {
+        "original": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "stage": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "relaxed": {
+          "known": 60,
+          "hit": 9,
+          "total": 60
+        },
+        "combined": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "bnn": {
+          "known": 60,
+          "hit": 56,
+          "total": 60
+        },
+        "bav": {
+          "known": 60,
+          "hit": 56,
+          "total": 60
+        },
+        "double": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "d10": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "relaxedBav": {
+          "known": 60,
+          "hit": 9,
+          "total": 60
+        },
+        "combinedDoubleD10": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        }
+      },
+      "exact": {
+        "original": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        },
+        "stage": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        },
+        "relaxed": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "partial": 86400000
+          }
+        },
+        "combined": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        }
+      },
+      "detail": {
+        "ps": [
+          "Mercury",
+          "Venus",
+          "Rahu",
+          "Mercury"
+        ],
+        "stage": "natal",
+        "relaxed": "partial",
+        "combined": "natal",
+        "natal": [
+          10
+        ],
+        "md": [
+          7
+        ],
+        "core": [
+          3,
+          7,
+          10
+        ],
+        "missing": [
+          11
+        ],
+        "competing": [
+          8,
+          12
+        ],
+        "bnn": [
+          {
+            "g": "Jupiter",
+            "k": "Mercury"
+          },
+          {
+            "g": "Jupiter",
+            "k": "Saturn"
+          }
+        ],
+        "bav": [
+          {
+            "g": "Jupiter",
+            "points": 5
+          },
+          {
+            "g": "Saturn",
+            "points": 5
+          }
+        ],
+        "double": [],
+        "d10": [
+          {
+            "g": "Jupiter",
+            "s": 9,
+            "house": 8,
+            "d1": 8,
+            "contact": [
+              "Rahu"
+            ],
+            "focus": false,
+            "derived": false,
+            "retro": true
+          },
+          {
+            "g": "Saturn",
+            "s": 6,
+            "house": 5,
+            "d1": 11,
+            "contact": [],
+            "focus": false,
+            "derived": true,
+            "retro": true
+          },
+          {
+            "g": "Rahu",
+            "s": 8,
+            "house": 7,
+            "d1": 2,
+            "contact": [
+              "Mars"
+            ],
+            "focus": true,
+            "derived": true,
+            "retro": true
+          },
+          {
+            "g": "Ketu",
+            "s": 2,
+            "house": 1,
+            "d1": 8,
+            "contact": [],
+            "focus": false,
+            "derived": true,
+            "retro": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Bill Gates",
+      "date": "1981-06-25",
+      "zone": "America/Los_Angeles",
+      "stage": "registration",
+      "label": "Microsoft incorporation (founder/company proxy)",
+      "source": "https://news.microsoft.com/facts-about-microsoft/",
+      "outcome": true,
+      "proxy": true,
+      "cohort": "New corporate and transition endpoints",
+      "endExclusive": "1981-06-26",
+      "birthSource": "https://www.astro.com/astro-databank/Gates%2C_Bill?lang=e&nho2=2&nhor=1",
+      "birthRating": "A",
+      "methods": {
+        "original": true,
+        "stage": false,
+        "relaxed": false,
+        "combined": false,
+        "bnn": true,
+        "bav": true,
+        "double": true,
+        "d10": false,
+        "relaxedBav": false,
+        "combinedDoubleD10": false
+      },
+      "observed": {
+        "original": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "stage": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "relaxed": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "combined": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "bnn": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "bav": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "double": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "d10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "relaxedBav": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "combinedDoubleD10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        }
+      },
+      "near": {
+        "original": {
+          "known": 60,
+          "hit": 16,
+          "total": 60
+        },
+        "stage": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "relaxed": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "combined": {
+          "known": 60,
+          "hit": 1,
+          "total": 60
+        },
+        "bnn": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "bav": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "double": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "d10": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "relaxedBav": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "combinedDoubleD10": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        }
+      },
+      "exact": {
+        "original": {
+          "hit": 86400000,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "mixed": 86400000
+          }
+        },
+        "stage": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "partial": 86400000
+          }
+        },
+        "relaxed": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "partial": 86400000
+          }
+        },
+        "combined": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "partial": 86400000
+          }
+        }
+      },
+      "detail": {
+        "ps": [
+          "Ketu",
+          "Mercury",
+          "Venus",
+          "Jupiter"
+        ],
+        "stage": "partial",
+        "relaxed": "partial",
+        "combined": "partial",
+        "natal": [
+          7,
+          10
+        ],
+        "md": [
+          10,
+          11
+        ],
+        "core": [
+          7,
+          10,
+          11
+        ],
+        "missing": [
+          3
+        ],
+        "competing": [
+          5,
+          8
+        ],
+        "bnn": [
+          {
+            "g": "Jupiter",
+            "k": "Mercury"
+          },
+          {
+            "g": "Saturn",
+            "k": "Mercury"
+          }
+        ],
+        "bav": [
+          {
+            "g": "Jupiter",
+            "points": 5
+          },
+          {
+            "g": "Saturn",
+            "points": 2
+          }
+        ],
+        "double": [
+          3
+        ],
+        "d10": [
+          {
+            "g": "Jupiter",
+            "s": 3,
+            "house": 4,
+            "d1": 3,
+            "contact": [
+              "Saturn"
+            ],
+            "focus": false,
+            "derived": false,
+            "retro": false
+          },
+          {
+            "g": "Saturn",
+            "s": 4,
+            "house": 5,
+            "d1": 3,
+            "contact": [],
+            "focus": false,
+            "derived": true,
+            "retro": false
+          },
+          {
+            "g": "Rahu",
+            "s": 2,
+            "house": 3,
+            "d1": 1,
+            "contact": [
+              "Venus"
+            ],
+            "focus": true,
+            "derived": false,
+            "retro": true
+          },
+          {
+            "g": "Ketu",
+            "s": 8,
+            "house": 9,
+            "d1": 7,
+            "contact": [
+              "Mercury"
+            ],
+            "focus": false,
+            "derived": true,
+            "retro": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Bill Gates",
+      "date": "2008-06-27",
+      "zone": "America/Los_Angeles",
+      "stage": "role_exit",
+      "label": "Transitioned out of Microsoft day-to-day role",
+      "source": "https://news.microsoft.com/source/2020/03/13/microsoft-announces-change-to-its-board-of-directors/",
+      "outcome": true,
+      "proxy": false,
+      "cohort": "New corporate and transition endpoints",
+      "endExclusive": "2008-06-28",
+      "birthSource": "https://www.astro.com/astro-databank/Gates%2C_Bill?lang=e&nho2=2&nhor=1",
+      "birthRating": "A",
+      "methods": {
+        "original": false,
+        "stage": false,
+        "relaxed": false,
+        "combined": false,
+        "bnn": false,
+        "bav": false,
+        "double": false,
+        "d10": true,
+        "relaxedBav": false,
+        "combinedDoubleD10": false
+      },
+      "observed": {
+        "original": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "stage": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "relaxed": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "combined": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "bnn": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "bav": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "double": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "d10": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "relaxedBav": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "combinedDoubleD10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        }
+      },
+      "near": {
+        "original": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "stage": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "relaxed": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "combined": {
+          "known": 60,
+          "hit": 24,
+          "total": 60
+        },
+        "bnn": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "bav": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "double": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "d10": {
+          "known": 60,
+          "hit": 38,
+          "total": 60
+        },
+        "relaxedBav": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "combinedDoubleD10": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        }
+      },
+      "exact": {
+        "original": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "md": 86400000
+          }
+        },
+        "stage": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "md": 86400000
+          }
+        },
+        "relaxed": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "partial": 86400000
+          }
+        },
+        "combined": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "partial": 86400000
+          }
+        }
+      },
+      "detail": {
+        "ps": [
+          "Moon",
+          "Moon",
+          "Jupiter",
+          "Venus"
+        ],
+        "stage": "md",
+        "relaxed": "partial",
+        "combined": "partial",
+        "natal": [
+          1,
+          5,
+          9
+        ],
+        "md": [],
+        "core": [
+          1,
+          5,
+          9
+        ],
+        "missing": [
+          12
+        ],
+        "competing": [
+          2,
+          6,
+          10,
+          11
+        ],
+        "bnn": [],
+        "bav": [
+          {
+            "g": "Jupiter",
+            "points": 5
+          },
+          {
+            "g": "Saturn",
+            "points": 6
+          }
+        ],
+        "double": [],
+        "d10": [
+          {
+            "g": "Jupiter",
+            "s": 4,
+            "house": 5,
+            "d1": 6,
+            "contact": [],
+            "focus": true,
+            "derived": true,
+            "retro": true
+          },
+          {
+            "g": "Saturn",
+            "s": 7,
+            "house": 8,
+            "d1": 2,
+            "contact": [],
+            "focus": false,
+            "derived": false,
+            "retro": false
+          },
+          {
+            "g": "Rahu",
+            "s": 1,
+            "house": 2,
+            "d1": 7,
+            "contact": [],
+            "focus": false,
+            "derived": false,
+            "retro": true
+          },
+          {
+            "g": "Ketu",
+            "s": 7,
+            "house": 8,
+            "d1": 1,
+            "contact": [],
+            "focus": false,
+            "derived": false,
+            "retro": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Bill Gates",
+      "date": "2020-03-13",
+      "zone": "America/Los_Angeles",
+      "stage": "role_exit",
+      "label": "Board resignation announced",
+      "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312520073072/d884867dex991.htm",
+      "outcome": true,
+      "proxy": true,
+      "cohort": "New corporate and transition endpoints",
+      "endExclusive": "2020-03-14",
+      "birthSource": "https://www.astro.com/astro-databank/Gates%2C_Bill?lang=e&nho2=2&nhor=1",
+      "birthRating": "A",
+      "methods": {
+        "original": false,
+        "stage": false,
+        "relaxed": false,
+        "combined": false,
+        "bnn": true,
+        "bav": false,
+        "double": false,
+        "d10": false,
+        "relaxedBav": false,
+        "combinedDoubleD10": false
+      },
+      "observed": {
+        "original": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "stage": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "relaxed": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "combined": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "bnn": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "bav": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "double": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "d10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "relaxedBav": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "combinedDoubleD10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        }
+      },
+      "near": {
+        "original": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "stage": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "relaxed": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "combined": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "bnn": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "bav": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "double": {
+          "known": 60,
+          "hit": 14,
+          "total": 60
+        },
+        "d10": {
+          "known": 60,
+          "hit": 17,
+          "total": 60
+        },
+        "relaxedBav": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "combinedDoubleD10": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        }
+      },
+      "exact": {
+        "original": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "partial": 86400000
+          }
+        },
+        "stage": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "partial": 86400000
+          }
+        },
+        "relaxed": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "partial": 86400000
+          }
+        },
+        "combined": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "partial": 86400000
+          }
+        }
+      },
+      "detail": {
+        "ps": [
+          "Mars",
+          "Jupiter",
+          "Venus",
+          "Jupiter"
+        ],
+        "stage": "partial",
+        "relaxed": "partial",
+        "combined": "partial",
+        "natal": [
+          1,
+          5,
+          9
+        ],
+        "md": [
+          5,
+          9
+        ],
+        "core": [
+          1,
+          5,
+          9
+        ],
+        "missing": [
+          12
+        ],
+        "competing": [
+          2,
+          6,
+          10
+        ],
+        "bnn": [
+          {
+            "g": "Saturn",
+            "k": "Ketu"
+          }
+        ],
+        "bav": [
+          {
+            "g": "Jupiter",
+            "points": 5
+          },
+          {
+            "g": "Saturn",
+            "points": 4
+          }
+        ],
+        "double": [],
+        "d10": [
+          {
+            "g": "Jupiter",
+            "s": 5,
+            "house": 6,
+            "d1": 6,
+            "contact": [
+              "Jupiter",
+              "Ketu"
+            ],
+            "focus": false,
+            "derived": false,
+            "retro": false
+          },
+          {
+            "g": "Saturn",
+            "s": 6,
+            "house": 7,
+            "d1": 7,
+            "contact": [
+              "Mars"
+            ],
+            "focus": false,
+            "derived": false,
+            "retro": false
+          },
+          {
+            "g": "Rahu",
+            "s": 5,
+            "house": 6,
+            "d1": 12,
+            "contact": [
+              "Jupiter",
+              "Ketu"
+            ],
+            "focus": false,
+            "derived": false,
+            "retro": true
+          },
+          {
+            "g": "Ketu",
+            "s": 11,
+            "house": 12,
+            "d1": 6,
+            "contact": [
+              "Rahu"
+            ],
+            "focus": true,
+            "derived": false,
+            "retro": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Richard Branson",
+      "date": "1984-06-22",
+      "zone": "Europe/London",
+      "stage": "commence",
+      "label": "Virgin Atlantic inaugural service (founder/company proxy)",
+      "source": "https://com.prod.loyalty.virgin.com/about-virgin/latest/celebrating-35-years-virgin-atlantic",
+      "outcome": true,
+      "proxy": true,
+      "cohort": "New corporate and transition endpoints",
+      "endExclusive": "1984-06-23",
+      "birthSource": "https://www.astro.com/astro-databank/Branson%2C_Richard",
+      "birthRating": "A",
+      "methods": {
+        "original": false,
+        "stage": false,
+        "relaxed": true,
+        "combined": false,
+        "bnn": true,
+        "bav": true,
+        "double": true,
+        "d10": true,
+        "relaxedBav": true,
+        "combinedDoubleD10": false
+      },
+      "observed": {
+        "original": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "stage": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "relaxed": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "combined": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "bnn": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "bav": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "double": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "d10": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "relaxedBav": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "combinedDoubleD10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        }
+      },
+      "near": {
+        "original": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "stage": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "relaxed": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "combined": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "bnn": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "bav": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "double": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "d10": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "relaxedBav": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "combinedDoubleD10": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        }
+      },
+      "exact": {
+        "original": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        },
+        "stage": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        },
+        "relaxed": {
+          "hit": 86400000,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "mixed": 86400000
+          }
+        },
+        "combined": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        }
+      },
+      "detail": {
+        "ps": [
+          "Moon",
+          "Saturn",
+          "Mars",
+          "Venus"
+        ],
+        "stage": "natal",
+        "relaxed": "mixed",
+        "combined": "natal",
+        "natal": [],
+        "md": [
+          6
+        ],
+        "core": [
+          6,
+          7,
+          10,
+          11
+        ],
+        "missing": [],
+        "competing": [
+          5,
+          8,
+          12
+        ],
+        "bnn": [
+          {
+            "g": "Jupiter",
+            "k": "Saturn"
+          }
+        ],
+        "bav": [
+          {
+            "g": "Jupiter",
+            "points": 6
+          },
+          {
+            "g": "Saturn",
+            "points": 4
+          }
+        ],
+        "double": [
+          6,
+          10
+        ],
+        "d10": [
+          {
+            "g": "Jupiter",
+            "s": 1,
+            "house": 8,
+            "d1": 6,
+            "contact": [],
+            "focus": false,
+            "derived": false,
+            "retro": true
+          },
+          {
+            "g": "Saturn",
+            "s": 11,
+            "house": 6,
+            "d1": 4,
+            "contact": [
+              "Sun",
+              "Saturn"
+            ],
+            "focus": true,
+            "derived": false,
+            "retro": true
+          },
+          {
+            "g": "Rahu",
+            "s": 0,
+            "house": 7,
+            "d1": 11,
+            "contact": [],
+            "focus": true,
+            "derived": true,
+            "retro": true
+          },
+          {
+            "g": "Ketu",
+            "s": 6,
+            "house": 1,
+            "d1": 5,
+            "contact": [
+              "Moon"
+            ],
+            "focus": false,
+            "derived": true,
+            "retro": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Richard Branson",
+      "date": "2022-12-20",
+      "zone": "Europe/London",
+      "stage": "licence",
+      "label": "Virgin Orbit CAA launch licence dated Dec 20; announced Dec 21 (founder/company proxy)",
+      "source": "https://www.caa.co.uk/publication/download/20111",
+      "outcome": true,
+      "proxy": true,
+      "cohort": "New corporate and transition endpoints",
+      "endExclusive": "2022-12-21",
+      "birthSource": "https://www.astro.com/astro-databank/Branson%2C_Richard",
+      "birthRating": "A",
+      "methods": {
+        "original": false,
+        "stage": false,
+        "relaxed": true,
+        "combined": false,
+        "bnn": true,
+        "bav": true,
+        "double": true,
+        "d10": true,
+        "relaxedBav": true,
+        "combinedDoubleD10": false
+      },
+      "observed": {
+        "original": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "stage": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "relaxed": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "combined": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "bnn": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "bav": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "double": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "d10": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "relaxedBav": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "combinedDoubleD10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        }
+      },
+      "near": {
+        "original": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "stage": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "relaxed": {
+          "known": 60,
+          "hit": 43,
+          "total": 60
+        },
+        "combined": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "bnn": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "bav": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "double": {
+          "known": 60,
+          "hit": 58,
+          "total": 60
+        },
+        "d10": {
+          "known": 60,
+          "hit": 58,
+          "total": 60
+        },
+        "relaxedBav": {
+          "known": 60,
+          "hit": 43,
+          "total": 60
+        },
+        "combinedDoubleD10": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        }
+      },
+      "exact": {
+        "original": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        },
+        "stage": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        },
+        "relaxed": {
+          "hit": 86400000,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "mixed": 86400000
+          }
+        },
+        "combined": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        }
+      },
+      "detail": {
+        "ps": [
+          "Jupiter",
+          "Venus",
+          "Rahu",
+          "Rahu"
+        ],
+        "stage": "natal",
+        "relaxed": "mixed",
+        "combined": "natal",
+        "natal": [
+          3
+        ],
+        "md": [
+          3
+        ],
+        "core": [
+          3,
+          10,
+          11
+        ],
+        "missing": [
+          9
+        ],
+        "competing": [
+          5,
+          8,
+          12
+        ],
+        "bnn": [
+          {
+            "g": "Jupiter",
+            "k": "Mercury"
+          }
+        ],
+        "bav": [
+          {
+            "g": "Jupiter",
+            "points": 6
+          },
+          {
+            "g": "Saturn",
+            "points": 5
+          }
+        ],
+        "double": [
+          9
+        ],
+        "d10": [
+          {
+            "g": "Jupiter",
+            "s": 8,
+            "house": 3,
+            "d1": 9,
+            "contact": [
+              "Mars"
+            ],
+            "focus": true,
+            "derived": false,
+            "retro": false
+          },
+          {
+            "g": "Saturn",
+            "s": 2,
+            "house": 9,
+            "d1": 7,
+            "contact": [
+              "Mercury",
+              "Jupiter",
+              "Venus"
+            ],
+            "focus": true,
+            "derived": true,
+            "retro": false
+          },
+          {
+            "g": "Rahu",
+            "s": 5,
+            "house": 12,
+            "d1": 10,
+            "contact": [],
+            "focus": false,
+            "derived": false,
+            "retro": true
+          },
+          {
+            "g": "Ketu",
+            "s": 11,
+            "house": 6,
+            "d1": 4,
+            "contact": [
+              "Sun",
+              "Saturn"
+            ],
+            "focus": false,
+            "derived": false,
+            "retro": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Richard Branson",
+      "date": "2023-01-09",
+      "zone": "Europe/London",
+      "stage": "delivery",
+      "label": "Virgin Orbit UK orbital payload delivery attempt unsuccessful (specific company opportunity)",
+      "source": "https://www.gov.uk/government/case-studies/first-launch-from-the-uk",
+      "outcome": false,
+      "proxy": true,
+      "cohort": "New corporate and transition endpoints",
+      "endExclusive": "2023-01-10",
+      "birthSource": "https://www.astro.com/astro-databank/Branson%2C_Richard",
+      "birthRating": "A",
+      "methods": {
+        "original": false,
+        "stage": false,
+        "relaxed": true,
+        "combined": false,
+        "bnn": true,
+        "bav": true,
+        "double": false,
+        "d10": false,
+        "relaxedBav": true,
+        "combinedDoubleD10": false
+      },
+      "observed": {
+        "original": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "stage": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "relaxed": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "combined": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "bnn": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "bav": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "double": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "d10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "relaxedBav": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "combinedDoubleD10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        }
+      },
+      "near": {
+        "original": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "stage": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "relaxed": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "combined": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "bnn": {
+          "known": 60,
+          "hit": 38,
+          "total": 60
+        },
+        "bav": {
+          "known": 60,
+          "hit": 38,
+          "total": 60
+        },
+        "double": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "d10": {
+          "known": 60,
+          "hit": 13,
+          "total": 60
+        },
+        "relaxedBav": {
+          "known": 60,
+          "hit": 38,
+          "total": 60
+        },
+        "combinedDoubleD10": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        }
+      },
+      "exact": {
+        "original": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        },
+        "stage": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        },
+        "relaxed": {
+          "hit": 86400000,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "mixed": 86400000
+          }
+        },
+        "combined": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        }
+      },
+      "detail": {
+        "ps": [
+          "Jupiter",
+          "Venus",
+          "Rahu",
+          "Jupiter"
+        ],
+        "stage": "natal",
+        "relaxed": "mixed",
+        "combined": "natal",
+        "natal": [
+          3
+        ],
+        "md": [
+          3,
+          7
+        ],
+        "core": [
+          3,
+          7,
+          10,
+          11
+        ],
+        "missing": [],
+        "competing": [
+          5,
+          8,
+          12
+        ],
+        "bnn": [
+          {
+            "g": "Saturn",
+            "k": "Mars"
+          }
+        ],
+        "bav": [
+          {
+            "g": "Jupiter",
+            "points": 6
+          },
+          {
+            "g": "Saturn",
+            "points": 5
+          }
+        ],
+        "double": [],
+        "d10": [
+          {
+            "g": "Jupiter",
+            "s": 9,
+            "house": 4,
+            "d1": 9,
+            "contact": [
+              "Rahu"
+            ],
+            "focus": false,
+            "derived": false,
+            "retro": false
+          },
+          {
+            "g": "Saturn",
+            "s": 2,
+            "house": 9,
+            "d1": 7,
+            "contact": [
+              "Mercury",
+              "Jupiter",
+              "Venus"
+            ],
+            "focus": false,
+            "derived": true,
+            "retro": false
+          },
+          {
+            "g": "Rahu",
+            "s": 5,
+            "house": 12,
+            "d1": 10,
+            "contact": [],
+            "focus": false,
+            "derived": false,
+            "retro": true
+          },
+          {
+            "g": "Ketu",
+            "s": 11,
+            "house": 6,
+            "d1": 4,
+            "contact": [
+              "Sun",
+              "Saturn"
+            ],
+            "focus": false,
+            "derived": false,
+            "retro": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Richard Branson",
+      "date": "2023-06-29",
+      "zone": "America/Denver",
+      "stage": "delivery",
+      "label": "Virgin Galactic inaugural commercial service completed (different company; founder proxy)",
+      "source": "https://investors.virgingalactic.com/news/news-details/2023/Virgin-Galactic-Completes-Inaugural-Commercial-Spaceflight/default.aspx",
+      "outcome": true,
+      "proxy": true,
+      "cohort": "New corporate and transition endpoints",
+      "endExclusive": "2023-06-30",
+      "birthSource": "https://www.astro.com/astro-databank/Branson%2C_Richard",
+      "birthRating": "A",
+      "methods": {
+        "original": false,
+        "stage": false,
+        "relaxed": true,
+        "combined": false,
+        "bnn": true,
+        "bav": true,
+        "double": true,
+        "d10": true,
+        "relaxedBav": true,
+        "combinedDoubleD10": false
+      },
+      "observed": {
+        "original": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "stage": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "relaxed": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "combined": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "bnn": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "bav": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "double": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "d10": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "relaxedBav": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "combinedDoubleD10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        }
+      },
+      "near": {
+        "original": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "stage": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "relaxed": {
+          "known": 60,
+          "hit": 35,
+          "total": 60
+        },
+        "combined": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "bnn": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "bav": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "double": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "d10": {
+          "known": 60,
+          "hit": 29,
+          "total": 60
+        },
+        "relaxedBav": {
+          "known": 60,
+          "hit": 35,
+          "total": 60
+        },
+        "combinedDoubleD10": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        }
+      },
+      "exact": {
+        "original": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        },
+        "stage": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        },
+        "relaxed": {
+          "hit": 86400000,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "mixed": 86400000
+          }
+        },
+        "combined": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        }
+      },
+      "detail": {
+        "ps": [
+          "Jupiter",
+          "Venus",
+          "Jupiter",
+          "Ketu"
+        ],
+        "stage": "natal",
+        "relaxed": "mixed",
+        "combined": "natal",
+        "natal": [
+          3
+        ],
+        "md": [
+          3,
+          7
+        ],
+        "core": [
+          3,
+          7,
+          10,
+          11
+        ],
+        "missing": [],
+        "competing": [
+          5,
+          8,
+          12
+        ],
+        "bnn": [
+          {
+            "g": "Jupiter",
+            "k": "Saturn"
+          }
+        ],
+        "bav": [
+          {
+            "g": "Jupiter",
+            "points": 7
+          },
+          {
+            "g": "Saturn",
+            "points": 3
+          }
+        ],
+        "double": [
+          10
+        ],
+        "d10": [
+          {
+            "g": "Jupiter",
+            "s": 4,
+            "house": 11,
+            "d1": 10,
+            "contact": [],
+            "focus": true,
+            "derived": false,
+            "retro": false
+          },
+          {
+            "g": "Saturn",
+            "s": 2,
+            "house": 9,
+            "d1": 8,
+            "contact": [
+              "Mercury",
+              "Jupiter",
+              "Venus"
+            ],
+            "focus": false,
+            "derived": true,
+            "retro": true
+          },
+          {
+            "g": "Rahu",
+            "s": 2,
+            "house": 9,
+            "d1": 10,
+            "contact": [
+              "Mercury",
+              "Jupiter",
+              "Venus"
+            ],
+            "focus": false,
+            "derived": true,
+            "retro": true
+          },
+          {
+            "g": "Ketu",
+            "s": 8,
+            "house": 3,
+            "d1": 4,
+            "contact": [
+              "Mars"
+            ],
+            "focus": true,
+            "derived": false,
+            "retro": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Michael Bloomberg",
+      "date": "2002-01-01",
+      "zone": "America/New_York",
+      "stage": "role_entry",
+      "label": "Assumed office as New York City mayor",
+      "source": "https://www.nyc.gov/html/om/html/inaug02.html",
+      "outcome": true,
+      "proxy": false,
+      "cohort": "New-profile pilot",
+      "endExclusive": "2002-01-02",
+      "birthSource": "https://www.astro-seek.com/birth-chart/michael-bloomberg-horoscope",
+      "birthRating": "AA",
+      "methods": {
+        "original": false,
+        "stage": true,
+        "relaxed": true,
+        "combined": false,
+        "bnn": true,
+        "bav": false,
+        "double": false,
+        "d10": false,
+        "relaxedBav": false,
+        "combinedDoubleD10": false
+      },
+      "observed": {
+        "original": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "stage": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "relaxed": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "combined": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "bnn": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "bav": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "double": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "d10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "relaxedBav": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "combinedDoubleD10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        }
+      },
+      "near": {
+        "original": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "stage": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "relaxed": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "combined": {
+          "known": 60,
+          "hit": 4,
+          "total": 60
+        },
+        "bnn": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "bav": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "double": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "d10": {
+          "known": 60,
+          "hit": 24,
+          "total": 60
+        },
+        "relaxedBav": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "combinedDoubleD10": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        }
+      },
+      "exact": {
+        "original": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "md": 86400000
+          }
+        },
+        "stage": {
+          "hit": 86400000,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "mixed": 86400000
+          }
+        },
+        "relaxed": {
+          "hit": 86400000,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "mixed": 86400000
+          }
+        },
+        "combined": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "partial": 86400000
+          }
+        }
+      },
+      "detail": {
+        "ps": [
+          "Mercury",
+          "Mercury",
+          "Venus",
+          "Mars"
+        ],
+        "stage": "mixed",
+        "relaxed": "mixed",
+        "combined": "partial",
+        "natal": [
+          2,
+          6,
+          10,
+          11
+        ],
+        "md": [
+          2
+        ],
+        "core": [
+          2,
+          6,
+          10,
+          11
+        ],
+        "missing": [],
+        "competing": [
+          5,
+          8,
+          12
+        ],
+        "bnn": [
+          {
+            "g": "Jupiter",
+            "k": "Sun"
+          }
+        ],
+        "bav": [
+          {
+            "g": "Jupiter",
+            "points": 4
+          },
+          {
+            "g": "Saturn",
+            "points": 2
+          }
+        ],
+        "double": [],
+        "d10": [
+          {
+            "g": "Jupiter",
+            "s": 7,
+            "house": 8,
+            "d1": 12,
+            "contact": [],
+            "focus": false,
+            "derived": false,
+            "retro": true
+          },
+          {
+            "g": "Saturn",
+            "s": 2,
+            "house": 3,
+            "d1": 11,
+            "contact": [],
+            "focus": false,
+            "derived": true,
+            "retro": true
+          },
+          {
+            "g": "Rahu",
+            "s": 2,
+            "house": 3,
+            "d1": 12,
+            "contact": [],
+            "focus": false,
+            "derived": true,
+            "retro": true
+          },
+          {
+            "g": "Ketu",
+            "s": 8,
+            "house": 9,
+            "d1": 6,
+            "contact": [
+              "Mars"
+            ],
+            "focus": false,
+            "derived": true,
+            "retro": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Michael Bloomberg",
+      "date": "2013-12-31",
+      "zone": "America/New_York",
+      "stage": "role_exit",
+      "label": "Last day of mayoral term (scheduled end, not dismissal)",
+      "source": "https://www.nyc.gov/assets/investorrelations/downloads/pdf/go-bonds-statements/2014/nycgo-2014g-h.pdf",
+      "outcome": true,
+      "proxy": false,
+      "cohort": "New-profile pilot",
+      "endExclusive": "2014-01-01",
+      "birthSource": "https://www.astro-seek.com/birth-chart/michael-bloomberg-horoscope",
+      "birthRating": "AA",
+      "methods": {
+        "original": false,
+        "stage": false,
+        "relaxed": true,
+        "combined": true,
+        "bnn": true,
+        "bav": false,
+        "double": false,
+        "d10": false,
+        "relaxedBav": false,
+        "combinedDoubleD10": false
+      },
+      "observed": {
+        "original": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "stage": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "relaxed": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "combined": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "bnn": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "bav": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "double": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "d10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "relaxedBav": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "combinedDoubleD10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        }
+      },
+      "near": {
+        "original": {
+          "known": 60,
+          "hit": 7,
+          "total": 60
+        },
+        "stage": {
+          "known": 60,
+          "hit": 7,
+          "total": 60
+        },
+        "relaxed": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "combined": {
+          "known": 60,
+          "hit": 28,
+          "total": 60
+        },
+        "bnn": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "bav": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "double": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "d10": {
+          "known": 60,
+          "hit": 22,
+          "total": 60
+        },
+        "relaxedBav": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "combinedDoubleD10": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        }
+      },
+      "exact": {
+        "original": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "partial": 86400000
+          }
+        },
+        "stage": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "partial": 86400000
+          }
+        },
+        "relaxed": {
+          "hit": 86400000,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "mixed": 86400000
+          }
+        },
+        "combined": {
+          "hit": 86400000,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "mixed": 86400000
+          }
+        }
+      },
+      "detail": {
+        "ps": [
+          "Mercury",
+          "Jupiter",
+          "Saturn",
+          "Rahu"
+        ],
+        "stage": "partial",
+        "relaxed": "mixed",
+        "combined": "mixed",
+        "natal": [
+          1
+        ],
+        "md": [
+          1,
+          5
+        ],
+        "core": [
+          1,
+          5,
+          12
+        ],
+        "missing": [
+          9
+        ],
+        "competing": [
+          2,
+          6,
+          10,
+          11
+        ],
+        "bnn": [
+          {
+            "g": "Jupiter",
+            "k": "Ketu"
+          },
+          {
+            "g": "Saturn",
+            "k": "Ketu"
+          }
+        ],
+        "bav": [
+          {
+            "g": "Jupiter",
+            "points": 4
+          },
+          {
+            "g": "Saturn",
+            "points": 3
+          }
+        ],
+        "double": [],
+        "d10": [
+          {
+            "g": "Jupiter",
+            "s": 9,
+            "house": 10,
+            "d1": 12,
+            "contact": [
+              "Venus",
+              "Saturn"
+            ],
+            "focus": false,
+            "derived": false,
+            "retro": true
+          },
+          {
+            "g": "Saturn",
+            "s": 2,
+            "house": 3,
+            "d1": 4,
+            "contact": [],
+            "focus": false,
+            "derived": false,
+            "retro": false
+          },
+          {
+            "g": "Rahu",
+            "s": 9,
+            "house": 10,
+            "d1": 4,
+            "contact": [
+              "Venus",
+              "Saturn"
+            ],
+            "focus": false,
+            "derived": false,
+            "retro": true
+          },
+          {
+            "g": "Ketu",
+            "s": 3,
+            "house": 4,
+            "d1": 10,
+            "contact": [
+              "Jupiter"
+            ],
+            "focus": false,
+            "derived": false,
+            "retro": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Native A",
+      "date": "2010-12-01",
+      "endExclusive": "2011-01-01",
+      "stage": "job_change",
+      "label": "Job change, month precision",
+      "outcome": true,
+      "zone": "Asia/Kolkata",
+      "source": "Previously supplied by user; not independently verified",
+      "cohort": "Native A replay",
+      "methods": {
+        "original": false,
+        "stage": false,
+        "relaxed": true,
+        "combined": false,
+        "bnn": true,
+        "bav": false,
+        "double": true,
+        "d10": false,
+        "relaxedBav": false,
+        "combinedDoubleD10": false
+      },
+      "observed": {
+        "original": {
+          "known": 31,
+          "hit": 0,
+          "total": 31
+        },
+        "stage": {
+          "known": 31,
+          "hit": 0,
+          "total": 31
+        },
+        "relaxed": {
+          "known": 31,
+          "hit": 31,
+          "total": 31
+        },
+        "combined": {
+          "known": 31,
+          "hit": 0,
+          "total": 31
+        },
+        "bnn": {
+          "known": 31,
+          "hit": 31,
+          "total": 31
+        },
+        "bav": {
+          "known": 31,
+          "hit": 0,
+          "total": 31
+        },
+        "double": {
+          "known": 31,
+          "hit": 26,
+          "total": 31
+        },
+        "d10": {
+          "known": 31,
+          "hit": 0,
+          "total": 31
+        },
+        "relaxedBav": {
+          "known": 31,
+          "hit": 0,
+          "total": 31
+        },
+        "combinedDoubleD10": {
+          "known": 31,
+          "hit": 0,
+          "total": 31
+        }
+      },
+      "near": {
+        "original": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "stage": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "relaxed": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "combined": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "bnn": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "bav": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "double": {
+          "known": 60,
+          "hit": 31,
+          "total": 60
+        },
+        "d10": {
+          "known": 60,
+          "hit": 8,
+          "total": 60
+        },
+        "relaxedBav": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "combinedDoubleD10": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        }
+      },
+      "exact": {
+        "original": {
+          "hit": 0,
+          "known": 2678400000,
+          "total": 2678400000,
+          "states": {
+            "natal": 2678400000
+          }
+        },
+        "stage": {
+          "hit": 0,
+          "known": 2678400000,
+          "total": 2678400000,
+          "states": {
+            "natal": 2678400000
+          }
+        },
+        "relaxed": {
+          "hit": 2678400000,
+          "known": 2678400000,
+          "total": 2678400000,
+          "states": {
+            "mixed": 2678400000
+          }
+        },
+        "combined": {
+          "hit": 0,
+          "known": 2678400000,
+          "total": 2678400000,
+          "states": {
+            "natal": 2678400000
+          }
+        }
+      },
+      "detail": {
+        "ps": [
+          "Venus",
+          "Rahu",
+          "Mars",
+          "Sun"
+        ],
+        "stage": "natal",
+        "relaxed": "mixed",
+        "combined": "natal",
+        "natal": [
+          3
+        ],
+        "md": [],
+        "core": [
+          3
+        ],
+        "missing": [
+          6,
+          10,
+          11
+        ],
+        "competing": [
+          5,
+          12
+        ],
+        "bnn": [
+          {
+            "g": "Saturn",
+            "k": "Sun"
+          }
+        ],
+        "bav": [
+          {
+            "g": "Jupiter",
+            "points": 2
+          },
+          {
+            "g": "Saturn",
+            "points": 3
+          }
+        ],
+        "double": [],
+        "d10": [
+          {
+            "g": "Jupiter",
+            "s": 7,
+            "house": 1,
+            "d1": 9,
+            "contact": [
+              "Sun"
+            ],
+            "focus": false,
+            "derived": false,
+            "retro": false
+          },
+          {
+            "g": "Saturn",
+            "s": 7,
+            "house": 1,
+            "d1": 4,
+            "contact": [
+              "Sun"
+            ],
+            "focus": false,
+            "derived": false,
+            "retro": false
+          },
+          {
+            "g": "Rahu",
+            "s": 11,
+            "house": 5,
+            "d1": 7,
+            "contact": [
+              "Mars"
+            ],
+            "focus": false,
+            "derived": true,
+            "retro": true
+          },
+          {
+            "g": "Ketu",
+            "s": 5,
+            "house": 11,
+            "d1": 1,
+            "contact": [
+              "Mercury",
+              "Saturn"
+            ],
+            "focus": true,
+            "derived": true,
+            "retro": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Native A",
+      "date": "2025-06-25",
+      "stage": "registration",
+      "label": "New company registration",
+      "outcome": true,
+      "zone": "Asia/Kolkata",
+      "source": "Previously supplied by user; not independently verified",
+      "cohort": "Native A replay",
+      "endExclusive": "2025-06-26",
+      "methods": {
+        "original": false,
+        "stage": false,
+        "relaxed": false,
+        "combined": false,
+        "bnn": false,
+        "bav": false,
+        "double": true,
+        "d10": true,
+        "relaxedBav": false,
+        "combinedDoubleD10": false
+      },
+      "observed": {
+        "original": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "stage": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "relaxed": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "combined": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "bnn": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "bav": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "double": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "d10": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "relaxedBav": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "combinedDoubleD10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        }
+      },
+      "near": {
+        "original": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "stage": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "relaxed": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "combined": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "bnn": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "bav": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "double": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "d10": {
+          "known": 60,
+          "hit": 58,
+          "total": 60
+        },
+        "relaxedBav": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "combinedDoubleD10": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        }
+      },
+      "exact": {
+        "original": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        },
+        "stage": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        },
+        "relaxed": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "partial": 86400000
+          }
+        },
+        "combined": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        }
+      },
+      "detail": {
+        "ps": [
+          "Sun",
+          "Ketu",
+          "Venus",
+          "Saturn"
+        ],
+        "stage": "natal",
+        "relaxed": "partial",
+        "combined": "natal",
+        "natal": [],
+        "md": [
+          3
+        ],
+        "core": [
+          3
+        ],
+        "missing": [
+          7,
+          10,
+          11
+        ],
+        "competing": [
+          5,
+          12
+        ],
+        "bnn": [],
+        "bav": [
+          {
+            "g": "Jupiter",
+            "points": 6
+          },
+          {
+            "g": "Saturn",
+            "points": 3
+          }
+        ],
+        "double": [
+          7
+        ],
+        "d10": [
+          {
+            "g": "Jupiter",
+            "s": 5,
+            "house": 11,
+            "d1": 1,
+            "contact": [
+              "Mercury",
+              "Saturn"
+            ],
+            "focus": true,
+            "derived": false,
+            "retro": false
+          },
+          {
+            "g": "Saturn",
+            "s": 9,
+            "house": 3,
+            "d1": 10,
+            "contact": [],
+            "focus": true,
+            "derived": false,
+            "retro": false
+          },
+          {
+            "g": "Rahu",
+            "s": 7,
+            "house": 1,
+            "d1": 9,
+            "contact": [
+              "Sun"
+            ],
+            "focus": false,
+            "derived": true,
+            "retro": true
+          },
+          {
+            "g": "Ketu",
+            "s": 1,
+            "house": 7,
+            "d1": 3,
+            "contact": [],
+            "focus": true,
+            "derived": true,
+            "retro": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Native A",
+      "date": "2025-07-05",
+      "stage": "role_exit",
+      "label": "Voluntary resignation",
+      "outcome": true,
+      "zone": "Asia/Kolkata",
+      "source": "Previously supplied by user; not independently verified",
+      "cohort": "Native A replay",
+      "endExclusive": "2025-07-06",
+      "methods": {
+        "original": false,
+        "stage": false,
+        "relaxed": false,
+        "combined": false,
+        "bnn": true,
+        "bav": false,
+        "double": false,
+        "d10": false,
+        "relaxedBav": false,
+        "combinedDoubleD10": false
+      },
+      "observed": {
+        "original": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "stage": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "relaxed": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "combined": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "bnn": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "bav": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "double": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "d10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "relaxedBav": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "combinedDoubleD10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        }
+      },
+      "near": {
+        "original": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "stage": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "relaxed": {
+          "known": 60,
+          "hit": 5,
+          "total": 60
+        },
+        "combined": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "bnn": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "bav": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "double": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "d10": {
+          "known": 60,
+          "hit": 34,
+          "total": 60
+        },
+        "relaxedBav": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "combinedDoubleD10": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        }
+      },
+      "exact": {
+        "original": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        },
+        "stage": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        },
+        "relaxed": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "partial": 86400000
+          }
+        },
+        "combined": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        }
+      },
+      "detail": {
+        "ps": [
+          "Sun",
+          "Ketu",
+          "Sun",
+          "Jupiter"
+        ],
+        "stage": "natal",
+        "relaxed": "partial",
+        "combined": "natal",
+        "natal": [
+          5,
+          12
+        ],
+        "md": [
+          5,
+          12
+        ],
+        "core": [
+          5,
+          9,
+          12
+        ],
+        "missing": [
+          1
+        ],
+        "competing": [
+          2,
+          10
+        ],
+        "bnn": [
+          {
+            "g": "Saturn",
+            "k": "Ketu"
+          }
+        ],
+        "bav": [
+          {
+            "g": "Jupiter",
+            "points": 6
+          },
+          {
+            "g": "Saturn",
+            "points": 3
+          }
+        ],
+        "double": [],
+        "d10": [
+          {
+            "g": "Jupiter",
+            "s": 5,
+            "house": 11,
+            "d1": 1,
+            "contact": [
+              "Mercury",
+              "Saturn"
+            ],
+            "focus": false,
+            "derived": true,
+            "retro": false
+          },
+          {
+            "g": "Saturn",
+            "s": 9,
+            "house": 3,
+            "d1": 10,
+            "contact": [],
+            "focus": false,
+            "derived": false,
+            "retro": false
+          },
+          {
+            "g": "Rahu",
+            "s": 7,
+            "house": 1,
+            "d1": 9,
+            "contact": [
+              "Sun"
+            ],
+            "focus": true,
+            "derived": true,
+            "retro": true
+          },
+          {
+            "g": "Ketu",
+            "s": 1,
+            "house": 7,
+            "d1": 3,
+            "contact": [],
+            "focus": false,
+            "derived": false,
+            "retro": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Native A",
+      "date": "2025-10-07",
+      "endExclusive": "2025-10-20",
+      "stage": "licence",
+      "label": "Trade licence range October 7–19",
+      "outcome": true,
+      "zone": "Asia/Kolkata",
+      "source": "Previously supplied by user; not independently verified",
+      "cohort": "Native A replay",
+      "methods": {
+        "original": false,
+        "stage": false,
+        "relaxed": false,
+        "combined": false,
+        "bnn": false,
+        "bav": false,
+        "double": true,
+        "d10": false,
+        "relaxedBav": false,
+        "combinedDoubleD10": false
+      },
+      "observed": {
+        "original": {
+          "known": 13,
+          "hit": 0,
+          "total": 13
+        },
+        "stage": {
+          "known": 13,
+          "hit": 0,
+          "total": 13
+        },
+        "relaxed": {
+          "known": 13,
+          "hit": 0,
+          "total": 13
+        },
+        "combined": {
+          "known": 13,
+          "hit": 0,
+          "total": 13
+        },
+        "bnn": {
+          "known": 13,
+          "hit": 0,
+          "total": 13
+        },
+        "bav": {
+          "known": 13,
+          "hit": 0,
+          "total": 13
+        },
+        "double": {
+          "known": 13,
+          "hit": 1,
+          "total": 13
+        },
+        "d10": {
+          "known": 13,
+          "hit": 0,
+          "total": 13
+        },
+        "relaxedBav": {
+          "known": 13,
+          "hit": 0,
+          "total": 13
+        },
+        "combinedDoubleD10": {
+          "known": 13,
+          "hit": 0,
+          "total": 13
+        }
+      },
+      "near": {
+        "original": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "stage": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "relaxed": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "combined": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "bnn": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "bav": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "double": {
+          "known": 60,
+          "hit": 30,
+          "total": 60
+        },
+        "d10": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "relaxedBav": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "combinedDoubleD10": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        }
+      },
+      "exact": {
+        "original": {
+          "hit": 0,
+          "known": 1123200000,
+          "total": 1123200000,
+          "states": {
+            "natal": 1123200000
+          }
+        },
+        "stage": {
+          "hit": 0,
+          "known": 1123200000,
+          "total": 1123200000,
+          "states": {
+            "natal": 1123200000
+          }
+        },
+        "relaxed": {
+          "hit": 0,
+          "known": 1123200000,
+          "total": 1123200000,
+          "states": {
+            "partial": 1123200000
+          }
+        },
+        "combined": {
+          "hit": 0,
+          "known": 1123200000,
+          "total": 1123200000,
+          "states": {
+            "natal": 1123200000
+          }
+        }
+      },
+      "detail": {
+        "ps": [
+          "Sun",
+          "Ketu",
+          "Mercury",
+          "Saturn"
+        ],
+        "stage": "natal",
+        "relaxed": "partial",
+        "combined": "natal",
+        "natal": [
+          3
+        ],
+        "md": [
+          3
+        ],
+        "core": [
+          3
+        ],
+        "missing": [
+          9,
+          10,
+          11
+        ],
+        "competing": [
+          5,
+          12
+        ],
+        "bnn": [],
+        "bav": [
+          {
+            "g": "Jupiter",
+            "points": 6
+          },
+          {
+            "g": "Saturn",
+            "points": 3
+          }
+        ],
+        "double": [],
+        "d10": [
+          {
+            "g": "Jupiter",
+            "s": 11,
+            "house": 5,
+            "d1": 1,
+            "contact": [
+              "Mars"
+            ],
+            "focus": false,
+            "derived": true,
+            "retro": false
+          },
+          {
+            "g": "Saturn",
+            "s": 8,
+            "house": 2,
+            "d1": 10,
+            "contact": [
+              "Rahu"
+            ],
+            "focus": false,
+            "derived": false,
+            "retro": true
+          },
+          {
+            "g": "Rahu",
+            "s": 5,
+            "house": 11,
+            "d1": 9,
+            "contact": [
+              "Mercury",
+              "Saturn"
+            ],
+            "focus": true,
+            "derived": false,
+            "retro": true
+          },
+          {
+            "g": "Ketu",
+            "s": 11,
+            "house": 5,
+            "d1": 3,
+            "contact": [
+              "Mars"
+            ],
+            "focus": false,
+            "derived": true,
+            "retro": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Native A",
+      "date": "2026-01-26",
+      "stage": "registration",
+      "label": "Second company registration",
+      "outcome": true,
+      "zone": "Asia/Kolkata",
+      "source": "Previously supplied by user; not independently verified",
+      "cohort": "Native A replay",
+      "endExclusive": "2026-01-27",
+      "methods": {
+        "original": false,
+        "stage": false,
+        "relaxed": false,
+        "combined": false,
+        "bnn": false,
+        "bav": false,
+        "double": true,
+        "d10": true,
+        "relaxedBav": false,
+        "combinedDoubleD10": false
+      },
+      "observed": {
+        "original": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "stage": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "relaxed": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "combined": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "bnn": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "bav": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "double": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "d10": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "relaxedBav": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "combinedDoubleD10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        }
+      },
+      "near": {
+        "original": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "stage": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "relaxed": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "combined": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "bnn": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "bav": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "double": {
+          "known": 60,
+          "hit": 60,
+          "total": 60
+        },
+        "d10": {
+          "known": 60,
+          "hit": 31,
+          "total": 60
+        },
+        "relaxedBav": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        },
+        "combinedDoubleD10": {
+          "known": 60,
+          "hit": 0,
+          "total": 60
+        }
+      },
+      "exact": {
+        "original": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        },
+        "stage": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        },
+        "relaxed": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "partial": 86400000
+          }
+        },
+        "combined": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        }
+      },
+      "detail": {
+        "ps": [
+          "Sun",
+          "Venus",
+          "Moon",
+          "Sun"
+        ],
+        "stage": "natal",
+        "relaxed": "partial",
+        "combined": "natal",
+        "natal": [],
+        "md": [
+          3
+        ],
+        "core": [
+          3
+        ],
+        "missing": [
+          7,
+          10,
+          11
+        ],
+        "competing": [
+          5,
+          12
+        ],
+        "bnn": [],
+        "bav": [
+          {
+            "g": "Jupiter",
+            "points": 6
+          },
+          {
+            "g": "Saturn",
+            "points": 3
+          }
+        ],
+        "double": [
+          7
+        ],
+        "d10": [
+          {
+            "g": "Jupiter",
+            "s": 9,
+            "house": 3,
+            "d1": 1,
+            "contact": [],
+            "focus": true,
+            "derived": false,
+            "retro": true
+          },
+          {
+            "g": "Saturn",
+            "s": 8,
+            "house": 2,
+            "d1": 10,
+            "contact": [
+              "Rahu"
+            ],
+            "focus": false,
+            "derived": false,
+            "retro": false
+          },
+          {
+            "g": "Rahu",
+            "s": 3,
+            "house": 9,
+            "d1": 9,
+            "contact": [],
+            "focus": false,
+            "derived": true,
+            "retro": true
+          },
+          {
+            "g": "Ketu",
+            "s": 9,
+            "house": 3,
+            "d1": 3,
+            "contact": [],
+            "focus": true,
+            "derived": false,
+            "retro": true
+          }
+        ]
+      }
+    }
+  ],
+  "summary": [
+    {
+      "cohort": "New corporate and transition endpoints",
+      "method": "original",
+      "pos": 7,
+      "neg": 1,
+      "posHit": 1,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 16,
+      "nearKnown": 480
+    },
+    {
+      "cohort": "New corporate and transition endpoints",
+      "method": "stage",
+      "pos": 7,
+      "neg": 1,
+      "posHit": 0,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 0,
+      "nearKnown": 480
+    },
+    {
+      "cohort": "New corporate and transition endpoints",
+      "method": "relaxed",
+      "pos": 7,
+      "neg": 1,
+      "posHit": 3,
+      "negHit": 1,
+      "unknown": 0,
+      "nearHit": 207,
+      "nearKnown": 480
+    },
+    {
+      "cohort": "New corporate and transition endpoints",
+      "method": "combined",
+      "pos": 7,
+      "neg": 1,
+      "posHit": 0,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 25,
+      "nearKnown": 480
+    },
+    {
+      "cohort": "New corporate and transition endpoints",
+      "method": "bnn",
+      "pos": 7,
+      "neg": 1,
+      "posHit": 6,
+      "negHit": 1,
+      "unknown": 0,
+      "nearHit": 394,
+      "nearKnown": 480
+    },
+    {
+      "cohort": "New corporate and transition endpoints",
+      "method": "bav",
+      "pos": 7,
+      "neg": 1,
+      "posHit": 5,
+      "negHit": 1,
+      "unknown": 0,
+      "nearHit": 334,
+      "nearKnown": 480
+    },
+    {
+      "cohort": "New corporate and transition endpoints",
+      "method": "double",
+      "pos": 7,
+      "neg": 1,
+      "posHit": 4,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 252,
+      "nearKnown": 480
+    },
+    {
+      "cohort": "New corporate and transition endpoints",
+      "method": "d10",
+      "pos": 7,
+      "neg": 1,
+      "posHit": 4,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 215,
+      "nearKnown": 480
+    },
+    {
+      "cohort": "New corporate and transition endpoints",
+      "method": "relaxedBav",
+      "pos": 7,
+      "neg": 1,
+      "posHit": 3,
+      "negHit": 1,
+      "unknown": 0,
+      "nearHit": 185,
+      "nearKnown": 480
+    },
+    {
+      "cohort": "New corporate and transition endpoints",
+      "method": "combinedDoubleD10",
+      "pos": 7,
+      "neg": 1,
+      "posHit": 0,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 0,
+      "nearKnown": 480
+    },
+    {
+      "cohort": "New-profile pilot",
+      "method": "original",
+      "pos": 2,
+      "neg": 0,
+      "posHit": 0,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 7,
+      "nearKnown": 120
+    },
+    {
+      "cohort": "New-profile pilot",
+      "method": "stage",
+      "pos": 2,
+      "neg": 0,
+      "posHit": 1,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 67,
+      "nearKnown": 120
+    },
+    {
+      "cohort": "New-profile pilot",
+      "method": "relaxed",
+      "pos": 2,
+      "neg": 0,
+      "posHit": 2,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 120,
+      "nearKnown": 120
+    },
+    {
+      "cohort": "New-profile pilot",
+      "method": "combined",
+      "pos": 2,
+      "neg": 0,
+      "posHit": 1,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 32,
+      "nearKnown": 120
+    },
+    {
+      "cohort": "New-profile pilot",
+      "method": "bnn",
+      "pos": 2,
+      "neg": 0,
+      "posHit": 2,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 120,
+      "nearKnown": 120
+    },
+    {
+      "cohort": "New-profile pilot",
+      "method": "bav",
+      "pos": 2,
+      "neg": 0,
+      "posHit": 0,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 0,
+      "nearKnown": 120
+    },
+    {
+      "cohort": "New-profile pilot",
+      "method": "double",
+      "pos": 2,
+      "neg": 0,
+      "posHit": 0,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 0,
+      "nearKnown": 120
+    },
+    {
+      "cohort": "New-profile pilot",
+      "method": "d10",
+      "pos": 2,
+      "neg": 0,
+      "posHit": 0,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 46,
+      "nearKnown": 120
+    },
+    {
+      "cohort": "New-profile pilot",
+      "method": "relaxedBav",
+      "pos": 2,
+      "neg": 0,
+      "posHit": 0,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 0,
+      "nearKnown": 120
+    },
+    {
+      "cohort": "New-profile pilot",
+      "method": "combinedDoubleD10",
+      "pos": 2,
+      "neg": 0,
+      "posHit": 0,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 0,
+      "nearKnown": 120
+    },
+    {
+      "cohort": "Native A replay",
+      "method": "original",
+      "pos": 5,
+      "neg": 0,
+      "posHit": 0,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 0,
+      "nearKnown": 300
+    },
+    {
+      "cohort": "Native A replay",
+      "method": "stage",
+      "pos": 5,
+      "neg": 0,
+      "posHit": 0,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 0,
+      "nearKnown": 300
+    },
+    {
+      "cohort": "Native A replay",
+      "method": "relaxed",
+      "pos": 5,
+      "neg": 0,
+      "posHit": 1,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 65,
+      "nearKnown": 300
+    },
+    {
+      "cohort": "Native A replay",
+      "method": "combined",
+      "pos": 5,
+      "neg": 0,
+      "posHit": 0,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 0,
+      "nearKnown": 300
+    },
+    {
+      "cohort": "Native A replay",
+      "method": "bnn",
+      "pos": 5,
+      "neg": 0,
+      "posHit": 2,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 120,
+      "nearKnown": 300
+    },
+    {
+      "cohort": "Native A replay",
+      "method": "bav",
+      "pos": 5,
+      "neg": 0,
+      "posHit": 0,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 0,
+      "nearKnown": 300
+    },
+    {
+      "cohort": "Native A replay",
+      "method": "double",
+      "pos": 5,
+      "neg": 0,
+      "posHit": 4,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 181,
+      "nearKnown": 300
+    },
+    {
+      "cohort": "Native A replay",
+      "method": "d10",
+      "pos": 5,
+      "neg": 0,
+      "posHit": 2,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 131,
+      "nearKnown": 300
+    },
+    {
+      "cohort": "Native A replay",
+      "method": "relaxedBav",
+      "pos": 5,
+      "neg": 0,
+      "posHit": 0,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 0,
+      "nearKnown": 300
+    },
+    {
+      "cohort": "Native A replay",
+      "method": "combinedDoubleD10",
+      "pos": 5,
+      "neg": 0,
+      "posHit": 0,
+      "negHit": 0,
+      "unknown": 0,
+      "nearHit": 0,
+      "nearKnown": 300
+    }
+  ],
+  "freshPolicy": "Frozen list sourced before computation. Corporate events are proxies for founder’s natal chart, not personal events. Exact dates for licence, incorporation, commenced service, and role transitions. One explicitly unsuccessful delivery opportunity is a negative, not an event-free day. Bloomberg is newly introduced relative to Agent162’s named roster; prior usage in the wider application cannot be excluded. No exact first revenue record.",
+  "methods": {
+    "original": "Prior parent family • CSL + SL",
+    "stage": "Stage core • original gate",
+    "relaxed": "Stage core • relaxed CSL/MD chain",
+    "combined": "Stage core • all combined",
+    "bnn": "BNN transit contact",
+    "bav": "BNN + own BAV ≥5",
+    "double": "Jupiter–Saturn shared core house",
+    "d10": "D10 core-house activation",
+    "relaxedBav": "Relaxed stage + BNN/BAV",
+    "combinedDoubleD10": "Combined stage + double + D10"
+  }
+}

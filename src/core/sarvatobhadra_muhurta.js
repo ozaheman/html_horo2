@@ -88,6 +88,7 @@ function evaluate({report,at,place,asc,activity='business',cycle=28,includeLunar
   target('Navamsa',SIGNS[d9]+' (D9) · P'+ordinary.pada,cell(SIGNS[d9],'rashi'),rows,ready,exact),
   target('Nakshatra',moon.gridStar||grid.gridStar,cell(moon.gridStar||grid.gridStar,'nakshatra'),rows,ready)
  ];
+ const quarterTargets=[{role:"Event Moon pada",...E.padaAudit(report,{...ordinary,gridStar:moon.gridStar},nature.by)},{role:"Birth Janma pada",...E.padaAudit(report,report.moon,nature.by)},{role:"88th birth pada",...E.padaAudit(report,E.pada88(report.moon),nature.by)}];
  const birthComponents=(report.anchors||[]).map(a=>target(a.name,a.label||'Unspecified',a.cell,rows,ready));
  const birthCount=birthComponents.filter(a=>a.malefics.length).length,badFour=components.filter(a=>a.malefics.length).length;
  const stars=starScreen(report,nature,rows,cycle,includeLunarSelf,ready),baseMoonStar=stars.find(s=>s.star===moonGrid);
@@ -103,6 +104,7 @@ function evaluate({report,at,place,asc,activity='business',cycle=28,includeLunar
  function rule(group,label,status,evidence,priority){rules.push({group,label,status,evidence,priority:priority??null});}
  rule('SBC','Malefic Vedha on all four components',badFour===4?'blocked':ready?'clear':'unknown',badFour+' / 4 affected · '+brief(components.filter(c=>c.malefics.length).map(c=>c.name)));
  rule('SBC','Current Moon star excluded',moonStar?.blocked?'blocked':ready&&moonStar?'clear':'unknown',moonStar?moonStar.star+' · '+brief([...moonStar.occupancies.map(x=>x.label+' '+x.planet),...moonStar.vedha.map(x=>'Vedha '+x.planet)]):'Star unavailable');
+ for(const q of quarterTargets)rule('Pada Vedha',q.role,q.role==='88th birth pada'?(q.status==='blocked'?'conditional':'note'):(q.status==='unknown'?'conditional':q.status), (q.targetStar||'Unspecified')+' P'+(q.targetPada??'—')+' · '+brief(q.exact.map(x=>x.planet+' '+x.nature))+' · '+q.coverage);
  rule('SBC','Individual election component cautions',badFour>0&&badFour<4?'conditional':badFour===4?'blocked':ready?'clear':'unknown',badFour+' / 4 roles affected; D1/D9 may share one sign cell.');
  if(business){
   const lagnaKnown=ascSign!==null,forbidden=houseRows.filter(h=>[6,8,12].includes(h.house)),venus=houseRows.find(h=>h.planet==='Venus'),lmoon=houseRows.find(h=>h.planet==='Moon');
@@ -128,7 +130,7 @@ function evaluate({report,at,place,asc,activity='business',cycle=28,includeLunar
  }
  const blocked=rules.filter(r=>r.status==='blocked'),conditional=rules.filter(r=>r.status==='conditional'),unknown=rules.filter(r=>r.status==='unknown');
  const status=blocked.length?'blocked':unknown.length||!ready?'unknown':conditional.length?'conditional':'clear';
- return {status,activity,business,at,place,cycle,includeLunarSelf,ready,phase:nature.phaseName,components,birthComponents,birthCount,badFour,stars,moonStar,moon:{name:moon.gridStar||grid.gridStar,ordinary:ordinary.name,pada:ordinary.pada,rashi:SIGNS[d1],navamsa:SIGNS[d9]},tara,planetNature:nature.rows,rows,exact,ascSign:ascSign===null?null:SIGNS[ascSign],houseRows,panchanga:{tithi,vara,karana,yoga,yogaFraction},rules,blocked,conditional,unknown,limitation:'Source-specific traditional checklist only. Clear means none of the implemented rules triggered a veto; not a prediction of success or an instruction to act.'};
+ return {status,activity,business,at,place,cycle,includeLunarSelf,ready,phase:nature.phaseName,components,quarterTargets,birthComponents,birthCount,badFour,stars,moonStar,moon:{name:moon.gridStar||grid.gridStar,ordinary:ordinary.name,pada:ordinary.pada,rashi:SIGNS[d1],navamsa:SIGNS[d9]},tara,planetNature:nature.rows,rows,exact,ascSign:ascSign===null?null:SIGNS[ascSign],houseRows,panchanga:{tithi,vara,karana,yoga,yogaFraction},rules,blocked,conditional,unknown,limitation:'Source-specific traditional checklist only. Clear means none of the implemented rules triggered a veto; not a prediction of success or an instruction to act.'};
 }
 root.SBC_MUHURTA_RULES=Object.freeze({evaluate,planetaryNature,vedhaRows,starScreen,weekday,wallInstant,localInput,validPlace,ACTIVITY,STAR_GROUPS});
 })(typeof window!=='undefined'?window:globalThis);

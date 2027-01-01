@@ -1,0 +1,12 @@
+{
+  "rows": 12842,
+  "years": 117,
+  "start": 369604200000,
+  "end": 4032008100000,
+  "mode": "any",
+  "field": "subHouses",
+  "level": "SD",
+  "ageFilter": true,
+  "shared": 1287,
+  "tied": 12528
+}

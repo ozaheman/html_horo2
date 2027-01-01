@@ -1,0 +1,29 @@
+'use strict';
+const assert=require('assert/strict');global.window=global;
+require('../src/core/constant.js');require('../src/features/ashtakvarga/ashtakvarga_core.js');
+for(const f of ['a60_event_specific','a62_family_travel_property','a63_event_stages','a61_life_event_timeline','a82_event_cascade','a103_catalog','a56_vargas','a99_ashtakavarga','a155_career_varga','a156_career_validation','a157_business_phaladesh','a158_business_lifecycle','a159_history_income','a160_life_reconstruction','a162_promise_gate','a163_business_timing','a164_business_precision','a165_business_ledger','a166_business_income'])require('../src/predictions/analysis/'+f+'.js');
+require('../src/core/sarvatobhadra_engine.js');require('../src/core/sarvatobhadra_extended.js');require('../src/core/panchang_engine.js');require('../src/core/sarvatobhadra_muhurta.js');require('../src/core/sarvatobhadra_finder.js');
+const E=SARVATOBHADRA_ENGINE,F=SBC_MUHURTA_FINDER,M=AGENT166_BUSINESS,b=require('../docs/agent166/benchmark.json'),p=require('../docs/agent158/proof_profiles.json');
+assert.equal(E.cells.length,81);
+let n=0,unknown=0;
+for(let i=0;i<108;i++){const a=E.nak((i+.5)*360/108,true),f=E.frontPada(a);if(f.status==='calculated'){assert.equal(f.targetPada,5-a.pada);assert.equal(f.navamsa,(f.targetIndex*4+f.targetPada-1)%12+1);n++;}else unknown++;}
+assert(n>80&&unknown>0);
+const real=b.pada.profiles[0].report,fp=real.allRays.find(x=>x.direction==='Front'&&x.frontPada.status==='calculated'),f=fp.frontPada,t={index:f.targetIndex,pada:f.targetPada,name:f.targetStar,gridStar:f.targetStar};
+const z=E.padaAudit(real,t);assert(z.exact.some(x=>x.planet===fp.planet&&x.targetPada===f.targetPada));const other=E.padaAudit(real,{...t,pada:f.targetPada===1?2:1});assert(other.otherQuarter.some(x=>x.planet===fp.planet));assert(!other.exact.some(x=>x.planet===fp.planet));
+const dia=real.allRays.find(x=>x.direction!=='Front'&&x.path.some(id=>E.cells.find(c=>c.id===id&&c.type==='nakshatra'&&c.label!=='Abhijit'))),star=E.cells.find(c=>dia.path.includes(c.id)&&c.type==='nakshatra'&&c.label!=='Abhijit').label;
+const target={name:star,index:E.nakshatras27.indexOf(star),pada:1,gridStar:star},d=E.padaAudit({...real,allRays:[dia]},target);assert(d.starOnly.some(x=>x.planet===dia.planet));assert.equal(d.exact.length,0);assert.equal(d.status,'unknown');
+const moon=real.points.find(x=>x.planet==='Moon');assert(E.padaAudit(real,moon).occupancy.some(x=>x.planet==='Moon'));assert.equal(E.padaAudit(real,null).status,'unknown');assert.equal(E.padaAudit(real,E.nak(278,true)).status,'unknown');
+const mal=E.padaAudit(real,t,{[fp.planet]:'challenging'});assert.equal(mal.status,'blocked');assert.equal(E.padaAudit({...real,allRays:[]},t).status,'unknown');
+for(const id of ['h3_business_meeting','h3_tender','h7_contract_sign','h10_commence'])assert(F.HOUSE_ACTIVITIES[id]);
+const place={lat:25.2,lon:55.27,offset:4},sr=(d)=>({sunrise:new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate(),3)),sunset:new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate(),14))}),snap={report:real,at:b.pada.at,place,asc:{sid:75},ascAt:()=>({sid:90}),natalAsc:{sid:75},sunriseProvider:sr,nameBasis:'manual',nameKey:'6:1'};
+const election=F.assess({...snap,event:'business'});assert.equal(election.quarterTargets.length,4);assert(election.checks.some(x=>x.group==='Pada Vedha'&&x.label==='Verified name pada'));assert.equal(election.quarterTargets.find(x=>x.role==='Verified name pada').targetPada,1);assert.equal(F.assess({...snap,event:'medical'}).status,'observation');
+const acts=F.assessHouseActivities(snap,['h3_business_meeting','h7_contract_sign','h10_commence']);assert.equal(acts.length,3);assert(acts.every(x=>x.quarterTargets.length===4));
+
+assert.equal(b.results.length,20);assert.equal(b.results.filter(x=>!x.outcome).length,3);assert.deepEqual(M.confusion(b.results),b.confusion);assert(b.results.every(r=>r.source));assert(b.confusion.every(r=>r.tp+r.fn+r.fp+r.tn+r.unknown===20));
+const opt={from:'2027-01-01',to:'2027-02-28',level:'SD',ids:['enquiry','paid','recovery','owner_income']},provider=t=>b.archive[t]||null;
+for(const x of p){const r=M.run(x,opt,provider);assert.equal(r.months.length,2);assert.equal(r.transitCount,9);for(const m of r.months)for(const c of Object.values(m.cells)){for(const a of Object.values(c.exact)){assert(a.hit<=a.known&&a.known<=a.total);assert.equal(a.total,m.end-m.start);}for(const c1 of Object.values(c.counts))assert(c1.hit<=c1.known&&c1.known<=c1.total);}const missing=M.run(x,opt,()=>null);assert.equal(missing.transitCount,0);assert(missing.months.every(m=>Object.values(m.cells).every(c=>c.counts.d2.known===0&&c.counts.d10.known===0&&c.counts.d11.known===0)));assert(M.render(r,'relaxed').includes('Monthly symbolic KP exposure'));}
+assert.throws(()=>M.run(p[0],{...opt,from:'2027-02-30'},provider));
+assert.notDeepEqual(M.STAGES.enquiry.core,M.STAGES.award.core);assert.notDeepEqual(M.STAGES.invoice.core,M.STAGES.paid.core);
+const t0=+Object.keys(b.archive)[0],r=M.snapshot(p[0],'receipt' in M.STAGES?'receipt':'paid',t0,b.archive[t0].positions);assert(Object.keys(r.v).length===3);assert(r.relaxed.steps.length===4);assert(M.detail(r).includes('D11'));
+let o={profile:'Native A [1]',project:'X',source:'Test ledger',stage:'owner_income',date:'2027-01-01',outcome:'occurred'};assert.throws(()=>AGENT165_BUSINESS.validate(o));assert.equal(AGENT165_BUSINESS.validate(o,Object.keys(M.STAGES)).stage,'owner_income');assert.throws(()=>AGENT165_BUSINESS.validate({...o,stage:'consultancy'},Object.keys(M.STAGES)));
+console.log('Agent166: '+n+' verified ordinary front-pada mappings, '+unknown+' unresolved overlaps, exact vs other-quarter, diagonal/occupancy, four elective business activities, both charts, missing-transit safeguards, 20 replay outcomes and monthly evidence passed.');

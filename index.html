@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vedic Jyotish v153.0.0 · Precision Horoscope Engine</title>
+<title>Vedic Jyotish v166.0.0 · Precision Horoscope Engine</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="./assets/css/main.css">
 <style>
@@ -43,7 +43,7 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
 <div class="top-bar">
   <div class="tb1">
     <div style="display:flex;align-items:baseline;gap:12px;white-space:nowrap;">
-      <div class="app-title">Vedic Jyotish Engine <span title="Application release">v153.0.0</span></div>
+      <div class="app-title">Vedic Jyotish Engine <span title="Application release">v166.0.0</span></div>
       <div class="app-sub" id="appSub">Loading…</div>
     </div>
     <button class="btn active" id="btnBirthForm" style="border-color:var(--gold);color:var(--gold)">✎ Birth Details</button>
@@ -510,7 +510,7 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
     BNN & Jaimini Method · D1 · D2 · D9 · D10 · SBC
   </div>
   <div style="padding:8px 12px"><button type="button" class="btn primary" id="btnBizCareerProfile">Open career, business &amp; growth evidence</button> <button type="button" class="btn primary" id="btnBizWealthProfile">Open wealth &amp; property evidence</button></div>
-  <details id="bizSbcDetails" class="biz-sbc-details"><summary>SBC · Daily prediction · Commodity analysis</summary><div id="bizSbcHost"></div></details>
+  <details id="bizSbcDetails" class="biz-sbc-details"><summary>SBC · Daily prediction · Commodity / Global index research</summary><div id="bizSbcHost"></div></details>
   <div id="bizContent" style="padding-bottom:20px;"></div>
 </div>
 
@@ -1598,6 +1598,29 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
 <script src="./src/predictions/analysis/a151_annual_events.js"></script>
 <script src="./src/predictions/analysis/a152_event_filter.js"></script>
 <script src="./src/predictions/analysis/a153_consolidated_events.js"></script>
+<script src="./src/predictions/analysis/varga_phaladesh.js"></script>
+<script src="./src/predictions/analysis/a155_career_varga.js"></script>
+<script src="./src/predictions/analysis/a156_career_validation.js"></script>
+<script src="./src/predictions/analysis/a156_benchmark_data.js"></script>
+<script src="./src/predictions/analysis/a157_business_phaladesh.js"></script>
+<script src="./src/predictions/analysis/a157_benchmark_data.js"></script>
+<script src="./src/predictions/analysis/a158_business_lifecycle.js"></script>
+<script src="./src/predictions/analysis/a158_benchmark_data.js"></script>
+<script src="./src/predictions/analysis/a159_history_income.js"></script>
+<script src="./src/predictions/analysis/a159_benchmark_data.js"></script>
+<script src="./src/predictions/analysis/a160_life_reconstruction.js"></script>
+<script src="./src/predictions/analysis/a160_benchmark_data.js"></script>
+<script src="./src/predictions/analysis/a161_event_discrimination.js"></script>
+<script src="./src/predictions/analysis/a161_benchmark_data.js"></script>
+<script src="./src/predictions/analysis/a162_promise_gate.js"></script>
+<script src="./src/predictions/analysis/a162_benchmark_data.js"></script>
+<script src="./src/predictions/analysis/a163_business_timing.js"></script>
+<script src="./src/predictions/analysis/a163_business_benchmark_data.js"></script>
+<script src="./src/predictions/analysis/a164_business_precision.js"></script>
+<script src="./src/predictions/analysis/a164_business_benchmark_data.js"></script>
+<script src="./src/predictions/analysis/a165_business_ledger.js"></script>
+<script src="./src/predictions/analysis/a166_business_income.js"></script>
+<script src="./src/predictions/analysis/a166_business_benchmark_data.js"></script>
 <script src="./src/predictions/analysis/a148_lifetime.js"></script>
 <script src="./src/predictions/ui/a139_event_resultant_ui.js"></script>
 <script src="./src/predictions/ui/a127_event_optimizer_ui.js"></script>
@@ -1718,7 +1741,16 @@ body.device-preview-mobile .app{min-width:0;width:100%;}
 <script src="./src/core/sarvatobhadra_event_signals.js"></script>
 <script src="./src/predictions/ui/sarvatobhadra_event_signals_ui.js"></script>
 <script src="./src/predictions/ui/sarvatobhadra_extended_ui.js"></script>
+<script src="./src/predictions/ui/a154_dasha_scrubber.js"></script>
 <script src="./src/predictions/ui/sarvatobhadra_ui.js"></script>
+<script src="./src/core/a163_index_sbc.js"></script>
+<script src="./src/core/a164_market_research.js"></script>
+<script src="./src/core/a164_market_data.js"></script>
+<script src="./src/predictions/ui/a164_market_research_ui.js"></script>
+<script src="./src/core/a165_market_validation.js"></script>
+<script src="./src/core/a165_market_data.js"></script>
+<script src="./src/predictions/ui/a165_market_validation_ui.js"></script>
+<script src="./src/predictions/ui/a163_index_sbc_ui.js"></script>
 <script src="./src/predictions/ui/hit_astrology_ui.js"></script>
 <script src="./assets/js/main.js"></script>
 </div><!-- /device-preview-shell -->

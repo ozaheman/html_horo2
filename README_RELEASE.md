@@ -1,3 +1,57 @@
+# Agent166 — Pada Vedha and business/receipt evidence (v166.0.0)
+
+SBC now separates exact mirrored front-pada contacts, other-quarter hits, unresolved star-level diagonal and Abhijit geometry, and same-quarter occupancy. Muhurta includes event, Janma, name and 88th pada detail plus H3 meetings/tenders, H7 signing and H10 commercial commencement. Report Center → Business and income evidence: two-profile monthly exact Dasha exposure, five sampled transit dates monthly, D2/D10/D11, ledger, and replay of 20 earlier documented outcomes. No predictive probability or revised production weights.
+
+# Agent165 — Commodity, sector and business evidence (v165.0.0)
+
+SBC → Commodity & sector monthly validation: 469 source-derived monthly changes across 11 instruments, fixed SBC/BNN/BAV/transition/consensus comparisons, 730 sampled transition dates, same-eligible baselines and independent CSV import. Report Center business-stage evidence ledger separates bids, signatures, invoices and actual receipts. No production weight changes or calibrated probabilities. See docs/agent165/Implementation_Report.md.
+
+# Agent164 — Historical Market SBC & business opportunity audit (v164.0.0)
+
+Native SBC navigator now sits directly below the 81-cell grid; MD/AD/PD, fine steps and Muhurta hand-off retained. SBC → Global indices · SBC → Historical market records: 110 bundled December 2026 provider-published price rows; import your own open/close records, daily/weekly/monthly comparison, planet receiver and 18 sector hypotheses, chronological split and baseline comparison, 25 default foundation-clock scenarios. Full Swiss app computes other dates; offline proof has 2025–2027 fixed archive. Business stage diagnostics now support 16 stages and named bid failure audit. No market edge or calibrated life-event odds established. See docs/agent164/Implementation_Report.md.
+
+# Agent163 — Global index SBC and business-stage timing (v163.0.0)
+
+SBC / Business → Global indices · Sarvatobhadra Chakra: choose five index inception charts, motion, observation clock, date and date range. Official index pages, 81-cell grid, planet contacts, Dasha, daily CSV and user-supplied price comparison. Proof archive: 2026–27 fixed 08:00 local; full app: Swiss Ephemeris on demand. Report Center → Past events / Automatic event review / Career profile / Business types: nine stage rules and an experimental audit of 15 endpoints. Original prediction rules unchanged. See docs/agent163.
+
+# Agent162 — Natal promise & Mahadasha gate diagnostics (v162.0.0)
+
+Report Center → Past events / Automatic event window review → Natal promise & Mahadasha gate lab. Select a native, event, date range and AD/PD/SD. Compare 27 frozen natal and MD recipes, see variant-specific CSL/NL/SL/SSL, cumulative house completion, exact candidate exposure, competing houses and stage blockers. Historical audit includes 182 source-linked endpoints, 13 fresh dated records with 11 clock scenarios, and 12 known native records. No production weights or probabilities changed. See docs/agent162.
+
+# Agent161 — Event differentiation (v161.0.0)
+
+Report Center → Past events / Automatic event window review → Event differentiation. Compare nine groups of rival event families on one selected profile. Select the date range, AD/PD/SD depth, natal gate and period layer. Dasha-only range scans use baseline, focus or natal BNN recipes; inspect one instant separately for transit and Mudda. Variant-level evidence, competing houses, focal Varga, ties, missing data and context needed for real-world classification are shown. Historical validation remains experimental; no production weight or probability changes. The standalone proof retains the complete Agent160 calendar and has a new comparison panel. See docs/agent161.
+
+# Agent160 — Automatic chronological life-event calendar (v160.0.0)
+
+Report Center → Past events / Automatic event window review → Automatic life-event calendar. Select one or two loaded profiles, domain, date range, MD/AD/PD/SD, period layer and natal gate. Variant formulas are grouped into 68 event families; independent cross-checks and unresolved alternatives are visible. Exact synchronized timelines and year/month summaries compare overlapping windows without assuming they happened. Add actual records with date or range, compare six frozen KP pathways, export/import ledger, export timeline CSV. Record-only outcomes never enter the automatic candidate list. No calibrated probability, deterministic health/legal/financial outcome or production weight changes. Standalone proof contains both native snapshots and 12 previously supplied historical records. See docs/agent160.
+
+# Agent159 — Historical event retrieval & lifetime income evidence (v159.0.0)
+
+Report Center → Past events / Automatic event review / Wealth / Career / Business types → Historical event retrieval & lifetime income evidence. Choose past/future date range, depth, natal gate and period layer. Search every timed route, inspect a candidate window or compare a user-entered recorded date. Select monthly/yearly graphs for salary, consultancy, turnover, resources, expenses, outstanding fees, projects, expansion and partnership. Export event-wise combinations, reference catalog and candidate dates. Both profiles are independently selectable in the offline proof. Exposure is fraction of known time, not an event probability. No forecast of amounts, health/legal or other sensitive outcomes. See docs/agent159.
+
+# Agent158 — Project lifecycle & monthly business Phaladesh (v158.0.0)
+
+Report Center → Career & activity timing / Business type → Project lifecycle & monthly business Phaladesh. Select one workflow, entered completed stages, date range, local offset, depth and exact interval rule. Conditional ordered stages, clipped monthly exact Dasha exposure, independently sampled BNN + own BAV and Jupiter/Saturn double transit, D10 transit and node context. No inferred actual dates, amounts or calibrated probabilities. Print selected report. See docs/agent158.
+
+# Agent157 — Profession specialization & business lifecycle (v157.0.0)
+
+Open Report Center → Career / Profession type / Career refinement / Business types → Professional Specialization & Business Phaladesh. Choose event, actual project stage, date range, AD/PD/SD and sort. See separately dated transits, six role hypotheses and salary/fee/revenue/wealth narrative by MD/AD, and print selected report. Fresh-person replay: 8 new AA profiles, 12 positive and 2 documented negative endpoints; combined with known-person replay: 21 positive / 3 negative, 14 occupation labels. No production changes. See docs/agent157/IMPLEMENTATION_REPORT.md, benchmark.json, roster.json, Proof_of_Concept.html.
+
+# Agent156 — Career identification & timing validation (v156.0.0)
+
+Open Report Center → Career / Profession type / Business types → Career Identification & Timing Lab. Choose the event, dates, AD/PD/SD, chronological or evidence-balance sorting; sample the transit separately. Historical replay: 89 milestones, 44 specific documented non-wins, 54 people, 13 newly source-checked milestones on known profiles. All results are exploratory rules, not event probabilities. See docs/agent156/IMPLEMENTATION_REPORT.md, roster.json, benchmark.json and standalone Proof_of_Concept.html. Existing production gates unchanged.
+
+# Agent155 — Career & Advanced Varga Phaladesh (v155.0.0)
+
+Open Report Center → Profession type / Career & activity timing / Vargas / Annual resultant Phaladesh. The advanced panel is read-only evidence and supports English/Hindi, a date range, exact transit sampling, and selected/all-chart print. Historical pilot data: docs/agent155. No production weight changes.
+
+# Agent154 — Dasha transit navigator & bilingual Varga Phaladesh (154.0.0)
+
+Open Predictions → SBC to select MD/AD/PD, scroll transit times, and send a bounded exact-UTC range to Muhurta finder. Open Report centre → 23 divisional charts or Annual resultant Phaladesh for bilingual all-house interpretations. 770 populated records per language, 360 original English notes kept unverified. The consolidated event report now includes a chronological shortlist. Two new public marriage replays, 122 sampled noons and 22 clock scenarios; no verified event-free controls or calibrated probabilities. See docs/agent154/README.md.
+
+---
+
 # Agent153 — Consolidated event timing and resultant Phaladesh (153.0.0)
 
 Open Predictions → Report centre → Annual resultant Phaladesh → Consolidated event Phaladesh. Select inclusive dates (max 366), all ordinary activities or a group, catalog preferred vs original compiled geometry, optional comparison profile, and context sample budget. Read direct activity shortlist and expandable natal CSL/NL/SL/SSL, MD–AD–PD–SD, supporting/competing points, weaker phase, annual/Mudda/monthly return, BNN/Gochar/Varga and BAV/Kaksha at the representative instant. Print the report / PDF. Separate booking, agreement, purchase, registration and possession; property payment is contextual, no invented rule. Partner exact overlap and independent same-instant evidence, no partner gate. Existing production rules preserved.

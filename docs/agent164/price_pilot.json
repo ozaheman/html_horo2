@@ -1,0 +1,772 @@
+[
+  {
+    "id": "NIFTY",
+    "date": "2026-12-31",
+    "open": 25113.45,
+    "close": 25309.9,
+    "source": "https://in.investing.com/indices/s-p-cnx-nifty-historical-data"
+  },
+  {
+    "id": "NIFTY",
+    "date": "2026-12-30",
+    "open": 25322.3,
+    "close": 25078.65,
+    "source": "https://in.investing.com/indices/s-p-cnx-nifty-historical-data"
+  },
+  {
+    "id": "NIFTY",
+    "date": "2026-12-29",
+    "open": 25401.3,
+    "close": 25274.85,
+    "source": "https://in.investing.com/indices/s-p-cnx-nifty-historical-data"
+  },
+  {
+    "id": "NIFTY",
+    "date": "2026-12-28",
+    "open": 25280.8,
+    "close": 25390.65,
+    "source": "https://in.investing.com/indices/s-p-cnx-nifty-historical-data"
+  },
+  {
+    "id": "NIFTY",
+    "date": "2026-12-24",
+    "open": 25490.45,
+    "close": 25280.4,
+    "source": "https://in.investing.com/indices/s-p-cnx-nifty-historical-data"
+  },
+  {
+    "id": "NIFTY",
+    "date": "2026-12-23",
+    "open": 25409.6,
+    "close": 25526,
+    "source": "https://in.investing.com/indices/s-p-cnx-nifty-historical-data"
+  },
+  {
+    "id": "NIFTY",
+    "date": "2026-12-22",
+    "open": 25570.9,
+    "close": 25465.2,
+    "source": "https://in.investing.com/indices/s-p-cnx-nifty-historical-data"
+  },
+  {
+    "id": "NIFTY",
+    "date": "2026-12-21",
+    "open": 25730.15,
+    "close": 25562.55,
+    "source": "https://in.investing.com/indices/s-p-cnx-nifty-historical-data"
+  },
+  {
+    "id": "NIFTY",
+    "date": "2026-12-18",
+    "open": 25709.6,
+    "close": 25728.55,
+    "source": "https://in.investing.com/indices/s-p-cnx-nifty-historical-data"
+  },
+  {
+    "id": "NIFTY",
+    "date": "2026-12-17",
+    "open": 25596.2,
+    "close": 25660.25,
+    "source": "https://in.investing.com/indices/s-p-cnx-nifty-historical-data"
+  },
+  {
+    "id": "NIFTY",
+    "date": "2026-12-16",
+    "open": 25791.15,
+    "close": 25666.7,
+    "source": "https://in.investing.com/indices/s-p-cnx-nifty-historical-data"
+  },
+  {
+    "id": "NIFTY",
+    "date": "2026-12-15",
+    "open": 26017.2,
+    "close": 25900.6,
+    "source": "https://in.investing.com/indices/s-p-cnx-nifty-historical-data"
+  },
+  {
+    "id": "NIFTY",
+    "date": "2026-12-14",
+    "open": 25989.15,
+    "close": 25931.5,
+    "source": "https://in.investing.com/indices/s-p-cnx-nifty-historical-data"
+  },
+  {
+    "id": "NIFTY",
+    "date": "2026-12-11",
+    "open": 25590.35,
+    "close": 25921.8,
+    "source": "https://in.investing.com/indices/s-p-cnx-nifty-historical-data"
+  },
+  {
+    "id": "NIFTY",
+    "date": "2026-12-10",
+    "open": 25891.15,
+    "close": 25719.45,
+    "source": "https://in.investing.com/indices/s-p-cnx-nifty-historical-data"
+  },
+  {
+    "id": "NIFTY",
+    "date": "2026-12-09",
+    "open": 25937.9,
+    "close": 25963.35,
+    "source": "https://in.investing.com/indices/s-p-cnx-nifty-historical-data"
+  },
+  {
+    "id": "NIFTY",
+    "date": "2026-12-08",
+    "open": 25885.15,
+    "close": 25935.35,
+    "source": "https://in.investing.com/indices/s-p-cnx-nifty-historical-data"
+  },
+  {
+    "id": "NIFTY",
+    "date": "2026-12-07",
+    "open": 25726.9,
+    "close": 25921.2,
+    "source": "https://in.investing.com/indices/s-p-cnx-nifty-historical-data"
+  },
+  {
+    "id": "NIFTY",
+    "date": "2026-12-04",
+    "open": 25677.65,
+    "close": 25698.9,
+    "source": "https://in.investing.com/indices/s-p-cnx-nifty-historical-data"
+  },
+  {
+    "id": "NIFTY",
+    "date": "2026-12-03",
+    "open": 25779.85,
+    "close": 25648.5,
+    "source": "https://in.investing.com/indices/s-p-cnx-nifty-historical-data"
+  },
+  {
+    "id": "NIFTY",
+    "date": "2026-12-02",
+    "open": 25800.7,
+    "close": 25670,
+    "source": "https://in.investing.com/indices/s-p-cnx-nifty-historical-data"
+  },
+  {
+    "id": "NIFTY",
+    "date": "2026-12-01",
+    "open": 26032.95,
+    "close": 25893.25,
+    "source": "https://in.investing.com/indices/s-p-cnx-nifty-historical-data"
+  },
+  {
+    "id": "SENSEX",
+    "date": "2026-12-31",
+    "open": 81750.93,
+    "close": 82249.19,
+    "source": "https://ca.investing.com/indices/sensex-historical-data"
+  },
+  {
+    "id": "SENSEX",
+    "date": "2026-12-30",
+    "open": 82376.35,
+    "close": 81546.42,
+    "source": "https://ca.investing.com/indices/sensex-historical-data"
+  },
+  {
+    "id": "SENSEX",
+    "date": "2026-12-29",
+    "open": 82689.33,
+    "close": 82181.98,
+    "source": "https://ca.investing.com/indices/sensex-historical-data"
+  },
+  {
+    "id": "SENSEX",
+    "date": "2026-12-28",
+    "open": 82198.13,
+    "close": 82519.08,
+    "source": "https://ca.investing.com/indices/sensex-historical-data"
+  },
+  {
+    "id": "SENSEX",
+    "date": "2026-12-24",
+    "open": 82990.57,
+    "close": 82179.2,
+    "source": "https://ca.investing.com/indices/sensex-historical-data"
+  },
+  {
+    "id": "SENSEX",
+    "date": "2026-12-23",
+    "open": 82779,
+    "close": 82965.33,
+    "source": "https://ca.investing.com/indices/sensex-historical-data"
+  },
+  {
+    "id": "SENSEX",
+    "date": "2026-12-22",
+    "open": 83191.16,
+    "close": 82831.56,
+    "source": "https://ca.investing.com/indices/sensex-historical-data"
+  },
+  {
+    "id": "SENSEX",
+    "date": "2026-12-21",
+    "open": 83613.89,
+    "close": 83277.82,
+    "source": "https://ca.investing.com/indices/sensex-historical-data"
+  },
+  {
+    "id": "SENSEX",
+    "date": "2026-12-18",
+    "open": 83694.27,
+    "close": 83654.4,
+    "source": "https://ca.investing.com/indices/sensex-historical-data"
+  },
+  {
+    "id": "SENSEX",
+    "date": "2026-12-17",
+    "open": 83407.57,
+    "close": 83586.55,
+    "source": "https://ca.investing.com/indices/sensex-historical-data"
+  },
+  {
+    "id": "SENSEX",
+    "date": "2026-12-16",
+    "open": 84124.57,
+    "close": 83537.32,
+    "source": "https://ca.investing.com/indices/sensex-historical-data"
+  },
+  {
+    "id": "SENSEX",
+    "date": "2026-12-15",
+    "open": 84907.71,
+    "close": 84459.91,
+    "source": "https://ca.investing.com/indices/sensex-historical-data"
+  },
+  {
+    "id": "SENSEX",
+    "date": "2026-12-14",
+    "open": 84916.24,
+    "close": 84602.55,
+    "source": "https://ca.investing.com/indices/sensex-historical-data"
+  },
+  {
+    "id": "SENSEX",
+    "date": "2026-12-11",
+    "open": 83547.4,
+    "close": 84605.19,
+    "source": "https://ca.investing.com/indices/sensex-historical-data"
+  },
+  {
+    "id": "SENSEX",
+    "date": "2026-12-10",
+    "open": 84600.51,
+    "close": 83839.77,
+    "source": "https://ca.investing.com/indices/sensex-historical-data"
+  },
+  {
+    "id": "SENSEX",
+    "date": "2026-12-09",
+    "open": 84692.28,
+    "close": 84512.45,
+    "source": "https://ca.investing.com/indices/sensex-historical-data"
+  },
+  {
+    "id": "SENSEX",
+    "date": "2026-12-08",
+    "open": 84438.34,
+    "close": 84406.94,
+    "source": "https://ca.investing.com/indices/sensex-historical-data"
+  },
+  {
+    "id": "SENSEX",
+    "date": "2026-12-07",
+    "open": 83941.63,
+    "close": 84478.13,
+    "source": "https://ca.investing.com/indices/sensex-historical-data"
+  },
+  {
+    "id": "SENSEX",
+    "date": "2026-12-04",
+    "open": 83683.07,
+    "close": 83796.94,
+    "source": "https://ca.investing.com/indices/sensex-historical-data"
+  },
+  {
+    "id": "SENSEX",
+    "date": "2026-12-03",
+    "open": 84133.8,
+    "close": 83367.37,
+    "source": "https://ca.investing.com/indices/sensex-historical-data"
+  },
+  {
+    "id": "SENSEX",
+    "date": "2026-12-02",
+    "open": 84075.98,
+    "close": 83630.69,
+    "source": "https://ca.investing.com/indices/sensex-historical-data"
+  },
+  {
+    "id": "SENSEX",
+    "date": "2026-12-01",
+    "open": 84897.32,
+    "close": 84483.08,
+    "source": "https://ca.investing.com/indices/sensex-historical-data"
+  },
+  {
+    "id": "COMP",
+    "date": "2026-12-31",
+    "open": 24691.88,
+    "close": 24493.17,
+    "source": "https://www.investing.com/indices/nasdaq-composite-historical-data"
+  },
+  {
+    "id": "COMP",
+    "date": "2026-12-30",
+    "open": 24973.02,
+    "close": 24729.82,
+    "source": "https://www.investing.com/indices/nasdaq-composite-historical-data"
+  },
+  {
+    "id": "COMP",
+    "date": "2026-12-29",
+    "open": 25056.54,
+    "close": 24936.33,
+    "source": "https://www.investing.com/indices/nasdaq-composite-historical-data"
+  },
+  {
+    "id": "COMP",
+    "date": "2026-12-28",
+    "open": 25031.82,
+    "close": 25090.63,
+    "source": "https://www.investing.com/indices/nasdaq-composite-historical-data"
+  },
+  {
+    "id": "COMP",
+    "date": "2026-12-24",
+    "open": 25111.05,
+    "close": 25187.15,
+    "source": "https://www.investing.com/indices/nasdaq-composite-historical-data"
+  },
+  {
+    "id": "COMP",
+    "date": "2026-12-23",
+    "open": 24721.83,
+    "close": 25028.96,
+    "source": "https://www.investing.com/indices/nasdaq-composite-historical-data"
+  },
+  {
+    "id": "COMP",
+    "date": "2026-12-22",
+    "open": 24737.41,
+    "close": 24745.98,
+    "source": "https://www.investing.com/indices/nasdaq-composite-historical-data"
+  },
+  {
+    "id": "COMP",
+    "date": "2026-12-21",
+    "open": 25069.1,
+    "close": 25017.28,
+    "source": "https://www.investing.com/indices/nasdaq-composite-historical-data"
+  },
+  {
+    "id": "COMP",
+    "date": "2026-12-18",
+    "open": 24399.77,
+    "close": 24888.18,
+    "source": "https://www.investing.com/indices/nasdaq-composite-historical-data"
+  },
+  {
+    "id": "COMP",
+    "date": "2026-12-17",
+    "open": 23881.12,
+    "close": 24420.18,
+    "source": "https://www.investing.com/indices/nasdaq-composite-historical-data"
+  },
+  {
+    "id": "COMP",
+    "date": "2026-12-16",
+    "open": 23349.53,
+    "close": 23448.5,
+    "source": "https://www.investing.com/indices/nasdaq-composite-historical-data"
+  },
+  {
+    "id": "COMP",
+    "date": "2026-12-15",
+    "open": 23525.23,
+    "close": 23106.43,
+    "source": "https://www.investing.com/indices/nasdaq-composite-historical-data"
+  },
+  {
+    "id": "COMP",
+    "date": "2026-12-14",
+    "open": 23623.2,
+    "close": 23308.75,
+    "source": "https://www.investing.com/indices/nasdaq-composite-historical-data"
+  },
+  {
+    "id": "COMP",
+    "date": "2026-12-11",
+    "open": 23358.51,
+    "close": 23587.96,
+    "source": "https://www.investing.com/indices/nasdaq-composite-historical-data"
+  },
+  {
+    "id": "COMP",
+    "date": "2026-12-10",
+    "open": 23872.02,
+    "close": 23334.34,
+    "source": "https://www.investing.com/indices/nasdaq-composite-historical-data"
+  },
+  {
+    "id": "COMP",
+    "date": "2026-12-09",
+    "open": 23920.44,
+    "close": 24063.38,
+    "source": "https://www.investing.com/indices/nasdaq-composite-historical-data"
+  },
+  {
+    "id": "COMP",
+    "date": "2026-12-08",
+    "open": 23899.27,
+    "close": 24026.11,
+    "source": "https://www.investing.com/indices/nasdaq-composite-historical-data"
+  },
+  {
+    "id": "COMP",
+    "date": "2026-12-07",
+    "open": 23920.16,
+    "close": 23826.04,
+    "source": "https://www.investing.com/indices/nasdaq-composite-historical-data"
+  },
+  {
+    "id": "COMP",
+    "date": "2026-12-04",
+    "open": 24379.66,
+    "close": 24186.78,
+    "source": "https://www.investing.com/indices/nasdaq-composite-historical-data"
+  },
+  {
+    "id": "COMP",
+    "date": "2026-12-03",
+    "open": 24566.87,
+    "close": 24773.02,
+    "source": "https://www.investing.com/indices/nasdaq-composite-historical-data"
+  },
+  {
+    "id": "COMP",
+    "date": "2026-12-02",
+    "open": 24681.47,
+    "close": 24689.01,
+    "source": "https://www.investing.com/indices/nasdaq-composite-historical-data"
+  },
+  {
+    "id": "COMP",
+    "date": "2026-12-01",
+    "open": 24566.44,
+    "close": 24800.05,
+    "source": "https://www.investing.com/indices/nasdaq-composite-historical-data"
+  },
+  {
+    "id": "DJIA",
+    "date": "2026-12-31",
+    "open": 49843.87,
+    "close": 49520.78,
+    "source": "https://www.investing.com/indices/us-30-historical-data"
+  },
+  {
+    "id": "DJIA",
+    "date": "2026-12-30",
+    "open": 50448.66,
+    "close": 49962.51,
+    "source": "https://www.investing.com/indices/us-30-historical-data"
+  },
+  {
+    "id": "DJIA",
+    "date": "2026-12-29",
+    "open": 50456.11,
+    "close": 50455.94,
+    "source": "https://www.investing.com/indices/us-30-historical-data"
+  },
+  {
+    "id": "DJIA",
+    "date": "2026-12-28",
+    "open": 50455.94,
+    "close": 50481.92,
+    "source": "https://www.investing.com/indices/us-30-historical-data"
+  },
+  {
+    "id": "DJIA",
+    "date": "2026-12-24",
+    "open": 50234.93,
+    "close": 50539.15,
+    "source": "https://www.investing.com/indices/us-30-historical-data"
+  },
+  {
+    "id": "DJIA",
+    "date": "2026-12-23",
+    "open": 49840.13,
+    "close": 50106.46,
+    "source": "https://www.investing.com/indices/us-30-historical-data"
+  },
+  {
+    "id": "DJIA",
+    "date": "2026-12-22",
+    "open": 49787.29,
+    "close": 49781.23,
+    "source": "https://www.investing.com/indices/us-30-historical-data"
+  },
+  {
+    "id": "DJIA",
+    "date": "2026-12-21",
+    "open": 49717.33,
+    "close": 49799.83,
+    "source": "https://www.investing.com/indices/us-30-historical-data"
+  },
+  {
+    "id": "DJIA",
+    "date": "2026-12-18",
+    "open": 49158.93,
+    "close": 49574.63,
+    "source": "https://www.investing.com/indices/us-30-historical-data"
+  },
+  {
+    "id": "DJIA",
+    "date": "2026-12-17",
+    "open": 48230.27,
+    "close": 48973.79,
+    "source": "https://www.investing.com/indices/us-30-historical-data"
+  },
+  {
+    "id": "DJIA",
+    "date": "2026-12-16",
+    "open": 47767.64,
+    "close": 47916.42,
+    "source": "https://www.investing.com/indices/us-30-historical-data"
+  },
+  {
+    "id": "DJIA",
+    "date": "2026-12-15",
+    "open": 48584.2,
+    "close": 47713.51,
+    "source": "https://www.investing.com/indices/us-30-historical-data"
+  },
+  {
+    "id": "DJIA",
+    "date": "2026-12-14",
+    "open": 49018.96,
+    "close": 48499.55,
+    "source": "https://www.investing.com/indices/us-30-historical-data"
+  },
+  {
+    "id": "DJIA",
+    "date": "2026-12-11",
+    "open": 48968.95,
+    "close": 48993.88,
+    "source": "https://www.investing.com/indices/us-30-historical-data"
+  },
+  {
+    "id": "DJIA",
+    "date": "2026-12-10",
+    "open": 50310.74,
+    "close": 49148.59,
+    "source": "https://www.investing.com/indices/us-30-historical-data"
+  },
+  {
+    "id": "DJIA",
+    "date": "2026-12-09",
+    "open": 50634.43,
+    "close": 50735.17,
+    "source": "https://www.investing.com/indices/us-30-historical-data"
+  },
+  {
+    "id": "DJIA",
+    "date": "2026-12-08",
+    "open": 50448.94,
+    "close": 50738.8,
+    "source": "https://www.investing.com/indices/us-30-historical-data"
+  },
+  {
+    "id": "DJIA",
+    "date": "2026-12-07",
+    "open": 50808.52,
+    "close": 50420.61,
+    "source": "https://www.investing.com/indices/us-30-historical-data"
+  },
+  {
+    "id": "DJIA",
+    "date": "2026-12-04",
+    "open": 51143.43,
+    "close": 50760.79,
+    "source": "https://www.investing.com/indices/us-30-historical-data"
+  },
+  {
+    "id": "DJIA",
+    "date": "2026-12-03",
+    "open": 50853.1,
+    "close": 51156.87,
+    "source": "https://www.investing.com/indices/us-30-historical-data"
+  },
+  {
+    "id": "DJIA",
+    "date": "2026-12-02",
+    "open": 50952.09,
+    "close": 51257.32,
+    "source": "https://www.investing.com/indices/us-30-historical-data"
+  },
+  {
+    "id": "DJIA",
+    "date": "2026-12-01",
+    "open": 50771.17,
+    "close": 50935.33,
+    "source": "https://www.investing.com/indices/us-30-historical-data"
+  },
+  {
+    "id": "SP500",
+    "date": "2026-12-31",
+    "open": 7314.37,
+    "close": 7265.61,
+    "source": "https://www.investing.com/indices/us-spx-500-historical-data"
+  },
+  {
+    "id": "SP500",
+    "date": "2026-12-30",
+    "open": 7397.32,
+    "close": 7331.44,
+    "source": "https://www.investing.com/indices/us-spx-500-historical-data"
+  },
+  {
+    "id": "SP500",
+    "date": "2026-12-29",
+    "open": 7406.85,
+    "close": 7393.4,
+    "source": "https://www.investing.com/indices/us-spx-500-historical-data"
+  },
+  {
+    "id": "SP500",
+    "date": "2026-12-28",
+    "open": 7395,
+    "close": 7418.97,
+    "source": "https://www.investing.com/indices/us-spx-500-historical-data"
+  },
+  {
+    "id": "SP500",
+    "date": "2026-12-24",
+    "open": 7396.35,
+    "close": 7430.93,
+    "source": "https://www.investing.com/indices/us-spx-500-historical-data"
+  },
+  {
+    "id": "SP500",
+    "date": "2026-12-23",
+    "open": 7316.93,
+    "close": 7378.44,
+    "source": "https://www.investing.com/indices/us-spx-500-historical-data"
+  },
+  {
+    "id": "SP500",
+    "date": "2026-12-22",
+    "open": 7313.68,
+    "close": 7318.07,
+    "source": "https://www.investing.com/indices/us-spx-500-historical-data"
+  },
+  {
+    "id": "SP500",
+    "date": "2026-12-21",
+    "open": 7345.25,
+    "close": 7349.16,
+    "source": "https://www.investing.com/indices/us-spx-500-historical-data"
+  },
+  {
+    "id": "SP500",
+    "date": "2026-12-18",
+    "open": 7199.26,
+    "close": 7301.33,
+    "source": "https://www.investing.com/indices/us-spx-500-historical-data"
+  },
+  {
+    "id": "SP500",
+    "date": "2026-12-17",
+    "open": 7055.47,
+    "close": 7196.6,
+    "source": "https://www.investing.com/indices/us-spx-500-historical-data"
+  },
+  {
+    "id": "SP500",
+    "date": "2026-12-16",
+    "open": 6929.51,
+    "close": 6974.08,
+    "source": "https://www.investing.com/indices/us-spx-500-historical-data"
+  },
+  {
+    "id": "SP500",
+    "date": "2026-12-15",
+    "open": 7019.08,
+    "close": 6893.46,
+    "source": "https://www.investing.com/indices/us-spx-500-historical-data"
+  },
+  {
+    "id": "SP500",
+    "date": "2026-12-14",
+    "open": 7081.46,
+    "close": 6984.58,
+    "source": "https://www.investing.com/indices/us-spx-500-historical-data"
+  },
+  {
+    "id": "SP500",
+    "date": "2026-12-11",
+    "open": 7035.73,
+    "close": 7066.17,
+    "source": "https://www.investing.com/indices/us-spx-500-historical-data"
+  },
+  {
+    "id": "SP500",
+    "date": "2026-12-10",
+    "open": 7206.08,
+    "close": 7046.57,
+    "source": "https://www.investing.com/indices/us-spx-500-historical-data"
+  },
+  {
+    "id": "SP500",
+    "date": "2026-12-09",
+    "open": 7239.39,
+    "close": 7258.07,
+    "source": "https://www.investing.com/indices/us-spx-500-historical-data"
+  },
+  {
+    "id": "SP500",
+    "date": "2026-12-08",
+    "open": 7235.29,
+    "close": 7257.08,
+    "source": "https://www.investing.com/indices/us-spx-500-historical-data"
+  },
+  {
+    "id": "SP500",
+    "date": "2026-12-07",
+    "open": 7259.1,
+    "close": 7222.54,
+    "source": "https://www.investing.com/indices/us-spx-500-historical-data"
+  },
+  {
+    "id": "SP500",
+    "date": "2026-12-04",
+    "open": 7351.69,
+    "close": 7297.07,
+    "source": "https://www.investing.com/indices/us-spx-500-historical-data"
+  },
+  {
+    "id": "SP500",
+    "date": "2026-12-03",
+    "open": 7356.76,
+    "close": 7405.98,
+    "source": "https://www.investing.com/indices/us-spx-500-historical-data"
+  },
+  {
+    "id": "SP500",
+    "date": "2026-12-02",
+    "open": 7390.68,
+    "close": 7401.26,
+    "source": "https://www.investing.com/indices/us-spx-500-historical-data"
+  },
+  {
+    "id": "SP500",
+    "date": "2026-12-01",
+    "open": 7368.47,
+    "close": 7404.2,
+    "source": "https://www.investing.com/indices/us-spx-500-historical-data"
+  }
+]

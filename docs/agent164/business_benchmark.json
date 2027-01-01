@@ -1,0 +1,677 @@
+{
+  "results": [
+    {
+      "name": "Richard Branson",
+      "date": "2012-08-15",
+      "zone": "Europe/London",
+      "stage": "award",
+      "label": "Virgin Rail unsuccessful West Coast award announcement (later cancelled)",
+      "source": "https://www.prnewswire.co.uk/news-releases/dft-announcement-for-new-intercity-west-coast-franchise-166223236.html",
+      "outcome": false,
+      "cohort": "Virgin founder corporate proxies",
+      "cluster": "WC2012",
+      "endExclusive": "2012-08-16",
+      "methods": {
+        "original": false,
+        "stage": false,
+        "relaxed": true,
+        "combined": false,
+        "bnn": false,
+        "bav": false,
+        "double": false,
+        "d10": true,
+        "relaxedBav": false,
+        "combinedDoubleD10": false
+      },
+      "observed": {
+        "original": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "stage": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "relaxed": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "combined": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "bnn": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "bav": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "double": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "d10": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "relaxedBav": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "combinedDoubleD10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        }
+      },
+      "exact": {
+        "original": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        },
+        "stage": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        },
+        "relaxed": {
+          "hit": 86400000,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "mixed": 86400000
+          }
+        },
+        "combined": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        }
+      },
+      "period": [
+        "Rahu",
+        "Moon",
+        "Mercury",
+        "Saturn"
+      ],
+      "birthSource": "https://www.astro.com/astro-databank/Branson%2C_Richard",
+      "rating": "A"
+    },
+    {
+      "name": "Richard Branson",
+      "date": "2014-06-18",
+      "zone": "Europe/London",
+      "stage": "signed",
+      "label": "West Coast franchise agreement signed",
+      "source": "https://www.gov.uk/government/publications/virgin-west-coast",
+      "outcome": true,
+      "cohort": "Virgin founder corporate proxies",
+      "cluster": "WC2014",
+      "endExclusive": "2014-06-19",
+      "methods": {
+        "original": false,
+        "stage": false,
+        "relaxed": true,
+        "combined": false,
+        "bnn": false,
+        "bav": false,
+        "double": false,
+        "d10": false,
+        "relaxedBav": false,
+        "combinedDoubleD10": false
+      },
+      "observed": {
+        "original": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "stage": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "relaxed": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "combined": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "bnn": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "bav": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "double": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "d10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "relaxedBav": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "combinedDoubleD10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        }
+      },
+      "exact": {
+        "original": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        },
+        "stage": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        },
+        "relaxed": {
+          "hit": 86400000,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "mixed": 86400000
+          }
+        },
+        "combined": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        }
+      },
+      "period": [
+        "Jupiter",
+        "Jupiter",
+        "Saturn",
+        "Mercury"
+      ],
+      "birthSource": "https://www.astro.com/astro-databank/Branson%2C_Richard",
+      "rating": "A"
+    },
+    {
+      "name": "Richard Branson",
+      "date": "2014-06-19",
+      "zone": "Europe/London",
+      "stage": "award",
+      "label": "West Coast direct award announcement",
+      "source": "https://www.gov.uk/government/news/better-journeys-for-passengers-on-the-west-coast-main-line",
+      "outcome": true,
+      "cohort": "Virgin founder corporate proxies",
+      "cluster": "WC2014",
+      "endExclusive": "2014-06-20",
+      "methods": {
+        "original": false,
+        "stage": false,
+        "relaxed": false,
+        "combined": false,
+        "bnn": true,
+        "bav": true,
+        "double": false,
+        "d10": true,
+        "relaxedBav": false,
+        "combinedDoubleD10": false
+      },
+      "observed": {
+        "original": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "stage": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "relaxed": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "combined": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "bnn": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "bav": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "double": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "d10": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "relaxedBav": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "combinedDoubleD10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        }
+      },
+      "exact": {
+        "original": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        },
+        "stage": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        },
+        "relaxed": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "partial": 86400000
+          }
+        },
+        "combined": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        }
+      },
+      "period": [
+        "Jupiter",
+        "Jupiter",
+        "Saturn",
+        "Mercury"
+      ],
+      "birthSource": "https://www.astro.com/astro-databank/Branson%2C_Richard",
+      "rating": "A"
+    },
+    {
+      "name": "Richard Branson",
+      "date": "2019-04-09",
+      "endExclusive": "2019-04-11",
+      "zone": "Europe/London",
+      "stage": "award",
+      "label": "West Coast procurement disqualification (court record and announcement range)",
+      "source": "https://www.judiciary.uk/wp-content/uploads/2020/06/2019-Rail-Franchising-Litigation-Summary.pdf",
+      "outcome": false,
+      "cohort": "Virgin founder corporate proxies",
+      "cluster": "WC2019",
+      "methods": {
+        "original": false,
+        "stage": false,
+        "relaxed": false,
+        "combined": false,
+        "bnn": true,
+        "bav": true,
+        "double": true,
+        "d10": true,
+        "relaxedBav": false,
+        "combinedDoubleD10": false
+      },
+      "observed": {
+        "original": {
+          "known": 2,
+          "hit": 0,
+          "total": 2
+        },
+        "stage": {
+          "known": 2,
+          "hit": 0,
+          "total": 2
+        },
+        "relaxed": {
+          "known": 2,
+          "hit": 0,
+          "total": 2
+        },
+        "combined": {
+          "known": 2,
+          "hit": 0,
+          "total": 2
+        },
+        "bnn": {
+          "known": 2,
+          "hit": 2,
+          "total": 2
+        },
+        "bav": {
+          "known": 2,
+          "hit": 2,
+          "total": 2
+        },
+        "double": {
+          "known": 2,
+          "hit": 2,
+          "total": 2
+        },
+        "d10": {
+          "known": 2,
+          "hit": 2,
+          "total": 2
+        },
+        "relaxedBav": {
+          "known": 2,
+          "hit": 0,
+          "total": 2
+        },
+        "combinedDoubleD10": {
+          "known": 2,
+          "hit": 0,
+          "total": 2
+        }
+      },
+      "exact": {
+        "original": {
+          "hit": 0,
+          "known": 172800000,
+          "total": 172800000,
+          "states": {
+            "natal": 172800000
+          }
+        },
+        "stage": {
+          "hit": 0,
+          "known": 172800000,
+          "total": 172800000,
+          "states": {
+            "natal": 172800000
+          }
+        },
+        "relaxed": {
+          "hit": 0,
+          "known": 172800000,
+          "total": 172800000,
+          "states": {
+            "partial": 172800000
+          }
+        },
+        "combined": {
+          "hit": 0,
+          "known": 172800000,
+          "total": 172800000,
+          "states": {
+            "natal": 172800000
+          }
+        }
+      },
+      "period": [
+        "Jupiter",
+        "Mercury",
+        "Venus",
+        "Venus"
+      ],
+      "birthSource": "https://www.astro.com/astro-databank/Branson%2C_Richard",
+      "rating": "A"
+    },
+    {
+      "name": "Richard Branson",
+      "date": "2020-11-30",
+      "zone": "America/New_York",
+      "stage": "award",
+      "label": "NASA awarded flight and integration services to Virgin Galactic and another firm",
+      "source": "https://www.nasa.gov/news-release/nasa-awards-contract-for-flight-and-integration-services/",
+      "outcome": true,
+      "cohort": "Virgin founder corporate proxies",
+      "cluster": "NASA2020",
+      "endExclusive": "2020-12-01",
+      "methods": {
+        "original": false,
+        "stage": false,
+        "relaxed": true,
+        "combined": false,
+        "bnn": false,
+        "bav": false,
+        "double": true,
+        "d10": false,
+        "relaxedBav": false,
+        "combinedDoubleD10": false
+      },
+      "observed": {
+        "original": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "stage": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "relaxed": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "combined": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "bnn": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "bav": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "double": {
+          "known": 1,
+          "hit": 1,
+          "total": 1
+        },
+        "d10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "relaxedBav": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        },
+        "combinedDoubleD10": {
+          "known": 1,
+          "hit": 0,
+          "total": 1
+        }
+      },
+      "exact": {
+        "original": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        },
+        "stage": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        },
+        "relaxed": {
+          "hit": 86400000,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "mixed": 86400000
+          }
+        },
+        "combined": {
+          "hit": 0,
+          "known": 86400000,
+          "total": 86400000,
+          "states": {
+            "natal": 86400000
+          }
+        }
+      },
+      "period": [
+        "Jupiter",
+        "Mercury",
+        "Saturn",
+        "Moon"
+      ],
+      "birthSource": "https://www.astro.com/astro-databank/Branson%2C_Richard",
+      "rating": "A"
+    }
+  ],
+  "confusion": [
+    {
+      "method": "original",
+      "tp": 0,
+      "fp": 0,
+      "tn": 2,
+      "fn": 2,
+      "unknown": 0
+    },
+    {
+      "method": "stage",
+      "tp": 0,
+      "fp": 0,
+      "tn": 2,
+      "fn": 2,
+      "unknown": 0
+    },
+    {
+      "method": "relaxed",
+      "tp": 1,
+      "fp": 1,
+      "tn": 1,
+      "fn": 1,
+      "unknown": 0
+    },
+    {
+      "method": "combined",
+      "tp": 0,
+      "fp": 0,
+      "tn": 2,
+      "fn": 2,
+      "unknown": 0
+    },
+    {
+      "method": "bnn",
+      "tp": 1,
+      "fp": 1,
+      "tn": 1,
+      "fn": 1,
+      "unknown": 0
+    },
+    {
+      "method": "bav",
+      "tp": 1,
+      "fp": 1,
+      "tn": 1,
+      "fn": 1,
+      "unknown": 0
+    },
+    {
+      "method": "double",
+      "tp": 1,
+      "fp": 1,
+      "tn": 1,
+      "fn": 1,
+      "unknown": 0
+    },
+    {
+      "method": "d10",
+      "tp": 1,
+      "fp": 2,
+      "tn": 0,
+      "fn": 1,
+      "unknown": 0
+    },
+    {
+      "method": "relaxedBav",
+      "tp": 0,
+      "fp": 0,
+      "tn": 2,
+      "fn": 2,
+      "unknown": 0
+    },
+    {
+      "method": "combinedDoubleD10",
+      "tp": 0,
+      "fp": 0,
+      "tn": 2,
+      "fn": 2,
+      "unknown": 0
+    }
+  ],
+  "policy": "Four named award opportunities (two positive announcements, two specific negative opportunities), all founder/company proxies from one profile; separate related contract signature shown for context. Local-noon flags across dated range; no prospective validation. Exact KP intervals stored separately. A negative bid announcement is not a general event-free period."
+}

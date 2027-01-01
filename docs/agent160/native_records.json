@@ -1,0 +1,110 @@
+[
+  {
+    "profile": "Native A",
+    "family": "marriage",
+    "from": "2010-06-01",
+    "through": "2010-06-01",
+    "description": "Court marriage",
+    "outcome": "occurred",
+    "provenance": "Previously supplied by user; not independently verified"
+  },
+  {
+    "profile": "Native A",
+    "family": "marriage",
+    "from": "2010-11-18",
+    "through": "2010-11-18",
+    "description": "Wedding, afternoon; exact hour not supplied",
+    "outcome": "occurred",
+    "provenance": "Previously supplied by user; not independently verified"
+  },
+  {
+    "profile": "Native A",
+    "family": "job_change",
+    "from": "2010-12-01",
+    "through": "2010-12-31",
+    "description": "Job change; month precision",
+    "outcome": "occurred",
+    "provenance": "Previously supplied by user; not independently verified"
+  },
+  {
+    "profile": "Native A",
+    "family": "vehicle_buy",
+    "from": "2013-05-13",
+    "through": "2013-05-13",
+    "description": "First car purchase",
+    "outcome": "occurred",
+    "provenance": "Previously supplied by user; not independently verified"
+  },
+  {
+    "profile": "Native A",
+    "family": "life:children",
+    "from": "2015-07-13",
+    "through": "2015-07-13",
+    "description": "Childbirth; record only",
+    "outcome": "occurred",
+    "provenance": "Previously supplied by user; not independently verified"
+  },
+  {
+    "profile": "Native A",
+    "family": "business_launch",
+    "from": "2025-06-25",
+    "through": "2025-06-25",
+    "description": "New business registration (formation proxy)",
+    "outcome": "occurred",
+    "provenance": "Previously supplied by user; not independently verified"
+  },
+  {
+    "profile": "Native A",
+    "family": "setback",
+    "from": "2025-07-05",
+    "through": "2025-07-05",
+    "description": "Voluntary job resignation; broad professional exit proxy, not a finding of adversity",
+    "outcome": "occurred",
+    "provenance": "Previously supplied by user; not independently verified"
+  },
+  {
+    "profile": "Native A",
+    "family": "business_launch",
+    "from": "2025-10-07",
+    "through": "2025-10-19",
+    "description": "Trade licence range; formation proxy",
+    "outcome": "occurred",
+    "provenance": "Previously supplied by user; not independently verified"
+  },
+  {
+    "profile": "Native A",
+    "family": "business_launch",
+    "from": "2026-01-26",
+    "through": "2026-01-26",
+    "description": "Second company registration (formation proxy)",
+    "outcome": "occurred",
+    "provenance": "Previously supplied by user; not independently verified"
+  },
+  {
+    "profile": "Native B",
+    "family": "marriage",
+    "from": "2010-06-01",
+    "through": "2010-06-01",
+    "description": "Court marriage",
+    "outcome": "occurred",
+    "provenance": "Previously supplied by user; not independently verified"
+  },
+  {
+    "profile": "Native B",
+    "family": "marriage",
+    "from": "2010-11-18",
+    "through": "2010-11-18",
+    "description": "Wedding, afternoon; exact hour not supplied",
+    "outcome": "occurred",
+    "provenance": "Previously supplied by user; not independently verified"
+  },
+  {
+    "profile": "Native B",
+    "family": "life:children",
+    "from": "2015-07-13",
+    "through": "2015-07-13",
+    "description": "Childbirth; record only",
+    "outcome": "occurred",
+    "provenance": "Previously supplied by user; not independently verified"
+  }
+]

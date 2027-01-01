@@ -1,0 +1,2211 @@
+﻿observed_date_0800_NY,type,planets,previous,current,units
+2026-01-01,Nakshatra change,Moon,2,3,zero-based nakshatra index
+2026-01-01,Close conjunction · separation decreased,Sun / Mars,2.235374537708708,1.9828965151465354,angular degrees
+2026-01-01,Close conjunction · separation decreased,Sun / Venus,1.471855816495804,1.2324105175491695,angular degrees
+2026-01-02,Sign change,Moon,1,2,zero-based sign index
+2026-01-02,Nakshatra change,Moon,3,4,zero-based nakshatra index
+2026-01-02,Close conjunction · separation decreased,Sun / Mars,1.9828965151465354,1.7310943449842853,angular degrees
+2026-01-02,Close conjunction · separation decreased,Sun / Venus,1.2324105175491695,0.9930102296000314,angular degrees
+2026-01-02,Entered 3° conjunction zone,Mars / Venus,3.215307032695705,2.7241045745843167,angular degrees
+2026-01-03,Nakshatra change,Moon,4,6,zero-based nakshatra index
+2026-01-03,Close conjunction · separation decreased,Sun / Mars,1.7310943449842853,1.4799569703711768,angular degrees
+2026-01-03,Close conjunction · separation decreased,Sun / Venus,0.9930102296000314,0.7536571285709215,angular degrees
+2026-01-03,Close conjunction · separation decreased,Mars / Venus,2.7241045745843167,2.2336140989420983,angular degrees
+2026-01-04,Sign change,Moon,2,3,zero-based sign index
+2026-01-04,Nakshatra change,Moon,6,7,zero-based nakshatra index
+2026-01-04,Close conjunction · separation decreased,Sun / Mars,1.4799569703711768,1.2294724778623731,angular degrees
+2026-01-04,Close conjunction · separation decreased,Sun / Venus,0.7536571285709215,0.5143515405598009,angular degrees
+2026-01-04,Close conjunction · separation decreased,Mars / Venus,2.2336140989420983,1.743824018422174,angular degrees
+2026-01-05,Nakshatra change,Moon,7,8,zero-based nakshatra index
+2026-01-05,Close conjunction · separation decreased,Sun / Mars,1.2294724778623731,0.9796291186216877,angular degrees
+2026-01-05,Close conjunction · separation decreased,Sun / Venus,0.5143515405598009,0.27509104610373925,angular degrees
+2026-01-05,Close conjunction · separation decreased,Mars / Venus,1.743824018422174,1.254720164725427,angular degrees
+2026-01-06,Sign change,Moon,3,4,zero-based sign index
+2026-01-06,Nakshatra change,Moon,8,9,zero-based nakshatra index
+2026-01-06,Close conjunction · separation decreased,Sun / Mars,0.9796291186216877,0.7304160338087513,angular degrees
+2026-01-06,Close conjunction · separation decreased,Sun / Venus,0.27509104610373925,0.035878008562235664,angular degrees
+2026-01-06,Close conjunction · separation decreased,Mars / Venus,1.254720164725427,0.766294042370987,angular degrees
+2026-01-07,Nakshatra change,Moon,9,10,zero-based nakshatra index
+2026-01-07,Nakshatra change,Mercury,18,19,zero-based nakshatra index
+2026-01-07,Close conjunction · separation decreased,Sun / Mars,0.7304160338087513,0.4818238533539443,angular degrees
+2026-01-07,Close conjunction · separation increased,Sun / Venus,0.035878008562235664,0.20327358590179756,angular degrees
+2026-01-07,Entered 3° conjunction zone,Moon / Ketu,14.11418343528294,0.6517387126550602,angular degrees
+2026-01-07,Close conjunction · separation decreased,Mars / Venus,0.766294042370987,0.2785502674521467,angular degrees
+2026-01-08,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2026-01-08,Close conjunction · separation decreased,Sun / Mars,0.4818238533539443,0.23384581663140125,angular degrees
+2026-01-08,Close conjunction · separation increased,Sun / Venus,0.20327358590179756,0.4423555495407072,angular degrees
+2026-01-08,Exited 3° conjunction zone,Moon / Ketu,0.6517387126550602,12.368017705087595,angular degrees
+2026-01-08,Close conjunction · separation decreased,Mars / Venus,0.2785502674521467,0.20850973290930597,angular degrees
+2026-01-09,Sign change,Moon,4,5,zero-based sign index
+2026-01-09,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2026-01-09,Close conjunction · separation decreased,Sun / Mars,0.23384581663140125,0.013518654145968867,angular degrees
+2026-01-09,Close conjunction · separation increased,Sun / Venus,0.4423555495407072,0.6813737383765783,angular degrees
+2026-01-09,Close conjunction · separation increased,Mars / Venus,0.20850973290930597,0.6948923925225472,angular degrees
+2026-01-10,Nakshatra change,Moon,12,13,zero-based nakshatra index
+2026-01-10,Nakshatra change,Venus,19,20,zero-based nakshatra index
+2026-01-10,Close conjunction · separation increased,Sun / Mars,0.013518654145968867,0.2602629916971182,angular degrees
+2026-01-10,Close conjunction · separation increased,Sun / Venus,0.6813737383765783,0.9203376783526664,angular degrees
+2026-01-10,Close conjunction · separation increased,Mars / Venus,0.6948923925225472,1.1806006700497846,angular degrees
+2026-01-11,Nakshatra change,Sun,19,20,zero-based nakshatra index
+2026-01-11,Sign change,Moon,5,6,zero-based sign index
+2026-01-11,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2026-01-11,Close conjunction · separation increased,Sun / Mars,0.2602629916971182,0.5063802452885966,angular degrees
+2026-01-11,Close conjunction · separation increased,Sun / Venus,0.9203376783526664,1.1592560279987083,angular degrees
+2026-01-11,Close conjunction · separation increased,Mars / Venus,1.1806006700497846,1.665636273287305,angular degrees
+2026-01-12,Nakshatra change,Mars,19,20,zero-based nakshatra index
+2026-01-12,Close conjunction · separation increased,Sun / Mars,0.5063802452885966,0.7518679878382954,angular degrees
+2026-01-12,Close conjunction · separation increased,Sun / Venus,1.1592560279987083,1.3981369294036767,angular degrees
+2026-01-12,Close conjunction · separation increased,Mars / Venus,1.665636273287305,2.150004917241972,angular degrees
+2026-01-13,Sign change,Moon,6,7,zero-based sign index
+2026-01-13,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2026-01-13,Sign change,Venus,8,9,zero-based sign index
+2026-01-13,Close conjunction · separation increased,Sun / Mars,0.7518679878382954,0.9967257493884745,angular degrees
+2026-01-13,Close conjunction · separation increased,Sun / Venus,1.3981369294036767,1.6369887063963233,angular degrees
+2026-01-13,Close conjunction · separation increased,Mars / Venus,2.150004917241972,2.633714455784798,angular degrees
+2026-01-14,Sign change,Sun,8,9,zero-based sign index
+2026-01-14,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2026-01-14,Close conjunction · separation increased,Sun / Mars,0.9967257493884745,1.240951963087582,angular degrees
+2026-01-14,Close conjunction · separation increased,Sun / Venus,1.6369887063963233,1.8758201972332245,angular degrees
+2026-01-14,Exited 3° conjunction zone,Mars / Venus,2.633714455784798,3.1167721603208065,angular degrees
+2026-01-15,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2026-01-15,Nakshatra change,Mercury,19,20,zero-based nakshatra index
+2026-01-15,Close conjunction · separation increased,Sun / Mars,1.240951963087582,1.4845432604265625,angular degrees
+2026-01-15,Close conjunction · separation increased,Sun / Venus,1.8758201972332245,2.1146408766855984,angular degrees
+2026-01-15,Entered 3° conjunction zone,Mars / Mercury,3.2362447156913277,2.3907572430650816,angular degrees
+2026-01-16,Sign change,Moon,7,8,zero-based sign index
+2026-01-16,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2026-01-16,Sign change,Mars,8,9,zero-based sign index
+2026-01-16,Close conjunction · separation increased,Sun / Mars,1.4845432604265625,1.7274947374660314,angular degrees
+2026-01-16,Close conjunction · separation increased,Sun / Venus,2.1146408766855984,2.35346089279642,angular degrees
+2026-01-16,Close conjunction · separation decreased,Mars / Mercury,2.3907572430650816,1.5374362897721312,angular degrees
+2026-01-17,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2026-01-17,Sign change,Mercury,8,9,zero-based sign index
+2026-01-17,Close conjunction · separation increased,Sun / Mars,1.7274947374660314,1.9698002876884857,angular degrees
+2026-01-17,Entered 3° conjunction zone,Sun / Mercury,3.2649310272381626,2.6458342035703026,angular degrees
+2026-01-17,Close conjunction · separation increased,Sun / Venus,2.35346089279642,2.5922910501360548,angular degrees
+2026-01-17,Close conjunction · separation decreased,Mars / Mercury,1.5374362897721312,0.6760339158818169,angular degrees
+2026-01-18,Sign change,Moon,8,9,zero-based sign index
+2026-01-18,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2026-01-18,Close conjunction · separation increased,Sun / Mars,1.9698002876884857,2.2114528457126426,angular degrees
+2026-01-18,Close conjunction · separation decreased,Sun / Mercury,2.6458342035703026,2.0177672320586453,angular degrees
+2026-01-18,Close conjunction · separation increased,Sun / Venus,2.5922910501360548,2.8311427382878946,angular degrees
+2026-01-18,Entered 3° conjunction zone,Moon / Mars,12.648694645180967,1.0659861499608496,angular degrees
+2026-01-18,Entered 3° conjunction zone,Moon / Mercury,11.97266072929915,1.259671763614847,angular degrees
+2026-01-18,Close conjunction · separation decreased,Mars / Mercury,0.6760339158818169,0.19368561365399728,angular degrees
+2026-01-19,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2026-01-19,Close conjunction · separation increased,Sun / Mars,2.2114528457126426,2.452444607687994,angular degrees
+2026-01-19,Close conjunction · separation decreased,Sun / Mercury,2.0177672320586453,1.3805038225597173,angular degrees
+2026-01-19,Exited 3° conjunction zone,Sun / Venus,2.8311427382878946,3.0700277923272097,angular degrees
+2026-01-19,Exited 3° conjunction zone,Moon / Mars,1.0659861499608496,10.695690228894591,angular degrees
+2026-01-19,Exited 3° conjunction zone,Moon / Mercury,1.259671763614847,9.623749443766314,angular degrees
+2026-01-19,Close conjunction · separation increased,Mars / Mercury,0.19368561365399728,1.0719407851282767,angular degrees
+2026-01-20,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2026-01-20,Nakshatra change,Saturn,24,25,zero-based nakshatra index
+2026-01-20,Close conjunction · separation increased,Sun / Mars,2.452444607687994,2.692767287518109,angular degrees
+2026-01-20,Close conjunction · separation decreased,Sun / Mercury,1.3805038225597173,0.7338405091813911,angular degrees
+2026-01-20,Close conjunction · separation increased,Mars / Mercury,1.0719407851282767,1.9589267783367177,angular degrees
+2026-01-21,Sign change,Moon,9,10,zero-based sign index
+2026-01-21,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2026-01-21,Nakshatra change,Venus,20,21,zero-based nakshatra index
+2026-01-21,Close conjunction · separation increased,Sun / Mars,2.692767287518109,2.9324124435837575,angular degrees
+2026-01-21,Close conjunction · separation decreased,Sun / Mercury,0.7338405091813911,0.07760520022520723,angular degrees
+2026-01-21,Close conjunction · separation increased,Mars / Mercury,1.9589267783367177,2.8548072433585503,angular degrees
+2026-01-22,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2026-01-22,Exited 3° conjunction zone,Sun / Mars,2.9324124435837575,3.1713718740749073,angular degrees
+2026-01-22,Close conjunction · separation increased,Sun / Mercury,0.07760520022520723,0.5883325999238878,angular degrees
+2026-01-22,Exited 3° conjunction zone,Mars / Mercury,2.8548072433585503,3.759704473998795,angular degrees
+2026-01-23,Sign change,Moon,10,11,zero-based sign index
+2026-01-23,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2026-01-23,Nakshatra change,Mercury,20,21,zero-based nakshatra index
+2026-01-23,Close conjunction · separation increased,Sun / Mercury,0.5883325999238878,1.2640542728370292,angular degrees
+2026-01-23,Entered 3° conjunction zone,Moon / Saturn,11.309664516589805,1.9148021606514476,angular degrees
+2026-01-23,Entered 3° conjunction zone,Mercury / Venus,3.1986704912619643,2.7620854993542707,angular degrees
+2026-01-24,Nakshatra change,Sun,20,21,zero-based nakshatra index
+2026-01-24,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2026-01-24,Close conjunction · separation increased,Sun / Mercury,1.2640542728370292,1.949583520373153,angular degrees
+2026-01-24,Exited 3° conjunction zone,Moon / Saturn,1.9148021606514476,15.355901221386603,angular degrees
+2026-01-24,Close conjunction · separation decreased,Mercury / Venus,2.7620854993542707,2.315782266859742,angular degrees
+2026-01-25,Sign change,Moon,11,0,zero-based sign index
+2026-01-25,Nakshatra change,Moon,26,0,zero-based nakshatra index
+2026-01-25,Close conjunction · separation increased,Sun / Mercury,1.949583520373153,2.644871536808978,angular degrees
+2026-01-25,Close conjunction · separation decreased,Mercury / Venus,2.315782266859742,1.8598175683337104,angular degrees
+2026-01-26,Nakshatra change,Moon,0,1,zero-based nakshatra index
+2026-01-26,Exited 3° conjunction zone,Sun / Mercury,2.644871536808978,3.349780016858631,angular degrees
+2026-01-26,Close conjunction · separation decreased,Mercury / Venus,1.8598175683337104,1.394335729884233,angular degrees
+2026-01-27,Sign change,Moon,0,1,zero-based sign index
+2026-01-27,Nakshatra change,Moon,1,2,zero-based nakshatra index
+2026-01-27,Close conjunction · separation decreased,Mercury / Venus,1.394335729884233,0.9195864275684471,angular degrees
+2026-01-28,Nakshatra change,Moon,2,3,zero-based nakshatra index
+2026-01-28,Close conjunction · separation decreased,Mercury / Venus,0.9195864275684471,0.435945142198193,angular degrees
+2026-01-29,Nakshatra change,Moon,3,4,zero-based nakshatra index
+2026-01-29,Nakshatra change,Mars,20,21,zero-based nakshatra index
+2026-01-29,Close conjunction · separation decreased,Mercury / Venus,0.435945142198193,0.056062899566427404,angular degrees
+2026-01-30,Sign change,Moon,1,2,zero-based sign index
+2026-01-30,Nakshatra change,Moon,4,5,zero-based nakshatra index
+2026-01-30,Close conjunction · separation increased,Mercury / Venus,0.056062899566427404,0.5557348159544517,angular degrees
+2026-01-31,Nakshatra change,Moon,5,6,zero-based nakshatra index
+2026-01-31,Nakshatra change,Mercury,21,22,zero-based nakshatra index
+2026-01-31,Nakshatra change,Venus,21,22,zero-based nakshatra index
+2026-01-31,Close conjunction · separation increased,Mercury / Venus,0.5557348159544517,1.0621577273233243,angular degrees
+2026-02-01,Sign change,Moon,2,3,zero-based sign index
+2026-02-01,Nakshatra change,Moon,6,7,zero-based nakshatra index
+2026-02-01,Close conjunction · separation increased,Mercury / Venus,1.0621577273233243,1.5741715263311562,angular degrees
+2026-02-02,Nakshatra change,Moon,7,8,zero-based nakshatra index
+2026-02-02,Close conjunction · separation increased,Mercury / Venus,1.5741715263311562,2.0903263460340895,angular degrees
+2026-02-03,Sign change,Moon,3,4,zero-based sign index
+2026-02-03,Nakshatra change,Moon,8,9,zero-based nakshatra index
+2026-02-03,Close conjunction · separation increased,Mercury / Venus,2.0903263460340895,2.608834445066691,angular degrees
+2026-02-04,Nakshatra change,Moon,9,10,zero-based nakshatra index
+2026-02-04,Sign change,Mercury,9,10,zero-based sign index
+2026-02-04,Exited 3° conjunction zone,Mercury / Venus,2.608834445066691,3.1275164476589907,angular degrees
+2026-02-05,Sign change,Moon,4,5,zero-based sign index
+2026-02-05,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2026-02-06,Nakshatra change,Sun,21,22,zero-based nakshatra index
+2026-02-06,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2026-02-06,Sign change,Venus,9,10,zero-based sign index
+2026-02-07,Sign change,Moon,5,6,zero-based sign index
+2026-02-07,Nakshatra change,Moon,12,13,zero-based nakshatra index
+2026-02-07,Nakshatra change,Mercury,22,23,zero-based nakshatra index
+2026-02-08,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2026-02-09,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2026-02-10,Sign change,Moon,6,7,zero-based sign index
+2026-02-10,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2026-02-11,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2026-02-11,Nakshatra change,Venus,22,23,zero-based nakshatra index
+2026-02-11,Entered 3° conjunction zone,Mercury / Rahu,3.8277524593918315,2.1093806692742874,angular degrees
+2026-02-12,Sign change,Moon,7,8,zero-based sign index
+2026-02-12,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2026-02-12,Close conjunction · separation decreased,Mercury / Rahu,2.1093806692742874,0.43015779776897034,angular degrees
+2026-02-13,Sign change,Sun,9,10,zero-based sign index
+2026-02-13,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2026-02-13,Close conjunction · separation increased,Mercury / Rahu,0.43015779776897034,1.2014884338775573,angular degrees
+2026-02-14,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2026-02-14,Close conjunction · separation increased,Mercury / Rahu,1.2014884338775573,2.7762917646045935,angular degrees
+2026-02-15,Sign change,Moon,8,9,zero-based sign index
+2026-02-15,Nakshatra change,Mars,21,22,zero-based nakshatra index
+2026-02-15,Exited 3° conjunction zone,Mercury / Rahu,2.7762917646045935,4.284213503407727,angular degrees
+2026-02-16,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2026-02-16,Nakshatra change,Mercury,23,24,zero-based nakshatra index
+2026-02-16,Entered 3° conjunction zone,Moon / Mars,14.608962522044862,2.6116740420980022,angular degrees
+2026-02-16,Entered 3° conjunction zone,Venus / Rahu,3.358240936982952,2.0538685962799264,angular degrees
+2026-02-17,Sign change,Moon,9,10,zero-based sign index
+2026-02-17,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2026-02-17,Entered 3° conjunction zone,Sun / Moon,11.541989295480107,0.4970891422691466,angular degrees
+2026-02-17,Exited 3° conjunction zone,Moon / Mars,2.6116740420980022,9.65001035737248,angular degrees
+2026-02-17,Close conjunction · separation decreased,Venus / Rahu,2.0538685962799264,0.7497817082803522,angular degrees
+2026-02-18,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2026-02-18,Exited 3° conjunction zone,Sun / Moon,0.4970891422691466,12.792316149663748,angular degrees
+2026-02-18,Entered 3° conjunction zone,Moon / Venus,9.536716061237371,2.5170758471773524,angular degrees
+2026-02-18,Close conjunction · separation decreased,Venus / Rahu,0.7497817082803522,0.5540039304644324,angular degrees
+2026-02-19,Sign change,Moon,10,11,zero-based sign index
+2026-02-19,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2026-02-19,Exited 3° conjunction zone,Moon / Venus,2.5170758471773524,14.805280882717966,angular degrees
+2026-02-19,Close conjunction · separation increased,Venus / Rahu,0.5540039304644324,1.857471473323585,angular degrees
+2026-02-20,Nakshatra change,Sun,22,23,zero-based nakshatra index
+2026-02-20,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2026-02-20,Exited 3° conjunction zone,Venus / Rahu,1.857471473323585,3.1606035107266734,angular degrees
+2026-02-21,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2026-02-22,Sign change,Moon,11,0,zero-based sign index
+2026-02-22,Nakshatra change,Moon,26,1,zero-based nakshatra index
+2026-02-22,Nakshatra change,Venus,23,24,zero-based nakshatra index
+2026-02-23,Nakshatra change,Moon,1,2,zero-based nakshatra index
+2026-02-23,Sign change,Mars,9,10,zero-based sign index
+2026-02-24,Sign change,Moon,0,1,zero-based sign index
+2026-02-24,Nakshatra change,Moon,2,3,zero-based nakshatra index
+2026-02-25,Nakshatra change,Moon,3,4,zero-based nakshatra index
+2026-02-25,Entered 3° conjunction zone,Sun / Rahu,3.3572399374686483,2.2984301113607444,angular degrees
+2026-02-26,Sign change,Moon,1,2,zero-based sign index
+2026-02-26,Nakshatra change,Moon,4,5,zero-based nakshatra index
+2026-02-26,Retrograde station bracket,Mercury,0.12202874491727336,-0.042309824368885335,degrees/day
+2026-02-26,Close conjunction · separation decreased,Sun / Rahu,2.2984301113607444,1.2401754440024888,angular degrees
+2026-02-26,Entered 3° conjunction zone,Mercury / Venus,3.619413502094176,2.4113011483442506,angular degrees
+2026-02-27,Nakshatra change,Moon,5,6,zero-based nakshatra index
+2026-02-27,Close conjunction · separation decreased,Sun / Rahu,1.2401754440024888,0.18247435169325854,angular degrees
+2026-02-27,Close conjunction · separation decreased,Mercury / Venus,2.4113011483442506,1.040337105644312,angular degrees
+2026-02-28,Sign change,Moon,2,3,zero-based sign index
+2026-02-28,Nakshatra change,Moon,6,7,zero-based nakshatra index
+2026-02-28,Close conjunction · separation increased,Sun / Rahu,0.18247435169325854,0.8746791849173405,angular degrees
+2026-02-28,Close conjunction · separation decreased,Mercury / Venus,1.040337105644312,0.48915158615398013,angular degrees
+2026-03-01,Nakshatra change,Moon,7,8,zero-based nakshatra index
+2026-03-01,Close conjunction · separation increased,Sun / Rahu,0.8746791849173405,1.9312947951119668,angular degrees
+2026-03-01,Close conjunction · separation increased,Mercury / Venus,0.48915158615398013,2.1693987129098105,angular degrees
+2026-03-02,Sign change,Moon,3,4,zero-based sign index
+2026-03-02,Nakshatra change,Moon,8,9,zero-based nakshatra index
+2026-03-02,Sign change,Venus,10,11,zero-based sign index
+2026-03-02,Close conjunction · separation increased,Sun / Rahu,1.9312947951119668,2.987384610330423,angular degrees
+2026-03-02,Exited 3° conjunction zone,Mercury / Venus,2.1693987129098105,3.9891102781508607,angular degrees
+2026-03-03,Nakshatra change,Moon,9,10,zero-based nakshatra index
+2026-03-03,Exited 3° conjunction zone,Sun / Rahu,2.987384610330423,4.042961998110854,angular degrees
+2026-03-04,Sign change,Moon,4,5,zero-based sign index
+2026-03-04,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2026-03-04,Nakshatra change,Mars,22,23,zero-based nakshatra index
+2026-03-04,Nakshatra change,Venus,24,25,zero-based nakshatra index
+2026-03-05,Nakshatra change,Sun,23,24,zero-based nakshatra index
+2026-03-05,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2026-03-06,Nakshatra change,Moon,12,13,zero-based nakshatra index
+2026-03-06,Entered 3° conjunction zone,Sun / Mercury,3.7903341445827436,1.8325785022367427,angular degrees
+2026-03-06,Entered 3° conjunction zone,Venus / Saturn,3.3981717120445865,2.274970366035177,angular degrees
+2026-03-07,Sign change,Moon,5,6,zero-based sign index
+2026-03-07,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2026-03-07,Close conjunction · separation decreased,Sun / Mercury,1.8325785022367427,0.16498672292391348,angular degrees
+2026-03-07,Close conjunction · separation decreased,Venus / Saturn,2.274970366035177,1.1525440492367807,angular degrees
+2026-03-08,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2026-03-08,Close conjunction · separation increased,Sun / Mercury,0.16498672292391348,2.094485217367037,angular degrees
+2026-03-08,Close conjunction · separation decreased,Venus / Saturn,1.1525440492367807,0.0775961534891394,angular degrees
+2026-03-09,Sign change,Moon,6,7,zero-based sign index
+2026-03-09,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2026-03-09,Exited 3° conjunction zone,Sun / Mercury,2.094485217367037,4.101196884772548,angular degrees
+2026-03-09,Close conjunction · separation increased,Venus / Saturn,0.0775961534891394,1.043363534867467,angular degrees
+2026-03-10,Nakshatra change,Mercury,24,23,zero-based nakshatra index
+2026-03-10,Entered 3° conjunction zone,Mars / Rahu,3.1560439627594405,2.315386409301709,angular degrees
+2026-03-10,Close conjunction · separation increased,Venus / Saturn,1.043363534867467,2.1635987495784548,angular degrees
+2026-03-11,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2026-03-11,Direct station bracket,Jupiter,-0.0021111231606605932,0.001157058211038641,degrees/day
+2026-03-11,Close conjunction · separation decreased,Mars / Rahu,2.315386409301709,1.474804739285105,angular degrees
+2026-03-11,Exited 3° conjunction zone,Venus / Saturn,2.1635987495784548,3.2831249824147335,angular degrees
+2026-03-12,Sign change,Moon,7,8,zero-based sign index
+2026-03-12,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2026-03-12,Close conjunction · separation decreased,Mars / Rahu,1.474804739285105,0.6343124374496938,angular degrees
+2026-03-13,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2026-03-13,Entered 3° conjunction zone,Mars / Mercury,4.23650462734895,2.6600767630976634,angular degrees
+2026-03-13,Close conjunction · separation decreased,Mars / Rahu,0.6343124374496938,0.20607605542943475,angular degrees
+2026-03-13,Entered 3° conjunction zone,Mercury / Rahu,3.602192189899256,2.866152818527098,angular degrees
+2026-03-14,Sign change,Moon,8,9,zero-based sign index
+2026-03-14,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2026-03-14,Close conjunction · separation decreased,Mars / Mercury,2.6600767630976634,1.1728802372848577,angular degrees
+2026-03-14,Close conjunction · separation increased,Mars / Rahu,0.20607605542943475,1.0463452808407965,angular degrees
+2026-03-14,Close conjunction · separation decreased,Mercury / Rahu,2.866152818527098,2.219225518125654,angular degrees
+2026-03-15,Sign change,Sun,10,11,zero-based sign index
+2026-03-15,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2026-03-15,Nakshatra change,Venus,25,26,zero-based nakshatra index
+2026-03-15,Close conjunction · separation decreased,Mars / Mercury,1.1728802372848577,0.21716319615109114,angular degrees
+2026-03-15,Close conjunction · separation increased,Mars / Rahu,1.0463452808407965,1.8864786709862074,angular degrees
+2026-03-15,Close conjunction · separation decreased,Mercury / Rahu,2.219225518125654,1.6693154748351162,angular degrees
+2026-03-16,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2026-03-16,Close conjunction · separation increased,Mars / Mercury,0.21716319615109114,1.504836028764089,angular degrees
+2026-03-16,Close conjunction · separation increased,Mars / Rahu,1.8864786709862074,2.726458462114124,angular degrees
+2026-03-16,Close conjunction · separation decreased,Mercury / Rahu,1.6693154748351162,1.221622433350035,angular degrees
+2026-03-17,Sign change,Moon,9,10,zero-based sign index
+2026-03-17,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2026-03-17,Entered 3° conjunction zone,Moon / Mercury,15.627136901508038,1.965682111240767,angular degrees
+2026-03-17,Entered 3° conjunction zone,Moon / Rahu,14.405514468158003,1.0867139115904365,angular degrees
+2026-03-17,Close conjunction · separation increased,Mars / Mercury,1.504836028764089,2.687297471405259,angular degrees
+2026-03-17,Exited 3° conjunction zone,Mars / Rahu,2.726458462114124,3.5662656710555893,angular degrees
+2026-03-17,Close conjunction · separation decreased,Mercury / Rahu,1.221622433350035,0.8789681996503305,angular degrees
+2026-03-18,Nakshatra change,Sun,24,25,zero-based nakshatra index
+2026-03-18,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2026-03-18,Exited 3° conjunction zone,Moon / Mercury,1.965682111240767,11.944791936980891,angular degrees
+2026-03-18,Exited 3° conjunction zone,Moon / Rahu,1.0867139115904365,12.586958845911,angular degrees
+2026-03-18,Exited 3° conjunction zone,Mars / Mercury,2.687297471405259,3.763713291192971,angular degrees
+2026-03-18,Close conjunction · separation decreased,Mercury / Rahu,0.8789681996503305,0.6421669089301076,angular degrees
+2026-03-19,Sign change,Moon,10,11,zero-based sign index
+2026-03-19,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2026-03-19,Entered 3° conjunction zone,Moon / Saturn,13.15693646502541,0.6641422339835117,angular degrees
+2026-03-19,Close conjunction · separation decreased,Mercury / Rahu,0.6421669089301076,0.510402859115402,angular degrees
+2026-03-20,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2026-03-20,Entered 3° conjunction zone,Moon / Venus,11.551242213995465,1.4218554318113092,angular degrees
+2026-03-20,Exited 3° conjunction zone,Moon / Saturn,0.6641422339835117,14.750924251983747,angular degrees
+2026-03-20,Close conjunction · separation decreased,Mercury / Rahu,0.510402859115402,0.481590186759945,angular degrees
+2026-03-21,Sign change,Moon,11,0,zero-based sign index
+2026-03-21,Nakshatra change,Moon,26,0,zero-based nakshatra index
+2026-03-21,Nakshatra change,Mars,23,24,zero-based nakshatra index
+2026-03-21,Direct station bracket,Mercury,-0.031270605364803424,0.0669076491029713,degrees/day
+2026-03-21,Exited 3° conjunction zone,Moon / Venus,1.4218554318113092,14.579113203108875,angular degrees
+2026-03-21,Close conjunction · separation increased,Mercury / Rahu,0.481590186759945,0.5526977682009147,angular degrees
+2026-03-22,Nakshatra change,Moon,0,1,zero-based nakshatra index
+2026-03-22,Entered 3° conjunction zone,Sun / Saturn,3.3585083978841794,2.490104451747129,angular degrees
+2026-03-22,Close conjunction · separation increased,Mercury / Rahu,0.5526977682009147,0.7200304287116523,angular degrees
+2026-03-23,Sign change,Moon,0,1,zero-based sign index
+2026-03-23,Nakshatra change,Moon,1,2,zero-based nakshatra index
+2026-03-23,Close conjunction · separation decreased,Sun / Saturn,2.490104451747129,1.6223708863772117,angular degrees
+2026-03-23,Close conjunction · separation increased,Mercury / Rahu,0.7200304287116523,0.9794634965106752,angular degrees
+2026-03-24,Nakshatra change,Moon,2,3,zero-based nakshatra index
+2026-03-24,Close conjunction · separation decreased,Sun / Saturn,1.6223708863772117,0.7552958518072046,angular degrees
+2026-03-24,Close conjunction · separation increased,Mercury / Rahu,0.9794634965106752,1.3266320263646776,angular degrees
+2026-03-25,Sign change,Moon,1,2,zero-based sign index
+2026-03-25,Nakshatra change,Moon,3,4,zero-based nakshatra index
+2026-03-25,Close conjunction · separation decreased,Sun / Saturn,0.7552958518072046,0.11113371480064416,angular degrees
+2026-03-25,Close conjunction · separation increased,Mercury / Rahu,1.3266320263646776,1.7570787587612813,angular degrees
+2026-03-26,Nakshatra change,Moon,4,6,zero-based nakshatra index
+2026-03-26,Sign change,Venus,11,0,zero-based sign index
+2026-03-26,Nakshatra change,Venus,26,0,zero-based nakshatra index
+2026-03-26,Close conjunction · separation increased,Sun / Saturn,0.11113371480064416,0.9769195616802335,angular degrees
+2026-03-26,Entered 3° conjunction zone,Moon / Jupiter,14.563355264610664,0.5558468429103414,angular degrees
+2026-03-26,Close conjunction · separation increased,Mercury / Rahu,1.7570787587612813,2.2663663394470177,angular degrees
+2026-03-27,Sign change,Moon,2,3,zero-based sign index
+2026-03-27,Nakshatra change,Moon,6,7,zero-based nakshatra index
+2026-03-27,Close conjunction · separation increased,Sun / Saturn,0.9769195616802335,1.8420717478409188,angular degrees
+2026-03-27,Exited 3° conjunction zone,Moon / Jupiter,0.5558468429103414,13.241211996086577,angular degrees
+2026-03-27,Close conjunction · separation increased,Mercury / Rahu,2.2663663394470177,2.8501597358125537,angular degrees
+2026-03-28,Nakshatra change,Moon,7,8,zero-based nakshatra index
+2026-03-28,Close conjunction · separation increased,Sun / Saturn,1.8420717478409188,2.7066186313734306,angular degrees
+2026-03-28,Exited 3° conjunction zone,Mercury / Rahu,2.8501597358125537,3.504284518277018,angular degrees
+2026-03-29,Sign change,Moon,3,4,zero-based sign index
+2026-03-29,Nakshatra change,Moon,8,9,zero-based nakshatra index
+2026-03-29,Nakshatra change,Ketu,10,9,zero-based nakshatra index
+2026-03-29,Exited 3° conjunction zone,Sun / Saturn,2.7066186313734306,3.570591940223494,angular degrees
+2026-03-30,Nakshatra change,Moon,9,10,zero-based nakshatra index
+2026-03-30,Entered 3° conjunction zone,Moon / Ketu,11.720722269222506,1.5498182188391638,angular degrees
+2026-03-31,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2026-03-31,Exited 3° conjunction zone,Moon / Ketu,1.5498182188391638,14.617831394254608,angular degrees
+2026-04-01,Nakshatra change,Sun,25,26,zero-based nakshatra index
+2026-04-01,Sign change,Moon,4,5,zero-based sign index
+2026-04-01,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2026-04-02,Sign change,Mars,10,11,zero-based sign index
+2026-04-02,Nakshatra change,Mercury,23,24,zero-based nakshatra index
+2026-04-03,Sign change,Moon,5,6,zero-based sign index
+2026-04-03,Nakshatra change,Moon,12,13,zero-based nakshatra index
+2026-04-04,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2026-04-05,Sign change,Moon,6,7,zero-based sign index
+2026-04-05,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2026-04-06,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2026-04-06,Nakshatra change,Venus,0,1,zero-based nakshatra index
+2026-04-07,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2026-04-07,Nakshatra change,Mars,24,25,zero-based nakshatra index
+2026-04-08,Sign change,Moon,7,8,zero-based sign index
+2026-04-08,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2026-04-09,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2026-04-10,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2026-04-11,Sign change,Moon,8,9,zero-based sign index
+2026-04-11,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2026-04-11,Sign change,Mercury,10,11,zero-based sign index
+2026-04-12,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2026-04-13,Sign change,Moon,9,10,zero-based sign index
+2026-04-13,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2026-04-13,Nakshatra change,Mercury,24,25,zero-based nakshatra index
+2026-04-14,Sign change,Sun,11,0,zero-based sign index
+2026-04-14,Nakshatra change,Sun,26,0,zero-based nakshatra index
+2026-04-14,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2026-04-15,Sign change,Moon,10,11,zero-based sign index
+2026-04-15,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2026-04-15,Entered 3° conjunction zone,Moon / Mercury,14.0916410070962,1.7146597628996005,angular degrees
+2026-04-15,Entered 3° conjunction zone,Mars / Saturn,3.5674505345850775,2.9122047505693445,angular degrees
+2026-04-16,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2026-04-16,Exited 3° conjunction zone,Moon / Mercury,1.7146597628996005,11.057543268234667,angular degrees
+2026-04-16,Close conjunction · separation decreased,Mars / Saturn,2.9122047505693445,2.257108189762448,angular degrees
+2026-04-17,Sign change,Moon,11,0,zero-based sign index
+2026-04-17,Nakshatra change,Moon,26,0,zero-based nakshatra index
+2026-04-17,Nakshatra change,Venus,1,2,zero-based nakshatra index
+2026-04-17,Entered 3° conjunction zone,Sun / Moon,13.511033403317981,0.07813839923574051,angular degrees
+2026-04-17,Entered 3° conjunction zone,Mars / Mercury,3.252947086058157,2.56547496135272,angular degrees
+2026-04-17,Close conjunction · separation decreased,Mars / Saturn,2.257108189762448,1.6021606688560723,angular degrees
+2026-04-18,Nakshatra change,Moon,0,1,zero-based nakshatra index
+2026-04-18,Exited 3° conjunction zone,Sun / Moon,0.07813839923574051,13.922861434684592,angular degrees
+2026-04-18,Close conjunction · separation decreased,Mars / Mercury,2.56547496135272,1.8479103894931086,angular degrees
+2026-04-18,Close conjunction · separation decreased,Mars / Saturn,1.6021606688560723,0.9473622254088241,angular degrees
+2026-04-18,Entered 3° conjunction zone,Mercury / Saturn,4.1676356302087925,2.7952726149019327,angular degrees
+2026-04-19,Sign change,Moon,0,1,zero-based sign index
+2026-04-19,Nakshatra change,Moon,1,2,zero-based nakshatra index
+2026-04-19,Sign change,Venus,0,1,zero-based sign index
+2026-04-19,Close conjunction · separation decreased,Mars / Mercury,1.8479103894931086,1.100601231849737,angular degrees
+2026-04-19,Close conjunction · separation decreased,Mars / Saturn,0.9473622254088241,0.2927124387549611,angular degrees
+2026-04-19,Close conjunction · separation decreased,Mercury / Saturn,2.7952726149019327,1.393313670604698,angular degrees
+2026-04-20,Nakshatra change,Moon,2,3,zero-based nakshatra index
+2026-04-20,Close conjunction · separation decreased,Mars / Mercury,1.100601231849737,0.3238115448175449,angular degrees
+2026-04-20,Close conjunction · separation increased,Mars / Saturn,0.2927124387549611,0.3617902763711527,angular degrees
+2026-04-20,Close conjunction · separation decreased,Mercury / Saturn,1.393313670604698,0.03797873155349407,angular degrees
+2026-04-21,Sign change,Moon,1,2,zero-based sign index
+2026-04-21,Nakshatra change,Moon,3,4,zero-based nakshatra index
+2026-04-21,Close conjunction · separation increased,Mars / Mercury,0.3238115448175449,0.4822721845014257,angular degrees
+2026-04-21,Close conjunction · separation increased,Mars / Saturn,0.3617902763711527,1.0161492299419024,angular degrees
+2026-04-21,Close conjunction · separation increased,Mercury / Saturn,0.03797873155349407,1.498421414443328,angular degrees
+2026-04-22,Nakshatra change,Moon,4,5,zero-based nakshatra index
+2026-04-22,Nakshatra change,Mercury,25,26,zero-based nakshatra index
+2026-04-22,Close conjunction · separation increased,Mars / Mercury,0.4822721845014257,1.3175343225445886,angular degrees
+2026-04-22,Close conjunction · separation increased,Mars / Saturn,1.0161492299419024,1.670369753001637,angular degrees
+2026-04-22,Close conjunction · separation increased,Mercury / Saturn,1.498421414443328,2.987904075546112,angular degrees
+2026-04-23,Sign change,Moon,2,3,zero-based sign index
+2026-04-23,Nakshatra change,Moon,5,6,zero-based nakshatra index
+2026-04-23,Close conjunction · separation increased,Mars / Mercury,1.3175343225445886,2.1819227603580202,angular degrees
+2026-04-23,Close conjunction · separation increased,Mars / Saturn,1.670369753001637,2.3244592043229204,angular degrees
+2026-04-23,Exited 3° conjunction zone,Mercury / Saturn,2.987904075546112,4.506381964680941,angular degrees
+2026-04-24,Nakshatra change,Moon,6,7,zero-based nakshatra index
+2026-04-24,Nakshatra change,Mars,25,26,zero-based nakshatra index
+2026-04-24,Exited 3° conjunction zone,Mars / Mercury,2.1819227603580202,3.0754409009573465,angular degrees
+2026-04-24,Close conjunction · separation increased,Mars / Saturn,2.3244592043229204,2.978426760179673,angular degrees
+2026-04-25,Nakshatra change,Moon,7,8,zero-based nakshatra index
+2026-04-25,Exited 3° conjunction zone,Mars / Saturn,2.978426760179673,3.6322830854016956,angular degrees
+2026-04-26,Sign change,Moon,3,4,zero-based sign index
+2026-04-26,Nakshatra change,Moon,8,9,zero-based nakshatra index
+2026-04-26,Entered 3° conjunction zone,Moon / Ketu,13.311403918856286,0.09742269665662207,angular degrees
+2026-04-27,Nakshatra change,Moon,9,10,zero-based nakshatra index
+2026-04-27,Exited 3° conjunction zone,Moon / Ketu,0.09742269665662207,12.860694453525298,angular degrees
+2026-04-28,Nakshatra change,Sun,0,1,zero-based nakshatra index
+2026-04-28,Sign change,Moon,4,5,zero-based sign index
+2026-04-28,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2026-04-28,Nakshatra change,Venus,2,3,zero-based nakshatra index
+2026-04-29,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2026-04-30,Sign change,Moon,5,6,zero-based sign index
+2026-04-30,Nakshatra change,Moon,12,13,zero-based nakshatra index
+2026-04-30,Sign change,Mercury,11,0,zero-based sign index
+2026-04-30,Nakshatra change,Mercury,26,0,zero-based nakshatra index
+2026-05-01,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2026-05-02,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2026-05-03,Sign change,Moon,6,7,zero-based sign index
+2026-05-03,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2026-05-04,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2026-05-05,Sign change,Moon,7,8,zero-based sign index
+2026-05-05,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2026-05-06,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2026-05-07,Nakshatra change,Mercury,0,1,zero-based nakshatra index
+2026-05-08,Sign change,Moon,8,9,zero-based sign index
+2026-05-08,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2026-05-09,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2026-05-09,Nakshatra change,Venus,3,4,zero-based nakshatra index
+2026-05-10,Sign change,Moon,9,10,zero-based sign index
+2026-05-10,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2026-05-11,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2026-05-11,Sign change,Mars,11,0,zero-based sign index
+2026-05-11,Nakshatra change,Mars,26,0,zero-based nakshatra index
+2026-05-12,Nakshatra change,Sun,1,2,zero-based nakshatra index
+2026-05-12,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2026-05-12,Entered 3° conjunction zone,Sun / Mercury,3.7117515497450313,2.5292884595719443,angular degrees
+2026-05-13,Sign change,Moon,10,11,zero-based sign index
+2026-05-13,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2026-05-13,Nakshatra change,Mercury,1,2,zero-based nakshatra index
+2026-05-13,Close conjunction · separation decreased,Sun / Mercury,2.5292884595719443,1.3314957205359406,angular degrees
+2026-05-14,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2026-05-14,Sign change,Venus,1,2,zero-based sign index
+2026-05-14,Close conjunction · separation decreased,Sun / Mercury,1.3314957205359406,0.1219082941332772,angular degrees
+2026-05-15,Sign change,Sun,0,1,zero-based sign index
+2026-05-15,Sign change,Moon,11,0,zero-based sign index
+2026-05-15,Nakshatra change,Moon,26,0,zero-based nakshatra index
+2026-05-15,Sign change,Mercury,0,1,zero-based sign index
+2026-05-15,Close conjunction · separation increased,Sun / Mercury,0.1219082941332772,1.0959239599833381,angular degrees
+2026-05-16,Nakshatra change,Moon,0,1,zero-based nakshatra index
+2026-05-16,Close conjunction · separation increased,Sun / Mercury,1.0959239599833381,2.3174242598976207,angular degrees
+2026-05-17,Sign change,Moon,0,1,zero-based sign index
+2026-05-17,Nakshatra change,Moon,1,3,zero-based nakshatra index
+2026-05-17,Nakshatra change,Saturn,25,26,zero-based nakshatra index
+2026-05-17,Exited 3° conjunction zone,Sun / Mercury,2.3174242598976207,3.5382871833706986,angular degrees
+2026-05-18,Nakshatra change,Moon,3,4,zero-based nakshatra index
+2026-05-19,Sign change,Moon,1,2,zero-based sign index
+2026-05-19,Nakshatra change,Moon,4,5,zero-based nakshatra index
+2026-05-19,Nakshatra change,Mercury,2,3,zero-based nakshatra index
+2026-05-20,Nakshatra change,Moon,5,6,zero-based nakshatra index
+2026-05-20,Nakshatra change,Venus,4,5,zero-based nakshatra index
+2026-05-20,Entered 3° conjunction zone,Moon / Jupiter,15.424210235737633,0.8645683065747107,angular degrees
+2026-05-21,Sign change,Moon,2,3,zero-based sign index
+2026-05-21,Nakshatra change,Moon,6,7,zero-based nakshatra index
+2026-05-21,Exited 3° conjunction zone,Moon / Jupiter,0.8645683065747107,13.288350015832293,angular degrees
+2026-05-22,Nakshatra change,Moon,7,8,zero-based nakshatra index
+2026-05-23,Sign change,Moon,3,4,zero-based sign index
+2026-05-23,Nakshatra change,Moon,8,9,zero-based nakshatra index
+2026-05-23,Entered 3° conjunction zone,Moon / Ketu,15.344135357303458,1.8253932376362627,angular degrees
+2026-05-24,Nakshatra change,Moon,9,10,zero-based nakshatra index
+2026-05-24,Exited 3° conjunction zone,Moon / Ketu,1.8253932376362627,11.313186783988158,angular degrees
+2026-05-25,Nakshatra change,Sun,2,3,zero-based nakshatra index
+2026-05-25,Sign change,Moon,4,5,zero-based sign index
+2026-05-25,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2026-05-26,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2026-05-26,Nakshatra change,Mercury,3,4,zero-based nakshatra index
+2026-05-27,Nakshatra change,Moon,12,13,zero-based nakshatra index
+2026-05-28,Sign change,Moon,5,6,zero-based sign index
+2026-05-28,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2026-05-29,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2026-05-29,Nakshatra change,Mars,0,1,zero-based nakshatra index
+2026-05-29,Sign change,Mercury,1,2,zero-based sign index
+2026-05-30,Sign change,Moon,6,7,zero-based sign index
+2026-05-30,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2026-05-31,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2026-05-31,Nakshatra change,Venus,5,6,zero-based nakshatra index
+2026-06-02,Sign change,Moon,7,8,zero-based sign index
+2026-06-02,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2026-06-02,Nakshatra change,Mercury,4,5,zero-based nakshatra index
+2026-06-02,Sign change,Jupiter,2,3,zero-based sign index
+2026-06-03,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2026-06-04,Sign change,Moon,8,9,zero-based sign index
+2026-06-04,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2026-06-05,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2026-06-06,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2026-06-07,Sign change,Moon,9,10,zero-based sign index
+2026-06-07,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2026-06-07,Entered 3° conjunction zone,Moon / Rahu,10.462113012986265,2.0765722737482974,angular degrees
+2026-06-07,Entered 3° conjunction zone,Jupiter / Venus,3.250842810756353,2.2727298132252827,angular degrees
+2026-06-08,Nakshatra change,Sun,3,4,zero-based nakshatra index
+2026-06-08,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2026-06-08,Exited 3° conjunction zone,Moon / Rahu,2.0765722737482974,14.93851353812272,angular degrees
+2026-06-08,Close conjunction · separation decreased,Jupiter / Venus,2.2727298132252827,1.2969357290816106,angular degrees
+2026-06-09,Sign change,Moon,10,11,zero-based sign index
+2026-06-09,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2026-06-09,Sign change,Venus,2,3,zero-based sign index
+2026-06-09,Close conjunction · separation decreased,Jupiter / Venus,1.2969357290816106,0.32345255107577486,angular degrees
+2026-06-10,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2026-06-10,Entered 3° conjunction zone,Moon / Saturn,10.997320588353773,2.587714223210014,angular degrees
+2026-06-10,Close conjunction · separation increased,Jupiter / Venus,0.32345255107577486,0.6477262496425737,angular degrees
+2026-06-11,Sign change,Moon,11,0,zero-based sign index
+2026-06-11,Nakshatra change,Moon,26,0,zero-based nakshatra index
+2026-06-11,Nakshatra change,Mercury,5,6,zero-based nakshatra index
+2026-06-11,Nakshatra change,Venus,6,7,zero-based nakshatra index
+2026-06-11,Exited 3° conjunction zone,Moon / Saturn,2.587714223210014,16.65477474825809,angular degrees
+2026-06-11,Close conjunction · separation increased,Jupiter / Venus,0.6477262496425737,1.6166050592407828,angular degrees
+2026-06-12,Nakshatra change,Moon,0,1,zero-based nakshatra index
+2026-06-12,Close conjunction · separation increased,Jupiter / Venus,1.6166050592407828,2.5831852618665607,angular degrees
+2026-06-13,Sign change,Moon,0,1,zero-based sign index
+2026-06-13,Nakshatra change,Moon,1,2,zero-based nakshatra index
+2026-06-13,Exited 3° conjunction zone,Jupiter / Venus,2.5831852618665607,3.5474643025182786,angular degrees
+2026-06-14,Nakshatra change,Moon,2,3,zero-based nakshatra index
+2026-06-15,Sign change,Sun,1,2,zero-based sign index
+2026-06-15,Sign change,Moon,1,2,zero-based sign index
+2026-06-15,Nakshatra change,Moon,3,4,zero-based nakshatra index
+2026-06-16,Nakshatra change,Moon,4,6,zero-based nakshatra index
+2026-06-16,Nakshatra change,Mars,1,2,zero-based nakshatra index
+2026-06-17,Sign change,Moon,2,3,zero-based sign index
+2026-06-17,Nakshatra change,Moon,6,7,zero-based nakshatra index
+2026-06-17,Entered 3° conjunction zone,Moon / Jupiter,12.081267229806485,2.6215206688726767,angular degrees
+2026-06-18,Nakshatra change,Moon,7,8,zero-based nakshatra index
+2026-06-18,Exited 3° conjunction zone,Moon / Jupiter,2.6215206688726767,16.921876228714154,angular degrees
+2026-06-19,Sign change,Moon,3,4,zero-based sign index
+2026-06-19,Nakshatra change,Moon,8,9,zero-based nakshatra index
+2026-06-19,Nakshatra change,Jupiter,6,7,zero-based nakshatra index
+2026-06-20,Nakshatra change,Moon,9,10,zero-based nakshatra index
+2026-06-21,Sign change,Moon,4,5,zero-based sign index
+2026-06-21,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2026-06-21,Sign change,Mars,0,1,zero-based sign index
+2026-06-22,Nakshatra change,Sun,4,5,zero-based nakshatra index
+2026-06-22,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2026-06-22,Sign change,Mercury,2,3,zero-based sign index
+2026-06-23,Nakshatra change,Moon,12,13,zero-based nakshatra index
+2026-06-23,Nakshatra change,Venus,7,8,zero-based nakshatra index
+2026-06-24,Sign change,Moon,5,6,zero-based sign index
+2026-06-24,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2026-06-25,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2026-06-26,Sign change,Moon,6,7,zero-based sign index
+2026-06-27,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2026-06-28,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2026-06-29,Sign change,Moon,7,8,zero-based sign index
+2026-06-29,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2026-06-30,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2026-06-30,Retrograde station bracket,Mercury,0.017966375528295074,-0.058855257143076115,degrees/day
+2026-07-01,Sign change,Moon,8,9,zero-based sign index
+2026-07-01,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2026-07-02,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2026-07-03,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2026-07-04,Sign change,Moon,9,10,zero-based sign index
+2026-07-04,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2026-07-04,Entered 3° conjunction zone,Moon / Rahu,11.97209751490891,0.4484291679018497,angular degrees
+2026-07-05,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2026-07-05,Nakshatra change,Mars,2,3,zero-based nakshatra index
+2026-07-05,Sign change,Venus,3,4,zero-based sign index
+2026-07-05,Nakshatra change,Venus,8,9,zero-based nakshatra index
+2026-07-05,Exited 3° conjunction zone,Moon / Rahu,0.4484291679018497,13.090236010743638,angular degrees
+2026-07-06,Nakshatra change,Sun,5,6,zero-based nakshatra index
+2026-07-06,Sign change,Moon,10,11,zero-based sign index
+2026-07-06,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2026-07-07,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2026-07-07,Sign change,Mercury,3,2,zero-based sign index
+2026-07-07,Entered 3° conjunction zone,Moon / Saturn,16.094221422678174,2.927945940487689,angular degrees
+2026-07-08,Sign change,Moon,11,0,zero-based sign index
+2026-07-08,Nakshatra change,Moon,26,0,zero-based nakshatra index
+2026-07-08,Exited 3° conjunction zone,Moon / Saturn,2.927945940487689,10.62109369069691,angular degrees
+2026-07-09,Nakshatra change,Moon,0,1,zero-based nakshatra index
+2026-07-09,Entered 3° conjunction zone,Venus / Ketu,3.5547462105705563,2.386031644231707,angular degrees
+2026-07-10,Nakshatra change,Moon,1,2,zero-based nakshatra index
+2026-07-10,Close conjunction · separation decreased,Venus / Ketu,2.386031644231707,1.219759358690908,angular degrees
+2026-07-11,Sign change,Moon,0,1,zero-based sign index
+2026-07-11,Nakshatra change,Moon,2,3,zero-based nakshatra index
+2026-07-11,Entered 3° conjunction zone,Sun / Mercury,4.081913832564169,2.4932726074948732,angular degrees
+2026-07-11,Entered 3° conjunction zone,Moon / Mars,14.79840320656308,0.7521197637549903,angular degrees
+2026-07-11,Close conjunction · separation decreased,Venus / Ketu,1.219759358690908,0.05597984253631694,angular degrees
+2026-07-12,Nakshatra change,Moon,3,4,zero-based nakshatra index
+2026-07-12,Close conjunction · separation decreased,Sun / Mercury,2.4932726074948732,0.8947265686402943,angular degrees
+2026-07-12,Exited 3° conjunction zone,Moon / Mars,0.7521197637549903,13.550801479859501,angular degrees
+2026-07-12,Close conjunction · separation increased,Venus / Ketu,0.05597984253631694,1.1052495226917927,angular degrees
+2026-07-13,Sign change,Moon,1,2,zero-based sign index
+2026-07-13,Nakshatra change,Moon,4,5,zero-based nakshatra index
+2026-07-13,Close conjunction · separation decreased,Sun / Mercury,0.8947265686402943,0.7027386739732719,angular degrees
+2026-07-13,Close conjunction · separation increased,Venus / Ketu,1.1052495226917927,2.2638632036751005,angular degrees
+2026-07-14,Nakshatra change,Moon,5,6,zero-based nakshatra index
+2026-07-14,Entered 3° conjunction zone,Sun / Moon,12.78709946334493,1.3306392671017875,angular degrees
+2026-07-14,Close conjunction · separation increased,Sun / Mercury,0.7027386739732719,2.28794710664215,angular degrees
+2026-07-14,Exited 3° conjunction zone,Venus / Ketu,2.2638632036751005,3.419787004855607,angular degrees
+2026-07-15,Sign change,Moon,2,3,zero-based sign index
+2026-07-15,Nakshatra change,Moon,6,7,zero-based nakshatra index
+2026-07-15,Exited 3° conjunction zone,Sun / Moon,1.3306392671017875,15.244866040186594,angular degrees
+2026-07-15,Exited 3° conjunction zone,Sun / Mercury,2.28794710664215,3.8497681063729488,angular degrees
+2026-07-16,Nakshatra change,Moon,7,8,zero-based nakshatra index
+2026-07-17,Sign change,Sun,2,3,zero-based sign index
+2026-07-17,Sign change,Moon,3,4,zero-based sign index
+2026-07-17,Nakshatra change,Moon,8,9,zero-based nakshatra index
+2026-07-17,Nakshatra change,Venus,9,10,zero-based nakshatra index
+2026-07-17,Entered 3° conjunction zone,Moon / Venus,14.676241466396505,1.6472695733511955,angular degrees
+2026-07-18,Nakshatra change,Moon,9,10,zero-based nakshatra index
+2026-07-18,Exited 3° conjunction zone,Moon / Venus,1.6472695733511955,10.936886200671552,angular degrees
+2026-07-19,Sign change,Moon,4,5,zero-based sign index
+2026-07-19,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2026-07-20,Nakshatra change,Sun,6,7,zero-based nakshatra index
+2026-07-20,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2026-07-21,Sign change,Moon,5,6,zero-based sign index
+2026-07-21,Nakshatra change,Moon,12,13,zero-based nakshatra index
+2026-07-22,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2026-07-23,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2026-07-24,Sign change,Moon,6,7,zero-based sign index
+2026-07-24,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2026-07-24,Nakshatra change,Mars,3,4,zero-based nakshatra index
+2026-07-24,Direct station bracket,Mercury,-0.04285499574745381,0.051791982496758746,degrees/day
+2026-07-25,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2026-07-25,Entered 3° conjunction zone,Sun / Jupiter,3.6783719056677455,2.9447554286127797,angular degrees
+2026-07-26,Sign change,Moon,7,8,zero-based sign index
+2026-07-26,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2026-07-26,Close conjunction · separation decreased,Sun / Jupiter,2.9447554286127797,2.2110680829985085,angular degrees
+2026-07-27,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2026-07-27,Retrograde station bracket,Saturn,0.0005640025633140508,-0.00114156911962847,degrees/day
+2026-07-27,Close conjunction · separation decreased,Sun / Jupiter,2.2110680829985085,1.4772786707758314,angular degrees
+2026-07-28,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2026-07-28,Close conjunction · separation decreased,Sun / Jupiter,1.4772786707758314,0.7433591818602281,angular degrees
+2026-07-29,Sign change,Moon,8,9,zero-based sign index
+2026-07-29,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2026-07-29,Nakshatra change,Venus,10,11,zero-based nakshatra index
+2026-07-29,Close conjunction · separation decreased,Sun / Jupiter,0.7433591818602281,0.009119291029264787,angular degrees
+2026-07-30,Close conjunction · separation increased,Sun / Jupiter,0.009119291029264787,0.7253538343923083,angular degrees
+2026-07-31,Sign change,Moon,9,10,zero-based sign index
+2026-07-31,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2026-07-31,Close conjunction · separation increased,Sun / Jupiter,0.7253538343923083,1.4599450840886448,angular degrees
+2026-07-31,Entered 3° conjunction zone,Moon / Rahu,13.577089129083106,1.0927662230185433,angular degrees
+2026-08-01,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2026-08-01,Sign change,Venus,4,5,zero-based sign index
+2026-08-01,Close conjunction · separation increased,Sun / Jupiter,1.4599450840886448,2.194855862067243,angular degrees
+2026-08-01,Exited 3° conjunction zone,Moon / Rahu,1.0927662230185433,11.581507075530226,angular degrees
+2026-08-02,Sign change,Moon,10,11,zero-based sign index
+2026-08-02,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2026-08-02,Nakshatra change,Rahu,23,22,zero-based nakshatra index
+2026-08-02,Close conjunction · separation increased,Sun / Jupiter,2.194855862067243,2.930116584518828,angular degrees
+2026-08-03,Nakshatra change,Sun,7,8,zero-based nakshatra index
+2026-08-03,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2026-08-03,Sign change,Mars,1,2,zero-based sign index
+2026-08-03,Exited 3° conjunction zone,Sun / Jupiter,2.930116584518828,3.665760917706166,angular degrees
+2026-08-04,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2026-08-05,Sign change,Moon,11,0,zero-based sign index
+2026-08-05,Nakshatra change,Moon,26,0,zero-based nakshatra index
+2026-08-06,Nakshatra change,Moon,0,1,zero-based nakshatra index
+2026-08-06,Sign change,Mercury,2,3,zero-based sign index
+2026-08-07,Sign change,Moon,0,1,zero-based sign index
+2026-08-07,Nakshatra change,Moon,1,2,zero-based nakshatra index
+2026-08-08,Nakshatra change,Moon,2,4,zero-based nakshatra index
+2026-08-08,Nakshatra change,Mercury,6,7,zero-based nakshatra index
+2026-08-09,Sign change,Moon,1,2,zero-based sign index
+2026-08-09,Nakshatra change,Moon,4,5,zero-based nakshatra index
+2026-08-10,Nakshatra change,Moon,5,6,zero-based nakshatra index
+2026-08-11,Sign change,Moon,2,3,zero-based sign index
+2026-08-11,Nakshatra change,Moon,6,7,zero-based nakshatra index
+2026-08-11,Nakshatra change,Venus,11,12,zero-based nakshatra index
+2026-08-11,Entered 3° conjunction zone,Moon / Mercury,13.969833955025479,0.9108694564536108,angular degrees
+2026-08-12,Nakshatra change,Moon,7,8,zero-based nakshatra index
+2026-08-12,Exited 3° conjunction zone,Moon / Mercury,0.9108694564536108,11.95354454979747,angular degrees
+2026-08-13,Sign change,Moon,3,4,zero-based sign index
+2026-08-13,Nakshatra change,Moon,8,9,zero-based nakshatra index
+2026-08-13,Nakshatra change,Mars,4,5,zero-based nakshatra index
+2026-08-13,Entered 3° conjunction zone,Moon / Ketu,13.685630155988065,0.7215155071538675,angular degrees
+2026-08-14,Nakshatra change,Moon,9,10,zero-based nakshatra index
+2026-08-14,Exited 3° conjunction zone,Moon / Ketu,0.7215155071538675,14.806459357578433,angular degrees
+2026-08-14,Entered 3° conjunction zone,Mercury / Jupiter,3.235750415967459,1.6185175591807592,angular degrees
+2026-08-15,Sign change,Moon,4,5,zero-based sign index
+2026-08-15,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2026-08-15,Close conjunction · separation decreased,Mercury / Jupiter,1.6185175591807592,0.043278245821966266,angular degrees
+2026-08-16,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2026-08-16,Nakshatra change,Mercury,7,8,zero-based nakshatra index
+2026-08-16,Entered 3° conjunction zone,Moon / Venus,9.869643126469896,2.444200468376607,angular degrees
+2026-08-16,Close conjunction · separation increased,Mercury / Jupiter,0.043278245821966266,1.7429824767996251,angular degrees
+2026-08-17,Sign change,Sun,3,4,zero-based sign index
+2026-08-17,Nakshatra change,Sun,8,9,zero-based nakshatra index
+2026-08-17,Sign change,Moon,5,6,zero-based sign index
+2026-08-17,Nakshatra change,Moon,12,13,zero-based nakshatra index
+2026-08-17,Exited 3° conjunction zone,Moon / Venus,2.444200468376607,14.38871955946854,angular degrees
+2026-08-17,Exited 3° conjunction zone,Mercury / Jupiter,1.7429824767996251,3.4739804191410713,angular degrees
+2026-08-18,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2026-08-19,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2026-08-19,Nakshatra change,Jupiter,7,8,zero-based nakshatra index
+2026-08-20,Sign change,Moon,6,7,zero-based sign index
+2026-08-20,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2026-08-20,Entered 3° conjunction zone,Sun / Ketu,3.4288455683486063,2.4134374982138525,angular degrees
+2026-08-21,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2026-08-21,Close conjunction · separation decreased,Sun / Ketu,2.4134374982138525,1.3977231649063242,angular degrees
+2026-08-22,Sign change,Moon,7,8,zero-based sign index
+2026-08-22,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2026-08-22,Close conjunction · separation decreased,Sun / Ketu,1.3977231649063242,0.3816928966753039,angular degrees
+2026-08-23,Sign change,Mercury,3,4,zero-based sign index
+2026-08-23,Nakshatra change,Mercury,8,9,zero-based nakshatra index
+2026-08-23,Close conjunction · separation increased,Sun / Ketu,0.3816928966753039,0.6346648463336351,angular degrees
+2026-08-24,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2026-08-24,Close conjunction · separation increased,Sun / Ketu,0.6346648463336351,1.6513634339769396,angular degrees
+2026-08-24,Entered 3° conjunction zone,Mercury / Ketu,3.6808369514239985,1.6216099913583548,angular degrees
+2026-08-25,Sign change,Moon,8,9,zero-based sign index
+2026-08-25,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2026-08-25,Nakshatra change,Venus,12,13,zero-based nakshatra index
+2026-08-25,Entered 3° conjunction zone,Sun / Mercury,3.2729734253352945,2.2395876974130715,angular degrees
+2026-08-25,Close conjunction · separation increased,Sun / Ketu,1.6513634339769396,2.6684180971865317,angular degrees
+2026-08-25,Close conjunction · separation decreased,Mercury / Ketu,1.6216099913583548,0.42883039977346016,angular degrees
+2026-08-26,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2026-08-26,Close conjunction · separation decreased,Sun / Mercury,2.2395876974130715,1.218041594739475,angular degrees
+2026-08-26,Exited 3° conjunction zone,Sun / Ketu,2.6684180971865317,3.6858459599717435,angular degrees
+2026-08-26,Close conjunction · separation increased,Mercury / Ketu,0.42883039977346016,2.4678043652322685,angular degrees
+2026-08-27,Sign change,Moon,9,10,zero-based sign index
+2026-08-27,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2026-08-27,Close conjunction · separation decreased,Sun / Mercury,1.218041594739475,0.21056848013336094,angular degrees
+2026-08-27,Exited 3° conjunction zone,Mercury / Ketu,2.4678043652322685,4.493097515108957,angular degrees
+2026-08-28,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2026-08-28,Close conjunction · separation increased,Sun / Mercury,0.21056848013336094,0.7810064956115639,angular degrees
+2026-08-29,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2026-08-29,Nakshatra change,Mercury,9,10,zero-based nakshatra index
+2026-08-29,Close conjunction · separation increased,Sun / Mercury,0.7810064956115639,1.755220538083563,angular degrees
+2026-08-30,Sign change,Moon,10,11,zero-based sign index
+2026-08-30,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2026-08-30,Close conjunction · separation increased,Sun / Mercury,1.755220538083563,2.7109466715603503,angular degrees
+2026-08-31,Nakshatra change,Sun,9,10,zero-based nakshatra index
+2026-08-31,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2026-08-31,Exited 3° conjunction zone,Sun / Mercury,2.7109466715603503,3.64733568194049,angular degrees
+2026-09-01,Sign change,Moon,11,0,zero-based sign index
+2026-09-01,Nakshatra change,Moon,26,0,zero-based nakshatra index
+2026-09-02,Nakshatra change,Moon,0,1,zero-based nakshatra index
+2026-09-02,Nakshatra change,Mars,5,6,zero-based nakshatra index
+2026-09-02,Sign change,Venus,5,6,zero-based sign index
+2026-09-03,Sign change,Moon,0,1,zero-based sign index
+2026-09-03,Nakshatra change,Moon,1,2,zero-based nakshatra index
+2026-09-04,Nakshatra change,Moon,2,3,zero-based nakshatra index
+2026-09-05,Sign change,Moon,1,2,zero-based sign index
+2026-09-05,Nakshatra change,Moon,3,4,zero-based nakshatra index
+2026-09-05,Nakshatra change,Mercury,10,11,zero-based nakshatra index
+2026-09-06,Nakshatra change,Moon,4,5,zero-based nakshatra index
+2026-09-07,Sign change,Moon,2,3,zero-based sign index
+2026-09-07,Nakshatra change,Moon,5,6,zero-based nakshatra index
+2026-09-07,Sign change,Mercury,4,5,zero-based sign index
+2026-09-08,Nakshatra change,Moon,6,8,zero-based nakshatra index
+2026-09-09,Sign change,Moon,3,4,zero-based sign index
+2026-09-09,Nakshatra change,Moon,8,9,zero-based nakshatra index
+2026-09-10,Nakshatra change,Moon,9,10,zero-based nakshatra index
+2026-09-11,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2026-09-12,Sign change,Moon,4,5,zero-based sign index
+2026-09-12,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2026-09-12,Nakshatra change,Venus,13,14,zero-based nakshatra index
+2026-09-13,Nakshatra change,Moon,12,13,zero-based nakshatra index
+2026-09-13,Nakshatra change,Mercury,11,12,zero-based nakshatra index
+2026-09-14,Nakshatra change,Sun,10,11,zero-based nakshatra index
+2026-09-14,Sign change,Moon,5,6,zero-based sign index
+2026-09-14,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2026-09-14,Entered 3° conjunction zone,Moon / Venus,12.035188317700317,0.22999558874698778,angular degrees
+2026-09-15,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2026-09-15,Exited 3° conjunction zone,Moon / Venus,0.22999558874698778,12.215535263219294,angular degrees
+2026-09-16,Sign change,Moon,6,7,zero-based sign index
+2026-09-16,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2026-09-17,Sign change,Sun,4,5,zero-based sign index
+2026-09-18,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2026-09-18,Sign change,Mars,2,3,zero-based sign index
+2026-09-19,Sign change,Moon,7,8,zero-based sign index
+2026-09-19,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2026-09-20,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2026-09-21,Sign change,Moon,8,9,zero-based sign index
+2026-09-21,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2026-09-22,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2026-09-22,Nakshatra change,Mercury,12,13,zero-based nakshatra index
+2026-09-23,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2026-09-24,Sign change,Moon,9,10,zero-based sign index
+2026-09-24,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2026-09-24,Nakshatra change,Mars,6,7,zero-based nakshatra index
+2026-09-25,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2026-09-26,Sign change,Moon,10,11,zero-based sign index
+2026-09-26,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2026-09-26,Sign change,Mercury,5,6,zero-based sign index
+2026-09-27,Nakshatra change,Sun,11,12,zero-based nakshatra index
+2026-09-27,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2026-09-27,Entered 3° conjunction zone,Moon / Saturn,11.022286600279358,2.690226883823243,angular degrees
+2026-09-28,Sign change,Moon,11,0,zero-based sign index
+2026-09-28,Nakshatra change,Moon,26,0,zero-based nakshatra index
+2026-09-28,Exited 3° conjunction zone,Moon / Saturn,2.690226883823243,16.667724056218276,angular degrees
+2026-09-29,Nakshatra change,Moon,0,1,zero-based nakshatra index
+2026-09-30,Sign change,Moon,0,1,zero-based sign index
+2026-09-30,Nakshatra change,Moon,1,2,zero-based nakshatra index
+2026-10-01,Nakshatra change,Moon,2,3,zero-based nakshatra index
+2026-10-01,Nakshatra change,Mercury,13,14,zero-based nakshatra index
+2026-10-02,Sign change,Moon,1,2,zero-based sign index
+2026-10-02,Nakshatra change,Moon,3,4,zero-based nakshatra index
+2026-10-03,Nakshatra change,Moon,4,5,zero-based nakshatra index
+2026-10-03,Retrograde station bracket,Venus,0.030902746224392385,-0.0076510358241525765,degrees/day
+2026-10-04,Nakshatra change,Moon,5,6,zero-based nakshatra index
+2026-10-05,Sign change,Moon,2,3,zero-based sign index
+2026-10-05,Nakshatra change,Moon,6,7,zero-based nakshatra index
+2026-10-05,Entered 3° conjunction zone,Mercury / Venus,3.2820101400584463,1.9827431892908862,angular degrees
+2026-10-06,Nakshatra change,Moon,7,8,zero-based nakshatra index
+2026-10-06,Entered 3° conjunction zone,Moon / Jupiter,12.762920131214287,0.9257593263469062,angular degrees
+2026-10-06,Close conjunction · separation decreased,Mercury / Venus,1.9827431892908862,0.6702592941694547,angular degrees
+2026-10-07,Sign change,Moon,3,4,zero-based sign index
+2026-10-07,Nakshatra change,Moon,8,9,zero-based nakshatra index
+2026-10-07,Exited 3° conjunction zone,Moon / Jupiter,0.9257593263469062,14.470728064226819,angular degrees
+2026-10-07,Close conjunction · separation decreased,Mercury / Venus,0.6702592941694547,0.6538229705519143,angular degrees
+2026-10-08,Nakshatra change,Moon,9,10,zero-based nakshatra index
+2026-10-08,Close conjunction · separation increased,Mercury / Venus,0.6538229705519143,1.9874592872222365,angular degrees
+2026-10-09,Sign change,Moon,4,5,zero-based sign index
+2026-10-09,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2026-10-09,Exited 3° conjunction zone,Mercury / Venus,1.9874592872222365,3.3281260844897815,angular degrees
+2026-10-10,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2026-10-10,Nakshatra change,Saturn,26,25,zero-based nakshatra index
+2026-10-10,Entered 3° conjunction zone,Sun / Moon,14.097554782974498,1.9243466742782402,angular degrees
+2026-10-11,Nakshatra change,Sun,12,13,zero-based nakshatra index
+2026-10-11,Sign change,Moon,5,6,zero-based sign index
+2026-10-11,Nakshatra change,Moon,12,13,zero-based nakshatra index
+2026-10-11,Exited 3° conjunction zone,Sun / Moon,1.9243466742782402,10.019970985945633,angular degrees
+2026-10-12,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2026-10-13,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2026-10-13,Nakshatra change,Mercury,14,15,zero-based nakshatra index
+2026-10-14,Sign change,Moon,6,7,zero-based sign index
+2026-10-14,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2026-10-15,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2026-10-16,Sign change,Moon,7,8,zero-based sign index
+2026-10-16,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2026-10-17,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2026-10-17,Nakshatra change,Mars,7,8,zero-based nakshatra index
+2026-10-18,Sign change,Sun,5,6,zero-based sign index
+2026-10-18,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2026-10-19,Sign change,Moon,8,9,zero-based sign index
+2026-10-19,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2026-10-21,Sign change,Moon,9,10,zero-based sign index
+2026-10-21,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2026-10-22,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2026-10-22,Entered 3° conjunction zone,Sun / Venus,4.252604566296327,2.657426245357101,angular degrees
+2026-10-23,Sign change,Moon,10,11,zero-based sign index
+2026-10-23,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2026-10-23,Close conjunction · separation decreased,Sun / Venus,2.657426245357101,1.0538911575257544,angular degrees
+2026-10-24,Nakshatra change,Sun,13,14,zero-based nakshatra index
+2026-10-24,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2026-10-24,Retrograde station bracket,Mercury,0.10297162011452539,-0.026575844159752764,degrees/day
+2026-10-24,Nakshatra change,Venus,14,13,zero-based nakshatra index
+2026-10-24,Close conjunction · separation decreased,Sun / Venus,1.0538911575257544,0.5538600655270329,angular degrees
+2026-10-24,Entered 3° conjunction zone,Moon / Saturn,14.272470615109,0.6339182640390391,angular degrees
+2026-10-25,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2026-10-25,Close conjunction · separation increased,Sun / Venus,0.5538600655270329,2.161615164383875,angular degrees
+2026-10-25,Exited 3° conjunction zone,Moon / Saturn,0.6339182640390391,13.411119498655125,angular degrees
+2026-10-25,Entered 3° conjunction zone,Jupiter / Ketu,3.1218719256000895,2.9319704250632412,angular degrees
+2026-10-26,Sign change,Moon,11,0,zero-based sign index
+2026-10-26,Nakshatra change,Moon,26,0,zero-based nakshatra index
+2026-10-26,Exited 3° conjunction zone,Sun / Venus,2.161615164383875,3.7651482846282534,angular degrees
+2026-10-26,Close conjunction · separation decreased,Jupiter / Ketu,2.9319704250632412,2.7441786175900234,angular degrees
+2026-10-27,Nakshatra change,Moon,0,2,zero-based nakshatra index
+2026-10-27,Close conjunction · separation decreased,Jupiter / Ketu,2.7441786175900234,2.55852494319754,angular degrees
+2026-10-28,Sign change,Moon,0,1,zero-based sign index
+2026-10-28,Nakshatra change,Moon,2,3,zero-based nakshatra index
+2026-10-28,Close conjunction · separation decreased,Jupiter / Ketu,2.55852494319754,2.375038968480567,angular degrees
+2026-10-29,Nakshatra change,Moon,3,4,zero-based nakshatra index
+2026-10-29,Close conjunction · separation decreased,Jupiter / Ketu,2.375038968480567,2.1937515581987554,angular degrees
+2026-10-30,Sign change,Moon,1,2,zero-based sign index
+2026-10-30,Nakshatra change,Moon,4,5,zero-based nakshatra index
+2026-10-30,Close conjunction · separation decreased,Jupiter / Ketu,2.1937515581987554,2.0146948779306513,angular degrees
+2026-10-31,Nakshatra change,Moon,5,6,zero-based nakshatra index
+2026-10-31,Sign change,Jupiter,3,4,zero-based sign index
+2026-10-31,Nakshatra change,Jupiter,8,9,zero-based nakshatra index
+2026-10-31,Close conjunction · separation decreased,Jupiter / Ketu,2.0146948779306513,1.83790223207302,angular degrees
+2026-11-01,Sign change,Moon,2,3,zero-based sign index
+2026-11-01,Nakshatra change,Moon,6,7,zero-based nakshatra index
+2026-11-01,Close conjunction · separation decreased,Jupiter / Ketu,1.83790223207302,1.6561875626830442,angular degrees
+2026-11-02,Nakshatra change,Moon,7,8,zero-based nakshatra index
+2026-11-02,Entered 3° conjunction zone,Moon / Mars,13.807727706993887,0.4487738912216628,angular degrees
+2026-11-02,Close conjunction · separation decreased,Jupiter / Ketu,1.6561875626830442,1.4841239410670823,angular degrees
+2026-11-03,Sign change,Moon,3,4,zero-based sign index
+2026-11-03,Nakshatra change,Moon,8,9,zero-based nakshatra index
+2026-11-03,Nakshatra change,Mercury,15,14,zero-based nakshatra index
+2026-11-03,Entered 3° conjunction zone,Sun / Mercury,4.719039121489573,2.442688959485963,angular degrees
+2026-11-03,Exited 3° conjunction zone,Moon / Mars,0.4487738912216628,12.663521154490923,angular degrees
+2026-11-03,Close conjunction · separation decreased,Jupiter / Ketu,1.4841239410670823,1.3144295065518463,angular degrees
+2026-11-04,Nakshatra change,Moon,9,10,zero-based nakshatra index
+2026-11-04,Close conjunction · separation decreased,Sun / Mercury,2.442688959485963,0.1352259410816714,angular degrees
+2026-11-04,Close conjunction · separation decreased,Jupiter / Ketu,1.3144295065518463,1.1471390029207669,angular degrees
+2026-11-05,Sign change,Moon,4,5,zero-based sign index
+2026-11-05,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2026-11-05,Close conjunction · separation increased,Sun / Mercury,0.1352259410816714,2.1629916402702065,angular degrees
+2026-11-05,Close conjunction · separation decreased,Jupiter / Ketu,1.1471390029207669,0.982286809133484,angular degrees
+2026-11-06,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2026-11-06,Sign change,Venus,6,5,zero-based sign index
+2026-11-06,Exited 3° conjunction zone,Sun / Mercury,2.1629916402702065,4.410461945711404,angular degrees
+2026-11-06,Close conjunction · separation decreased,Jupiter / Ketu,0.982286809133484,0.8199067442816386,angular degrees
+2026-11-07,Nakshatra change,Sun,14,15,zero-based nakshatra index
+2026-11-07,Sign change,Moon,5,6,zero-based sign index
+2026-11-07,Nakshatra change,Moon,12,13,zero-based nakshatra index
+2026-11-07,Entered 3° conjunction zone,Moon / Venus,11.912546113282815,1.1743333727678191,angular degrees
+2026-11-07,Close conjunction · separation decreased,Jupiter / Ketu,0.8199067442816386,0.6600319175440745,angular degrees
+2026-11-08,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2026-11-08,Entered 3° conjunction zone,Moon / Mercury,13.669766615693334,0.017413748608760216,angular degrees
+2026-11-08,Exited 3° conjunction zone,Moon / Venus,1.1743333727678191,14.043689769728076,angular degrees
+2026-11-08,Entered 3° conjunction zone,Mars / Jupiter,3.2234555516242835,2.8488411264356728,angular degrees
+2026-11-08,Close conjunction · separation decreased,Jupiter / Ketu,0.6600319175440745,0.5026946214836698,angular degrees
+2026-11-09,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2026-11-09,Entered 3° conjunction zone,Sun / Moon,8.615860026711744,2.827338846523844,angular degrees
+2026-11-09,Exited 3° conjunction zone,Moon / Mercury,0.017413748608760216,13.302048117502409,angular degrees
+2026-11-09,Close conjunction · separation decreased,Mars / Jupiter,2.8488411264356728,2.4754617169315907,angular degrees
+2026-11-09,Entered 3° conjunction zone,Mars / Ketu,3.3515357479193426,2.823387985016666,angular degrees
+2026-11-09,Close conjunction · separation decreased,Jupiter / Ketu,0.5026946214836698,0.3479262680850752,angular degrees
+2026-11-10,Sign change,Moon,6,7,zero-based sign index
+2026-11-10,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2026-11-10,Exited 3° conjunction zone,Sun / Moon,2.827338846523844,14.094642429470468,angular degrees
+2026-11-10,Close conjunction · separation decreased,Mars / Jupiter,2.4754617169315907,2.1033607710564866,angular degrees
+2026-11-10,Close conjunction · separation decreased,Mars / Ketu,2.823387985016666,2.299118135504841,angular degrees
+2026-11-10,Close conjunction · separation decreased,Jupiter / Ketu,0.3479262680850752,0.19575736444835456,angular degrees
+2026-11-11,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2026-11-11,Close conjunction · separation decreased,Mars / Jupiter,2.1033607710564866,1.7325821427228902,angular degrees
+2026-11-11,Close conjunction · separation decreased,Mars / Ketu,2.299118135504841,1.7787996646426336,angular degrees
+2026-11-11,Close conjunction · separation decreased,Jupiter / Ketu,0.19575736444835456,0.046217521919743376,angular degrees
+2026-11-12,Sign change,Moon,7,8,zero-based sign index
+2026-11-12,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2026-11-12,Close conjunction · separation decreased,Mars / Jupiter,1.7325821427228902,1.363170296666226,angular degrees
+2026-11-12,Close conjunction · separation decreased,Mars / Ketu,1.7787996646426336,1.262505786210113,angular degrees
+2026-11-12,Close conjunction · separation increased,Jupiter / Ketu,0.046217521919743376,0.10066451045599933,angular degrees
+2026-11-13,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2026-11-13,Sign change,Mars,3,4,zero-based sign index
+2026-11-13,Nakshatra change,Mars,8,9,zero-based nakshatra index
+2026-11-13,Close conjunction · separation decreased,Mars / Jupiter,1.363170296666226,0.995170532988368,angular degrees
+2026-11-13,Close conjunction · separation decreased,Mars / Ketu,1.262505786210113,0.7503097315334344,angular degrees
+2026-11-13,Close conjunction · separation increased,Jupiter / Ketu,0.10066451045599933,0.2448608014549336,angular degrees
+2026-11-14,Direct station bracket,Mercury,-0.02255907999287878,0.1598075835198988,degrees/day
+2026-11-14,Direct station bracket,Venus,-0.019246786992472134,0.020932668320747798,degrees/day
+2026-11-14,Close conjunction · separation decreased,Mars / Jupiter,0.995170532988368,0.6286291998064826,angular degrees
+2026-11-14,Close conjunction · separation decreased,Mars / Ketu,0.7503097315334344,0.24228500524736774,angular degrees
+2026-11-14,Close conjunction · separation increased,Jupiter / Ketu,0.2448608014549336,0.38634419455900115,angular degrees
+2026-11-15,Sign change,Moon,8,9,zero-based sign index
+2026-11-15,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2026-11-15,Close conjunction · separation decreased,Mars / Jupiter,0.6286291998064826,0.2635938741408381,angular degrees
+2026-11-15,Close conjunction · separation increased,Mars / Ketu,0.24228500524736774,0.26149440083065656,angular degrees
+2026-11-15,Close conjunction · separation increased,Jupiter / Ketu,0.38634419455900115,0.5250882749714947,angular degrees
+2026-11-16,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2026-11-16,Close conjunction · separation decreased,Mars / Jupiter,0.2635938741408381,0.09988650130389942,angular degrees
+2026-11-16,Close conjunction · separation increased,Mars / Ketu,0.26149440083065656,0.7609538527758559,angular degrees
+2026-11-16,Close conjunction · separation increased,Jupiter / Ketu,0.5250882749714947,0.6610673514719565,angular degrees
+2026-11-17,Sign change,Sun,6,7,zero-based sign index
+2026-11-17,Sign change,Moon,9,10,zero-based sign index
+2026-11-17,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2026-11-17,Entered 3° conjunction zone,Moon / Rahu,11.577261159108161,0.5543118623656937,angular degrees
+2026-11-17,Close conjunction · separation increased,Mars / Jupiter,0.09988650130389942,0.46176151920690245,angular degrees
+2026-11-17,Close conjunction · separation increased,Mars / Ketu,0.7609538527758559,1.2560179700767549,angular degrees
+2026-11-17,Close conjunction · separation increased,Jupiter / Ketu,0.6610673514719565,0.7942564508698524,angular degrees
+2026-11-18,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2026-11-18,Exited 3° conjunction zone,Moon / Rahu,0.5543118623656937,12.956560762518848,angular degrees
+2026-11-18,Close conjunction · separation increased,Mars / Jupiter,0.46176151920690245,0.8219792223455897,angular degrees
+2026-11-18,Close conjunction · separation increased,Mars / Ketu,1.2560179700767549,1.7466105374455765,angular degrees
+2026-11-18,Close conjunction · separation increased,Jupiter / Ketu,0.7942564508698524,0.9246313150999868,angular degrees
+2026-11-19,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2026-11-19,Close conjunction · separation increased,Mars / Jupiter,0.8219792223455897,1.1804859793519427,angular degrees
+2026-11-19,Close conjunction · separation increased,Mars / Ketu,1.7466105374455765,2.232654365183407,angular degrees
+2026-11-19,Close conjunction · separation increased,Jupiter / Ketu,0.9246313150999868,1.0521683858314645,angular degrees
+2026-11-20,Nakshatra change,Sun,15,16,zero-based nakshatra index
+2026-11-20,Sign change,Moon,10,11,zero-based sign index
+2026-11-20,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2026-11-20,Close conjunction · separation increased,Mars / Jupiter,1.1804859793519427,1.537226255571568,angular degrees
+2026-11-20,Close conjunction · separation increased,Mars / Ketu,2.232654365183407,2.7140710053297425,angular degrees
+2026-11-20,Close conjunction · separation increased,Jupiter / Ketu,1.0521683858314645,1.1768447497581747,angular degrees
+2026-11-21,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2026-11-21,Close conjunction · separation increased,Mars / Jupiter,1.537226255571568,1.8921421825638163,angular degrees
+2026-11-21,Exited 3° conjunction zone,Mars / Ketu,2.7140710053297425,3.1907802010663318,angular degrees
+2026-11-21,Close conjunction · separation increased,Jupiter / Ketu,1.1768447497581747,1.2986380185025155,angular degrees
+2026-11-22,Sign change,Moon,11,0,zero-based sign index
+2026-11-22,Nakshatra change,Moon,26,0,zero-based nakshatra index
+2026-11-22,Sign change,Venus,5,6,zero-based sign index
+2026-11-22,Close conjunction · separation increased,Mars / Jupiter,1.8921421825638163,2.2451728429334707,angular degrees
+2026-11-22,Close conjunction · separation increased,Jupiter / Ketu,1.2986380185025155,1.417526115521241,angular degrees
+2026-11-23,Nakshatra change,Moon,0,1,zero-based nakshatra index
+2026-11-23,Close conjunction · separation increased,Mars / Jupiter,2.2451728429334707,2.596253233432094,angular degrees
+2026-11-23,Close conjunction · separation increased,Jupiter / Ketu,1.417526115521241,1.5334869687428636,angular degrees
+2026-11-24,Sign change,Moon,0,1,zero-based sign index
+2026-11-24,Nakshatra change,Moon,1,2,zero-based nakshatra index
+2026-11-24,Close conjunction · separation increased,Mars / Jupiter,2.596253233432094,2.945312986143108,angular degrees
+2026-11-24,Close conjunction · separation increased,Jupiter / Ketu,1.5334869687428636,1.6464981435333357,angular degrees
+2026-11-25,Nakshatra change,Moon,2,3,zero-based nakshatra index
+2026-11-25,Nakshatra change,Mercury,14,15,zero-based nakshatra index
+2026-11-25,Exited 3° conjunction zone,Mars / Jupiter,2.945312986143108,3.2922750842685673,angular degrees
+2026-11-25,Close conjunction · separation increased,Jupiter / Ketu,1.6464981435333357,1.7565365040970846,angular degrees
+2026-11-26,Sign change,Moon,1,2,zero-based sign index
+2026-11-26,Nakshatra change,Moon,3,5,zero-based nakshatra index
+2026-11-26,Close conjunction · separation increased,Jupiter / Ketu,1.7565365040970846,1.8635780207606558,angular degrees
+2026-11-27,Nakshatra change,Moon,5,6,zero-based nakshatra index
+2026-11-27,Close conjunction · separation increased,Jupiter / Ketu,1.8635780207606558,1.9675978140792267,angular degrees
+2026-11-28,Sign change,Moon,2,3,zero-based sign index
+2026-11-28,Nakshatra change,Moon,6,7,zero-based nakshatra index
+2026-11-28,Close conjunction · separation increased,Jupiter / Ketu,1.9675978140792267,2.0685704496656854,angular degrees
+2026-11-29,Nakshatra change,Moon,7,8,zero-based nakshatra index
+2026-11-29,Close conjunction · separation increased,Jupiter / Ketu,2.0685704496656854,2.166470405752648,angular degrees
+2026-11-30,Sign change,Moon,3,4,zero-based sign index
+2026-11-30,Nakshatra change,Moon,8,9,zero-based nakshatra index
+2026-11-30,Entered 3° conjunction zone,Moon / Mars,16.042214325026634,2.457531288515497,angular degrees
+2026-11-30,Entered 3° conjunction zone,Moon / Jupiter,11.384875193939934,2.5348635757596867,angular degrees
+2026-11-30,Close conjunction · separation increased,Jupiter / Ketu,2.166470405752648,2.261272591373654,angular degrees
+2026-12-01,Nakshatra change,Moon,9,10,zero-based nakshatra index
+2026-12-01,Exited 3° conjunction zone,Moon / Mars,2.457531288515497,10.763506111538277,angular degrees
+2026-12-01,Exited 3° conjunction zone,Moon / Jupiter,2.5348635757596867,16.088247399201578,angular degrees
+2026-12-01,Close conjunction · separation increased,Jupiter / Ketu,2.261272591373654,2.3529528109102102,angular degrees
+2026-12-02,Sign change,Moon,4,5,zero-based sign index
+2026-12-02,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2026-12-02,Sign change,Mercury,6,7,zero-based sign index
+2026-12-02,Close conjunction · separation increased,Jupiter / Ketu,2.3529528109102102,2.441488121565726,angular degrees
+2026-12-03,Nakshatra change,Sun,16,17,zero-based nakshatra index
+2026-12-03,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2026-12-03,Close conjunction · separation increased,Jupiter / Ketu,2.441488121565726,2.526857082423362,angular degrees
+2026-12-04,Nakshatra change,Moon,12,13,zero-based nakshatra index
+2026-12-04,Close conjunction · separation increased,Jupiter / Ketu,2.526857082423362,2.6090399182240844,angular degrees
+2026-12-05,Sign change,Moon,5,6,zero-based sign index
+2026-12-05,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2026-12-05,Nakshatra change,Mercury,15,16,zero-based nakshatra index
+2026-12-05,Close conjunction · separation increased,Jupiter / Ketu,2.6090399182240844,2.6880186266928376,angular degrees
+2026-12-06,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2026-12-06,Nakshatra change,Venus,13,14,zero-based nakshatra index
+2026-12-06,Sign change,Rahu,10,9,zero-based sign index
+2026-12-06,Sign change,Ketu,4,3,zero-based sign index
+2026-12-06,Nakshatra change,Ketu,9,8,zero-based nakshatra index
+2026-12-06,Close conjunction · separation increased,Jupiter / Ketu,2.6880186266928376,2.763777051656689,angular degrees
+2026-12-07,Sign change,Moon,6,7,zero-based sign index
+2026-12-07,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2026-12-07,Entered 3° conjunction zone,Moon / Mercury,13.555411868803048,2.861854006363842,angular degrees
+2026-12-07,Close conjunction · separation increased,Jupiter / Ketu,2.763777051656689,2.836300934466408,angular degrees
+2026-12-08,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2026-12-08,Exited 3° conjunction zone,Moon / Mercury,2.861854006363842,7.699537657138194,angular degrees
+2026-12-08,Close conjunction · separation increased,Jupiter / Ketu,2.836300934466408,2.9055779480333968,angular degrees
+2026-12-09,Close conjunction · separation increased,Jupiter / Ketu,2.9055779480333968,2.971597713890219,angular degrees
+2026-12-10,Sign change,Moon,7,8,zero-based sign index
+2026-12-10,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2026-12-10,Exited 3° conjunction zone,Jupiter / Ketu,2.971597713890219,3.034351803812797,angular degrees
+2026-12-11,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2026-12-11,Direct station bracket,Saturn,-0.0008027665744315084,0.0010283181321837018,degrees/day
+2026-12-12,Sign change,Moon,8,9,zero-based sign index
+2026-12-12,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2026-12-13,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2026-12-13,Nakshatra change,Mercury,16,17,zero-based nakshatra index
+2026-12-13,Retrograde station bracket,Jupiter,0.0016374610930961014,-0.0016532390441310392,degrees/day
+2026-12-14,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2026-12-14,Entered 3° conjunction zone,Moon / Rahu,13.528224230051364,1.577955000938232,angular degrees
+2026-12-15,Sign change,Moon,9,10,zero-based sign index
+2026-12-15,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2026-12-15,Exited 3° conjunction zone,Moon / Rahu,1.577955000938232,10.5298035460562,angular degrees
+2026-12-16,Sign change,Sun,7,8,zero-based sign index
+2026-12-16,Nakshatra change,Sun,17,18,zero-based nakshatra index
+2026-12-16,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2026-12-17,Sign change,Moon,10,11,zero-based sign index
+2026-12-17,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2026-12-18,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2026-12-19,Sign change,Moon,11,0,zero-based sign index
+2026-12-19,Nakshatra change,Moon,26,0,zero-based nakshatra index
+2026-12-19,Nakshatra change,Mars,9,10,zero-based nakshatra index
+2026-12-20,Nakshatra change,Moon,0,1,zero-based nakshatra index
+2026-12-21,Nakshatra change,Moon,1,2,zero-based nakshatra index
+2026-12-22,Sign change,Moon,0,1,zero-based sign index
+2026-12-22,Nakshatra change,Moon,2,3,zero-based nakshatra index
+2026-12-22,Sign change,Mercury,7,8,zero-based sign index
+2026-12-22,Nakshatra change,Mercury,17,18,zero-based nakshatra index
+2026-12-22,Nakshatra change,Venus,14,15,zero-based nakshatra index
+2026-12-23,Sign change,Moon,1,2,zero-based sign index
+2026-12-23,Nakshatra change,Moon,3,4,zero-based nakshatra index
+2026-12-24,Nakshatra change,Moon,4,5,zero-based nakshatra index
+2026-12-25,Sign change,Moon,2,3,zero-based sign index
+2026-12-25,Nakshatra change,Moon,5,6,zero-based nakshatra index
+2026-12-26,Nakshatra change,Moon,6,7,zero-based nakshatra index
+2026-12-27,Sign change,Moon,3,4,zero-based sign index
+2026-12-27,Nakshatra change,Moon,7,9,zero-based nakshatra index
+2026-12-27,Entered 3° conjunction zone,Sun / Mercury,3.535688443070285,2.974562365615384,angular degrees
+2026-12-27,Entered 3° conjunction zone,Moon / Jupiter,16.884886411621892,2.1932987674711057,angular degrees
+2026-12-27,Entered 3° conjunction zone,Moon / Ketu,13.290383294214962,1.408842675216647,angular degrees
+2026-12-28,Nakshatra change,Moon,9,10,zero-based nakshatra index
+2026-12-28,Close conjunction · separation decreased,Sun / Mercury,2.974562365615384,2.4092523385819504,angular degrees
+2026-12-28,Entered 3° conjunction zone,Moon / Mars,14.764754455820821,0.7046906390313552,angular degrees
+2026-12-28,Exited 3° conjunction zone,Moon / Jupiter,2.1932987674711057,12.071953159493205,angular degrees
+2026-12-28,Exited 3° conjunction zone,Moon / Ketu,1.408842675216647,15.678585167224924,angular degrees
+2026-12-29,Nakshatra change,Sun,18,19,zero-based nakshatra index
+2026-12-29,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2026-12-29,Close conjunction · separation decreased,Sun / Mercury,2.4092523385819504,1.8395010926248005,angular degrees
+2026-12-29,Exited 3° conjunction zone,Moon / Mars,0.7046906390313552,12.91835809862323,angular degrees
+2026-12-30,Sign change,Moon,4,5,zero-based sign index
+2026-12-30,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2026-12-30,Nakshatra change,Mercury,18,19,zero-based nakshatra index
+2026-12-30,Close conjunction · separation decreased,Sun / Mercury,1.8395010926248005,1.2650500228659212,angular degrees
+2026-12-31,Nakshatra change,Moon,12,13,zero-based nakshatra index
+2026-12-31,Close conjunction · separation decreased,Sun / Mercury,1.2650500228659212,0.6856428306203952,angular degrees
+2027-01-01,Sign change,Moon,5,6,zero-based sign index
+2027-01-01,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2027-01-01,Close conjunction · separation decreased,Sun / Mercury,0.6856428306203952,0.10103152081205735,angular degrees
+2027-01-02,Sign change,Venus,6,7,zero-based sign index
+2027-01-02,Close conjunction · separation increased,Sun / Mercury,0.10103152081205735,0.4890169006615679,angular degrees
+2027-01-03,Sign change,Moon,6,7,zero-based sign index
+2027-01-03,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2027-01-03,Close conjunction · separation increased,Sun / Mercury,0.4890169006615679,1.0847197594537192,angular degrees
+2027-01-03,Entered 3° conjunction zone,Moon / Venus,11.227845115327682,0.05643567098945823,angular degrees
+2027-01-04,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2027-01-04,Close conjunction · separation increased,Sun / Mercury,1.0847197594537192,1.6862765356747786,angular degrees
+2027-01-04,Exited 3° conjunction zone,Moon / Venus,0.05643567098945823,10.959753030766933,angular degrees
+2027-01-05,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2027-01-05,Nakshatra change,Venus,15,16,zero-based nakshatra index
+2027-01-05,Close conjunction · separation increased,Sun / Mercury,1.6862765356747786,2.2938604295875393,angular degrees
+2027-01-06,Sign change,Moon,7,8,zero-based sign index
+2027-01-06,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2027-01-06,Close conjunction · separation increased,Sun / Mercury,2.2938604295875393,2.907610079665801,angular degrees
+2027-01-07,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2027-01-07,Exited 3° conjunction zone,Sun / Mercury,2.907610079665801,3.5276215094480676,angular degrees
+2027-01-08,Sign change,Moon,8,9,zero-based sign index
+2027-01-08,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2027-01-08,Nakshatra change,Mercury,19,20,zero-based nakshatra index
+2027-01-09,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2027-01-10,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2027-01-10,Retrograde station bracket,Mars,0.012665683577437489,-6.323818436393559e-06,degrees/day
+2027-01-10,Sign change,Mercury,8,9,zero-based sign index
+2027-01-11,Nakshatra change,Sun,19,20,zero-based nakshatra index
+2027-01-11,Sign change,Moon,9,10,zero-based sign index
+2027-01-11,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2027-01-13,Sign change,Moon,10,11,zero-based sign index
+2027-01-13,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2027-01-14,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2027-01-14,Entered 3° conjunction zone,Moon / Saturn,13.232654762958077,0.6665812481912781,angular degrees
+2027-01-15,Sign change,Sun,8,9,zero-based sign index
+2027-01-15,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2027-01-15,Exited 3° conjunction zone,Moon / Saturn,0.6665812481912781,12.234391765146142,angular degrees
+2027-01-16,Sign change,Moon,11,0,zero-based sign index
+2027-01-16,Nakshatra change,Moon,26,0,zero-based nakshatra index
+2027-01-16,Nakshatra change,Mercury,20,21,zero-based nakshatra index
+2027-01-17,Nakshatra change,Moon,0,1,zero-based nakshatra index
+2027-01-18,Sign change,Moon,0,1,zero-based sign index
+2027-01-18,Nakshatra change,Moon,1,2,zero-based nakshatra index
+2027-01-18,Nakshatra change,Venus,16,17,zero-based nakshatra index
+2027-01-19,Nakshatra change,Moon,2,3,zero-based nakshatra index
+2027-01-19,Entered 3° conjunction zone,Jupiter / Ketu,3.033017836140516,2.9781702741607887,angular degrees
+2027-01-20,Sign change,Moon,1,2,zero-based sign index
+2027-01-20,Nakshatra change,Moon,3,5,zero-based nakshatra index
+2027-01-20,Close conjunction · separation decreased,Jupiter / Ketu,2.9781702741607887,2.9213158737686626,angular degrees
+2027-01-21,Nakshatra change,Moon,5,6,zero-based nakshatra index
+2027-01-21,Close conjunction · separation decreased,Jupiter / Ketu,2.9213158737686626,2.86252729126943,angular degrees
+2027-01-22,Sign change,Moon,2,3,zero-based sign index
+2027-01-22,Nakshatra change,Moon,6,7,zero-based nakshatra index
+2027-01-22,Close conjunction · separation decreased,Jupiter / Ketu,2.86252729126943,2.8018774223664877,angular degrees
+2027-01-23,Nakshatra change,Moon,7,8,zero-based nakshatra index
+2027-01-23,Close conjunction · separation decreased,Jupiter / Ketu,2.8018774223664877,2.739439733168865,angular degrees
+2027-01-24,Nakshatra change,Sun,20,21,zero-based nakshatra index
+2027-01-24,Sign change,Moon,3,4,zero-based sign index
+2027-01-24,Nakshatra change,Moon,8,9,zero-based nakshatra index
+2027-01-24,Nakshatra change,Mercury,21,22,zero-based nakshatra index
+2027-01-24,Entered 3° conjunction zone,Mercury / Rahu,4.375412563899545,2.685687597708238,angular degrees
+2027-01-24,Close conjunction · separation decreased,Jupiter / Ketu,2.739439733168865,2.6752888378210855,angular degrees
+2027-01-25,Nakshatra change,Moon,9,10,zero-based nakshatra index
+2027-01-25,Sign change,Jupiter,4,3,zero-based sign index
+2027-01-25,Nakshatra change,Jupiter,9,8,zero-based nakshatra index
+2027-01-25,Close conjunction · separation decreased,Mercury / Rahu,2.685687597708238,1.0184176589519893,angular degrees
+2027-01-25,Close conjunction · separation decreased,Jupiter / Ketu,2.6752888378210855,2.609501154473719,angular degrees
+2027-01-26,Sign change,Moon,4,5,zero-based sign index
+2027-01-26,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2027-01-26,Close conjunction · separation decreased,Mercury / Rahu,1.0184176589519893,0.6205277331764592,angular degrees
+2027-01-26,Close conjunction · separation decreased,Jupiter / Ketu,2.609501154473719,2.542155450630162,angular degrees
+2027-01-27,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2027-01-27,Close conjunction · separation increased,Mercury / Rahu,0.6205277331764592,2.224389684359039,angular degrees
+2027-01-27,Close conjunction · separation decreased,Jupiter / Ketu,2.542155450630162,2.473333162369272,angular degrees
+2027-01-28,Sign change,Moon,5,6,zero-based sign index
+2027-01-28,Nakshatra change,Moon,12,13,zero-based nakshatra index
+2027-01-28,Sign change,Mercury,9,10,zero-based sign index
+2027-01-28,Exited 3° conjunction zone,Mercury / Rahu,2.224389684359039,3.7854554269283653,angular degrees
+2027-01-28,Close conjunction · separation decreased,Jupiter / Ketu,2.473333162369272,2.4031184749992462,angular degrees
+2027-01-29,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2027-01-29,Close conjunction · separation decreased,Jupiter / Ketu,2.4031184749992462,2.331598226712913,angular degrees
+2027-01-30,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2027-01-30,Sign change,Venus,7,8,zero-based sign index
+2027-01-30,Nakshatra change,Venus,17,18,zero-based nakshatra index
+2027-01-30,Close conjunction · separation decreased,Jupiter / Ketu,2.331598226712913,2.2588617147399646,angular degrees
+2027-01-31,Sign change,Moon,6,7,zero-based sign index
+2027-01-31,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2027-01-31,Nakshatra change,Mars,10,9,zero-based nakshatra index
+2027-01-31,Close conjunction · separation decreased,Jupiter / Ketu,2.2588617147399646,2.1850004704845105,angular degrees
+2027-02-01,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2027-02-01,Close conjunction · separation decreased,Jupiter / Ketu,2.1850004704845105,2.110108039924853,angular degrees
+2027-02-02,Sign change,Moon,7,8,zero-based sign index
+2027-02-02,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2027-02-02,Nakshatra change,Mercury,22,23,zero-based nakshatra index
+2027-02-02,Entered 3° conjunction zone,Moon / Venus,10.754019622849228,0.03904613683232583,angular degrees
+2027-02-02,Close conjunction · separation decreased,Jupiter / Ketu,2.110108039924853,2.0342797844225515,angular degrees
+2027-02-03,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2027-02-03,Exited 3° conjunction zone,Moon / Venus,0.03904613683232583,10.623802891095579,angular degrees
+2027-02-03,Close conjunction · separation decreased,Jupiter / Ketu,2.0342797844225515,1.9576127005384478,angular degrees
+2027-02-04,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2027-02-04,Close conjunction · separation decreased,Jupiter / Ketu,1.9576127005384478,1.8802052490274264,angular degrees
+2027-02-05,Sign change,Moon,8,9,zero-based sign index
+2027-02-05,Close conjunction · separation decreased,Jupiter / Ketu,1.8802052490274264,1.8021571796280114,angular degrees
+2027-02-06,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2027-02-06,Entered 3° conjunction zone,Sun / Moon,12.270402755428563,1.3438101379050522,angular degrees
+2027-02-06,Close conjunction · separation decreased,Jupiter / Ketu,1.8021571796280114,1.7235693408252928,angular degrees
+2027-02-07,Nakshatra change,Sun,21,22,zero-based nakshatra index
+2027-02-07,Sign change,Moon,9,10,zero-based sign index
+2027-02-07,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2027-02-07,Exited 3° conjunction zone,Sun / Moon,1.3438101379050522,9.698919861092236,angular degrees
+2027-02-07,Entered 3° conjunction zone,Sun / Rahu,3.406385352860866,2.339701811996747,angular degrees
+2027-02-07,Close conjunction · separation decreased,Jupiter / Ketu,1.7235693408252928,1.6445434632278193,angular degrees
+2027-02-08,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2027-02-08,Nakshatra change,Saturn,25,26,zero-based nakshatra index
+2027-02-08,Close conjunction · separation decreased,Sun / Rahu,2.339701811996747,1.273369672195031,angular degrees
+2027-02-08,Close conjunction · separation decreased,Jupiter / Ketu,1.6445434632278193,1.5651819151205473,angular degrees
+2027-02-09,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2027-02-09,Close conjunction · separation decreased,Sun / Rahu,1.273369672195031,0.20741174418526498,angular degrees
+2027-02-09,Close conjunction · separation decreased,Jupiter / Ketu,1.5651819151205473,1.485587429172483,angular degrees
+2027-02-10,Sign change,Moon,10,11,zero-based sign index
+2027-02-10,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2027-02-10,Retrograde station bracket,Mercury,0.03462495722874417,-0.14618835623868973,degrees/day
+2027-02-10,Nakshatra change,Venus,18,19,zero-based nakshatra index
+2027-02-10,Close conjunction · separation increased,Sun / Rahu,0.20741174418526498,0.8581496251364342,angular degrees
+2027-02-10,Close conjunction · separation decreased,Jupiter / Ketu,1.485587429172483,1.405862806668324,angular degrees
+2027-02-11,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2027-02-11,Close conjunction · separation increased,Sun / Rahu,0.8581496251364342,1.923293074749381,angular degrees
+2027-02-11,Close conjunction · separation decreased,Jupiter / Ketu,1.405862806668324,1.3261106047992826,angular degrees
+2027-02-12,Sign change,Moon,11,0,zero-based sign index
+2027-02-12,Nakshatra change,Moon,26,0,zero-based nakshatra index
+2027-02-12,Close conjunction · separation increased,Sun / Rahu,1.923293074749381,2.987998803025107,angular degrees
+2027-02-12,Close conjunction · separation decreased,Jupiter / Ketu,1.3261106047992826,1.2464328122910047,angular degrees
+2027-02-13,Sign change,Sun,9,10,zero-based sign index
+2027-02-13,Nakshatra change,Moon,0,1,zero-based nakshatra index
+2027-02-13,Exited 3° conjunction zone,Sun / Rahu,2.987998803025107,4.052249202153689,angular degrees
+2027-02-13,Close conjunction · separation decreased,Jupiter / Ketu,1.2464328122910047,1.16693051504501,angular degrees
+2027-02-14,Sign change,Moon,0,1,zero-based sign index
+2027-02-14,Nakshatra change,Moon,1,2,zero-based nakshatra index
+2027-02-14,Close conjunction · separation decreased,Jupiter / Ketu,1.16693051504501,1.0877035548028289,angular degrees
+2027-02-15,Nakshatra change,Moon,2,3,zero-based nakshatra index
+2027-02-15,Close conjunction · separation decreased,Jupiter / Ketu,1.0877035548028289,1.0088501880082958,angular degrees
+2027-02-16,Sign change,Moon,1,2,zero-based sign index
+2027-02-16,Nakshatra change,Moon,3,4,zero-based nakshatra index
+2027-02-16,Close conjunction · separation decreased,Jupiter / Ketu,1.0088501880082958,0.9304667688974178,angular degrees
+2027-02-17,Nakshatra change,Moon,4,5,zero-based nakshatra index
+2027-02-17,Entered 3° conjunction zone,Sun / Mercury,4.507820244848972,2.4428637932470565,angular degrees
+2027-02-17,Close conjunction · separation decreased,Jupiter / Ketu,0.9304667688974178,0.852647501079673,angular degrees
+2027-02-18,Sign change,Moon,2,3,zero-based sign index
+2027-02-18,Nakshatra change,Moon,5,6,zero-based nakshatra index
+2027-02-18,Nakshatra change,Mercury,23,22,zero-based nakshatra index
+2027-02-18,Close conjunction · separation decreased,Sun / Mercury,2.4428637932470565,0.3249181895007496,angular degrees
+2027-02-18,Close conjunction · separation decreased,Jupiter / Ketu,0.852647501079673,0.7754843264173132,angular degrees
+2027-02-19,Nakshatra change,Moon,6,7,zero-based nakshatra index
+2027-02-19,Close conjunction · separation increased,Sun / Mercury,0.3249181895007496,1.816051559136099,angular degrees
+2027-02-19,Close conjunction · separation decreased,Jupiter / Ketu,0.7754843264173132,0.6990670163067989,angular degrees
+2027-02-20,Nakshatra change,Sun,22,23,zero-based nakshatra index
+2027-02-20,Sign change,Moon,3,4,zero-based sign index
+2027-02-20,Nakshatra change,Moon,7,9,zero-based nakshatra index
+2027-02-20,Exited 3° conjunction zone,Sun / Mercury,1.816051559136099,3.9507252703915583,angular degrees
+2027-02-20,Close conjunction · separation decreased,Jupiter / Ketu,0.6990670163067989,0.6234834964266156,angular degrees
+2027-02-21,Nakshatra change,Moon,9,10,zero-based nakshatra index
+2027-02-21,Close conjunction · separation decreased,Jupiter / Ketu,0.6234834964266156,0.5488203543715144,angular degrees
+2027-02-22,Sign change,Moon,4,5,zero-based sign index
+2027-02-22,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2027-02-22,Nakshatra change,Venus,19,20,zero-based nakshatra index
+2027-02-22,Close conjunction · separation decreased,Jupiter / Ketu,0.5488203543715144,0.47516340480729014,angular degrees
+2027-02-23,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2027-02-23,Close conjunction · separation decreased,Jupiter / Ketu,0.47516340480729014,0.4025981563837604,angular degrees
+2027-02-24,Nakshatra change,Moon,12,13,zero-based nakshatra index
+2027-02-24,Sign change,Mercury,10,9,zero-based sign index
+2027-02-24,Sign change,Venus,8,9,zero-based sign index
+2027-02-24,Close conjunction · separation decreased,Jupiter / Ketu,0.4025981563837604,0.3312100702191856,angular degrees
+2027-02-25,Sign change,Moon,5,6,zero-based sign index
+2027-02-25,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2027-02-25,Close conjunction · separation decreased,Jupiter / Ketu,0.3312100702191856,0.26108458716350924,angular degrees
+2027-02-26,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2027-02-26,Entered 3° conjunction zone,Mercury / Rahu,3.0933679576983195,2.5031709787967884,angular degrees
+2027-02-26,Close conjunction · separation decreased,Jupiter / Ketu,0.26108458716350924,0.19230697560578847,angular degrees
+2027-02-27,Sign change,Moon,6,7,zero-based sign index
+2027-02-27,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2027-02-27,Close conjunction · separation decreased,Mercury / Rahu,2.5031709787967884,2.032016568061522,angular degrees
+2027-02-27,Close conjunction · separation decreased,Jupiter / Ketu,0.19230697560578847,0.12496208140589715,angular degrees
+2027-02-28,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2027-02-28,Close conjunction · separation decreased,Mercury / Rahu,2.032016568061522,1.6815317888040227,angular degrees
+2027-02-28,Close conjunction · separation decreased,Jupiter / Ketu,0.12496208140589715,0.05913405471255828,angular degrees
+2027-03-01,Sign change,Moon,7,8,zero-based sign index
+2027-03-01,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2027-03-01,Close conjunction · separation decreased,Mercury / Rahu,1.6815317888040227,1.4509412165548383,angular degrees
+2027-03-01,Close conjunction · separation decreased,Jupiter / Ketu,0.05913405471255828,0.005093901658142386,angular degrees
+2027-03-02,Close conjunction · separation decreased,Mercury / Rahu,1.4509412165548383,1.3376208907110367,angular degrees
+2027-03-02,Close conjunction · separation increased,Jupiter / Ketu,0.005093901658142386,0.06763974140494611,angular degrees
+2027-03-03,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2027-03-03,Direct station bracket,Mercury,-0.10885814257907472,0.002107243283475766,degrees/day
+2027-03-03,Close conjunction · separation decreased,Mercury / Rahu,1.3376208907110367,1.3375977607531695,angular degrees
+2027-03-03,Close conjunction · separation increased,Jupiter / Ketu,0.06763974140494611,0.12842274376407659,angular degrees
+2027-03-04,Sign change,Moon,8,9,zero-based sign index
+2027-03-04,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2027-03-04,Close conjunction · separation increased,Mercury / Rahu,1.3375977607531695,1.4459775067218743,angular degrees
+2027-03-04,Close conjunction · separation increased,Jupiter / Ketu,0.12842274376407659,0.18736365171423586,angular degrees
+2027-03-05,Nakshatra change,Sun,23,24,zero-based nakshatra index
+2027-03-05,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2027-03-05,Nakshatra change,Venus,20,21,zero-based nakshatra index
+2027-03-05,Close conjunction · separation increased,Mercury / Rahu,1.4459775067218743,1.6572958343950859,angular degrees
+2027-03-05,Close conjunction · separation increased,Jupiter / Ketu,0.18736365171423586,0.24438479694947546,angular degrees
+2027-03-06,Sign change,Moon,9,10,zero-based sign index
+2027-03-06,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2027-03-06,Close conjunction · separation increased,Mercury / Rahu,1.6572958343950859,1.9657964558875847,angular degrees
+2027-03-06,Close conjunction · separation increased,Jupiter / Ketu,0.24438479694947546,0.2994102306398645,angular degrees
+2027-03-07,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2027-03-07,Close conjunction · separation increased,Mercury / Rahu,1.9657964558875847,2.3656435456352938,angular degrees
+2027-03-07,Close conjunction · separation increased,Jupiter / Ketu,0.2994102306398645,0.35236587365261585,angular degrees
+2027-03-08,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2027-03-08,Entered 3° conjunction zone,Sun / Moon,9.772235144085357,1.6897628892033936,angular degrees
+2027-03-08,Close conjunction · separation increased,Mercury / Rahu,2.3656435456352938,2.8510784621644234,angular degrees
+2027-03-08,Close conjunction · separation increased,Jupiter / Ketu,0.35236587365261585,0.40317970076375786,angular degrees
+2027-03-09,Sign change,Moon,10,11,zero-based sign index
+2027-03-09,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2027-03-09,Exited 3° conjunction zone,Sun / Moon,1.6897628892033936,13.382198373382948,angular degrees
+2027-03-09,Exited 3° conjunction zone,Mercury / Rahu,2.8510784621644234,3.416530838195854,angular degrees
+2027-03-09,Close conjunction · separation increased,Jupiter / Ketu,0.40317970076375786,0.4517819600206394,angular degrees
+2027-03-10,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2027-03-10,Sign change,Mars,4,3,zero-based sign index
+2027-03-10,Nakshatra change,Mars,9,8,zero-based nakshatra index
+2027-03-10,Entered 3° conjunction zone,Moon / Saturn,11.953297836405682,0.8546505014523973,angular degrees
+2027-03-10,Close conjunction · separation increased,Jupiter / Ketu,0.4517819600206394,0.49810542220120624,angular degrees
+2027-03-11,Sign change,Moon,11,0,zero-based sign index
+2027-03-11,Nakshatra change,Moon,26,0,zero-based nakshatra index
+2027-03-11,Exited 3° conjunction zone,Moon / Saturn,0.8546505014523973,13.890417075025994,angular degrees
+2027-03-11,Close conjunction · separation increased,Jupiter / Ketu,0.49810542220120624,0.5420856443934099,angular degrees
+2027-03-12,Nakshatra change,Moon,0,1,zero-based nakshatra index
+2027-03-12,Sign change,Mercury,9,10,zero-based sign index
+2027-03-12,Close conjunction · separation increased,Jupiter / Ketu,0.5420856443934099,0.5836612267214605,angular degrees
+2027-03-13,Sign change,Moon,0,1,zero-based sign index
+2027-03-13,Nakshatra change,Moon,1,2,zero-based nakshatra index
+2027-03-13,Close conjunction · separation increased,Jupiter / Ketu,0.5836612267214605,0.6227740387528229,angular degrees
+2027-03-14,Nakshatra change,Moon,2,3,zero-based nakshatra index
+2027-03-14,Close conjunction · separation increased,Jupiter / Ketu,0.6227740387528229,0.6578955312677408,angular degrees
+2027-03-15,Sign change,Sun,10,11,zero-based sign index
+2027-03-15,Nakshatra change,Moon,3,4,zero-based nakshatra index
+2027-03-15,Close conjunction · separation increased,Jupiter / Ketu,0.6578955312677408,0.6920303130571028,angular degrees
+2027-03-15,Entered 3° conjunction zone,Venus / Rahu,3.229732955020836,1.9789989793828227,angular degrees
+2027-03-16,Sign change,Moon,1,2,zero-based sign index
+2027-03-16,Nakshatra change,Moon,4,5,zero-based nakshatra index
+2027-03-16,Nakshatra change,Venus,21,22,zero-based nakshatra index
+2027-03-16,Close conjunction · separation increased,Jupiter / Ketu,0.6920303130571028,0.7235509030149387,angular degrees
+2027-03-16,Close conjunction · separation decreased,Venus / Rahu,1.9789989793828227,0.7276653908115804,angular degrees
+2027-03-17,Nakshatra change,Moon,5,6,zero-based nakshatra index
+2027-03-17,Close conjunction · separation increased,Jupiter / Ketu,0.7235509030149387,0.7524131664580409,angular degrees
+2027-03-17,Close conjunction · separation decreased,Venus / Rahu,0.7276653908115804,0.5242576026519146,angular degrees
+2027-03-18,Nakshatra change,Sun,24,25,zero-based nakshatra index
+2027-03-18,Sign change,Moon,2,3,zero-based sign index
+2027-03-18,Nakshatra change,Moon,6,7,zero-based nakshatra index
+2027-03-18,Close conjunction · separation increased,Jupiter / Ketu,0.7524131664580409,0.7785763397190522,angular degrees
+2027-03-18,Close conjunction · separation increased,Venus / Rahu,0.5242576026519146,1.7767632109458873,angular degrees
+2027-03-19,Nakshatra change,Moon,7,8,zero-based nakshatra index
+2027-03-19,Nakshatra change,Mercury,22,23,zero-based nakshatra index
+2027-03-19,Entered 3° conjunction zone,Moon / Mars,17.19639638889157,2.599654148433615,angular degrees
+2027-03-19,Entered 3° conjunction zone,Moon / Jupiter,13.0253472705474,1.4737121436078269,angular degrees
+2027-03-19,Entered 3° conjunction zone,Moon / Ketu,13.803923610266452,0.6717094100474696,angular degrees
+2027-03-19,Close conjunction · separation increased,Jupiter / Ketu,0.7785763397190522,0.8020027335603572,angular degrees
+2027-03-19,Exited 3° conjunction zone,Venus / Rahu,1.7767632109458873,3.029847325301944,angular degrees
+2027-03-20,Sign change,Moon,3,4,zero-based sign index
+2027-03-20,Nakshatra change,Moon,8,9,zero-based nakshatra index
+2027-03-20,Exited 3° conjunction zone,Moon / Mars,2.599654148433615,11.980374180022409,angular degrees
+2027-03-20,Exited 3° conjunction zone,Moon / Jupiter,1.4737121436078269,15.966318289217043,angular degrees
+2027-03-20,Exited 3° conjunction zone,Moon / Ketu,0.6717094100474696,15.143660975011471,angular degrees
+2027-03-20,Close conjunction · separation increased,Jupiter / Ketu,0.8020027335603572,0.8226573142055713,angular degrees
+2027-03-21,Nakshatra change,Moon,9,10,zero-based nakshatra index
+2027-03-21,Close conjunction · separation increased,Jupiter / Ketu,0.8226573142055713,0.8405072025063873,angular degrees
+2027-03-22,Sign change,Moon,4,5,zero-based sign index
+2027-03-22,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2027-03-22,Sign change,Venus,9,10,zero-based sign index
+2027-03-22,Entered 3° conjunction zone,Mars / Ketu,3.0682603942275364,2.986282772764298,angular degrees
+2027-03-22,Close conjunction · separation increased,Jupiter / Ketu,0.8405072025063873,0.8555211672334053,angular degrees
+2027-03-23,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2027-03-23,Close conjunction · separation decreased,Mars / Ketu,2.986282772764298,2.917336677860021,angular degrees
+2027-03-23,Close conjunction · separation increased,Jupiter / Ketu,0.8555211672334053,0.8676692023084343,angular degrees
+2027-03-24,Sign change,Moon,5,6,zero-based sign index
+2027-03-24,Nakshatra change,Moon,12,13,zero-based nakshatra index
+2027-03-24,Close conjunction · separation decreased,Mars / Ketu,2.917336677860021,2.8613920039758796,angular degrees
+2027-03-24,Close conjunction · separation increased,Jupiter / Ketu,0.8676692023084343,0.8769222598225497,angular degrees
+2027-03-25,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2027-03-25,Close conjunction · separation decreased,Mars / Ketu,2.8613920039758796,2.818407480570613,angular degrees
+2027-03-25,Close conjunction · separation increased,Jupiter / Ketu,0.8769222598225497,0.8832521594679292,angular degrees
+2027-03-26,Sign change,Moon,6,7,zero-based sign index
+2027-03-26,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2027-03-26,Close conjunction · separation decreased,Mars / Ketu,2.818407480570613,2.788331410174692,angular degrees
+2027-03-26,Close conjunction · separation increased,Jupiter / Ketu,0.8832521594679292,0.886631646702881,angular degrees
+2027-03-27,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2027-03-27,Nakshatra change,Venus,22,23,zero-based nakshatra index
+2027-03-27,Close conjunction · separation decreased,Mars / Ketu,2.788331410174692,2.7711018263393044,angular degrees
+2027-03-27,Close conjunction · separation increased,Jupiter / Ketu,0.886631646702881,0.8870345396063612,angular degrees
+2027-03-28,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2027-03-28,Close conjunction · separation decreased,Mars / Ketu,2.7711018263393044,2.7666464478129456,angular degrees
+2027-03-28,Close conjunction · separation decreased,Jupiter / Ketu,0.8870345396063612,0.8844359036978631,angular degrees
+2027-03-29,Sign change,Moon,7,8,zero-based sign index
+2027-03-29,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2027-03-29,Close conjunction · separation increased,Mars / Ketu,2.7666464478129456,2.7748826932681823,angular degrees
+2027-03-29,Close conjunction · separation decreased,Jupiter / Ketu,0.8844359036978631,0.8788122100963847,angular degrees
+2027-03-30,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2027-03-30,Nakshatra change,Mercury,23,24,zero-based nakshatra index
+2027-03-30,Close conjunction · separation increased,Mars / Ketu,2.7748826932681823,2.7957179006506294,angular degrees
+2027-03-30,Close conjunction · separation decreased,Jupiter / Ketu,0.8788122100963847,0.8701414538909376,angular degrees
+2027-03-31,Sign change,Moon,8,9,zero-based sign index
+2027-03-31,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2027-03-31,Close conjunction · separation increased,Mars / Ketu,2.7957179006506294,2.829049764141473,angular degrees
+2027-03-31,Close conjunction · separation decreased,Jupiter / Ketu,0.8701414538909376,0.858403229900432,angular degrees
+2027-04-01,Nakshatra change,Sun,25,26,zero-based nakshatra index
+2027-04-01,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2027-04-01,Close conjunction · separation increased,Mars / Ketu,2.829049764141473,2.87476693716485,angular degrees
+2027-04-01,Close conjunction · separation decreased,Jupiter / Ketu,0.858403229900432,0.8435787739144871,angular degrees
+2027-04-02,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2027-04-02,Direct station bracket,Mars,-0.0010909362178033052,0.01110084609235198,degrees/day
+2027-04-02,Entered 3° conjunction zone,Moon / Rahu,9.819238260974316,2.1908685553656824,angular degrees
+2027-04-02,Close conjunction · separation increased,Mars / Ketu,2.87476693716485,2.9327497155290985,angular degrees
+2027-04-02,Close conjunction · separation decreased,Jupiter / Ketu,0.8435787739144871,0.8256509852624276,angular degrees
+2027-04-03,Sign change,Moon,9,10,zero-based sign index
+2027-04-03,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2027-04-03,Exited 3° conjunction zone,Moon / Rahu,2.1908685553656824,14.39070845772494,angular degrees
+2027-04-03,Exited 3° conjunction zone,Mars / Ketu,2.9327497155290985,3.002870677550618,angular degrees
+2027-04-03,Close conjunction · separation decreased,Jupiter / Ketu,0.8256509852624276,0.8046044504884549,angular degrees
+2027-04-04,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2027-04-04,Entered 3° conjunction zone,Sun / Saturn,3.625692592461519,2.7657931853470927,angular degrees
+2027-04-04,Close conjunction · separation decreased,Jupiter / Ketu,0.8046044504884549,0.7804254877191852,angular degrees
+2027-04-05,Sign change,Moon,10,11,zero-based sign index
+2027-04-05,Sign change,Mercury,10,11,zero-based sign index
+2027-04-05,Close conjunction · separation decreased,Sun / Saturn,2.7657931853470927,1.9064853082797981,angular degrees
+2027-04-05,Close conjunction · separation decreased,Jupiter / Ketu,0.7804254877191852,0.7531022287751057,angular degrees
+2027-04-06,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2027-04-06,Close conjunction · separation decreased,Sun / Saturn,1.9064853082797981,1.0477579495543523,angular degrees
+2027-04-06,Close conjunction · separation decreased,Jupiter / Ketu,0.7531022287751057,0.722624750240584,angular degrees
+2027-04-07,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2027-04-07,Nakshatra change,Venus,23,24,zero-based nakshatra index
+2027-04-07,Close conjunction · separation decreased,Sun / Saturn,1.0477579495543523,0.18960187066909384,angular degrees
+2027-04-07,Close conjunction · separation decreased,Jupiter / Ketu,0.722624750240584,0.688985250847054,angular degrees
+2027-04-08,Sign change,Moon,11,0,zero-based sign index
+2027-04-08,Nakshatra change,Moon,26,0,zero-based nakshatra index
+2027-04-08,Nakshatra change,Mercury,24,25,zero-based nakshatra index
+2027-04-08,Close conjunction · separation increased,Sun / Saturn,0.18960187066909384,0.6679799605265089,angular degrees
+2027-04-08,Close conjunction · separation decreased,Jupiter / Ketu,0.688985250847054,0.6521782567028822,angular degrees
+2027-04-09,Nakshatra change,Moon,0,2,zero-based nakshatra index
+2027-04-09,Close conjunction · separation increased,Sun / Saturn,0.6679799605265089,1.524979197774428,angular degrees
+2027-04-09,Close conjunction · separation decreased,Jupiter / Ketu,0.6521782567028822,0.6122008194890896,angular degrees
+2027-04-10,Sign change,Moon,0,1,zero-based sign index
+2027-04-10,Nakshatra change,Moon,2,3,zero-based nakshatra index
+2027-04-10,Close conjunction · separation increased,Sun / Saturn,1.524979197774428,2.3814003971685906,angular degrees
+2027-04-10,Close conjunction · separation decreased,Jupiter / Ketu,0.6122008194890896,0.5690526647485967,angular degrees
+2027-04-11,Nakshatra change,Moon,3,4,zero-based nakshatra index
+2027-04-11,Nakshatra change,Rahu,22,21,zero-based nakshatra index
+2027-04-11,Exited 3° conjunction zone,Sun / Saturn,2.3814003971685906,3.237254081914898,angular degrees
+2027-04-11,Close conjunction · separation decreased,Jupiter / Ketu,0.5690526647485967,0.5227362506982445,angular degrees
+2027-04-12,Sign change,Moon,1,2,zero-based sign index
+2027-04-12,Nakshatra change,Moon,4,5,zero-based nakshatra index
+2027-04-12,Close conjunction · separation decreased,Jupiter / Ketu,0.5227362506982445,0.47325671547514503,angular degrees
+2027-04-13,Nakshatra change,Moon,5,6,zero-based nakshatra index
+2027-04-13,Direct station bracket,Jupiter,-0.0018610169437397312,0.0012827353505771245,degrees/day
+2027-04-13,Close conjunction · separation decreased,Jupiter / Ketu,0.47325671547514503,0.42062171061388653,angular degrees
+2027-04-14,Sign change,Sun,11,0,zero-based sign index
+2027-04-14,Nakshatra change,Sun,26,0,zero-based nakshatra index
+2027-04-14,Sign change,Moon,2,3,zero-based sign index
+2027-04-14,Nakshatra change,Moon,6,7,zero-based nakshatra index
+2027-04-14,Close conjunction · separation decreased,Jupiter / Ketu,0.42062171061388653,0.3648411371243583,angular degrees
+2027-04-15,Nakshatra change,Moon,7,8,zero-based nakshatra index
+2027-04-15,Nakshatra change,Mercury,25,26,zero-based nakshatra index
+2027-04-15,Sign change,Venus,10,11,zero-based sign index
+2027-04-15,Entered 3° conjunction zone,Moon / Jupiter,15.528211459596832,1.4394490603315262,angular degrees
+2027-04-15,Entered 3° conjunction zone,Moon / Ketu,15.89305259672119,1.7453758689968026,angular degrees
+2027-04-15,Close conjunction · separation decreased,Jupiter / Ketu,0.3648411371243583,0.30592680866527644,angular degrees
+2027-04-16,Sign change,Moon,3,4,zero-based sign index
+2027-04-16,Nakshatra change,Moon,8,9,zero-based nakshatra index
+2027-04-16,Exited 3° conjunction zone,Moon / Jupiter,1.4394490603315262,12.603017134993593,angular degrees
+2027-04-16,Exited 3° conjunction zone,Moon / Ketu,1.7453758689968026,12.359125067179093,angular degrees
+2027-04-16,Close conjunction · separation decreased,Jupiter / Ketu,0.30592680866527644,0.24389206781449957,angular degrees
+2027-04-17,Nakshatra change,Moon,9,10,zero-based nakshatra index
+2027-04-17,Close conjunction · separation decreased,Jupiter / Ketu,0.24389206781449957,0.17875138184024308,angular degrees
+2027-04-18,Sign change,Moon,4,5,zero-based sign index
+2027-04-18,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2027-04-18,Nakshatra change,Venus,24,25,zero-based nakshatra index
+2027-04-18,Entered 3° conjunction zone,Mercury / Saturn,3.6710518928694,1.8884862695992979,angular degrees
+2027-04-18,Close conjunction · separation decreased,Jupiter / Ketu,0.17875138184024308,0.11051994798208398,angular degrees
+2027-04-19,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2027-04-19,Close conjunction · separation decreased,Mercury / Saturn,1.8884862695992979,0.07994837008163813,angular degrees
+2027-04-19,Close conjunction · separation decreased,Jupiter / Ketu,0.11051994798208398,0.039213342149651,angular degrees
+2027-04-20,Sign change,Moon,5,6,zero-based sign index
+2027-04-20,Nakshatra change,Moon,12,13,zero-based nakshatra index
+2027-04-20,Close conjunction · separation increased,Mercury / Saturn,0.07994837008163813,1.7543796948414183,angular degrees
+2027-04-20,Close conjunction · separation decreased,Jupiter / Ketu,0.039213342149651,0.035152754034697864,angular degrees
+2027-04-21,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2027-04-21,Exited 3° conjunction zone,Mercury / Saturn,1.7543796948414183,3.614161181899931,angular degrees
+2027-04-21,Close conjunction · separation increased,Jupiter / Ketu,0.035152754034697864,0.11256272171135606,angular degrees
+2027-04-22,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2027-04-22,Sign change,Mercury,11,0,zero-based sign index
+2027-04-22,Nakshatra change,Mercury,26,0,zero-based nakshatra index
+2027-04-22,Close conjunction · separation increased,Jupiter / Ketu,0.11256272171135606,0.1930010615659512,angular degrees
+2027-04-23,Sign change,Moon,6,7,zero-based sign index
+2027-04-23,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2027-04-23,Close conjunction · separation increased,Jupiter / Ketu,0.1930010615659512,0.27645235334966856,angular degrees
+2027-04-24,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2027-04-24,Close conjunction · separation increased,Jupiter / Ketu,0.27645235334966856,0.36290115084329955,angular degrees
+2027-04-25,Sign change,Moon,7,8,zero-based sign index
+2027-04-25,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2027-04-25,Close conjunction · separation increased,Jupiter / Ketu,0.36290115084329955,0.45233184967264606,angular degrees
+2027-04-26,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2027-04-26,Sign change,Mars,3,4,zero-based sign index
+2027-04-26,Nakshatra change,Mars,8,9,zero-based nakshatra index
+2027-04-26,Entered 3° conjunction zone,Sun / Mercury,3.8777871416696144,2.7541705608853135,angular degrees
+2027-04-26,Close conjunction · separation increased,Jupiter / Ketu,0.45233184967264606,0.5447285601142084,angular degrees
+2027-04-27,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2027-04-27,Close conjunction · separation decreased,Sun / Mercury,2.7541705608853135,1.6124551922059709,angular degrees
+2027-04-27,Close conjunction · separation increased,Jupiter / Ketu,0.5447285601142084,0.6400750056444622,angular degrees
+2027-04-28,Nakshatra change,Sun,0,1,zero-based nakshatra index
+2027-04-28,Sign change,Moon,8,9,zero-based sign index
+2027-04-28,Close conjunction · separation decreased,Sun / Mercury,1.6124551922059709,0.4552031609941878,angular degrees
+2027-04-28,Close conjunction · separation increased,Jupiter / Ketu,0.6400750056444622,0.7383544541960418,angular degrees
+2027-04-29,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2027-04-29,Nakshatra change,Mercury,0,1,zero-based nakshatra index
+2027-04-29,Nakshatra change,Venus,25,26,zero-based nakshatra index
+2027-04-29,Close conjunction · separation increased,Sun / Mercury,0.4552031609941878,0.7147181443707495,angular degrees
+2027-04-29,Entered 3° conjunction zone,Moon / Rahu,12.38755298543515,0.48955199946237826,angular degrees
+2027-04-29,Close conjunction · separation increased,Jupiter / Ketu,0.7383544541960418,0.8395496788984929,angular degrees
+2027-04-30,Sign change,Moon,9,10,zero-based sign index
+2027-04-30,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2027-04-30,Close conjunction · separation increased,Sun / Mercury,0.7147181443707495,1.8936664055295296,angular degrees
+2027-04-30,Exited 3° conjunction zone,Moon / Rahu,0.48955199946237826,11.53472971398844,angular degrees
+2027-04-30,Close conjunction · separation increased,Jupiter / Ketu,0.8395496788984929,0.9436429367160599,angular degrees
+2027-05-01,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2027-05-01,Exited 3° conjunction zone,Sun / Mercury,1.8936664055295296,3.0779072519538886,angular degrees
+2027-05-01,Close conjunction · separation increased,Jupiter / Ketu,0.9436429367160599,1.0506159500195054,angular degrees
+2027-05-02,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2027-05-02,Close conjunction · separation increased,Jupiter / Ketu,1.0506159500195054,1.160449870731668,angular degrees
+2027-05-03,Sign change,Moon,10,11,zero-based sign index
+2027-05-03,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2027-05-03,Close conjunction · separation increased,Jupiter / Ketu,1.160449870731668,1.2731252089079135,angular degrees
+2027-05-04,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2027-05-04,Entered 3° conjunction zone,Moon / Venus,10.632768488709416,1.3686032120990603,angular degrees
+2027-05-04,Entered 3° conjunction zone,Moon / Saturn,15.324876049826571,2.229089179722905,angular degrees
+2027-05-04,Close conjunction · separation increased,Jupiter / Ketu,1.2731252089079135,1.3886217094914173,angular degrees
+2027-05-05,Sign change,Moon,11,0,zero-based sign index
+2027-05-05,Nakshatra change,Moon,26,0,zero-based nakshatra index
+2027-05-05,Nakshatra change,Mercury,1,2,zero-based nakshatra index
+2027-05-05,Exited 3° conjunction zone,Moon / Venus,1.3686032120990603,13.75470453784294,angular degrees
+2027-05-05,Exited 3° conjunction zone,Moon / Saturn,2.229089179722905,11.252035809908023,angular degrees
+2027-05-05,Close conjunction · separation increased,Jupiter / Ketu,1.3886217094914173,1.5069181727897103,angular degrees
+2027-05-05,Entered 3° conjunction zone,Venus / Saturn,3.5976923918219654,2.5026687279348607,angular degrees
+2027-05-06,Nakshatra change,Moon,0,1,zero-based nakshatra index
+2027-05-06,Sign change,Mercury,0,1,zero-based sign index
+2027-05-06,Entered 3° conjunction zone,Sun / Moon,12.419297767248736,0.5592443668606393,angular degrees
+2027-05-06,Close conjunction · separation increased,Jupiter / Ketu,1.5069181727897103,1.6279922324572453,angular degrees
+2027-05-06,Close conjunction · separation decreased,Venus / Saturn,2.5026687279348607,1.40703118694762,angular degrees
+2027-05-07,Sign change,Moon,0,1,zero-based sign index
+2027-05-07,Nakshatra change,Moon,1,2,zero-based nakshatra index
+2027-05-07,Exited 3° conjunction zone,Sun / Moon,0.5592443668606393,13.812732585517551,angular degrees
+2027-05-07,Close conjunction · separation increased,Jupiter / Ketu,1.6279922324572453,1.7518201307505024,angular degrees
+2027-05-07,Close conjunction · separation decreased,Venus / Saturn,1.40703118694762,0.3107742530273754,angular degrees
+2027-05-08,Nakshatra change,Moon,2,3,zero-based nakshatra index
+2027-05-08,Close conjunction · separation increased,Jupiter / Ketu,1.7518201307505024,1.878376549117661,angular degrees
+2027-05-08,Close conjunction · separation increased,Venus / Saturn,0.3107742530273754,0.7861084534092697,angular degrees
+2027-05-09,Sign change,Moon,1,2,zero-based sign index
+2027-05-09,Nakshatra change,Moon,3,4,zero-based nakshatra index
+2027-05-09,Close conjunction · separation increased,Jupiter / Ketu,1.878376549117661,2.007634556059429,angular degrees
+2027-05-09,Close conjunction · separation increased,Venus / Saturn,0.7861084534092697,1.8836249675316594,angular degrees
+2027-05-10,Nakshatra change,Moon,4,5,zero-based nakshatra index
+2027-05-10,Sign change,Venus,11,0,zero-based sign index
+2027-05-10,Nakshatra change,Venus,26,0,zero-based nakshatra index
+2027-05-10,Close conjunction · separation increased,Jupiter / Ketu,2.007634556059429,2.139565708002351,angular degrees
+2027-05-10,Close conjunction · separation increased,Venus / Saturn,1.8836249675316594,2.981785665789914,angular degrees
+2027-05-11,Sign change,Moon,2,3,zero-based sign index
+2027-05-11,Nakshatra change,Moon,5,7,zero-based nakshatra index
+2027-05-11,Nakshatra change,Mercury,2,3,zero-based nakshatra index
+2027-05-11,Close conjunction · separation increased,Jupiter / Ketu,2.139565708002351,2.274140297824374,angular degrees
+2027-05-11,Exited 3° conjunction zone,Venus / Saturn,2.981785665789914,4.08060371339343,angular degrees
+2027-05-12,Nakshatra change,Sun,1,2,zero-based nakshatra index
+2027-05-12,Nakshatra change,Moon,7,8,zero-based nakshatra index
+2027-05-12,Close conjunction · separation increased,Jupiter / Ketu,2.274140297824374,2.4113277066048795,angular degrees
+2027-05-13,Sign change,Moon,3,4,zero-based sign index
+2027-05-13,Nakshatra change,Moon,8,9,zero-based nakshatra index
+2027-05-13,Close conjunction · separation increased,Jupiter / Ketu,2.4113277066048795,2.551096794055411,angular degrees
+2027-05-14,Nakshatra change,Moon,9,10,zero-based nakshatra index
+2027-05-14,Close conjunction · separation increased,Jupiter / Ketu,2.551096794055411,2.693416272400782,angular degrees
+2027-05-15,Sign change,Sun,0,1,zero-based sign index
+2027-05-15,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2027-05-15,Close conjunction · separation increased,Jupiter / Ketu,2.693416272400782,2.8382550273735205,angular degrees
+2027-05-16,Sign change,Moon,4,5,zero-based sign index
+2027-05-16,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2027-05-16,Close conjunction · separation increased,Jupiter / Ketu,2.8382550273735205,2.9855823713628524,angular degrees
+2027-05-17,Nakshatra change,Moon,12,13,zero-based nakshatra index
+2027-05-17,Exited 3° conjunction zone,Jupiter / Ketu,2.9855823713628524,3.1353682263351175,angular degrees
+2027-05-18,Sign change,Moon,5,6,zero-based sign index
+2027-05-18,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2027-05-19,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2027-05-19,Nakshatra change,Mercury,3,4,zero-based nakshatra index
+2027-05-20,Sign change,Moon,6,7,zero-based sign index
+2027-05-20,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2027-05-21,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2027-05-21,Nakshatra change,Venus,0,1,zero-based nakshatra index
+2027-05-22,Sign change,Moon,7,8,zero-based sign index
+2027-05-22,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2027-05-24,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2027-05-24,Sign change,Mercury,1,2,zero-based sign index
+2027-05-25,Sign change,Moon,8,9,zero-based sign index
+2027-05-25,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2027-05-26,Nakshatra change,Sun,2,3,zero-based nakshatra index
+2027-05-26,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2027-05-26,Entered 3° conjunction zone,Moon / Rahu,14.740858387962135,2.8935589907844133,angular degrees
+2027-05-27,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2027-05-27,Exited 3° conjunction zone,Moon / Rahu,2.8935589907844133,8.994393867488157,angular degrees
+2027-05-28,Sign change,Moon,9,10,zero-based sign index
+2027-05-28,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2027-05-29,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2027-05-30,Sign change,Moon,10,11,zero-based sign index
+2027-05-30,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2027-05-30,Nakshatra change,Mercury,4,5,zero-based nakshatra index
+2027-05-31,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2027-06-01,Sign change,Moon,11,0,zero-based sign index
+2027-06-01,Nakshatra change,Moon,26,0,zero-based nakshatra index
+2027-06-01,Nakshatra change,Venus,1,2,zero-based nakshatra index
+2027-06-01,Entered 3° conjunction zone,Moon / Saturn,10.423920622828177,2.767162817323026,angular degrees
+2027-06-02,Nakshatra change,Moon,0,1,zero-based nakshatra index
+2027-06-02,Nakshatra change,Mars,9,10,zero-based nakshatra index
+2027-06-02,Exited 3° conjunction zone,Moon / Saturn,2.767162817323026,16.406473525555953,angular degrees
+2027-06-03,Sign change,Moon,0,1,zero-based sign index
+2027-06-03,Nakshatra change,Moon,1,2,zero-based nakshatra index
+2027-06-03,Sign change,Saturn,11,0,zero-based sign index
+2027-06-03,Nakshatra change,Saturn,26,0,zero-based nakshatra index
+2027-06-03,Entered 3° conjunction zone,Moon / Venus,12.059551005203161,0.8833416248006642,angular degrees
+2027-06-04,Nakshatra change,Moon,2,3,zero-based nakshatra index
+2027-06-04,Sign change,Venus,0,1,zero-based sign index
+2027-06-04,Exited 3° conjunction zone,Moon / Venus,0.8833416248006642,14.17813176178447,angular degrees
+2027-06-05,Nakshatra change,Moon,3,4,zero-based nakshatra index
+2027-06-06,Sign change,Moon,1,2,zero-based sign index
+2027-06-06,Nakshatra change,Moon,4,5,zero-based nakshatra index
+2027-06-07,Nakshatra change,Moon,5,6,zero-based nakshatra index
+2027-06-08,Sign change,Moon,2,3,zero-based sign index
+2027-06-08,Nakshatra change,Moon,6,7,zero-based nakshatra index
+2027-06-09,Nakshatra change,Sun,3,4,zero-based nakshatra index
+2027-06-09,Nakshatra change,Moon,7,8,zero-based nakshatra index
+2027-06-09,Entered 3° conjunction zone,Moon / Jupiter,13.037859532268158,1.273156537774753,angular degrees
+2027-06-10,Sign change,Moon,3,4,zero-based sign index
+2027-06-10,Nakshatra change,Moon,8,9,zero-based nakshatra index
+2027-06-10,Exited 3° conjunction zone,Moon / Jupiter,1.273156537774753,15.304353454173452,angular degrees
+2027-06-11,Nakshatra change,Moon,9,11,zero-based nakshatra index
+2027-06-11,Retrograde station bracket,Mercury,0.019670581904015574,-0.055307537678581375,degrees/day
+2027-06-12,Sign change,Moon,4,5,zero-based sign index
+2027-06-12,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2027-06-12,Nakshatra change,Venus,2,3,zero-based nakshatra index
+2027-06-13,Nakshatra change,Moon,12,13,zero-based nakshatra index
+2027-06-14,Sign change,Moon,5,6,zero-based sign index
+2027-06-14,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2027-06-16,Sign change,Sun,1,2,zero-based sign index
+2027-06-16,Sign change,Moon,6,7,zero-based sign index
+2027-06-16,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2027-06-17,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2027-06-18,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2027-06-19,Sign change,Moon,7,8,zero-based sign index
+2027-06-19,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2027-06-20,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2027-06-21,Sign change,Moon,8,9,zero-based sign index
+2027-06-21,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2027-06-21,Entered 3° conjunction zone,Sun / Mercury,4.319475997996733,2.805517820837622,angular degrees
+2027-06-22,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2027-06-22,Close conjunction · separation decreased,Sun / Mercury,2.805517820837622,1.2771630045790516,angular degrees
+2027-06-23,Nakshatra change,Sun,4,5,zero-based nakshatra index
+2027-06-23,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2027-06-23,Nakshatra change,Venus,3,4,zero-based nakshatra index
+2027-06-23,Close conjunction · separation decreased,Sun / Mercury,1.2771630045790516,0.2558463074719839,angular degrees
+2027-06-24,Sign change,Moon,9,10,zero-based sign index
+2027-06-24,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2027-06-24,Close conjunction · separation increased,Sun / Mercury,0.2558463074719839,1.7836069859887402,angular degrees
+2027-06-25,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2027-06-25,Nakshatra change,Mercury,5,4,zero-based nakshatra index
+2027-06-25,Exited 3° conjunction zone,Sun / Mercury,1.7836069859887402,3.296255789622819,angular degrees
+2027-06-26,Sign change,Moon,10,11,zero-based sign index
+2027-06-26,Sign change,Jupiter,3,4,zero-based sign index
+2027-06-26,Nakshatra change,Jupiter,8,9,zero-based nakshatra index
+2027-06-27,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2027-06-28,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2027-06-28,Sign change,Venus,1,2,zero-based sign index
+2027-06-29,Sign change,Moon,11,0,zero-based sign index
+2027-06-29,Nakshatra change,Moon,26,0,zero-based nakshatra index
+2027-06-29,Nakshatra change,Mars,10,11,zero-based nakshatra index
+2027-06-29,Entered 3° conjunction zone,Mercury / Venus,4.5511841859160995,2.9206349689377475,angular degrees
+2027-06-30,Nakshatra change,Moon,0,1,zero-based nakshatra index
+2027-06-30,Close conjunction · separation decreased,Mercury / Venus,2.9206349689377475,1.3474082140896826,angular degrees
+2027-07-01,Sign change,Moon,0,1,zero-based sign index
+2027-07-01,Nakshatra change,Moon,1,2,zero-based nakshatra index
+2027-07-01,Close conjunction · separation decreased,Mercury / Venus,1.3474082140896826,0.16224541171527562,angular degrees
+2027-07-02,Nakshatra change,Moon,2,4,zero-based nakshatra index
+2027-07-02,Close conjunction · separation increased,Mercury / Venus,0.16224541171527562,1.6029611696233133,angular degrees
+2027-07-03,Sign change,Moon,1,2,zero-based sign index
+2027-07-03,Nakshatra change,Moon,4,5,zero-based nakshatra index
+2027-07-03,Entered 3° conjunction zone,Moon / Venus,11.67015627589035,2.008121950836312,angular degrees
+2027-07-03,Close conjunction · separation increased,Mercury / Venus,1.6029611696233133,2.9702495988880173,angular degrees
+2027-07-04,Nakshatra change,Moon,5,6,zero-based nakshatra index
+2027-07-04,Nakshatra change,Venus,4,5,zero-based nakshatra index
+2027-07-04,Exited 3° conjunction zone,Moon / Venus,2.008121950836312,15.870335737953383,angular degrees
+2027-07-04,Exited 3° conjunction zone,Mercury / Venus,2.9702495988880173,4.260458227153549,angular degrees
+2027-07-05,Sign change,Moon,2,3,zero-based sign index
+2027-07-05,Nakshatra change,Moon,6,7,zero-based nakshatra index
+2027-07-05,Sign change,Mars,4,5,zero-based sign index
+2027-07-05,Direct station bracket,Mercury,-0.02572294720519113,0.05565443851106029,degrees/day
+2027-07-06,Nakshatra change,Moon,7,8,zero-based nakshatra index
+2027-07-07,Nakshatra change,Sun,5,6,zero-based nakshatra index
+2027-07-07,Sign change,Moon,3,4,zero-based sign index
+2027-07-07,Nakshatra change,Moon,8,9,zero-based nakshatra index
+2027-07-08,Nakshatra change,Moon,9,10,zero-based nakshatra index
+2027-07-09,Sign change,Moon,4,5,zero-based sign index
+2027-07-09,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2027-07-10,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2027-07-11,Sign change,Moon,5,6,zero-based sign index
+2027-07-11,Nakshatra change,Moon,12,13,zero-based nakshatra index
+2027-07-12,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2027-07-13,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2027-07-14,Sign change,Moon,6,7,zero-based sign index
+2027-07-14,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2027-07-14,Nakshatra change,Mercury,4,5,zero-based nakshatra index
+2027-07-15,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2027-07-15,Nakshatra change,Venus,5,6,zero-based nakshatra index
+2027-07-16,Sign change,Moon,7,8,zero-based sign index
+2027-07-16,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2027-07-17,Sign change,Sun,2,3,zero-based sign index
+2027-07-17,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2027-07-18,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2027-07-19,Sign change,Moon,8,9,zero-based sign index
+2027-07-19,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2027-07-21,Nakshatra change,Sun,6,7,zero-based nakshatra index
+2027-07-21,Sign change,Moon,9,10,zero-based sign index
+2027-07-21,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2027-07-22,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2027-07-23,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2027-07-23,Nakshatra change,Mars,11,12,zero-based nakshatra index
+2027-07-23,Sign change,Venus,2,3,zero-based sign index
+2027-07-24,Sign change,Moon,10,11,zero-based sign index
+2027-07-24,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2027-07-25,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2027-07-25,Nakshatra change,Mercury,5,6,zero-based nakshatra index
+2027-07-26,Sign change,Moon,11,0,zero-based sign index
+2027-07-26,Nakshatra change,Moon,26,0,zero-based nakshatra index
+2027-07-26,Nakshatra change,Venus,6,7,zero-based nakshatra index
+2027-07-27,Nakshatra change,Moon,0,1,zero-based nakshatra index
+2027-07-28,Sign change,Moon,0,1,zero-based sign index
+2027-07-28,Nakshatra change,Moon,1,2,zero-based nakshatra index
+2027-07-29,Nakshatra change,Moon,2,3,zero-based nakshatra index
+2027-07-30,Sign change,Moon,1,2,zero-based sign index
+2027-07-30,Nakshatra change,Moon,3,4,zero-based nakshatra index
+2027-07-31,Nakshatra change,Moon,4,5,zero-based nakshatra index
+2027-07-31,Sign change,Mercury,2,3,zero-based sign index
+2027-08-01,Sign change,Moon,2,3,zero-based sign index
+2027-08-01,Nakshatra change,Moon,5,6,zero-based nakshatra index
+2027-08-01,Nakshatra change,Mercury,6,7,zero-based nakshatra index
+2027-08-01,Entered 3° conjunction zone,Sun / Venus,3.178246563881544,2.9023935425999525,angular degrees
+2027-08-01,Entered 3° conjunction zone,Sun / Ketu,3.5656444998996903,2.5558269752217484,angular degrees
+2027-08-01,Entered 3° conjunction zone,Moon / Mercury,15.224356981492065,2.13880412059666,angular degrees
+2027-08-02,Nakshatra change,Moon,6,8,zero-based nakshatra index
+2027-08-02,Entered 3° conjunction zone,Sun / Moon,13.089933378944352,1.1341484563657787,angular degrees
+2027-08-02,Close conjunction · separation decreased,Sun / Venus,2.9023935425999525,2.6265023280381,angular degrees
+2027-08-02,Close conjunction · separation decreased,Sun / Ketu,2.5558269752217484,1.545753198672628,angular degrees
+2027-08-02,Exited 3° conjunction zone,Moon / Mercury,2.13880412059666,11.032841784387074,angular degrees
+2027-08-02,Entered 3° conjunction zone,Moon / Ketu,15.6457603541661,0.4116047423068494,angular degrees
+2027-08-03,Nakshatra change,Sun,7,8,zero-based nakshatra index
+2027-08-03,Sign change,Moon,3,4,zero-based sign index
+2027-08-03,Nakshatra change,Moon,8,9,zero-based nakshatra index
+2027-08-03,Exited 3° conjunction zone,Sun / Moon,1.1341484563657787,15.318362818514288,angular degrees
+2027-08-03,Close conjunction · separation decreased,Sun / Venus,2.6265023280381,2.3505725803897803,angular degrees
+2027-08-03,Close conjunction · separation decreased,Sun / Ketu,1.545753198672628,0.5354382057422526,angular degrees
+2027-08-03,Exited 3° conjunction zone,Moon / Ketu,0.4116047423068494,14.782924612772149,angular degrees
+2027-08-03,Entered 3° conjunction zone,Venus / Ketu,4.172255526710728,2.8860107861319193,angular degrees
+2027-08-04,Nakshatra change,Moon,9,10,zero-based nakshatra index
+2027-08-04,Close conjunction · separation decreased,Sun / Venus,2.3505725803897803,2.074604003325703,angular degrees
+2027-08-04,Close conjunction · separation decreased,Sun / Ketu,0.5354382057422526,0.47510320973083253,angular degrees
+2027-08-04,Close conjunction · separation decreased,Venus / Ketu,2.8860107861319193,1.5995007935948706,angular degrees
+2027-08-05,Sign change,Moon,4,5,zero-based sign index
+2027-08-05,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2027-08-05,Nakshatra change,Venus,7,8,zero-based nakshatra index
+2027-08-05,Close conjunction · separation decreased,Sun / Venus,2.074604003325703,1.798597399778373,angular degrees
+2027-08-05,Close conjunction · separation increased,Sun / Ketu,0.47510320973083253,1.4858588476412251,angular degrees
+2027-08-05,Close conjunction · separation decreased,Venus / Ketu,1.5995007935948706,0.31273855213714796,angular degrees
+2027-08-06,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2027-08-06,Close conjunction · separation decreased,Sun / Venus,1.798597399778373,1.5225554180029803,angular degrees
+2027-08-06,Close conjunction · separation increased,Sun / Ketu,1.4858588476412251,2.4968207584948914,angular degrees
+2027-08-06,Close conjunction · separation increased,Venus / Ketu,0.31273855213714796,0.974265340491911,angular degrees
+2027-08-07,Nakshatra change,Moon,12,13,zero-based nakshatra index
+2027-08-07,Close conjunction · separation decreased,Sun / Venus,1.5225554180029803,1.2464828545793125,angular degrees
+2027-08-07,Exited 3° conjunction zone,Sun / Ketu,2.4968207584948914,3.5079859529696478,angular degrees
+2027-08-07,Entered 3° conjunction zone,Mercury / Ketu,3.0030463518911574,0.8721496476130142,angular degrees
+2027-08-07,Close conjunction · separation increased,Venus / Ketu,0.974265340491911,2.2615030983902216,angular degrees
+2027-08-08,Sign change,Moon,5,6,zero-based sign index
+2027-08-08,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2027-08-08,Nakshatra change,Mercury,7,8,zero-based nakshatra index
+2027-08-08,Close conjunction · separation decreased,Sun / Venus,1.2464828545793125,0.9703864435466585,angular degrees
+2027-08-08,Entered 3° conjunction zone,Mercury / Venus,3.1336527460032357,2.2917181605726,angular degrees
+2027-08-08,Close conjunction · separation increased,Mercury / Ketu,0.8721496476130142,1.2572516848991881,angular degrees
+2027-08-08,Exited 3° conjunction zone,Venus / Ketu,2.2615030983902216,3.548969845471902,angular degrees
+2027-08-09,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2027-08-09,Entered 3° conjunction zone,Sun / Mercury,3.2621046041192585,2.14985162755454,angular degrees
+2027-08-09,Close conjunction · separation decreased,Sun / Venus,0.9703864435466585,0.6942749518468645,angular degrees
+2027-08-09,Close conjunction · separation decreased,Mercury / Venus,2.2917181605726,1.4555766757076753,angular degrees
+2027-08-09,Exited 3° conjunction zone,Mercury / Ketu,1.2572516848991881,3.3810862342911605,angular degrees
+2027-08-10,Sign change,Moon,6,7,zero-based sign index
+2027-08-10,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2027-08-10,Retrograde station bracket,Saturn,0.00043833122508158567,-0.001287292901000005,degrees/day
+2027-08-10,Close conjunction · separation decreased,Sun / Mercury,2.14985162755454,1.0469588378166463,angular degrees
+2027-08-10,Close conjunction · separation decreased,Sun / Venus,0.6942749518468645,0.4181588429516978,angular degrees
+2027-08-10,Close conjunction · separation decreased,Mercury / Venus,1.4555766757076753,0.6287999948649485,angular degrees
+2027-08-11,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2027-08-11,Close conjunction · separation decreased,Sun / Mercury,1.0469588378166463,0.04348649830819795,angular degrees
+2027-08-11,Close conjunction · separation decreased,Sun / Venus,0.4181588429516978,0.1420511228786836,angular degrees
+2027-08-11,Close conjunction · separation decreased,Mercury / Venus,0.6287999948649485,0.18553762118699524,angular degrees
+2027-08-12,Sign change,Moon,7,8,zero-based sign index
+2027-08-12,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2027-08-12,Close conjunction · separation increased,Sun / Mercury,0.04348649830819795,1.118856911583066,angular degrees
+2027-08-12,Close conjunction · separation decreased,Sun / Venus,0.1420511228786836,0.13403240712955267,angular degrees
+2027-08-12,Close conjunction · separation increased,Mercury / Venus,0.18553762118699524,0.984824504453627,angular degrees
+2027-08-13,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2027-08-13,Close conjunction · separation increased,Sun / Mercury,1.118856911583066,2.176970471364484,angular degrees
+2027-08-13,Close conjunction · separation increased,Sun / Venus,0.13403240712955267,0.4100744718035685,angular degrees
+2027-08-13,Close conjunction · separation increased,Mercury / Venus,0.984824504453627,1.766895999560802,angular degrees
+2027-08-14,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2027-08-14,Nakshatra change,Mars,12,13,zero-based nakshatra index
+2027-08-14,Sign change,Mercury,3,4,zero-based sign index
+2027-08-14,Nakshatra change,Mercury,8,9,zero-based nakshatra index
+2027-08-14,Nakshatra change,Ketu,8,7,zero-based nakshatra index
+2027-08-14,Exited 3° conjunction zone,Sun / Mercury,2.176970471364484,3.216061742261445,angular degrees
+2027-08-14,Close conjunction · separation increased,Sun / Venus,0.4100744718035685,0.686058244269816,angular degrees
+2027-08-14,Close conjunction · separation increased,Mercury / Venus,1.766895999560802,2.530003497991629,angular degrees
+2027-08-15,Sign change,Moon,8,9,zero-based sign index
+2027-08-15,Close conjunction · separation increased,Sun / Venus,0.686058244269816,0.96196770003246,angular degrees
+2027-08-15,Exited 3° conjunction zone,Mercury / Venus,2.530003497991629,3.2727563799793415,angular degrees
+2027-08-16,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2027-08-16,Sign change,Venus,3,4,zero-based sign index
+2027-08-16,Nakshatra change,Venus,8,9,zero-based nakshatra index
+2027-08-16,Close conjunction · separation increased,Sun / Venus,0.96196770003246,1.2377868483431484,angular degrees
+2027-08-17,Sign change,Sun,3,4,zero-based sign index
+2027-08-17,Nakshatra change,Sun,8,9,zero-based nakshatra index
+2027-08-17,Sign change,Moon,9,10,zero-based sign index
+2027-08-17,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2027-08-17,Close conjunction · separation increased,Sun / Venus,1.2377868483431484,1.5134992128882914,angular degrees
+2027-08-18,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2027-08-18,Close conjunction · separation increased,Sun / Venus,1.5134992128882914,1.7890878152477399,angular degrees
+2027-08-18,Entered 3° conjunction zone,Mercury / Jupiter,4.116230497303377,2.418642504922218,angular degrees
+2027-08-19,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2027-08-19,Close conjunction · separation increased,Sun / Venus,1.7890878152477399,2.064535383738871,angular degrees
+2027-08-19,Close conjunction · separation decreased,Mercury / Jupiter,2.418642504922218,0.7442347185987046,angular degrees
+2027-08-20,Sign change,Moon,10,11,zero-based sign index
+2027-08-20,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2027-08-20,Close conjunction · separation increased,Sun / Venus,2.064535383738871,2.339824617912882,angular degrees
+2027-08-20,Close conjunction · separation increased,Mercury / Jupiter,0.7442347185987046,0.9068015644862726,angular degrees
+2027-08-21,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2027-08-21,Nakshatra change,Mercury,9,10,zero-based nakshatra index
+2027-08-21,Close conjunction · separation increased,Sun / Venus,2.339824617912882,2.614938442299376,angular degrees
+2027-08-21,Close conjunction · separation increased,Mercury / Jupiter,0.9068015644862726,2.534404577053465,angular degrees
+2027-08-22,Sign change,Moon,11,0,zero-based sign index
+2027-08-22,Nakshatra change,Moon,26,0,zero-based nakshatra index
+2027-08-22,Close conjunction · separation increased,Sun / Venus,2.614938442299376,2.8898602567774105,angular degrees
+2027-08-22,Entered 3° conjunction zone,Moon / Saturn,12.77884918748964,0.15595857376388267,angular degrees
+2027-08-22,Exited 3° conjunction zone,Mercury / Jupiter,2.534404577053465,4.1386151547493455,angular degrees
+2027-08-23,Nakshatra change,Moon,0,1,zero-based nakshatra index
+2027-08-23,Exited 3° conjunction zone,Sun / Venus,2.8898602567774105,3.1645741902669897,angular degrees
+2027-08-23,Exited 3° conjunction zone,Moon / Saturn,0.15595857376388267,12.729321456953585,angular degrees
+2027-08-23,Entered 3° conjunction zone,Jupiter / Venus,3.70288024417232,2.681455877320559,angular degrees
+2027-08-24,Nakshatra change,Moon,1,2,zero-based nakshatra index
+2027-08-24,Sign change,Mars,5,6,zero-based sign index
+2027-08-24,Close conjunction · separation decreased,Jupiter / Venus,2.681455877320559,1.6599483848926866,angular degrees
+2027-08-25,Sign change,Moon,0,1,zero-based sign index
+2027-08-25,Nakshatra change,Moon,2,3,zero-based nakshatra index
+2027-08-25,Close conjunction · separation decreased,Jupiter / Venus,1.6599483848926866,0.638340736231612,angular degrees
+2027-08-26,Nakshatra change,Moon,3,4,zero-based nakshatra index
+2027-08-26,Close conjunction · separation decreased,Jupiter / Venus,0.638340736231612,0.3833828465571969,angular degrees
+2027-08-27,Sign change,Moon,1,2,zero-based sign index
+2027-08-27,Nakshatra change,Moon,4,5,zero-based nakshatra index
+2027-08-27,Nakshatra change,Venus,9,10,zero-based nakshatra index
+2027-08-27,Entered 3° conjunction zone,Sun / Jupiter,3.603944103986919,2.8558390921920136,angular degrees
+2027-08-27,Close conjunction · separation increased,Jupiter / Venus,0.3833828465571969,1.405236475539823,angular degrees
+2027-08-28,Nakshatra change,Moon,5,6,zero-based nakshatra index
+2027-08-28,Close conjunction · separation decreased,Sun / Jupiter,2.8558390921920136,2.1073263075787736,angular degrees
+2027-08-28,Close conjunction · separation increased,Jupiter / Venus,1.405236475539823,2.4272322265941284,angular degrees
+2027-08-29,Sign change,Moon,2,3,zero-based sign index
+2027-08-29,Nakshatra change,Moon,6,7,zero-based nakshatra index
+2027-08-29,Nakshatra change,Mercury,10,11,zero-based nakshatra index
+2027-08-29,Close conjunction · separation decreased,Sun / Jupiter,2.1073263075787736,1.358389603125488,angular degrees
+2027-08-29,Exited 3° conjunction zone,Jupiter / Venus,2.4272322265941284,3.4493810863348244,angular degrees
+2027-08-30,Nakshatra change,Moon,7,8,zero-based nakshatra index
+2027-08-30,Close conjunction · separation decreased,Sun / Jupiter,1.358389603125488,0.6090023626638867,angular degrees
+2027-08-31,Nakshatra change,Sun,9,10,zero-based nakshatra index
+2027-08-31,Sign change,Moon,3,4,zero-based sign index
+2027-08-31,Nakshatra change,Moon,8,9,zero-based nakshatra index
+2027-08-31,Sign change,Mercury,4,5,zero-based sign index
+2027-08-31,Nakshatra change,Jupiter,9,10,zero-based nakshatra index
+2027-08-31,Close conjunction · separation decreased,Sun / Jupiter,0.6090023626638867,0.14090337112406814,angular degrees
+2027-09-01,Nakshatra change,Moon,9,10,zero-based nakshatra index
+2027-09-01,Close conjunction · separation increased,Sun / Jupiter,0.14090337112406814,0.8912324842443695,angular degrees
+2027-09-02,Sign change,Moon,4,5,zero-based sign index
+2027-09-02,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2027-09-02,Close conjunction · separation increased,Sun / Jupiter,0.8912324842443695,1.6419728186589282,angular degrees
+2027-09-03,Nakshatra change,Moon,11,13,zero-based nakshatra index
+2027-09-03,Nakshatra change,Mars,13,14,zero-based nakshatra index
+2027-09-03,Close conjunction · separation increased,Sun / Jupiter,1.6419728186589282,2.3931807245623986,angular degrees
+2027-09-04,Sign change,Moon,5,6,zero-based sign index
+2027-09-04,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2027-09-04,Exited 3° conjunction zone,Sun / Jupiter,2.3931807245623986,3.1448732195632374,angular degrees
+2027-09-04,Entered 3° conjunction zone,Moon / Mars,12.405904969371363,0.853473813857363,angular degrees
+2027-09-05,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2027-09-05,Exited 3° conjunction zone,Moon / Mars,0.853473813857363,13.65709412349372,angular degrees
+2027-09-06,Sign change,Moon,6,7,zero-based sign index
+2027-09-06,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2027-09-06,Nakshatra change,Mercury,11,12,zero-based nakshatra index
+2027-09-07,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2027-09-07,Nakshatra change,Venus,10,11,zero-based nakshatra index
+2027-09-09,Sign change,Moon,7,8,zero-based sign index
+2027-09-09,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2027-09-09,Sign change,Venus,4,5,zero-based sign index
+2027-09-10,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2027-09-11,Sign change,Moon,8,9,zero-based sign index
+2027-09-11,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2027-09-12,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2027-09-12,Entered 3° conjunction zone,Moon / Rahu,9.829611328067244,2.0132980610569575,angular degrees
+2027-09-13,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2027-09-13,Exited 3° conjunction zone,Moon / Rahu,2.0132980610569575,13.90754029273171,angular degrees
+2027-09-14,Nakshatra change,Sun,10,11,zero-based nakshatra index
+2027-09-14,Sign change,Moon,9,10,zero-based sign index
+2027-09-14,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2027-09-15,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2027-09-16,Sign change,Moon,10,11,zero-based sign index
+2027-09-16,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2027-09-16,Nakshatra change,Mercury,12,13,zero-based nakshatra index
+2027-09-17,Sign change,Sun,4,5,zero-based sign index
+2027-09-17,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2027-09-17,Nakshatra change,Venus,11,12,zero-based nakshatra index
+2027-09-18,Sign change,Moon,11,0,zero-based sign index
+2027-09-18,Nakshatra change,Moon,26,0,zero-based nakshatra index
+2027-09-18,Entered 3° conjunction zone,Moon / Saturn,14.674678108523267,1.961389351227126,angular degrees
+2027-09-19,Exited 3° conjunction zone,Moon / Saturn,1.961389351227126,10.960729998961824,angular degrees
+2027-09-20,Nakshatra change,Moon,0,1,zero-based nakshatra index
+2027-09-21,Sign change,Moon,0,1,zero-based sign index
+2027-09-21,Nakshatra change,Moon,1,2,zero-based nakshatra index
+2027-09-22,Nakshatra change,Moon,2,3,zero-based nakshatra index
+2027-09-22,Sign change,Mercury,5,6,zero-based sign index
+2027-09-23,Sign change,Moon,1,2,zero-based sign index
+2027-09-23,Nakshatra change,Moon,3,5,zero-based nakshatra index
+2027-09-23,Nakshatra change,Mars,14,15,zero-based nakshatra index
+2027-09-24,Nakshatra change,Moon,5,6,zero-based nakshatra index
+2027-09-25,Sign change,Moon,2,3,zero-based sign index
+2027-09-25,Nakshatra change,Moon,6,7,zero-based nakshatra index
+2027-09-26,Nakshatra change,Moon,7,8,zero-based nakshatra index
+2027-09-27,Sign change,Moon,3,4,zero-based sign index
+2027-09-27,Nakshatra change,Moon,8,9,zero-based nakshatra index
+2027-09-28,Nakshatra change,Sun,11,12,zero-based nakshatra index
+2027-09-28,Nakshatra change,Moon,9,10,zero-based nakshatra index
+2027-09-28,Nakshatra change,Mercury,13,14,zero-based nakshatra index
+2027-09-28,Nakshatra change,Venus,12,13,zero-based nakshatra index
+2027-09-28,Entered 3° conjunction zone,Moon / Jupiter,15.045862776807098,0.551357530354494,angular degrees
+2027-09-29,Sign change,Moon,4,5,zero-based sign index
+2027-09-29,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2027-09-29,Exited 3° conjunction zone,Moon / Jupiter,0.551357530354494,13.911603325772717,angular degrees
+2027-09-30,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2027-10-01,Sign change,Moon,5,6,zero-based sign index
+2027-10-01,Nakshatra change,Moon,12,13,zero-based nakshatra index
+2027-10-02,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2027-10-03,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2027-10-03,Entered 3° conjunction zone,Moon / Mars,9.999936966455266,2.7825335189209,angular degrees
+2027-10-04,Sign change,Moon,6,7,zero-based sign index
+2027-10-04,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2027-10-04,Sign change,Venus,5,6,zero-based sign index
+2027-10-04,Exited 3° conjunction zone,Moon / Mars,2.7825335189209,15.141101824748034,angular degrees
+2027-10-05,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2027-10-06,Sign change,Moon,7,8,zero-based sign index
+2027-10-06,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2027-10-07,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2027-10-08,Sign change,Moon,8,9,zero-based sign index
+2027-10-08,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2027-10-08,Sign change,Mars,6,7,zero-based sign index
+2027-10-08,Retrograde station bracket,Mercury,0.012953940950594819,-0.10896425542524803,degrees/day
+2027-10-09,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2027-10-09,Nakshatra change,Venus,13,14,zero-based nakshatra index
+2027-10-09,Entered 3° conjunction zone,Moon / Rahu,12.00910554400366,0.15520767094346866,angular degrees
+2027-10-10,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2027-10-10,Exited 3° conjunction zone,Moon / Rahu,0.15520767094346866,11.70358652865275,angular degrees
+2027-10-10,Entered 3° conjunction zone,Mercury / Venus,3.049380785564381,1.502973611429411,angular degrees
+2027-10-11,Nakshatra change,Sun,12,13,zero-based nakshatra index
+2027-10-11,Sign change,Moon,9,10,zero-based sign index
+2027-10-11,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2027-10-11,Close conjunction · separation decreased,Mercury / Venus,1.502973611429411,0.17883222479110827,angular degrees
+2027-10-12,Close conjunction · separation increased,Mercury / Venus,0.17883222479110827,1.997957176124487,angular degrees
+2027-10-13,Sign change,Moon,10,11,zero-based sign index
+2027-10-13,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2027-10-13,Nakshatra change,Mars,15,16,zero-based nakshatra index
+2027-10-13,Exited 3° conjunction zone,Mercury / Venus,1.997957176124487,3.953135615405472,angular degrees
+2027-10-14,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2027-10-15,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2027-10-15,Nakshatra change,Mercury,14,13,zero-based nakshatra index
+2027-10-16,Sign change,Moon,11,0,zero-based sign index
+2027-10-16,Nakshatra change,Moon,26,0,zero-based nakshatra index
+2027-10-17,Nakshatra change,Moon,0,1,zero-based nakshatra index
+2027-10-18,Sign change,Sun,5,6,zero-based sign index
+2027-10-18,Sign change,Moon,0,1,zero-based sign index
+2027-10-18,Nakshatra change,Moon,1,2,zero-based nakshatra index
+2027-10-18,Entered 3° conjunction zone,Sun / Mercury,4.753504602814587,2.5523534815561106,angular degrees
+2027-10-19,Nakshatra change,Moon,2,3,zero-based nakshatra index
+2027-10-19,Close conjunction · separation decreased,Sun / Mercury,2.5523534815561106,0.3257817860259138,angular degrees
+2027-10-20,Sign change,Moon,1,2,zero-based sign index
+2027-10-20,Nakshatra change,Moon,3,4,zero-based nakshatra index
+2027-10-20,Nakshatra change,Venus,14,15,zero-based nakshatra index
+2027-10-20,Sign change,Saturn,0,11,zero-based sign index
+2027-10-20,Nakshatra change,Saturn,0,26,zero-based nakshatra index
+2027-10-20,Close conjunction · separation increased,Sun / Mercury,0.3257817860259138,1.8911861624463882,angular degrees
+2027-10-21,Nakshatra change,Moon,4,5,zero-based nakshatra index
+2027-10-21,Sign change,Mercury,6,5,zero-based sign index
+2027-10-21,Exited 3° conjunction zone,Sun / Mercury,1.8911861624463882,4.062112629514445,angular degrees
+2027-10-22,Sign change,Moon,2,3,zero-based sign index
+2027-10-22,Nakshatra change,Moon,5,6,zero-based nakshatra index
+2027-10-23,Nakshatra change,Moon,6,7,zero-based nakshatra index
+2027-10-23,Entered 3° conjunction zone,Moon / Ketu,11.37435282211868,2.7594986043347944,angular degrees
+2027-10-24,Nakshatra change,Moon,7,8,zero-based nakshatra index
+2027-10-24,Exited 3° conjunction zone,Moon / Ketu,2.7594986043347944,16.987963931753484,angular degrees
+2027-10-25,Nakshatra change,Sun,13,14,zero-based nakshatra index
+2027-10-25,Sign change,Moon,3,4,zero-based sign index
+2027-10-25,Nakshatra change,Moon,8,10,zero-based nakshatra index
+2027-10-26,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2027-10-27,Sign change,Moon,4,5,zero-based sign index
+2027-10-27,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2027-10-28,Nakshatra change,Moon,12,13,zero-based nakshatra index
+2027-10-28,Sign change,Venus,6,7,zero-based sign index
+2027-10-28,Entered 3° conjunction zone,Moon / Mercury,12.52021013336514,1.726817565306419,angular degrees
+2027-10-29,Sign change,Moon,5,6,zero-based sign index
+2027-10-29,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2027-10-29,Direct station bracket,Mercury,-0.017039160270534145,0.16756480690817724,degrees/day
+2027-10-29,Entered 3° conjunction zone,Sun / Moon,13.798199779427705,0.8587306722008634,angular degrees
+2027-10-29,Exited 3° conjunction zone,Moon / Mercury,1.726817565306419,15.589160037381248,angular degrees
+2027-10-30,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2027-10-30,Nakshatra change,Venus,15,16,zero-based nakshatra index
+2027-10-30,Exited 3° conjunction zone,Sun / Moon,0.8587306722008634,11.805660890388708,angular degrees
+2027-10-31,Sign change,Moon,6,7,zero-based sign index
+2027-10-31,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2027-10-31,Nakshatra change,Mars,16,17,zero-based nakshatra index
+2027-10-31,Entered 3° conjunction zone,Moon / Venus,9.103253364116995,2.9876823739059546,angular degrees
+2027-11-01,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2027-11-01,Exited 3° conjunction zone,Moon / Venus,2.9876823739059546,14.721925963732929,angular degrees
+2027-11-02,Sign change,Moon,7,8,zero-based sign index
+2027-11-02,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2027-11-03,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2027-11-04,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2027-11-05,Sign change,Moon,8,9,zero-based sign index
+2027-11-05,Sign change,Mercury,5,6,zero-based sign index
+2027-11-05,Nakshatra change,Jupiter,10,11,zero-based nakshatra index
+2027-11-05,Entered 3° conjunction zone,Moon / Rahu,14.609851548147844,2.6690774235105437,angular degrees
+2027-11-06,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2027-11-06,Exited 3° conjunction zone,Moon / Rahu,2.6690774235105437,9.187361096796963,angular degrees
+2027-11-07,Nakshatra change,Sun,14,15,zero-based nakshatra index
+2027-11-07,Sign change,Moon,9,10,zero-based sign index
+2027-11-07,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2027-11-08,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2027-11-09,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2027-11-10,Sign change,Moon,10,11,zero-based sign index
+2027-11-10,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2027-11-10,Nakshatra change,Venus,16,17,zero-based nakshatra index
+2027-11-11,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2027-11-11,Nakshatra change,Mercury,13,14,zero-based nakshatra index
+2027-11-12,Sign change,Moon,11,0,zero-based sign index
+2027-11-12,Nakshatra change,Moon,26,0,zero-based nakshatra index
+2027-11-13,Nakshatra change,Moon,0,1,zero-based nakshatra index
+2027-11-14,Sign change,Moon,0,1,zero-based sign index
+2027-11-14,Nakshatra change,Moon,1,2,zero-based nakshatra index
+2027-11-15,Nakshatra change,Moon,2,3,zero-based nakshatra index
+2027-11-16,Sign change,Moon,1,2,zero-based sign index
+2027-11-16,Nakshatra change,Moon,3,4,zero-based nakshatra index
+2027-11-17,Sign change,Sun,6,7,zero-based sign index
+2027-11-17,Nakshatra change,Moon,4,5,zero-based nakshatra index
+2027-11-18,Nakshatra change,Moon,5,6,zero-based nakshatra index
+2027-11-18,Sign change,Mars,7,8,zero-based sign index
+2027-11-18,Nakshatra change,Mars,17,18,zero-based nakshatra index
+2027-11-19,Sign change,Moon,2,3,zero-based sign index
+2027-11-19,Nakshatra change,Moon,6,7,zero-based nakshatra index
+2027-11-19,Nakshatra change,Mercury,14,15,zero-based nakshatra index
+2027-11-19,Entered 3° conjunction zone,Moon / Ketu,12.588346401981653,1.6363392183504857,angular degrees
+2027-11-19,Entered 3° conjunction zone,Mars / Venus,3.177605441052947,2.6875519107802575,angular degrees
+2027-11-20,Nakshatra change,Sun,15,16,zero-based nakshatra index
+2027-11-20,Nakshatra change,Moon,7,8,zero-based nakshatra index
+2027-11-20,Exited 3° conjunction zone,Moon / Ketu,1.6363392183504857,15.82249419086304,angular degrees
+2027-11-20,Close conjunction · separation decreased,Mars / Venus,2.6875519107802575,2.1986053179460896,angular degrees
+2027-11-21,Sign change,Moon,3,4,zero-based sign index
+2027-11-21,Nakshatra change,Moon,8,9,zero-based nakshatra index
+2027-11-21,Sign change,Venus,7,8,zero-based sign index
+2027-11-21,Nakshatra change,Venus,17,18,zero-based nakshatra index
+2027-11-21,Close conjunction · separation decreased,Mars / Venus,2.1986053179460896,1.7107606934429214,angular degrees
+2027-11-22,Nakshatra change,Moon,9,10,zero-based nakshatra index
+2027-11-22,Close conjunction · separation decreased,Mars / Venus,1.7107606934429214,1.224013827599947,angular degrees
+2027-11-23,Sign change,Moon,4,5,zero-based sign index
+2027-11-23,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2027-11-23,Close conjunction · separation decreased,Mars / Venus,1.224013827599947,0.7383613466924999,angular degrees
+2027-11-24,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2027-11-24,Close conjunction · separation decreased,Mars / Venus,0.7383613466924999,0.25380075547423075,angular degrees
+2027-11-25,Sign change,Moon,5,6,zero-based sign index
+2027-11-25,Nakshatra change,Moon,12,14,zero-based nakshatra index
+2027-11-25,Close conjunction · separation decreased,Mars / Venus,0.25380075547423075,0.22966956125583238,angular degrees
+2027-11-26,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2027-11-26,Sign change,Mercury,6,7,zero-based sign index
+2027-11-26,Sign change,Jupiter,4,5,zero-based sign index
+2027-11-26,Close conjunction · separation increased,Mars / Venus,0.22966956125583238,0.7120503704211387,angular degrees
+2027-11-27,Sign change,Moon,6,7,zero-based sign index
+2027-11-27,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2027-11-27,Entered 3° conjunction zone,Moon / Mercury,10.904606009207896,0.7899198614354646,angular degrees
+2027-11-27,Close conjunction · separation increased,Mars / Venus,0.7120503704211387,1.193341664800755,angular degrees
+2027-11-28,Nakshatra change,Mercury,15,16,zero-based nakshatra index
+2027-11-28,Exited 3° conjunction zone,Moon / Mercury,0.7899198614354646,12.230833807888416,angular degrees
+2027-11-28,Close conjunction · separation increased,Mars / Venus,1.193341664800755,1.673542767343747,angular degrees
+2027-11-29,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2027-11-29,Close conjunction · separation increased,Mars / Venus,1.673542767343747,2.152652452415282,angular degrees
+2027-11-30,Sign change,Moon,7,8,zero-based sign index
+2027-11-30,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2027-11-30,Entered 3° conjunction zone,Moon / Mars,9.283521181859328,2.429482012276594,angular degrees
+2027-11-30,Entered 3° conjunction zone,Moon / Venus,11.43617363427461,0.20118705124968983,angular degrees
+2027-11-30,Close conjunction · separation increased,Mars / Venus,2.152652452415282,2.630669063526284,angular degrees
+2027-12-01,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2027-12-01,Exited 3° conjunction zone,Moon / Mars,2.429482012276594,13.890950709654703,angular degrees
+2027-12-01,Exited 3° conjunction zone,Moon / Venus,0.20118705124968983,10.78336009956115,angular degrees
+2027-12-01,Exited 3° conjunction zone,Mars / Venus,2.630669063526284,3.1075906100935526,angular degrees
+2027-12-02,Sign change,Moon,8,9,zero-based sign index
+2027-12-02,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2027-12-02,Nakshatra change,Venus,18,19,zero-based nakshatra index
+2027-12-03,Nakshatra change,Sun,16,17,zero-based nakshatra index
+2027-12-03,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2027-12-04,Nakshatra change,Moon,21,22,zero-based nakshatra index
+2027-12-05,Sign change,Moon,9,10,zero-based sign index
+2027-12-05,Nakshatra change,Moon,22,23,zero-based nakshatra index
+2027-12-06,Nakshatra change,Moon,23,24,zero-based nakshatra index
+2027-12-06,Nakshatra change,Mars,18,19,zero-based nakshatra index
+2027-12-06,Nakshatra change,Mercury,16,17,zero-based nakshatra index
+2027-12-06,Entered 3° conjunction zone,Sun / Mercury,3.5439858465158522,2.98848653873074,angular degrees
+2027-12-07,Sign change,Moon,10,11,zero-based sign index
+2027-12-07,Nakshatra change,Moon,24,25,zero-based nakshatra index
+2027-12-07,Close conjunction · separation decreased,Sun / Mercury,2.98848653873074,2.4335648481672933,angular degrees
+2027-12-08,Nakshatra change,Moon,25,26,zero-based nakshatra index
+2027-12-08,Close conjunction · separation decreased,Sun / Mercury,2.4335648481672933,1.878985155033888,angular degrees
+2027-12-09,Sign change,Moon,11,0,zero-based sign index
+2027-12-09,Nakshatra change,Moon,26,0,zero-based nakshatra index
+2027-12-09,Close conjunction · separation decreased,Sun / Mercury,1.878985155033888,1.3245000250127532,angular degrees
+2027-12-10,Nakshatra change,Moon,0,1,zero-based nakshatra index
+2027-12-10,Close conjunction · separation decreased,Sun / Mercury,1.3245000250127532,0.769851650652754,angular degrees
+2027-12-11,Nakshatra change,Moon,1,2,zero-based nakshatra index
+2027-12-11,Close conjunction · separation decreased,Sun / Mercury,0.769851650652754,0.21477531270170402,angular degrees
+2027-12-12,Sign change,Moon,0,1,zero-based sign index
+2027-12-12,Nakshatra change,Moon,2,3,zero-based nakshatra index
+2027-12-12,Nakshatra change,Venus,19,20,zero-based nakshatra index
+2027-12-12,Close conjunction · separation increased,Sun / Mercury,0.21477531270170402,0.34097965068713165,angular degrees
+2027-12-13,Nakshatra change,Moon,3,4,zero-based nakshatra index
+2027-12-13,Close conjunction · separation increased,Sun / Mercury,0.34097965068713165,0.8976565541970558,angular degrees
+2027-12-14,Sign change,Moon,1,2,zero-based sign index
+2027-12-14,Nakshatra change,Moon,4,5,zero-based nakshatra index
+2027-12-14,Close conjunction · separation increased,Sun / Mercury,0.8976565541970558,1.4555104874174276,angular degrees
+2027-12-15,Nakshatra change,Moon,5,6,zero-based nakshatra index
+2027-12-15,Sign change,Mercury,7,8,zero-based sign index
+2027-12-15,Nakshatra change,Mercury,17,18,zero-based nakshatra index
+2027-12-15,Sign change,Venus,8,9,zero-based sign index
+2027-12-15,Close conjunction · separation increased,Sun / Mercury,1.4555104874174276,2.014789607841749,angular degrees
+2027-12-16,Sign change,Sun,7,8,zero-based sign index
+2027-12-16,Nakshatra change,Sun,17,18,zero-based nakshatra index
+2027-12-16,Sign change,Moon,2,3,zero-based sign index
+2027-12-16,Nakshatra change,Moon,6,7,zero-based nakshatra index
+2027-12-16,Close conjunction · separation increased,Sun / Mercury,2.014789607841749,2.575728928972012,angular degrees
+2027-12-16,Entered 3° conjunction zone,Moon / Ketu,15.784891962879556,1.097035109649596,angular degrees
+2027-12-17,Nakshatra change,Moon,7,8,zero-based nakshatra index
+2027-12-17,Exited 3° conjunction zone,Sun / Mercury,2.575728928972012,3.138549394034044,angular degrees
+2027-12-17,Exited 3° conjunction zone,Moon / Ketu,1.097035109649596,13.521006746417925,angular degrees
+2027-12-18,Sign change,Moon,3,4,zero-based sign index
+2027-12-18,Nakshatra change,Moon,8,9,zero-based nakshatra index
+2027-12-18,Nakshatra change,Rahu,21,20,zero-based nakshatra index
+2027-12-19,Nakshatra change,Moon,9,10,zero-based nakshatra index
+2027-12-20,Sign change,Moon,4,5,zero-based sign index
+2027-12-20,Nakshatra change,Moon,10,11,zero-based nakshatra index
+2027-12-21,Nakshatra change,Moon,11,12,zero-based nakshatra index
+2027-12-21,Entered 3° conjunction zone,Venus / Rahu,3.183634335193233,1.9002634178722246,angular degrees
+2027-12-22,Sign change,Moon,5,6,zero-based sign index
+2027-12-22,Nakshatra change,Moon,12,13,zero-based nakshatra index
+2027-12-22,Close conjunction · separation decreased,Venus / Rahu,1.9002634178722246,0.6173580764159396,angular degrees
+2027-12-23,Nakshatra change,Moon,13,14,zero-based nakshatra index
+2027-12-23,Nakshatra change,Mars,19,20,zero-based nakshatra index
+2027-12-23,Nakshatra change,Mercury,18,19,zero-based nakshatra index
+2027-12-23,Nakshatra change,Venus,20,21,zero-based nakshatra index
+2027-12-23,Close conjunction · separation increased,Venus / Rahu,0.6173580764159396,0.665064376653163,angular degrees
+2027-12-24,Nakshatra change,Moon,14,15,zero-based nakshatra index
+2027-12-24,Direct station bracket,Saturn,-0.001074378529049491,0.0007966549015561073,degrees/day
+2027-12-24,Close conjunction · separation increased,Venus / Rahu,0.665064376653163,1.946983406525078,angular degrees
+2027-12-25,Sign change,Moon,6,7,zero-based sign index
+2027-12-25,Nakshatra change,Moon,15,16,zero-based nakshatra index
+2027-12-25,Exited 3° conjunction zone,Venus / Rahu,1.946983406525078,3.2283755354343384,angular degrees
+2027-12-26,Nakshatra change,Moon,16,17,zero-based nakshatra index
+2027-12-27,Sign change,Moon,7,8,zero-based sign index
+2027-12-27,Nakshatra change,Moon,17,18,zero-based nakshatra index
+2027-12-27,Sign change,Mars,8,9,zero-based sign index
+2027-12-28,Nakshatra change,Moon,18,19,zero-based nakshatra index
+2027-12-28,Entered 3° conjunction zone,Moon / Mercury,12.293107506382626,1.6479413451734217,angular degrees
+2027-12-29,Sign change,Moon,8,9,zero-based sign index
+2027-12-29,Nakshatra change,Moon,19,20,zero-based nakshatra index
+2027-12-29,Entered 3° conjunction zone,Moon / Mars,10.815238670148801,0.4827248829203654,angular degrees
+2027-12-29,Exited 3° conjunction zone,Moon / Mercury,1.6479413451734217,8.820777423588424,angular degrees
+2027-12-30,Nakshatra change,Sun,18,19,zero-based nakshatra index
+2027-12-30,Nakshatra change,Moon,20,21,zero-based nakshatra index
+2027-12-30,Exited 3° conjunction zone,Moon / Mars,0.4827248829203654,11.635818227511777,angular degrees
+2027-12-31,Nakshatra change,Moon,21,22,zero-based nakshatra index

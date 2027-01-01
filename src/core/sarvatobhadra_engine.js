@@ -77,6 +77,25 @@ function frontPada(n,abhijit=true){
  return {status:'calculated',targetIndex:i,targetStar:z.label,targetPada:p,cellId:z.id,sourcePada:n.pada,targetSign:Math.floor((start+end)/2/30),navamsa:MOD(i*4+p-1,12)+1,rule:'Agarwal p.35 opposite quarter mirror (P1↔P4, P2↔P3); ordinary 27-star padas only'};
 }
 
+// Agent166: explicit target-quarter audit. Star rays and occupancy are not exact Vedha.
+function padaAudit(report,target,grades=null){
+ const empty={targetStar:target?.name||null,targetPada:target?.pada??null,navamsa:null,exact:[],otherQuarter:[],starOnly:[],occupancy:[],unavailable:[],grade:'undetermined',status:'unknown',coverage:'unavailable'};
+ if(!report||!Number.isInteger(target?.index)||target.index<0||target.index>=27||!Number.isInteger(target.pada)||target.pada<1||target.pada>4)return {...empty,reason:'Ordinary target pada not specified.'};
+ const star=N27[target.index],q=target.pada,lo=(target.index*4+q-1)*360/108,hi=lo+360/108,overlay=report.convention?.abhijit!==false&&(target.gridStar==='Abhijit'||(lo<280+53/60+20/3600&&hi>276+2/3));
+ const id=byLabel(target.gridStar||star,'nakshatra')?.id,exact=[],otherQuarter=[],starOnly=[],unavailable=[],occupancy=[];
+ const nature=g=>grades?.[g]?.grade||grades?.[g]||report.points?.find(p=>p.planet===g)?.nature||'undetermined';
+ for(const r of report.allRays||[]){if(!r.path?.includes(id))continue;
+  const fp=r.frontPada,z={planet:r.planet,direction:r.direction,nature:nature(r.planet),sourceStar:report.points?.find(p=>p.planet===r.planet)?.name,sourcePada:report.points?.find(p=>p.planet===r.planet)?.pada,reason:fp?.reason||r.quarterCoverage?.reason||'Star-level geometry only'};
+  if(overlay||r.direction!=='Front'||fp?.status!=='calculated'){starOnly.push(z);continue;}
+  if(fp.targetIndex!==target.index){unavailable.push({...z,reason:'Front target index conflicts with grid path'});continue;}
+  const row={...z,targetPada:fp.targetPada,navamsa:fp.navamsa,reason:fp.rule};(fp.targetPada===q?exact:otherQuarter).push(row);
+ }
+ for(const p of report.points||[])if(p.index===target.index&&p.pada===q)occupancy.push({planet:p.planet,nature:nature(p.planet),reason:'Same ordinary quarter occupancy, not a Vedha ray'});
+ for(const g of PLANETS){const p=report.points?.find(p=>p.planet===g);if(!p||!valid(p.sid)||!(report.allRays||[]).some(r=>r.planet===g))unavailable.push({planet:g,reason:'Position or direction unavailable'});}
+ const partial=overlay||!id||starOnly.length>0||unavailable.length>0||exact.some(x=>!['supportive','challenging','neutral'].includes(x.nature)),bad=exact.some(x=>x.nature==='challenging'),good=exact.some(x=>x.nature==='supportive');
+ return {targetStar:star,targetPada:q,navamsa:MOD(target.index*4+q-1,12)+1,exact,otherQuarter,starOnly,occupancy,unavailable,grade:bad&&good?'mixed':bad?'challenging':good?'supportive':partial?'undetermined':'neutral',status:bad?'blocked':partial?'unknown':'clear',coverage:overlay?'Abhijit overlap — ordinary quarter cannot resolve grid contact':partial?'partial':'complete for implemented front-only geometry',reason:overlay?'Abhijit is not four ordinary padas.':'Only mirrored front rays refine a target quarter; diagonal and other unresolved star contacts are not exact hits. Occupancy is reported separately.'};
+}
+
 // Rau & Choudhary, printed pp.8–11, 19, 31–32. Keep the previous
 // guide's results available; never mix offset bases silently.
 const RAU_SPEED=Object.freeze({Mars:46/60+11/3600,Mercury:113/60+32/3600,Jupiter:14/60+4/3600,Venus:75/60+42/3600,Saturn:7/60+45/3600});
@@ -278,7 +297,7 @@ function evaluate(ctx={}){
   return {area,contacts:rows.length,active:confirmed.length,support,friction,summary:support&&friction?'Mixed traditional contacts':support?'Supportive Vedha contacts':friction?'Challenging Vedha contacts':confirmed.length?'Active traditional attention indicators':rows.length?'Background / unconfirmed contacts':'No sampled contact; not a prediction of absence'};
  });
  const gaps=[];if(missingNatal.length)gaps.push('Missing natal planets: '+missingNatal.join(', '));if(missingTransit.length)gaps.push('Missing transit planets: '+missingTransit.join(', '));if(unknownMotion.length)gaps.push('Speed unavailable: '+unknownMotion.join(', '));if(a.anchors.some(x=>!x.cell))gaps.push('Some Panchka name cells are unresolved; choose a verified spoken name or manual cells.');if(!dashaKnown)gaps.push('No active MD in shared Vimshottari tree; Dasha confirmation unavailable.');
- return {status:gaps.length?'partial':'calculated',convention:{grid:'Screenshot east-top clockwise',counts:rau?'Rau: 27-star Latta / sensitive counts; 28-star solar Upagrahas (p.18 example)':'27-star inclusive offsets; Abhijit used only for grid placement',motion:options.motion||'measured',nature:options.nature||'natural'},anchors:a.anchors,birthSound:a.birthSound,moon:a.moon,tithi:a.tithi,natalPoints,points,allRays,specialContacts,evidence,sensitive,latta,p88,upagrahas,asta,sunSide,challengingJanma:[...challengingJanma],themes,dasha:activeDasha,gaps,missingNatal,missingTransit,limits:['Exact front-quarter Vedha uses the mirrored ordinary pada convention; diagonal paths remain star-level under the documented front-only Navamsa rule; Abhijit quarter assignment remains unverified.','Upagraha star-level Vedha is evaluated; other aspect traditions and Graha Yuddha are not evaluated. Direct/ray contacts are distinct from compound confirmation.','No guaranteed events, financial, health or mortality outcomes. Dignity multipliers are descriptive, not probabilities.']};
+ return {status:gaps.length?'partial':'calculated',convention:{abhijit:options.abhijit!==false,grid:'Screenshot east-top clockwise',counts:rau?'Rau: 27-star Latta / sensitive counts; 28-star solar Upagrahas (p.18 example)':'27-star inclusive offsets; Abhijit used only for grid placement',motion:options.motion||'measured',nature:options.nature||'natural'},anchors:a.anchors,birthSound:a.birthSound,moon:a.moon,tithi:a.tithi,natalPoints,points,allRays,specialContacts,evidence,sensitive,latta,p88,upagrahas,asta,sunSide,challengingJanma:[...challengingJanma],themes,dasha:activeDasha,gaps,missingNatal,missingTransit,limits:['Exact front-quarter Vedha uses the mirrored ordinary pada convention; diagonal paths remain star-level under the documented front-only Navamsa rule; Abhijit quarter assignment remains unverified.','Upagraha star-level Vedha is evaluated; other aspect traditions and Graha Yuddha are not evaluated. Direct/ray contacts are distinct from compound confirmation.','No guaranteed events, financial, health or mortality outcomes. Dignity multipliers are descriptive, not probabilities.']};
 }
 // Collect discrete observed intervals; does not fabricate precise ingress/egress time.
 function windows(samples){
@@ -290,5 +309,5 @@ function windows(samples){
  }
  return out.concat([...open.values()]).sort((a,b)=>a.firstSeen-b.firstSeen||a.planet.localeCompare(b.planet));
 }
-root.SARVATOBHADRA_ENGINE=Object.freeze({version:'1.4.0-agent21',cells:CELLS,nakshatras27:Object.freeze(N27),nakshatras28:Object.freeze(N28),nak,offset,padaNavamsas,pada88,rays,frontPada,motion,naturalNature:natural,rauNature,rauLatta,rauStrength,birthSounds,chartContacts,symbolicLayout,tithiOf,anchors,evaluate,windows,constants:Object.freeze({LATTA,SENSITIVE,UPA,SMT,MEAN,RAU_SPEED,RAU_LATTA,RAU_SENSITIVE})});
+root.SARVATOBHADRA_ENGINE=Object.freeze({version:'1.5.0-agent166',cells:CELLS,nakshatras27:Object.freeze(N27),nakshatras28:Object.freeze(N28),nak,offset,padaNavamsas,pada88,rays,frontPada,padaAudit,motion,naturalNature:natural,rauNature,rauLatta,rauStrength,birthSounds,chartContacts,symbolicLayout,tithiOf,anchors,evaluate,windows,constants:Object.freeze({LATTA,SENSITIVE,UPA,SMT,MEAN,RAU_SPEED,RAU_LATTA,RAU_SENSITIVE})});
 })(typeof window!=='undefined'?window:globalThis);

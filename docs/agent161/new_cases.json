@@ -1,0 +1,15 @@
+{
+  "policy": "New source-linked endpoints for this stage. Selected without seeing Agent161 scores. Three profiles, two related royal figures; not a statistically independent representative sample. ADB A is reported time, AA documented; exact source dates preserved. No new negative opportunity or event-free controls, and no claim of blind validation.",
+  "profiles": [
+    {"name":"Prince William","date":"1982-06-21","time":"21:03","lat":51.53333333333333,"lon":-0.2,"utcOff":1,"rating":"AA","birthSource":"https://www.astro.com/adbvip/adbvip_06_21.htm?lang=z&nhor=1nho2%3D2"},
+    {"name":"Charles III","date":"1948-11-14","time":"21:14","lat":51.5,"lon":-0.16666666666666666,"utcOff":0,"rating":"A","birthSource":"https://www.astro.com/adbvip/adbvip_11_14.htm?lang=r&nhor=2"},
+    {"name":"David Cameron","date":"1966-10-09","time":"06:00","lat":51.5,"lon":-0.16666666666666666,"utcOff":1,"rating":"A","birthSource":"https://www.astro.com/astro-databank/Cameron,_David_(1966)"}
+  ],
+  "records": [
+    {"name":"Prince William","date":"2011-04-29","family":"marriage","label":"Wedding to Catherine Middleton","source":"https://www.royal.uk/wedding-prince-william-and-miss-catherine-middleton?ch=2","outcome":true,"zone":"Europe/London","proxy":false},
+    {"name":"Charles III","date":"1981-07-29","family":"marriage","label":"First marriage to Lady Diana Spencer","source":"https://www.royal.uk/the-king?ftag=MSF0951a18","outcome":true,"zone":"Europe/London","proxy":false},
+    {"name":"Charles III","date":"2005-04-09","family":"marriage","label":"Second marriage to Camilla Parker Bowles (marriage family; not tested as a distinct remarriage prediction)","source":"https://www.royal.uk/the-king?ch=1","outcome":true,"zone":"Europe/London","proxy":false},
+    {"name":"David Cameron","date":"2023-11-13","family":"appointment","label":"Foreign Secretary term began","source":"https://www.gov.uk/government/people/david-cameron","outcome":true,"zone":"Europe/London","proxy":false},
+    {"name":"David Cameron","date":"2024-07-05","family":"setback","label":"Foreign Secretary term ended (exit proxy, not a judgment of adversity)","source":"https://www.gov.uk/government/people/david-cameron","outcome":true,"zone":"Europe/London","proxy":true}
+  ]
+}

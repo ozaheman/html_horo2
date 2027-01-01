@@ -1,0 +1,2672 @@
+[
+  {
+    "rec": {
+      "profile": "Native A",
+      "family": "marriage",
+      "from": "2010-06-01",
+      "through": "2010-06-01",
+      "description": "Court marriage",
+      "outcome": "occurred",
+      "provenance": "Previously supplied by user; not independently verified"
+    },
+    "methods": {
+      "anchorSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "marriage",
+          "from": "2010-06-01",
+          "through": "2010-06-01",
+          "description": "Court marriage",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1275330600000,
+        "end": 1275417000000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      },
+      "anySL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "marriage",
+          "from": "2010-06-01",
+          "through": "2010-06-01",
+          "description": "Court marriage",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1275330600000,
+        "end": 1275417000000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 86400000,
+        "otherAny": 86400000,
+        "first": null,
+        "alternatives": [
+          [
+            "relocation",
+            86400000
+          ],
+          [
+            "property_booking",
+            86400000
+          ],
+          [
+            "higher_education",
+            37298403
+          ],
+          [
+            "permanent_relocation",
+            37298403
+          ],
+          [
+            "construction",
+            37298403
+          ],
+          [
+            "college_application",
+            37298403
+          ],
+          [
+            "property_sale",
+            37298403
+          ]
+        ],
+        "status": "no target match"
+      },
+      "fullSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "marriage",
+          "from": "2010-06-01",
+          "through": "2010-06-01",
+          "description": "Court marriage",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1275330600000,
+        "end": 1275417000000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      },
+      "anchorNL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "marriage",
+          "from": "2010-06-01",
+          "through": "2010-06-01",
+          "description": "Court marriage",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1275330600000,
+        "end": 1275417000000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      },
+      "anchorSSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "marriage",
+          "from": "2010-06-01",
+          "through": "2010-06-01",
+          "description": "Court marriage",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1275330600000,
+        "end": 1275417000000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 86400000,
+        "first": null,
+        "alternatives": [
+          [
+            "income_contract",
+            86400000
+          ],
+          [
+            "earned_income",
+            86400000
+          ],
+          [
+            "payment_receipt",
+            86400000
+          ],
+          [
+            "invoice",
+            86400000
+          ],
+          [
+            "wealth",
+            86400000
+          ]
+        ],
+        "status": "no target match"
+      },
+      "anchorCombined": {
+        "rec": {
+          "profile": "Native A",
+          "family": "marriage",
+          "from": "2010-06-01",
+          "through": "2010-06-01",
+          "description": "Court marriage",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1275330600000,
+        "end": 1275417000000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 37298403,
+        "first": null,
+        "alternatives": [
+          [
+            "invoice",
+            37298403
+          ]
+        ],
+        "status": "no target match"
+      }
+    }
+  },
+  {
+    "rec": {
+      "profile": "Native A",
+      "family": "marriage",
+      "from": "2010-11-18",
+      "through": "2010-11-18",
+      "description": "Wedding, afternoon; exact hour not supplied",
+      "outcome": "occurred",
+      "provenance": "Previously supplied by user; not independently verified"
+    },
+    "methods": {
+      "anchorSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "marriage",
+          "from": "2010-11-18",
+          "through": "2010-11-18",
+          "description": "Wedding, afternoon; exact hour not supplied",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1290018600000,
+        "end": 1290105000000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      },
+      "anySL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "marriage",
+          "from": "2010-11-18",
+          "through": "2010-11-18",
+          "description": "Wedding, afternoon; exact hour not supplied",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1290018600000,
+        "end": 1290105000000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 86400000,
+        "otherAny": 86400000,
+        "first": null,
+        "alternatives": [
+          [
+            "relocation",
+            86400000
+          ],
+          [
+            "property_booking",
+            86400000
+          ]
+        ],
+        "status": "no target match"
+      },
+      "fullSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "marriage",
+          "from": "2010-11-18",
+          "through": "2010-11-18",
+          "description": "Wedding, afternoon; exact hour not supplied",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1290018600000,
+        "end": 1290105000000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      },
+      "anchorNL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "marriage",
+          "from": "2010-11-18",
+          "through": "2010-11-18",
+          "description": "Wedding, afternoon; exact hour not supplied",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1290018600000,
+        "end": 1290105000000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 86400000,
+        "first": null,
+        "alternatives": [
+          [
+            "invoice",
+            86400000
+          ]
+        ],
+        "status": "no target match"
+      },
+      "anchorSSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "marriage",
+          "from": "2010-11-18",
+          "through": "2010-11-18",
+          "description": "Wedding, afternoon; exact hour not supplied",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1290018600000,
+        "end": 1290105000000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 86400000,
+        "first": null,
+        "alternatives": [
+          [
+            "income_contract",
+            86400000
+          ],
+          [
+            "earned_income",
+            86400000
+          ],
+          [
+            "payment_receipt",
+            86400000
+          ],
+          [
+            "wealth",
+            86400000
+          ]
+        ],
+        "status": "no target match"
+      },
+      "anchorCombined": {
+        "rec": {
+          "profile": "Native A",
+          "family": "marriage",
+          "from": "2010-11-18",
+          "through": "2010-11-18",
+          "description": "Wedding, afternoon; exact hour not supplied",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1290018600000,
+        "end": 1290105000000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 86400000,
+        "first": null,
+        "alternatives": [
+          [
+            "invoice",
+            86400000
+          ],
+          [
+            "receivable",
+            86400000
+          ]
+        ],
+        "status": "no target match"
+      }
+    }
+  },
+  {
+    "rec": {
+      "profile": "Native A",
+      "family": "job_change",
+      "from": "2010-12-01",
+      "through": "2010-12-31",
+      "description": "Job change; month precision",
+      "outcome": "occurred",
+      "provenance": "Previously supplied by user; not independently verified"
+    },
+    "methods": {
+      "anchorSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "job_change",
+          "from": "2010-12-01",
+          "through": "2010-12-31",
+          "description": "Job change; month precision",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1291141800000,
+        "end": 1293820200000,
+        "total": 2678400000,
+        "known": 2678400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      },
+      "anySL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "job_change",
+          "from": "2010-12-01",
+          "through": "2010-12-31",
+          "description": "Job change; month precision",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1291141800000,
+        "end": 1293820200000,
+        "total": 2678400000,
+        "known": 2678400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 1182336000,
+        "first": null,
+        "alternatives": [
+          [
+            "property_booking",
+            1182336000
+          ],
+          [
+            "relocation",
+            766194597
+          ],
+          [
+            "construction",
+            416141403
+          ],
+          [
+            "college_application",
+            416141403
+          ]
+        ],
+        "status": "no target match"
+      },
+      "fullSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "job_change",
+          "from": "2010-12-01",
+          "through": "2010-12-31",
+          "description": "Job change; month precision",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1291141800000,
+        "end": 1293820200000,
+        "total": 2678400000,
+        "known": 2678400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      },
+      "anchorNL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "job_change",
+          "from": "2010-12-01",
+          "through": "2010-12-31",
+          "description": "Job change; month precision",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1291141800000,
+        "end": 1293820200000,
+        "total": 2678400000,
+        "known": 2678400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 766194597,
+        "first": null,
+        "alternatives": [
+          [
+            "invoice",
+            766194597
+          ]
+        ],
+        "status": "no target match"
+      },
+      "anchorSSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "job_change",
+          "from": "2010-12-01",
+          "through": "2010-12-31",
+          "description": "Job change; month precision",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1291141800000,
+        "end": 1293820200000,
+        "total": 2678400000,
+        "known": 2678400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 2678400000,
+        "first": null,
+        "alternatives": [
+          [
+            "income_contract",
+            2678400000
+          ],
+          [
+            "earned_income",
+            2678400000
+          ],
+          [
+            "payment_receipt",
+            2678400000
+          ],
+          [
+            "wealth",
+            2678400000
+          ],
+          [
+            "invoice",
+            736344000
+          ]
+        ],
+        "status": "no target match"
+      },
+      "anchorCombined": {
+        "rec": {
+          "profile": "Native A",
+          "family": "job_change",
+          "from": "2010-12-01",
+          "through": "2010-12-31",
+          "description": "Job change; month precision",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1291141800000,
+        "end": 1293820200000,
+        "total": 2678400000,
+        "known": 2678400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 1182336000,
+        "first": null,
+        "alternatives": [
+          [
+            "invoice",
+            1182336000
+          ],
+          [
+            "receivable",
+            766194597
+          ]
+        ],
+        "status": "no target match"
+      }
+    }
+  },
+  {
+    "rec": {
+      "profile": "Native A",
+      "family": "vehicle_buy",
+      "from": "2013-05-13",
+      "through": "2013-05-13",
+      "description": "First car purchase",
+      "outcome": "occurred",
+      "provenance": "Previously supplied by user; not independently verified"
+    },
+    "methods": {
+      "anchorSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "vehicle_buy",
+          "from": "2013-05-13",
+          "through": "2013-05-13",
+          "description": "First car purchase",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1368383400000,
+        "end": 1368469800000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      },
+      "anySL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "vehicle_buy",
+          "from": "2013-05-13",
+          "through": "2013-05-13",
+          "description": "First car purchase",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1368383400000,
+        "end": 1368469800000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 86400000,
+        "otherAny": 86400000,
+        "first": null,
+        "alternatives": [
+          [
+            "relocation",
+            86400000
+          ],
+          [
+            "higher_education",
+            86400000
+          ],
+          [
+            "permanent_relocation",
+            86400000
+          ],
+          [
+            "construction",
+            86400000
+          ],
+          [
+            "college_application",
+            86400000
+          ],
+          [
+            "property_booking",
+            86400000
+          ],
+          [
+            "property_sale",
+            86400000
+          ]
+        ],
+        "status": "no target match"
+      },
+      "fullSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "vehicle_buy",
+          "from": "2013-05-13",
+          "through": "2013-05-13",
+          "description": "First car purchase",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1368383400000,
+        "end": 1368469800000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      },
+      "anchorNL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "vehicle_buy",
+          "from": "2013-05-13",
+          "through": "2013-05-13",
+          "description": "First car purchase",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1368383400000,
+        "end": 1368469800000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      },
+      "anchorSSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "vehicle_buy",
+          "from": "2013-05-13",
+          "through": "2013-05-13",
+          "description": "First car purchase",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1368383400000,
+        "end": 1368469800000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 86400000,
+        "first": null,
+        "alternatives": [
+          [
+            "income_contract",
+            86400000
+          ],
+          [
+            "earned_income",
+            86400000
+          ],
+          [
+            "payment_receipt",
+            86400000
+          ],
+          [
+            "wealth",
+            86400000
+          ]
+        ],
+        "status": "no target match"
+      },
+      "anchorCombined": {
+        "rec": {
+          "profile": "Native A",
+          "family": "vehicle_buy",
+          "from": "2013-05-13",
+          "through": "2013-05-13",
+          "description": "First car purchase",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1368383400000,
+        "end": 1368469800000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 86400000,
+        "first": null,
+        "alternatives": [
+          [
+            "invoice",
+            86400000
+          ]
+        ],
+        "status": "no target match"
+      }
+    }
+  },
+  {
+    "rec": {
+      "profile": "Native A",
+      "family": "life:children",
+      "from": "2015-07-13",
+      "through": "2015-07-13",
+      "description": "Childbirth; record only",
+      "outcome": "occurred",
+      "provenance": "Previously supplied by user; not independently verified"
+    },
+    "methods": {
+      "anchorSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "life:children",
+          "from": "2015-07-13",
+          "through": "2015-07-13",
+          "description": "Childbirth; record only",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1436725800000,
+        "end": 1436812200000,
+        "status": "record-only",
+        "known": 0,
+        "matched": 0,
+        "top": 0,
+        "total": 86400000
+      },
+      "anySL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "life:children",
+          "from": "2015-07-13",
+          "through": "2015-07-13",
+          "description": "Childbirth; record only",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1436725800000,
+        "end": 1436812200000,
+        "status": "record-only",
+        "known": 0,
+        "matched": 0,
+        "top": 0,
+        "total": 86400000
+      },
+      "fullSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "life:children",
+          "from": "2015-07-13",
+          "through": "2015-07-13",
+          "description": "Childbirth; record only",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1436725800000,
+        "end": 1436812200000,
+        "status": "record-only",
+        "known": 0,
+        "matched": 0,
+        "top": 0,
+        "total": 86400000
+      },
+      "anchorNL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "life:children",
+          "from": "2015-07-13",
+          "through": "2015-07-13",
+          "description": "Childbirth; record only",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1436725800000,
+        "end": 1436812200000,
+        "status": "record-only",
+        "known": 0,
+        "matched": 0,
+        "top": 0,
+        "total": 86400000
+      },
+      "anchorSSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "life:children",
+          "from": "2015-07-13",
+          "through": "2015-07-13",
+          "description": "Childbirth; record only",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1436725800000,
+        "end": 1436812200000,
+        "status": "record-only",
+        "known": 0,
+        "matched": 0,
+        "top": 0,
+        "total": 86400000
+      },
+      "anchorCombined": {
+        "rec": {
+          "profile": "Native A",
+          "family": "life:children",
+          "from": "2015-07-13",
+          "through": "2015-07-13",
+          "description": "Childbirth; record only",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1436725800000,
+        "end": 1436812200000,
+        "status": "record-only",
+        "known": 0,
+        "matched": 0,
+        "top": 0,
+        "total": 86400000
+      }
+    }
+  },
+  {
+    "rec": {
+      "profile": "Native A",
+      "family": "business_launch",
+      "from": "2025-06-25",
+      "through": "2025-06-25",
+      "description": "New business registration (formation proxy)",
+      "outcome": "occurred",
+      "provenance": "Previously supplied by user; not independently verified"
+    },
+    "methods": {
+      "anchorSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "business_launch",
+          "from": "2025-06-25",
+          "through": "2025-06-25",
+          "description": "New business registration (formation proxy)",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1750789800000,
+        "end": 1750876200000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      },
+      "anySL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "business_launch",
+          "from": "2025-06-25",
+          "through": "2025-06-25",
+          "description": "New business registration (formation proxy)",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1750789800000,
+        "end": 1750876200000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 86400000,
+        "first": null,
+        "alternatives": [
+          [
+            "relocation",
+            86400000
+          ],
+          [
+            "property_booking",
+            86400000
+          ],
+          [
+            "higher_education",
+            2954097
+          ],
+          [
+            "permanent_relocation",
+            2954097
+          ],
+          [
+            "retreat",
+            2954097
+          ],
+          [
+            "construction",
+            2954097
+          ],
+          [
+            "college_application",
+            2954097
+          ],
+          [
+            "property_sale",
+            2954097
+          ],
+          [
+            "setback",
+            2954097
+          ],
+          [
+            "closure",
+            2954097
+          ]
+        ],
+        "status": "no target match"
+      },
+      "fullSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "business_launch",
+          "from": "2025-06-25",
+          "through": "2025-06-25",
+          "description": "New business registration (formation proxy)",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1750789800000,
+        "end": 1750876200000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      },
+      "anchorNL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "business_launch",
+          "from": "2025-06-25",
+          "through": "2025-06-25",
+          "description": "New business registration (formation proxy)",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1750789800000,
+        "end": 1750876200000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      },
+      "anchorSSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "business_launch",
+          "from": "2025-06-25",
+          "through": "2025-06-25",
+          "description": "New business registration (formation proxy)",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1750789800000,
+        "end": 1750876200000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 86400000,
+        "first": null,
+        "alternatives": [
+          [
+            "income_contract",
+            86400000
+          ],
+          [
+            "earned_income",
+            86400000
+          ],
+          [
+            "payment_receipt",
+            86400000
+          ],
+          [
+            "invoice",
+            86400000
+          ],
+          [
+            "wealth",
+            86400000
+          ]
+        ],
+        "status": "no target match"
+      },
+      "anchorCombined": {
+        "rec": {
+          "profile": "Native A",
+          "family": "business_launch",
+          "from": "2025-06-25",
+          "through": "2025-06-25",
+          "description": "New business registration (formation proxy)",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1750789800000,
+        "end": 1750876200000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 2954097,
+        "first": null,
+        "alternatives": [
+          [
+            "invoice",
+            2954097
+          ]
+        ],
+        "status": "no target match"
+      }
+    }
+  },
+  {
+    "rec": {
+      "profile": "Native A",
+      "family": "setback",
+      "from": "2025-07-05",
+      "through": "2025-07-05",
+      "description": "Voluntary job resignation; broad professional exit proxy, not a finding of adversity",
+      "outcome": "occurred",
+      "provenance": "Previously supplied by user; not independently verified"
+    },
+    "methods": {
+      "anchorSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "setback",
+          "from": "2025-07-05",
+          "through": "2025-07-05",
+          "description": "Voluntary job resignation; broad professional exit proxy, not a finding of adversity",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1751653800000,
+        "end": 1751740200000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      },
+      "anySL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "setback",
+          "from": "2025-07-05",
+          "through": "2025-07-05",
+          "description": "Voluntary job resignation; broad professional exit proxy, not a finding of adversity",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1751653800000,
+        "end": 1751740200000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 60918147,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 86400000,
+        "otherAny": 86400000,
+        "first": 1751653800000,
+        "alternatives": [
+          [
+            "retreat",
+            60918147
+          ],
+          [
+            "closure",
+            60918147
+          ],
+          [
+            "relocation",
+            25481853
+          ],
+          [
+            "property_booking",
+            25481853
+          ]
+        ],
+        "status": "matched window"
+      },
+      "fullSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "setback",
+          "from": "2025-07-05",
+          "through": "2025-07-05",
+          "description": "Voluntary job resignation; broad professional exit proxy, not a finding of adversity",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1751653800000,
+        "end": 1751740200000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      },
+      "anchorNL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "setback",
+          "from": "2025-07-05",
+          "through": "2025-07-05",
+          "description": "Voluntary job resignation; broad professional exit proxy, not a finding of adversity",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1751653800000,
+        "end": 1751740200000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      },
+      "anchorSSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "setback",
+          "from": "2025-07-05",
+          "through": "2025-07-05",
+          "description": "Voluntary job resignation; broad professional exit proxy, not a finding of adversity",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1751653800000,
+        "end": 1751740200000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      },
+      "anchorCombined": {
+        "rec": {
+          "profile": "Native A",
+          "family": "setback",
+          "from": "2025-07-05",
+          "through": "2025-07-05",
+          "description": "Voluntary job resignation; broad professional exit proxy, not a finding of adversity",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1751653800000,
+        "end": 1751740200000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 60918147,
+        "first": null,
+        "alternatives": [
+          [
+            "invoice",
+            60918147
+          ]
+        ],
+        "status": "no target match"
+      }
+    }
+  },
+  {
+    "rec": {
+      "profile": "Native A",
+      "family": "business_launch",
+      "from": "2025-10-07",
+      "through": "2025-10-19",
+      "description": "Trade licence range; formation proxy",
+      "outcome": "occurred",
+      "provenance": "Previously supplied by user; not independently verified"
+    },
+    "methods": {
+      "anchorSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "business_launch",
+          "from": "2025-10-07",
+          "through": "2025-10-19",
+          "description": "Trade licence range; formation proxy",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1759775400000,
+        "end": 1760898600000,
+        "total": 1123200000,
+        "known": 1123200000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      },
+      "anySL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "business_launch",
+          "from": "2025-10-07",
+          "through": "2025-10-19",
+          "description": "Trade licence range; formation proxy",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1759775400000,
+        "end": 1760898600000,
+        "total": 1123200000,
+        "known": 1123200000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 1123200000,
+        "first": null,
+        "alternatives": [
+          [
+            "relocation",
+            1123200000
+          ],
+          [
+            "property_booking",
+            1123200000
+          ]
+        ],
+        "status": "no target match"
+      },
+      "fullSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "business_launch",
+          "from": "2025-10-07",
+          "through": "2025-10-19",
+          "description": "Trade licence range; formation proxy",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1759775400000,
+        "end": 1760898600000,
+        "total": 1123200000,
+        "known": 1123200000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      },
+      "anchorNL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "business_launch",
+          "from": "2025-10-07",
+          "through": "2025-10-19",
+          "description": "Trade licence range; formation proxy",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1759775400000,
+        "end": 1760898600000,
+        "total": 1123200000,
+        "known": 1123200000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      },
+      "anchorSSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "business_launch",
+          "from": "2025-10-07",
+          "through": "2025-10-19",
+          "description": "Trade licence range; formation proxy",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1759775400000,
+        "end": 1760898600000,
+        "total": 1123200000,
+        "known": 1123200000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 1123200000,
+        "first": null,
+        "alternatives": [
+          [
+            "invoice",
+            1123200000
+          ],
+          [
+            "income_contract",
+            886205403
+          ],
+          [
+            "earned_income",
+            886205403
+          ],
+          [
+            "payment_receipt",
+            886205403
+          ],
+          [
+            "wealth",
+            886205403
+          ]
+        ],
+        "status": "no target match"
+      },
+      "anchorCombined": {
+        "rec": {
+          "profile": "Native A",
+          "family": "business_launch",
+          "from": "2025-10-07",
+          "through": "2025-10-19",
+          "description": "Trade licence range; formation proxy",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1759775400000,
+        "end": 1760898600000,
+        "total": 1123200000,
+        "known": 1123200000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      }
+    }
+  },
+  {
+    "rec": {
+      "profile": "Native A",
+      "family": "business_launch",
+      "from": "2026-01-26",
+      "through": "2026-01-26",
+      "description": "Second company registration (formation proxy)",
+      "outcome": "occurred",
+      "provenance": "Previously supplied by user; not independently verified"
+    },
+    "methods": {
+      "anchorSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "business_launch",
+          "from": "2026-01-26",
+          "through": "2026-01-26",
+          "description": "Second company registration (formation proxy)",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1769365800000,
+        "end": 1769452200000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      },
+      "anySL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "business_launch",
+          "from": "2026-01-26",
+          "through": "2026-01-26",
+          "description": "Second company registration (formation proxy)",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1769365800000,
+        "end": 1769452200000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 86400000,
+        "first": null,
+        "alternatives": [
+          [
+            "relocation",
+            86400000
+          ],
+          [
+            "property_booking",
+            86400000
+          ]
+        ],
+        "status": "no target match"
+      },
+      "fullSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "business_launch",
+          "from": "2026-01-26",
+          "through": "2026-01-26",
+          "description": "Second company registration (formation proxy)",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1769365800000,
+        "end": 1769452200000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      },
+      "anchorNL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "business_launch",
+          "from": "2026-01-26",
+          "through": "2026-01-26",
+          "description": "Second company registration (formation proxy)",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1769365800000,
+        "end": 1769452200000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      },
+      "anchorSSL": {
+        "rec": {
+          "profile": "Native A",
+          "family": "business_launch",
+          "from": "2026-01-26",
+          "through": "2026-01-26",
+          "description": "Second company registration (formation proxy)",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1769365800000,
+        "end": 1769452200000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 86400000,
+        "first": null,
+        "alternatives": [
+          [
+            "income_contract",
+            86400000
+          ],
+          [
+            "earned_income",
+            86400000
+          ],
+          [
+            "payment_receipt",
+            86400000
+          ],
+          [
+            "invoice",
+            86400000
+          ],
+          [
+            "wealth",
+            86400000
+          ]
+        ],
+        "status": "no target match"
+      },
+      "anchorCombined": {
+        "rec": {
+          "profile": "Native A",
+          "family": "business_launch",
+          "from": "2026-01-26",
+          "through": "2026-01-26",
+          "description": "Second company registration (formation proxy)",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1769365800000,
+        "end": 1769452200000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      }
+    }
+  },
+  {
+    "rec": {
+      "profile": "Native B",
+      "family": "marriage",
+      "from": "2010-06-01",
+      "through": "2010-06-01",
+      "description": "Court marriage",
+      "outcome": "occurred",
+      "provenance": "Previously supplied by user; not independently verified"
+    },
+    "methods": {
+      "anchorSL": {
+        "rec": {
+          "profile": "Native B",
+          "family": "marriage",
+          "from": "2010-06-01",
+          "through": "2010-06-01",
+          "description": "Court marriage",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1275330600000,
+        "end": 1275417000000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 86400000,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 86400000,
+        "otherAny": 86400000,
+        "first": 1275330600000,
+        "alternatives": [
+          [
+            "project_award",
+            86400000
+          ],
+          [
+            "office_acquisition",
+            86400000
+          ],
+          [
+            "income_contract",
+            86400000
+          ],
+          [
+            "earned_income",
+            86400000
+          ],
+          [
+            "recognition",
+            86400000
+          ],
+          [
+            "business_launch",
+            86400000
+          ],
+          [
+            "house_buy",
+            86400000
+          ],
+          [
+            "payment_receipt",
+            86400000
+          ],
+          [
+            "wealth",
+            86400000
+          ],
+          [
+            "handover",
+            86400000
+          ],
+          [
+            "turnover",
+            86400000
+          ],
+          [
+            "property_registration",
+            52107541
+          ],
+          [
+            "college_enrollment",
+            52107541
+          ],
+          [
+            "property_possession",
+            52107541
+          ],
+          [
+            "acquisition",
+            52107541
+          ],
+          [
+            "design_win",
+            34292459
+          ],
+          [
+            "receivable",
+            34292459
+          ],
+          [
+            "office_buy",
+            34292459
+          ],
+          [
+            "home_loan",
+            34292459
+          ]
+        ],
+        "status": "matched window"
+      },
+      "anySL": {
+        "rec": {
+          "profile": "Native B",
+          "family": "marriage",
+          "from": "2010-06-01",
+          "through": "2010-06-01",
+          "description": "Court marriage",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1275330600000,
+        "end": 1275417000000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 86400000,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 86400000,
+        "otherAny": 86400000,
+        "first": 1275330600000,
+        "alternatives": [
+          [
+            "project_award",
+            86400000
+          ],
+          [
+            "office_acquisition",
+            86400000
+          ],
+          [
+            "income_contract",
+            86400000
+          ],
+          [
+            "earned_income",
+            86400000
+          ],
+          [
+            "recognition",
+            86400000
+          ],
+          [
+            "business_launch",
+            86400000
+          ],
+          [
+            "house_buy",
+            86400000
+          ],
+          [
+            "payment_receipt",
+            86400000
+          ],
+          [
+            "wealth",
+            86400000
+          ],
+          [
+            "handover",
+            86400000
+          ],
+          [
+            "turnover",
+            86400000
+          ],
+          [
+            "property_registration",
+            52107541
+          ],
+          [
+            "appointment",
+            52107541
+          ],
+          [
+            "acquisition",
+            52107541
+          ],
+          [
+            "ashram",
+            52107541
+          ],
+          [
+            "college_enrollment",
+            52107541
+          ],
+          [
+            "spiritual_role",
+            52107541
+          ],
+          [
+            "college_admission",
+            52107541
+          ],
+          [
+            "property_possession",
+            52107541
+          ],
+          [
+            "design_win",
+            34292459
+          ],
+          [
+            "receivable",
+            34292459
+          ],
+          [
+            "office_buy",
+            34292459
+          ],
+          [
+            "home_loan",
+            34292459
+          ]
+        ],
+        "status": "matched window"
+      },
+      "fullSL": {
+        "rec": {
+          "profile": "Native B",
+          "family": "marriage",
+          "from": "2010-06-01",
+          "through": "2010-06-01",
+          "description": "Court marriage",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1275330600000,
+        "end": 1275417000000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 86400000,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 86400000,
+        "otherAny": 86400000,
+        "first": 1275330600000,
+        "alternatives": [
+          [
+            "project_award",
+            86400000
+          ],
+          [
+            "office_acquisition",
+            86400000
+          ],
+          [
+            "business_launch",
+            86400000
+          ],
+          [
+            "house_buy",
+            86400000
+          ],
+          [
+            "wealth",
+            86400000
+          ],
+          [
+            "handover",
+            86400000
+          ],
+          [
+            "turnover",
+            86400000
+          ]
+        ],
+        "status": "matched window"
+      },
+      "anchorNL": {
+        "rec": {
+          "profile": "Native B",
+          "family": "marriage",
+          "from": "2010-06-01",
+          "through": "2010-06-01",
+          "description": "Court marriage",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1275330600000,
+        "end": 1275417000000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 34292459,
+        "first": null,
+        "alternatives": [
+          [
+            "college_enrollment",
+            34292459
+          ],
+          [
+            "property_booking",
+            34292459
+          ],
+          [
+            "property_registration",
+            34292459
+          ],
+          [
+            "property_possession",
+            34292459
+          ],
+          [
+            "house_buy",
+            34292459
+          ]
+        ],
+        "status": "no target match"
+      },
+      "anchorSSL": {
+        "rec": {
+          "profile": "Native B",
+          "family": "marriage",
+          "from": "2010-06-01",
+          "through": "2010-06-01",
+          "description": "Court marriage",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1275330600000,
+        "end": 1275417000000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 86400000,
+        "otherAny": 86400000,
+        "first": null,
+        "alternatives": [
+          [
+            "house_buy",
+            86400000
+          ],
+          [
+            "college_enrollment",
+            86400000
+          ],
+          [
+            "property_registration",
+            86400000
+          ],
+          [
+            "earned_income",
+            86400000
+          ],
+          [
+            "wealth",
+            86400000
+          ],
+          [
+            "property_possession",
+            86400000
+          ],
+          [
+            "payment_receipt",
+            86400000
+          ]
+        ],
+        "status": "no target match"
+      },
+      "anchorCombined": {
+        "rec": {
+          "profile": "Native B",
+          "family": "marriage",
+          "from": "2010-06-01",
+          "through": "2010-06-01",
+          "description": "Court marriage",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1275330600000,
+        "end": 1275417000000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 86400000,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 86400000,
+        "otherAny": 86400000,
+        "first": 1275330600000,
+        "alternatives": [
+          [
+            "college_enrollment",
+            86400000
+          ],
+          [
+            "property_booking",
+            86400000
+          ],
+          [
+            "purchase_agreement",
+            86400000
+          ],
+          [
+            "property_registration",
+            86400000
+          ],
+          [
+            "property_possession",
+            86400000
+          ],
+          [
+            "income_contract",
+            86400000
+          ],
+          [
+            "earned_income",
+            86400000
+          ],
+          [
+            "business_contract",
+            86400000
+          ],
+          [
+            "house_buy",
+            86400000
+          ],
+          [
+            "payment_receipt",
+            86400000
+          ],
+          [
+            "wealth",
+            86400000
+          ],
+          [
+            "project_award",
+            34292459
+          ],
+          [
+            "construction",
+            34292459
+          ],
+          [
+            "office_acquisition",
+            34292459
+          ],
+          [
+            "partner",
+            34292459
+          ],
+          [
+            "business_launch",
+            34292459
+          ],
+          [
+            "business_expansion",
+            34292459
+          ],
+          [
+            "handover",
+            34292459
+          ],
+          [
+            "invoice",
+            34292459
+          ],
+          [
+            "turnover",
+            34292459
+          ],
+          [
+            "office_lease",
+            34292459
+          ],
+          [
+            "consultancy",
+            34292459
+          ],
+          [
+            "acquisition",
+            34292459
+          ]
+        ],
+        "status": "matched window"
+      }
+    }
+  },
+  {
+    "rec": {
+      "profile": "Native B",
+      "family": "marriage",
+      "from": "2010-11-18",
+      "through": "2010-11-18",
+      "description": "Wedding, afternoon; exact hour not supplied",
+      "outcome": "occurred",
+      "provenance": "Previously supplied by user; not independently verified"
+    },
+    "methods": {
+      "anchorSL": {
+        "rec": {
+          "profile": "Native B",
+          "family": "marriage",
+          "from": "2010-11-18",
+          "through": "2010-11-18",
+          "description": "Wedding, afternoon; exact hour not supplied",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1290018600000,
+        "end": 1290105000000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 86400000,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 86400000,
+        "otherAny": 86400000,
+        "first": 1290018600000,
+        "alternatives": [
+          [
+            "property_registration",
+            86400000
+          ],
+          [
+            "office_acquisition",
+            86400000
+          ],
+          [
+            "wealth",
+            86400000
+          ],
+          [
+            "project_award",
+            86400000
+          ],
+          [
+            "college_enrollment",
+            86400000
+          ],
+          [
+            "acquisition",
+            86400000
+          ],
+          [
+            "business_launch",
+            86400000
+          ],
+          [
+            "house_buy",
+            86400000
+          ],
+          [
+            "property_possession",
+            86400000
+          ],
+          [
+            "payment_receipt",
+            86400000
+          ],
+          [
+            "handover",
+            86400000
+          ],
+          [
+            "turnover",
+            86400000
+          ]
+        ],
+        "status": "matched window"
+      },
+      "anySL": {
+        "rec": {
+          "profile": "Native B",
+          "family": "marriage",
+          "from": "2010-11-18",
+          "through": "2010-11-18",
+          "description": "Wedding, afternoon; exact hour not supplied",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1290018600000,
+        "end": 1290105000000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 86400000,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 86400000,
+        "otherAny": 86400000,
+        "first": 1290018600000,
+        "alternatives": [
+          [
+            "property_registration",
+            86400000
+          ],
+          [
+            "office_acquisition",
+            86400000
+          ],
+          [
+            "acquisition",
+            86400000
+          ],
+          [
+            "ashram",
+            86400000
+          ],
+          [
+            "wealth",
+            86400000
+          ],
+          [
+            "project_award",
+            86400000
+          ],
+          [
+            "college_enrollment",
+            86400000
+          ],
+          [
+            "appointment",
+            86400000
+          ],
+          [
+            "spiritual_role",
+            86400000
+          ],
+          [
+            "business_launch",
+            86400000
+          ],
+          [
+            "house_buy",
+            86400000
+          ],
+          [
+            "college_admission",
+            86400000
+          ],
+          [
+            "property_possession",
+            86400000
+          ],
+          [
+            "payment_receipt",
+            86400000
+          ],
+          [
+            "handover",
+            86400000
+          ],
+          [
+            "turnover",
+            86400000
+          ]
+        ],
+        "status": "matched window"
+      },
+      "fullSL": {
+        "rec": {
+          "profile": "Native B",
+          "family": "marriage",
+          "from": "2010-11-18",
+          "through": "2010-11-18",
+          "description": "Wedding, afternoon; exact hour not supplied",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1290018600000,
+        "end": 1290105000000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 86400000,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 86400000,
+        "otherAny": 86400000,
+        "first": 1290018600000,
+        "alternatives": [
+          [
+            "office_acquisition",
+            86400000
+          ],
+          [
+            "wealth",
+            86400000
+          ],
+          [
+            "project_award",
+            86400000
+          ],
+          [
+            "business_launch",
+            86400000
+          ],
+          [
+            "house_buy",
+            86400000
+          ],
+          [
+            "handover",
+            86400000
+          ],
+          [
+            "turnover",
+            86400000
+          ]
+        ],
+        "status": "matched window"
+      },
+      "anchorNL": {
+        "rec": {
+          "profile": "Native B",
+          "family": "marriage",
+          "from": "2010-11-18",
+          "through": "2010-11-18",
+          "description": "Wedding, afternoon; exact hour not supplied",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1290018600000,
+        "end": 1290105000000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 0,
+        "otherAny": 0,
+        "first": null,
+        "alternatives": [],
+        "status": "no target match"
+      },
+      "anchorSSL": {
+        "rec": {
+          "profile": "Native B",
+          "family": "marriage",
+          "from": "2010-11-18",
+          "through": "2010-11-18",
+          "description": "Wedding, afternoon; exact hour not supplied",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1290018600000,
+        "end": 1290105000000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 86400000,
+        "otherAny": 86400000,
+        "first": null,
+        "alternatives": [
+          [
+            "house_buy",
+            86400000
+          ],
+          [
+            "college_enrollment",
+            86400000
+          ],
+          [
+            "property_registration",
+            86400000
+          ],
+          [
+            "earned_income",
+            86400000
+          ],
+          [
+            "wealth",
+            86400000
+          ],
+          [
+            "property_possession",
+            86400000
+          ],
+          [
+            "payment_receipt",
+            86400000
+          ]
+        ],
+        "status": "no target match"
+      },
+      "anchorCombined": {
+        "rec": {
+          "profile": "Native B",
+          "family": "marriage",
+          "from": "2010-11-18",
+          "through": "2010-11-18",
+          "description": "Wedding, afternoon; exact hour not supplied",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1290018600000,
+        "end": 1290105000000,
+        "total": 86400000,
+        "known": 86400000,
+        "matched": 0,
+        "top": 0,
+        "topSolo": 0,
+        "eligible": 86400000,
+        "otherAny": 86400000,
+        "first": null,
+        "alternatives": [
+          [
+            "permanent_relocation",
+            86400000
+          ],
+          [
+            "family_ceremony",
+            86400000
+          ],
+          [
+            "earned_income",
+            86400000
+          ],
+          [
+            "college_enrollment",
+            86400000
+          ],
+          [
+            "property_registration",
+            86400000
+          ],
+          [
+            "house_buy",
+            86400000
+          ],
+          [
+            "property_sale",
+            86400000
+          ],
+          [
+            "wealth",
+            86400000
+          ],
+          [
+            "home_loan",
+            86400000
+          ],
+          [
+            "vehicle_buy",
+            86400000
+          ],
+          [
+            "vehicle_loan",
+            86400000
+          ],
+          [
+            "property_possession",
+            86400000
+          ],
+          [
+            "payment_receipt",
+            86400000
+          ],
+          [
+            "receivable",
+            86400000
+          ]
+        ],
+        "status": "no target match"
+      }
+    }
+  },
+  {
+    "rec": {
+      "profile": "Native B",
+      "family": "life:children",
+      "from": "2015-07-13",
+      "through": "2015-07-13",
+      "description": "Childbirth; record only",
+      "outcome": "occurred",
+      "provenance": "Previously supplied by user; not independently verified"
+    },
+    "methods": {
+      "anchorSL": {
+        "rec": {
+          "profile": "Native B",
+          "family": "life:children",
+          "from": "2015-07-13",
+          "through": "2015-07-13",
+          "description": "Childbirth; record only",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1436725800000,
+        "end": 1436812200000,
+        "status": "record-only",
+        "known": 0,
+        "matched": 0,
+        "top": 0,
+        "total": 86400000
+      },
+      "anySL": {
+        "rec": {
+          "profile": "Native B",
+          "family": "life:children",
+          "from": "2015-07-13",
+          "through": "2015-07-13",
+          "description": "Childbirth; record only",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1436725800000,
+        "end": 1436812200000,
+        "status": "record-only",
+        "known": 0,
+        "matched": 0,
+        "top": 0,
+        "total": 86400000
+      },
+      "fullSL": {
+        "rec": {
+          "profile": "Native B",
+          "family": "life:children",
+          "from": "2015-07-13",
+          "through": "2015-07-13",
+          "description": "Childbirth; record only",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1436725800000,
+        "end": 1436812200000,
+        "status": "record-only",
+        "known": 0,
+        "matched": 0,
+        "top": 0,
+        "total": 86400000
+      },
+      "anchorNL": {
+        "rec": {
+          "profile": "Native B",
+          "family": "life:children",
+          "from": "2015-07-13",
+          "through": "2015-07-13",
+          "description": "Childbirth; record only",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1436725800000,
+        "end": 1436812200000,
+        "status": "record-only",
+        "known": 0,
+        "matched": 0,
+        "top": 0,
+        "total": 86400000
+      },
+      "anchorSSL": {
+        "rec": {
+          "profile": "Native B",
+          "family": "life:children",
+          "from": "2015-07-13",
+          "through": "2015-07-13",
+          "description": "Childbirth; record only",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1436725800000,
+        "end": 1436812200000,
+        "status": "record-only",
+        "known": 0,
+        "matched": 0,
+        "top": 0,
+        "total": 86400000
+      },
+      "anchorCombined": {
+        "rec": {
+          "profile": "Native B",
+          "family": "life:children",
+          "from": "2015-07-13",
+          "through": "2015-07-13",
+          "description": "Childbirth; record only",
+          "outcome": "occurred",
+          "provenance": "Previously supplied by user; not independently verified"
+        },
+        "start": 1436725800000,
+        "end": 1436812200000,
+        "status": "record-only",
+        "known": 0,
+        "matched": 0,
+        "top": 0,
+        "total": 86400000
+      }
+    }
+  }
+]
